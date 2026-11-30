@@ -1,0 +1,1881 @@
+idx,path_or_id,true_label,pred_label,mn_top1,mn_top5,whitelist_pass
+0,dtd_1580,-1,19,zebra,zebra|coil|horned viper|flatworm|whiptail,False
+1,dtd_1496,-1,8,geyser,geyser|missile|ant|parachute|mashed potato,True
+2,dtd_786,-1,29,mask,mask|cowboy boot|totem pole|breastplate|tile roof,False
+3,dtd_893,-1,10,window shade,window shade|bib|radiator|pillow|apron,False
+4,dtd_607,-1,10,mosquito net,mosquito net|shower curtain|velvet|window shade|wool,False
+5,dtd_369,-1,30,plastic bag,plastic bag|burrito|paper towel|steel drum|oxygen mask,False
+6,dtd_1077,-1,24,backpack,backpack|breastplate|fire screen|mailbag|binder,False
+7,dtd_519,-1,8,poncho,poncho|wool|abaya|stole|velvet,False
+8,dtd_701,-1,10,envelope,envelope|chest|rule|radiator|window shade,False
+9,dtd_1308,-1,30,plastic bag,plastic bag|conch|hen-of-the-woods|cliff|marmot,False
+10,dtd_518,-1,9,cardigan,cardigan|poncho|wool|ski mask|mitten,False
+11,dtd_1490,-1,30,switch,switch|vault|padlock|beacon|prison,False
+12,dtd_118,-1,26,wallet,wallet|chest|fire screen|purse|mailbag,False
+13,dtd_286,-1,30,stone wall,stone wall|chainlink fence|stole|ruffed grouse|partridge,False
+14,dtd_609,-1,30,fur coat,fur coat|overskirt|cloak|bassinet|hoopskirt,False
+15,dtd_1701,-1,13,rapeseed,rapeseed|harvestman|velvet|lacewing|bath towel,True
+16,dtd_1724,-1,19,honeycomb,honeycomb|waffle iron|pretzel|pineapple|orange,True
+17,dtd_1671,-1,30,hamper,hamper|quilt|fire screen|chest|toilet tissue,False
+18,dtd_1540,-1,35,horned viper,horned viper|boa constrictor|hen-of-the-woods|wool|rock python,False
+19,dtd_630,-1,24,cloak,cloak|vestment|bath towel|scabbard|pedestal,False
+20,dtd_566,-1,19,quilt,quilt|swimming trunks|jigsaw puzzle|military uniform|handkerchief,False
+21,dtd_109,-1,30,stole,stole|purse|clog|buckle|hen-of-the-woods,False
+22,dtd_260,-1,19,puffer,puffer|spider web|nematode|screw|chambered nautilus,False
+23,dtd_808,-1,37,dishrag,dishrag|shower curtain|stole|wool|honeycomb,False
+24,dtd_108,-1,19,thunder snake,thunder snake|nematode|pretzel|buckle|chiton,False
+25,dtd_536,-1,19,bow tie,bow tie|sunscreen|military uniform|neck brace|feather boa,False
+26,dtd_822,-1,24,paper towel,paper towel|tick|wool|cardigan|dishrag,False
+27,dtd_269,-1,22,spider web,spider web|electric fan|honeycomb|coil|strainer,False
+28,dtd_1470,-1,26,French loaf,French loaf|pretzel|dough|potpie|bagel,False
+29,dtd_1,-1,24,shoji,shoji|chime|plate rack|pedestal|safety pin,False
+30,dtd_806,-1,24,dishrag,dishrag|stole|cardigan|poncho|wool,False
+31,dtd_1217,-1,19,bib,bib|envelope|dishrag|strainer|handkerchief,False
+32,dtd_1448,-1,8,fountain,fountain|spider web|shower curtain|velvet|barn spider,False
+33,dtd_362,-1,30,stingray,stingray|electric ray|loggerhead|coral reef|wreck,False
+34,dtd_723,-1,10,honeycomb,honeycomb|strainer|chain mail|fire screen|chainlink fence,False
+35,dtd_119,-1,33,dishrag,dishrag|stole|wool|mitten|swab,False
+36,dtd_1604,-1,30,buckle,buckle|sandal|purse|chain mail|necklace,False
+37,dtd_1163,-1,19,shower curtain,shower curtain|chime|theater curtain|drumstick|four-poster,False
+38,dtd_304,-1,13,chainlink fence,chainlink fence|nail|tile roof|rubber eraser|doormat,False
+39,dtd_1101,-1,30,window screen,window screen|honeycomb|strainer|fire screen|loudspeaker,True
+40,dtd_1673,-1,24,dishrag,dishrag|doormat|velvet|envelope|wool,False
+41,dtd_1210,-1,24,envelope,envelope|wallet|pillow|tray|bib,False
+42,dtd_245,-1,22,spider web,spider web|barn spider|garden spider|window screen|sundial,False
+43,dtd_1030,-1,24,shower curtain,shower curtain|fire screen|honeycomb|chainlink fence|tile roof,False
+44,dtd_865,-1,19,Petri dish,Petri dish|ice cream|pinwheel|tray|strainer,False
+45,dtd_1601,-1,19,honeycomb,honeycomb|tile roof|radio|fire screen|window screen,False
+46,dtd_1714,-1,30,damselfly,damselfly|dragonfly|ringlet|lycaenid|monarch,False
+47,dtd_102,-1,19,hamper,hamper|shopping basket|tile roof|broom|drum,False
+48,dtd_1790,-1,35,knot,knot|tarantula|cockroach|Gordon setter|flat-coated retriever,False
+49,dtd_1439,-1,12,manhole cover,manhole cover|coil|king snake|horned viper|maze,False
+50,dtd_123,-1,19,honeycomb,honeycomb|apiary|starfish|coral reef|corn,True
+51,dtd_77,-1,21,window screen,window screen|spider web|velvet|maze|jigsaw puzzle,False
+52,dtd_314,-1,22,sleeping bag,sleeping bag|pillow|cowboy boot|handkerchief|toilet tissue,False
+53,dtd_1010,-1,37,window screen,window screen|manhole cover|strainer|prison|loudspeaker,True
+54,dtd_1460,-1,30,sunglass,sunglass|cleaver|sunglasses|loupe|syringe,False
+55,dtd_1776,-1,24,window screen,window screen|radiator|loudspeaker|shower curtain|fire screen,True
+56,dtd_602,-1,10,shower curtain,shower curtain|window shade|wardrobe|window screen|sliding door,False
+57,dtd_101,-1,24,hamper,hamper|radiator|shopping basket|chain mail|doormat,False
+58,dtd_653,-1,19,buckle,buckle|prison|cardigan|pillow|quilt,False
+59,dtd_613,-1,19,sliding door,sliding door|window shade|greenhouse|mosquito net|window screen,False
+60,dtd_1459,-1,8,bubble,bubble|consomme|eggnog|balloon|fountain,False
+61,dtd_440,-1,10,quill,quill|dugong|lacewing|loggerhead|knot,False
+62,dtd_1569,-1,30,tiger,tiger|zebra|tiger cat|Egyptian cat|West Highland white terrier,False
+63,dtd_1609,-1,15,barrel,barrel|tile roof|accordion|panpipe|radiator,False
+64,dtd_1754,-1,25,honeycomb,honeycomb|ear|waffle iron|bee|apiary,False
+65,dtd_1571,-1,19,zebra,zebra|lionfish|spider web|flatworm|shower curtain,False
+66,dtd_842,-1,24,purse,purse|handkerchief|dishrag|doormat|buckle,False
+67,dtd_1504,-1,19,goldfish,goldfish|shower curtain|cockroach|beer glass|bee,False
+68,dtd_1006,-1,19,honeycomb,honeycomb|chain mail|apiary|window screen|shower curtain,False
+69,dtd_1264,-1,8,tick,tick|honeycomb|paper towel|wool|dough,False
+70,dtd_29,-1,24,doormat,doormat|Band Aid|maze|wool|velvet,False
+71,dtd_1015,-1,19,mailbag,mailbag|pillow|wallet|buckle|velvet,False
+72,dtd_424,-1,25,shower curtain,shower curtain|window screen|poncho|honeycomb|bubble,False
+73,dtd_862,-1,24,velvet,velvet|bubble|stole|starfish|stingray,False
+74,dtd_841,-1,19,velvet,velvet|handkerchief|doormat|prayer rug|shower curtain,False
+75,dtd_1502,-1,9,shower curtain,shower curtain|window shade|hair slide|chime|wardrobe,False
+76,dtd_294,-1,20,cliff dwelling,cliff dwelling|water snake|cliff|African crocodile|alligator lizard,False
+77,dtd_1872,-1,19,Windsor tie,Windsor tie|shield|tray|pillow|bottlecap,False
+78,dtd_807,-1,24,dishrag,dishrag|wool|cardigan|stole|mitten,False
+79,dtd_155,-1,16,necklace,necklace|saltshaker|Petri dish|acorn|sea urchin,True
+80,dtd_776,-1,30,envelope,envelope|mixing bowl|shower curtain|quilt|tray,False
+81,dtd_812,-1,7,dishrag,dishrag|cardigan|mitten|wool|stole,False
+82,dtd_99,-1,19,apron,apron|breastplate|hamper|vase|cuirass,False
+83,dtd_730,-1,0,honeycomb,honeycomb|chainlink fence|doormat|manhole cover|tray,False
+84,dtd_42,-1,30,sea snake,sea snake|stingray|velvet|breastplate|sea lion,False
+85,dtd_706,-1,24,shovel,shovel|bow|crutch|hammer|scabbard,False
+86,dtd_1649,-1,19,shower curtain,shower curtain|pillow|apron|bib|binder,False
+87,dtd_913,-1,15,radiator,radiator|window shade|sliding door|space heater|wardrobe,False
+88,dtd_200,-1,24,crossword puzzle,crossword puzzle|shower curtain|window screen|doormat|strainer,False
+89,dtd_788,-1,24,doormat,doormat|king snake|hook|puck|wall clock,False
+90,dtd_334,-1,25,handkerchief,handkerchief|velvet|bath towel|wool|pillow,False
+91,dtd_1746,-1,19,waffle iron,waffle iron|thimble|microphone|computer keyboard|honeycomb,True
+92,dtd_1021,-1,19,chainlink fence,chainlink fence|manhole cover|fire screen|window screen|prayer rug,False
+93,dtd_160,-1,21,wool,wool|stole|poncho|cardigan|chain mail,False
+94,dtd_72,-1,24,bubble,bubble|junco|bald eagle|matchstick|spider web,False
+95,dtd_1304,-1,20,long-horned beetle,long-horned beetle|isopod|cockroach|sea cucumber|spotted salamander,True
+96,dtd_677,-1,19,electric fan,electric fan|window shade|window screen|grille|radiator,False
+97,dtd_117,-1,30,mitten,mitten|stole|cardigan|sock|wool,False
+98,dtd_129,-1,25,coral reef,coral reef|fountain|broccoli|brain coral|sea urchin,True
+99,dtd_1437,-1,9,maze,maze|manhole cover|coil|necklace|chain,False
+100,dtd_219,-1,24,crossword puzzle,crossword puzzle|pillow|wool|shoji|lampshade,False
+101,dtd_208,-1,24,Windsor tie,Windsor tie|crossword puzzle|quilt|fire screen|dome,False
+102,dtd_1139,-1,37,doormat,doormat|sandbar|tennis ball|dung beetle|window screen,True
+103,dtd_1611,-1,11,muzzle,muzzle|buckle|computer keyboard|waffle iron|combination lock,False
+104,dtd_327,-1,19,chimpanzee,chimpanzee|pug|gorilla|langur|ram,False
+105,dtd_1678,-1,19,tile roof,tile roof|shower curtain|brain coral|spider web|sandbar,False
+106,dtd_1005,-1,22,chainlink fence,chainlink fence|radio telescope|solar dish|dome|electric fan,False
+107,dtd_1468,-1,19,guacamole,guacamole|custard apple|lemon|cucumber|head cabbage,True
+108,dtd_750,-1,30,honeycomb,honeycomb|chainlink fence|combination lock|orangutan|fire screen,False
+109,dtd_1574,-1,13,Gila monster,Gila monster|isopod|horned viper|weevil|conch,False
+110,dtd_569,-1,25,broccoli,broccoli|bell pepper|head cabbage|rapeseed|Granny Smith,True
+111,dtd_368,-1,30,honeycomb,honeycomb|butternut squash|spaghetti squash|ice cream|pineapple,True
+112,dtd_47,-1,25,parachute,parachute|airship|kite|tick|warplane,False
+113,dtd_1106,-1,19,sandal,sandal|clog|cradle|studio couch|bassinet,False
+114,dtd_351,-1,9,hay,hay|doormat|ski mask|fountain|spider web,True
+115,dtd_1686,-1,19,wool,wool|cardigan|knot|sarong|poncho,False
+116,dtd_295,-1,30,stone wall,stone wall|chainlink fence|spider web|cliff dwelling|kimono,False
+117,dtd_754,-1,24,honeycomb,honeycomb|tile roof|strainer|shower curtain|chain mail,False
+118,dtd_182,-1,30,sea urchin,sea urchin|jackfruit|thimble|strawberry|custard apple,True
+119,dtd_1676,-1,19,stethoscope,stethoscope|tricycle|wall clock|vacuum|analog clock,False
+120,dtd_968,-1,25,thunder snake,thunder snake|ant|night snake|bustard|sidewinder,False
+121,dtd_457,-1,26,American coot,American coot|little blue heron|bullfrog|spotted salamander|common newt,False
+122,dtd_1293,-1,24,ant,ant|black widow|volcano|manhole cover|stone wall,False
+123,dtd_1674,-1,19,lampshade,lampshade|shower curtain|maze|chocolate sauce|doormat,False
+124,dtd_902,-1,10,theater curtain,theater curtain|shower curtain|radiator|broom|space heater,False
+125,dtd_418,-1,14,umbrella,umbrella|pencil box|envelope|pillow|strainer,False
+126,dtd_1089,-1,19,kite,kite|bald eagle|screw|wall clock|switch,False
+127,dtd_1705,-1,30,walking stick,walking stick|quill|harvestman|lacewing|ladybug,False
+128,dtd_1081,-1,24,shower curtain,shower curtain|strainer|thimble|golf ball|cup,False
+129,dtd_5,-1,19,theater curtain,theater curtain|window shade|shower curtain|shoji|radiator,False
+130,dtd_1503,-1,30,acorn,acorn|coral fungus|slug|coral reef|ant,True
+131,dtd_818,-1,9,mitten,mitten|wool|sock|stole|teddy,False
+132,dtd_78,-1,15,spaghetti squash,spaghetti squash|acorn squash|custard apple|butternut squash|vase,True
+133,dtd_1086,-1,3,strainer,strainer|shower curtain|paper towel|pillow|window screen,False
+134,dtd_2,-1,10,window shade,window shade|envelope|garden spider|spider web|electric fan,False
+135,dtd_1465,-1,25,broccoli,broccoli|cauliflower|ear|corn|head cabbage,True
+136,dtd_1670,-1,19,shower curtain,shower curtain|doormat|bib|brain coral|velvet,False
+137,dtd_655,-1,4,window screen,window screen|Windsor tie|honeycomb|electric fan|grille,False
+138,dtd_681,-1,10,window shade,window shade|radiator|window screen|matchstick|lumbermill,False
+139,dtd_1818,-1,19,plastic bag,plastic bag|chainlink fence|head cabbage|military uniform|shower cap,True
+140,dtd_468,-1,30,hay,hay|doormat|wool|brain coral|Airedale,True
+141,dtd_1392,-1,19,lampshade,lampshade|jellyfish|partridge|birdhouse|plastic bag,False
+142,dtd_1094,-1,30,spider web,spider web|window screen|water bottle|bubble|strainer,False
+143,dtd_1075,-1,29,bib,bib|swimming trunks|backpack|handkerchief|vestment,False
+144,dtd_370,-1,30,honeycomb,honeycomb|shower cap|plastic bag|toilet tissue|ashcan,False
+145,dtd_616,-1,19,velvet,velvet|envelope|bath towel|diaper|ladle,False
+146,dtd_1716,-1,10,tick,tick|ladybug|ringneck snake|bee|eft,False
+147,dtd_1378,-1,30,stingray,stingray|sea snake|dough|wok|velvet,False
+148,dtd_1382,-1,30,wig,wig|Band Aid|hair slide|face powder|hair spray,False
+149,dtd_826,-1,33,cardigan,cardigan|wool|poncho|mitten|stole,False
+150,dtd_1478,-1,30,dough,dough|French loaf|flatworm|bagel|trilobite,False
+151,dtd_1381,-1,16,African chameleon,African chameleon|sulphur butterfly|eft|buckeye|tennis ball,False
+152,dtd_1557,-1,30,cliff,cliff|cliff dwelling|ibex|mink|valley,False
+153,dtd_1073,-1,7,jigsaw puzzle,jigsaw puzzle|apron|prayer rug|sarong|quilt,False
+154,dtd_459,-1,7,komondor,komondor|wig|briard|otterhound|coral fungus,False
+155,dtd_1488,-1,30,jean,jean|fur coat|velvet|leatherback turtle|schooner,True
+156,dtd_651,-1,19,shower curtain,shower curtain|fire screen|window screen|honeycomb|strainer,False
+157,dtd_1840,-1,19,radiator,radiator|wolf spider|Windsor tie|barn spider|grille,False
+158,dtd_906,-1,19,shower curtain,shower curtain|apron|pillow|book jacket|binder,False
+159,dtd_421,-1,24,shower curtain,shower curtain|jigsaw puzzle|toilet seat|strainer|rubber eraser,False
+160,dtd_1607,-1,19,planetarium,planetarium|strainer|cuirass|electric ray|purse,False
+161,dtd_947,-1,19,vestment,vestment|pillow|shower curtain|quilt|poncho,False
+162,dtd_15,-1,19,radiator,radiator|chime|space heater|solar dish|theater curtain,False
+163,dtd_545,-1,19,banana,banana|banded gecko|horned viper|leopard|eel,True
+164,dtd_198,-1,21,clog,clog|jack-o'-lantern|bagel|piggy bank|grocery store,False
+165,dtd_1685,-1,37,stone wall,stone wall|hen-of-the-woods|cliff|trilobite|knot,False
+166,dtd_1232,-1,19,tile roof,tile roof|honeycomb|window screen|shower curtain|wool,False
+167,dtd_1798,-1,19,doormat,doormat|prayer rug|pillow|Christmas stocking|quilt,False
+168,dtd_836,-1,24,stole,stole|cardigan|dishrag|wool|poncho,False
+169,dtd_1559,-1,7,wardrobe,wardrobe|padlock|nail|chain|hook,False
+170,dtd_953,-1,30,stole,stole|brain coral|velvet|wool|poncho,False
+171,dtd_631,-1,19,diaper,diaper|handkerchief|plastic bag|paper towel|bath towel,False
+172,dtd_1216,-1,24,shower curtain,shower curtain|envelope|bib|wallet|cup,False
+173,dtd_1698,-1,10,screwdriver,screwdriver|wooden spoon|Band Aid|lampshade|spatula,False
+174,dtd_357,-1,7,honeycomb,honeycomb|ear|bib|strainer|envelope,False
+175,dtd_839,-1,9,dishrag,dishrag|flatworm|poncho|sea snake|brain coral,False
+176,dtd_431,-1,19,velvet,velvet|shower curtain|dishrag|fire screen|poncho,False
+177,dtd_1202,-1,10,window screen,window screen|honeycomb|strainer|bib|shower curtain,False
+178,dtd_1178,-1,19,window shade,window shade|shower curtain|lampshade|bow tie|Windsor tie,False
+179,dtd_1371,-1,19,meat loaf,meat loaf|paper towel|spatula|burrito|pizza,False
+180,dtd_547,-1,19,sunscreen,sunscreen|face powder|lipstick|seat belt|Band Aid,False
+181,dtd_14,-1,10,Windsor tie,Windsor tie|window shade|electric fan|window screen|velvet,False
+182,dtd_1689,-1,24,umbrella,umbrella|envelope|cardigan|vestment|poncho,False
+183,dtd_1327,-1,19,rock python,rock python|Indian cobra|sidewinder|horned viper|green mamba,False
+184,dtd_1677,-1,30,quilt,quilt|shower curtain|radiator|manhole cover|bath towel,False
+185,dtd_856,-1,19,handkerchief,handkerchief|pillow|brain coral|bib|velvet,False
+186,dtd_1126,-1,24,sandbar,sandbar|doormat|starfish|sea cucumber|thatch,True
+187,dtd_962,-1,10,artichoke,artichoke|ear|cardoon|yellow lady's slipper|bolete,True
+188,dtd_1357,-1,30,stole,stole|wool|tile roof|cardigan|ladybug,False
+189,dtd_1523,-1,19,cliff,cliff|stupa|thatch|barn|dam,False
+190,dtd_1307,-1,30,armadillo,armadillo|puffer|Lhasa|West Highland white terrier|leatherback turtle,True
+191,dtd_1024,-1,30,chainlink fence,chainlink fence|strainer|padlock|squirrel monkey|window screen,False
+192,dtd_192,-1,24,doormat,doormat|dishrag|cardigan|poncho|thatch,False
+193,dtd_1630,-1,11,cuirass,cuirass|breastplate|pajama|strainer|mailbag,False
+194,dtd_1824,-1,30,shower curtain,shower curtain|sleeping bag|hoopskirt|lab coat|trench coat,False
+195,dtd_1240,-1,24,thatch,thatch|hay|poncho|Irish water spaniel|wool,True
+196,dtd_1027,-1,27,tile roof,tile roof|chainlink fence|grille|dome|solar dish,False
+197,dtd_1150,-1,25,cliff dwelling,cliff dwelling|Welsh springer spaniel|gazelle|Ibizan hound|cliff,False
+198,dtd_1742,-1,19,waffle iron,waffle iron|potpie|pretzel|French loaf|carbonara,False
+199,dtd_347,-1,19,window screen,window screen|fire screen|window shade|velvet|handkerchief,False
+200,dtd_728,-1,19,honeycomb,honeycomb|dishrag|corn|ear|apiary,True
+201,dtd_1115,-1,19,window screen,window screen|microphone|honeycomb|strainer|space heater,True
+202,dtd_1280,-1,19,leatherback turtle,leatherback turtle|garter snake|coil|wreck|trilobite,True
+203,dtd_817,-1,25,wool,wool|cardigan|poncho|mitten|dishrag,False
+204,dtd_26,-1,19,quilt,quilt|poncho|fire screen|sock|stole,False
+205,dtd_1368,-1,30,Maltese dog,Maltese dog|plastic bag|head cabbage|bonnet|feather boa,True
+206,dtd_824,-1,9,cardigan,cardigan|wool|bonnet|poncho|mitten,False
+207,dtd_1303,-1,19,stingray,stingray|electric ray|leatherback turtle|loggerhead|sidewinder,True
+208,dtd_205,-1,24,shoji,shoji|crossword puzzle|cleaver|window screen|pug,False
+209,dtd_1576,-1,19,velvet,velvet|head cabbage|doormat|brain coral|quilt,True
+210,dtd_1855,-1,19,shower curtain,shower curtain|envelope|pillow|bib|purse,False
+211,dtd_593,-1,30,dishrag,dishrag|stole|honeycomb|poncho|chain mail,False
+212,dtd_152,-1,8,ant,ant|fiddler crab|cockroach|dung beetle|ladybug,True
+213,dtd_782,-1,19,dishrag,dishrag|cardigan|mitten|wool|stole,False
+214,dtd_1299,-1,30,lakeside,lakeside|seashore|promontory|breakwater|sandbar,False
+215,dtd_10,-1,7,bib,bib|broom|apron|umbrella|matchstick,False
+216,dtd_1528,-1,35,knot,knot|horned viper|sidewinder|starfish|Indian cobra,False
+217,dtd_908,-1,19,window screen,window screen|window shade|rule|shoji|doormat,False
+218,dtd_722,-1,19,doormat,doormat|bath towel|velvet|toy poodle|hand blower,False
+219,dtd_1808,-1,19,velvet,velvet|backpack|head cabbage|sweatshirt|diaper,True
+220,dtd_1070,-1,19,chain mail,chain mail|apron|studio couch|doormat|mailbag,False
+221,dtd_1745,-1,19,strainer,strainer|honeycomb|lampshade|prayer rug|dishrag,False
+222,dtd_388,-1,26,water snake,water snake|sea snake|centipede|sea cucumber|marmot,True
+223,dtd_1322,-1,30,jackfruit,jackfruit|honeycomb|green snake|green mamba|rock beauty,True
+224,dtd_932,-1,10,handkerchief,handkerchief|mosquito net|quilt|dam|crate,False
+225,dtd_320,-1,30,window screen,window screen|shower curtain|window shade|fire screen|radiator,False
+226,dtd_1563,-1,19,zebra,zebra|tiger|tiger cat|prairie chicken|chambered nautilus,False
+227,dtd_1273,-1,24,syringe,syringe|Band Aid|screw|dung beetle|sea cucumber,True
+228,dtd_1838,-1,30,African elephant,African elephant|tusker|Indian elephant|ram|albatross,False
+229,dtd_110,-1,30,dough,dough|cauliflower|French loaf|chiton|bakery,True
+230,dtd_741,-1,19,balloon,balloon|head cabbage|lampshade|parachute|sea anemone,True
+231,dtd_950,-1,24,spider web,spider web|bustard|quail|cliff|vulture,False
+232,dtd_920,-1,6,honeycomb,honeycomb|prayer rug|tile roof|cockroach|shower curtain,False
+233,dtd_800,-1,24,dishrag,dishrag|stole|wool|paper towel|bonnet,False
+234,dtd_1736,-1,19,waffle iron,waffle iron|velvet|manhole cover|gyromitra|honeycomb,False
+235,dtd_223,-1,24,shower curtain,shower curtain|pillow|pencil box|wool|tray,False
+236,dtd_130,-1,19,geyser,geyser|scuba diver|volcano|fountain|coral reef,False
+237,dtd_1309,-1,30,geyser,geyser|sandbar|tub|cliff dwelling|tray,False
+238,dtd_1324,-1,25,rock python,rock python|king snake|boa constrictor|hognose snake|night snake,False
+239,dtd_779,-1,33,hair slide,hair slide|buckle|spindle|pick|handkerchief,False
+240,dtd_592,-1,30,cuirass,cuirass|breastplate|chain mail|vulture|hoopskirt,False
+241,dtd_1588,-1,19,long-horned beetle,long-horned beetle|weevil|monarch|leaf beetle|ground beetle,True
+242,dtd_1214,-1,10,window screen,window screen|digital clock|doormat|strainer|honeycomb,False
+243,dtd_1812,-1,19,quilt,quilt|sleeping bag|dough|velvet|hoopskirt,False
+244,dtd_337,-1,19,window screen,window screen|lacewing|handkerchief|shower curtain|oscilloscope,False
+245,dtd_1541,-1,7,brain coral,brain coral|flatworm|coral reef|slug|sea slug,False
+246,dtd_1393,-1,19,wig,wig|bubble|plastic bag|wool|feather boa,False
+247,dtd_744,-1,19,honeycomb,honeycomb|ear|ping-pong ball|pill bottle|tennis ball,False
+248,dtd_1693,-1,10,leaf beetle,leaf beetle|leafhopper|tennis ball|Granny Smith|harvestman,True
+249,dtd_1326,-1,19,honeycomb,honeycomb|tile roof|dishrag|chain mail|window screen,False
+250,dtd_1213,-1,24,bib,bib|envelope|window screen|shower curtain|bubble,False
+251,dtd_1632,-1,11,waffle iron,waffle iron|doormat|honeycomb|manhole cover|chain mail,False
+252,dtd_605,-1,30,cloak,cloak|radiator|shower curtain|theater curtain|velvet,False
+253,dtd_1866,-1,19,bib,bib|maze|shield|apron|doormat,False
+254,dtd_1140,-1,8,megalith,megalith|cliff|African chameleon|stone wall|tailed frog,False
+255,dtd_214,-1,24,dome,dome|crossword puzzle|poncho|chainlink fence|lampshade,False
+256,dtd_289,-1,24,dishrag,dishrag|honeycomb|tile roof|doormat|apiary,False
+257,dtd_52,-1,24,velvet,velvet|wool|poncho|sea snake|feather boa,False
+258,dtd_1432,-1,30,chambered nautilus,chambered nautilus|brain coral|trilobite|coil|hen-of-the-woods,False
+259,dtd_309,-1,22,dome,dome|coil|maze|thatch|radio telescope,False
+260,dtd_700,-1,19,shower curtain,shower curtain|combination lock|spider web|Windsor tie|window screen,False
+261,dtd_659,-1,24,velvet,velvet|wool|shower curtain|quilt|handkerchief,False
+262,dtd_13,-1,10,radiator,radiator|chime|theater curtain|oil filter|shower curtain,False
+263,dtd_1134,-1,9,electric ray,electric ray|starfish|stingray|sea cucumber|chiton,True
+264,dtd_1403,-1,19,diamondback,diamondback|sidewinder|horned viper|hognose snake|night snake,False
+265,dtd_610,-1,19,shower curtain,shower curtain|gown|vase|window shade|vestment,False
+266,dtd_703,-1,24,wardrobe,wardrobe|window shade|shower curtain|sliding door|window screen,False
+267,dtd_401,-1,26,bottlecap,bottlecap|pick|matchstick|trifle|spotlight,False
+268,dtd_487,-1,8,paper towel,paper towel|brass|hook|shower curtain|switch,False
+269,dtd_523,-1,18,hair spray,hair spray|perfume|lipstick|sunglasses|microphone,True
+270,dtd_534,-1,30,pomegranate,pomegranate|hog|sunscreen|axolotl|tick,False
+271,dtd_1112,-1,19,strainer,strainer|honeycomb|thimble|window screen|spotlight,False
+272,dtd_663,-1,19,honeycomb,honeycomb|window screen|strainer|chainlink fence|shower curtain,False
+273,dtd_571,-1,14,honeycomb,honeycomb|lampshade|dishrag|shower curtain|stole,False
+274,dtd_1411,-1,30,knot,knot|wool|fur coat|mitten|swab,False
+275,dtd_429,-1,24,mixing bowl,mixing bowl|cup|shower curtain|spotlight|rubber eraser,False
+276,dtd_237,-1,10,window screen,window screen|shower curtain|handkerchief|window shade|apron,False
+277,dtd_1162,-1,19,bath towel,bath towel|window shade|pillow|envelope|handkerchief,False
+278,dtd_1458,-1,13,cauliflower,cauliflower|French loaf|meat loaf|pretzel|potpie,True
+279,dtd_955,-1,7,wool,wool|grey whale|water ouzel|velvet|otter,False
+280,dtd_1186,-1,10,radiator,radiator|window shade|shower curtain|picket fence|sliding door,False
+281,dtd_1407,-1,30,coil,coil|maze|wool|dishrag|bonnet,False
+282,dtd_21,-1,24,pajama,pajama|theater curtain|shower curtain|cardigan|shopping basket,False
+283,dtd_1455,-1,19,pretzel,pretzel|piggy bank|bagel|bakery|ice cream,False
+284,dtd_486,-1,9,velvet,velvet|bath towel|wool|mortar|spotlight,False
+285,dtd_176,-1,21,stinkhorn,stinkhorn|gyromitra|orange|wolf spider|sarong,True
+286,dtd_404,-1,24,bib,bib|shower curtain|tray|envelope|pencil box,False
+287,dtd_44,-1,30,pomegranate,pomegranate|grocery store|strawberry|orange|banana,True
+288,dtd_680,-1,7,theater curtain,theater curtain|dam|window screen|hamper|window shade,False
+289,dtd_1372,-1,13,ant,ant|nail|doormat|padlock|barrel,False
+290,dtd_1811,-1,24,quilt,quilt|velvet|wool|African grey|hamper,False
+291,dtd_935,-1,8,black widow,black widow|tick|cockroach|centipede|dough,False
+292,dtd_855,-1,19,tray,tray|bib|quilt|chain mail|apron,False
+293,dtd_282,-1,13,dough,dough|tile roof|stone wall|honeycomb|seashore,False
+294,dtd_1059,-1,26,pillow,pillow|handkerchief|diaper|ski mask|bib,False
+295,dtd_1333,-1,19,tench,tench|ear|corn|dishrag|honeycomb,True
+296,dtd_97,-1,19,hamper,hamper|electric fan|microphone|Windsor tie|cocktail shaker,True
+297,dtd_1329,-1,10,window screen,window screen|jean|dishrag|strainer|bib,False
+298,dtd_1634,-1,19,apron,apron|velvet|cardigan|military uniform|brassiere,False
+299,dtd_1747,-1,19,honeycomb,honeycomb|dishrag|tick|orange|bib,True
+300,dtd_1434,-1,8,coil,coil|wok|mixing bowl|frying pan|gong,False
+301,dtd_184,-1,30,puffer,puffer|jackfruit|pineapple|sea anemone|buckeye,True
+302,dtd_1479,-1,26,chocolate sauce,chocolate sauce|pretzel|bagel|French loaf|bakery,False
+303,dtd_678,-1,10,window screen,window screen|honeycomb|loudspeaker|strainer|chain mail,True
+304,dtd_64,-1,21,mortar,mortar|night snake|horned viper|French loaf|thunder snake,False
+305,dtd_1743,-1,30,crossword puzzle,crossword puzzle|chainlink fence|solar dish|dome|racket,False
+306,dtd_757,-1,10,honeycomb,honeycomb|shower curtain|jigsaw puzzle|envelope|strainer,False
+307,dtd_1017,-1,19,honeycomb,honeycomb|tile roof|chainlink fence|chain mail|manhole cover,False
+308,dtd_1257,-1,8,ringneck snake,ringneck snake|alligator lizard|syringe|thunder snake|sidewinder,False
+309,dtd_1657,-1,26,shower curtain,shower curtain|sarong|fire screen|handkerchief|vase,False
+310,dtd_1385,-1,19,bubble,bubble|cardoon|jellyfish|coral reef|sea anemone,False
+311,dtd_1098,-1,11,maze,maze|shower curtain|flute|iron|stupa,False
+312,dtd_743,-1,6,honeycomb,honeycomb|bottlecap|bubble|apiary|quilt,False
+313,dtd_573,-1,19,tile roof,tile roof|window shade|pillow|parachute|shower curtain,False
+314,dtd_1122,-1,8,wool,wool|matchstick|velvet|nail|screw,False
+315,dtd_156,-1,7,bubble,bubble|fountain|spider web|jigsaw puzzle|chiton,False
+316,dtd_1069,-1,19,handkerchief,handkerchief|head cabbage|brassiere|breastplate|pillow,True
+317,dtd_1028,-1,29,chainlink fence,chainlink fence|grey fox|coyote|timber wolf|marmot,False
+318,dtd_617,-1,19,window shade,window shade|shower curtain|window screen|mosquito net|sliding door,False
+319,dtd_391,-1,30,pinwheel,pinwheel|spindle|hatchet|pencil sharpener|anemone fish,False
+320,dtd_751,-1,19,honeycomb,honeycomb|window screen|chain mail|strainer|shower curtain,False
+321,dtd_1520,-1,7,valley,valley|alp|seashore|cliff|wreck,False
+322,dtd_1346,-1,4,honeycomb,honeycomb|wool|thatch|purse|wallet,False
+323,dtd_1662,-1,19,handkerchief,handkerchief|tray|pillow|comic book|jigsaw puzzle,False
+324,dtd_115,-1,24,tile roof,tile roof|honeycomb|doormat|folding chair|picket fence,False
+325,dtd_1492,-1,9,fountain,fountain|swab|dam|shower curtain|nail,False
+326,dtd_271,-1,22,spider web,spider web|garden spider|barn spider|black and gold garden spider|electric fan,False
+327,dtd_1839,-1,30,green mamba,green mamba|coral fungus|hen-of-the-woods|pineapple|garter snake,True
+328,dtd_670,-1,19,window screen,window screen|strainer|dome|electric fan|loudspeaker,True
+329,dtd_452,-1,9,Angora,Angora|wool|keeshond|Old English sheepdog|tennis ball,False
+330,dtd_548,-1,24,ice lolly,ice lolly|candle|velvet|pillow|Christmas stocking,False
+331,dtd_461,-1,30,thatch,thatch|cliff dwelling|knot|cliff|lumbermill,False
+332,dtd_425,-1,7,shower curtain,shower curtain|lampshade|strainer|saltshaker|candle,False
+333,dtd_748,-1,30,Windsor tie,Windsor tie|honeycomb|stole|pencil box|dishrag,False
+334,dtd_1526,-1,7,broom,broom|stole|echidna|butcher shop|quail,False
+335,dtd_1057,-1,19,doormat,doormat|brain coral|handkerchief|stole|manhole cover,False
+336,dtd_1748,-1,19,waffle iron,waffle iron|maze|computer keyboard|dough|panpipe,False
+337,dtd_218,-1,24,window screen,window screen|strainer|honeycomb|grille|apron,False
+338,dtd_1491,-1,25,chiton,chiton|coral reef|sea cucumber|sea snake|flatworm,True
+339,dtd_926,-1,19,vault,vault|theater curtain|church|carousel|organ,False
+340,dtd_1179,-1,16,window shade,window shade|quill|envelope|ear|bath towel,False
+341,dtd_217,-1,24,doormat,doormat|quilt|shower curtain|poncho|tray,False
+342,dtd_1760,-1,24,window screen,window screen|radiator|shower curtain|book jacket|plastic bag,False
+343,dtd_575,-1,19,brain coral,brain coral|coil|maze|sea anemone|sunscreen,False
+344,dtd_1013,-1,19,abacus,abacus|chain mail|plate rack|space heater|radiator,False
+345,dtd_763,-1,19,prayer rug,prayer rug|fire screen|chainlink fence|maze|jigsaw puzzle,False
+346,dtd_1261,-1,25,honeycomb,honeycomb|brain coral|chain mail|dishrag|bubble,False
+347,dtd_1553,-1,34,cliff,cliff|stone wall|valley|viaduct|megalith,False
+348,dtd_499,-1,8,window screen,window screen|loudspeaker|fire screen|doormat|wool,True
+349,dtd_1325,-1,15,handkerchief,handkerchief|wool|velvet|bath towel|tile roof,False
+350,dtd_1480,-1,10,spindle,spindle|handkerchief|wool|shower curtain|feather boa,False
+351,dtd_772,-1,19,maze,maze|waffle iron|buckle|chainlink fence|car wheel,False
+352,dtd_1583,-1,19,tiger cat,tiger cat|tiger|zebra|tabby|Egyptian cat,False
+353,dtd_1078,-1,29,jigsaw puzzle,jigsaw puzzle|handkerchief|velvet|comic book|vestment,False
+354,dtd_39,-1,19,binder,binder|theater curtain|book jacket|envelope|candle,False
+355,dtd_151,-1,30,bubble,bubble|Petri dish|nipple|hair slide|balloon,False
+356,dtd_870,-1,19,brain coral,brain coral|king snake|coral reef|fire screen|pillow,False
+357,dtd_1394,-1,30,stole,stole|poncho|spindle|wool|mitten,False
+358,dtd_93,-1,24,stole,stole|dishrag|wool|mitten|bonnet,False
+359,dtd_1355,-1,8,chain mail,chain mail|honeycomb|chainlink fence|strainer|king penguin,False
+360,dtd_1702,-1,22,park bench,park bench|birdhouse|barn|swing|worm fence,False
+361,dtd_785,-1,30,umbrella,umbrella|dome|radio telescope|solar dish|thatch,False
+362,dtd_1049,-1,26,velvet,velvet|poncho|sarong|stole|apron,False
+363,dtd_346,-1,19,common iguana,common iguana|Indian elephant|coho|zebra|chain mail,False
+364,dtd_1675,-1,12,wall clock,wall clock|hook|handkerchief|fire screen|hair slide,False
+365,dtd_1697,-1,30,orange,orange|head cabbage|lampshade|chainlink fence|umbrella,True
+366,dtd_735,-1,0,chainlink fence,chainlink fence|honeycomb|chain|padlock|chain mail,False
+367,dtd_1312,-1,19,lakeside,lakeside|breakwater|starfish|sandbar|seashore,False
+368,dtd_1658,-1,19,bottlecap,bottlecap|pillow|lampshade|bib|coffee mug,False
+369,dtd_405,-1,24,shower curtain,shower curtain|bubble|tray|balloon|strainer,False
+370,dtd_875,-1,19,stole,stole|handkerchief|pillow|dishrag|poncho,False
+371,dtd_322,-1,10,window screen,window screen|handkerchief|shower curtain|fire screen|wool,False
+372,dtd_1002,-1,19,window screen,window screen|strainer|honeycomb|chain mail|shower curtain,False
+373,dtd_313,-1,19,pole,pole|pirate|radio telescope|walking stick|grille,False
+374,dtd_1845,-1,4,window screen,window screen|loudspeaker|honeycomb|doormat|fire screen,True
+375,dtd_554,-1,18,bow tie,bow tie|whistle|Band Aid|sweatshirt|microphone,True
+376,dtd_749,-1,30,matchstick,matchstick|strainer|red wine|safety pin|theater curtain,False
+377,dtd_1151,-1,24,hammerhead,hammerhead|envelope|jellyfish|tiger shark|screw,False
+378,dtd_342,-1,10,window screen,window screen|fire screen|handkerchief|window shade|microwave,False
+379,dtd_1289,-1,30,leatherback turtle,leatherback turtle|geyser|sandbar|breakwater|loggerhead,True
+380,dtd_850,-1,37,dishrag,dishrag|pillow|handkerchief|wool|binder,False
+381,dtd_1003,-1,19,chainlink fence,chainlink fence|electric fan|strainer|chain mail|honeycomb,False
+382,dtd_1412,-1,19,knot,knot|coil|chain|pretzel|corn,True
+383,dtd_863,-1,26,gown,gown|stole|coral fungus|bonnet|Bedlington terrier,False
+384,dtd_1532,-1,9,maze,maze|cliff|quilt|horned viper|snow leopard,False
+385,dtd_149,-1,19,bubble,bubble|perfume|toyshop|beaker|beer glass,False
+386,dtd_1767,-1,19,hamper,hamper|strainer|sombrero|lampshade|mushroom,True
+387,dtd_1850,-1,24,poncho,poncho|cardigan|wool|dishrag|stole,False
+388,dtd_4,-1,19,hook,hook|nail|web site|scabbard|safety pin,False
+389,dtd_1248,-1,19,brass,brass|cliff|shower curtain|velvet|megalith,False
+390,dtd_1215,-1,19,fire screen,fire screen|window screen|loudspeaker|purse|mailbag,True
+391,dtd_574,-1,24,theater curtain,theater curtain|velvet|shower curtain|wool|window shade,False
+392,dtd_868,-1,24,handkerchief,handkerchief|Petri dish|prayer rug|toilet seat|tray,False
+393,dtd_1023,-1,19,window screen,window screen|shoji|tile roof|shower curtain|honeycomb,False
+394,dtd_1510,-1,19,shower curtain,shower curtain|handkerchief|dam|shovel|snowplow,False
+395,dtd_1802,-1,24,velvet,velvet|quilt|head cabbage|sleeping bag|wool,True
+396,dtd_300,-1,22,bath towel,bath towel|handkerchief|bassinet|quilt|chainlink fence,False
+397,dtd_914,-1,19,bib,bib|apron|shower curtain|pillow|umbrella,False
+398,dtd_177,-1,19,golf ball,golf ball|shower cap|bathing cap|candle|brain coral,False
+399,dtd_385,-1,30,goldfish,goldfish|cabbage butterfly|pinwheel|bee|shower cap,True
+400,dtd_872,-1,30,velvet,velvet|coral reef|pillow|brain coral|handkerchief,False
+401,dtd_167,-1,30,custard apple,custard apple|head cabbage|artichoke|brain coral|wool,True
+402,dtd_1668,-1,19,harvestman,harvestman|maypole|centipede|sea anemone|ear,False
+403,dtd_354,-1,19,vault,vault|monastery|fire screen|prayer rug|church,False
+404,dtd_657,-1,19,maze,maze|shower curtain|oscilloscope|theater curtain|tray,False
+405,dtd_1728,-1,19,shopping basket,shopping basket|shopping cart|waffle iron|hamper|computer keyboard,False
+406,dtd_1197,-1,19,bath towel,bath towel|diaper|toilet tissue|shower curtain|paper towel,False
+407,dtd_36,-1,19,doormat,doormat|shower curtain|tray|wallet|lampshade,False
+408,dtd_514,-1,37,cardigan,cardigan|wool|chain mail|poncho|sweatshirt,False
+409,dtd_787,-1,19,shield,shield|breastplate|vault|manhole cover|sundial,False
+410,dtd_1646,-1,19,bubble,bubble|coral reef|goldfish|brain coral|wool,False
+411,dtd_163,-1,19,manhole cover,manhole cover|solar dish|waffle iron|doormat|apron,False
+412,dtd_49,-1,8,brass,brass|doormat|fountain|mortar|velvet,False
+413,dtd_19,-1,24,radiator,radiator|space heater|theater curtain|oil filter|solar dish,False
+414,dtd_1422,-1,19,trilobite,trilobite|knot|wool|potpie|night snake,False
+415,dtd_877,-1,24,handkerchief,handkerchief|pillow|quilt|manhole cover|velvet,False
+416,dtd_938,-1,8,shovel,shovel|swab|broom|fountain|mortar,False
+417,dtd_12,-1,10,radiator,radiator|window shade|theater curtain|solar dish|space heater,False
+418,dtd_531,-1,26,jackfruit,jackfruit|puffer|eel|sea urchin|peacock,True
+419,dtd_249,-1,8,spider web,spider web|garden spider|barn spider|black and gold garden spider|harvestman,False
+420,dtd_949,-1,30,crayfish,crayfish|tarantula|fiddler crab|syringe|scorpion,False
+421,dtd_1390,-1,30,coral fungus,coral fungus|jellyfish|Lhasa|lampshade|Maltese dog,False
+422,dtd_759,-1,19,dishrag,dishrag|honeycomb|shower curtain|strainer|bib,False
+423,dtd_957,-1,19,sea urchin,sea urchin|starfish|mud turtle|terrapin|wool,False
+424,dtd_1068,-1,7,sarong,sarong|prayer rug|dishrag|poncho|shower curtain,False
+425,dtd_1614,-1,19,strainer,strainer|apron|dome|mailbag|miniskirt,False
+426,dtd_230,-1,19,crossword puzzle,crossword puzzle|grille|accordion|chainlink fence|tray,False
+427,dtd_1848,-1,24,window screen,window screen|shower curtain|honeycomb|fire screen|tile roof,False
+428,dtd_1755,-1,19,waffle iron,waffle iron|manhole cover|doormat|thimble|tile roof,False
+429,dtd_1712,-1,10,cabbage butterfly,cabbage butterfly|sulphur butterfly|daisy|ringlet|bath towel,True
+430,dtd_924,-1,24,ant,ant|ladybug|fiddler crab|sea urchin|cockroach,False
+431,dtd_969,-1,29,walking stick,walking stick|dung beetle|stinkhorn|thunder snake|grasshopper,True
+432,dtd_417,-1,24,strainer,strainer|tray|bib|cup|envelope,False
+433,dtd_352,-1,13,pajama,pajama|chain mail|wool|swimming trunks|suit,False
+434,dtd_1530,-1,9,brass,brass|fire screen|chest|doormat|parking meter,False
+435,dtd_136,-1,19,cauliflower,cauliflower|honeycomb|broccoli|custard apple|lemon,True
+436,dtd_476,-1,24,stole,stole|brain coral|manhole cover|sundial|bonnet,False
+437,dtd_1127,-1,24,sandbar,sandbar|goose|jigsaw puzzle|wing|stole,False
+438,dtd_1336,-1,19,gar,gar|corn|radiator|barracouta|screw,True
+439,dtd_1663,-1,19,maze,maze|tray|pillow|brain coral|shower curtain,False
+440,dtd_1246,-1,24,tick,tick|nail|dung beetle|manhole cover|ladybug,True
+441,dtd_558,-1,30,golf ball,golf ball|earthstar|stinkhorn|mushroom|agaric,True
+442,dtd_919,-1,10,shower curtain,shower curtain|apron|handkerchief|bath towel|mosquito net,False
+443,dtd_328,-1,30,gong,gong|pomegranate|breastplate|hair slide|acorn squash,True
+444,dtd_570,-1,19,broccoli,broccoli|cauliflower|valley|pot|head cabbage,True
+445,dtd_880,-1,10,window shade,window shade|window screen|bib|radiator|paintbrush,False
+446,dtd_764,-1,19,dome,dome|vault|prayer rug|manhole cover|doormat,False
+447,dtd_1425,-1,19,coil,coil|doormat|sombrero|necklace|maze,False
+448,dtd_1522,-1,7,nail,nail|park bench|maze|seashore|worm fence,False
+449,dtd_564,-1,30,pot,pot|greenhouse|ant|daisy|picket fence,True
+450,dtd_181,-1,24,tile roof,tile roof|quilt|hoopskirt|theater curtain|prayer rug,False
+451,dtd_371,-1,19,plastic bag,plastic bag|coral reef|water bottle|toilet tissue|jellyfish,False
+452,dtd_326,-1,24,handkerchief,handkerchief|window screen|shower curtain|window shade|radiator,False
+453,dtd_1380,-1,7,platypus,platypus|valley|water snake|wreck|gar,False
+454,dtd_1562,-1,7,zebra,zebra|Windsor tie|bow tie|mailbag|pillow,False
+455,dtd_1800,-1,19,African elephant,African elephant|Indian elephant|tusker|warthog|Arabian camel,False
+456,dtd_403,-1,11,bib,bib|shower curtain|tray|pencil box|quilt,False
+457,dtd_1205,-1,19,shower curtain,shower curtain|bib|honeycomb|strainer|Windsor tie,False
+458,dtd_673,-1,30,apron,apron|bib|sarong|handkerchief|prayer rug,False
+459,dtd_1391,-1,19,kite,kite|bald eagle|Tibetan terrier|vulture|crane bird,False
+460,dtd_851,-1,19,tray,tray|shower curtain|pillow|doormat|quilt,False
+461,dtd_107,-1,26,wool,wool|dishrag|mitten|poncho|swab,False
+462,dtd_1441,-1,26,stole,stole|poncho|bubble|sarong|pajama,False
+463,dtd_1547,-1,7,hay,hay|sandbar|potpie|French loaf|wool,True
+464,dtd_139,-1,19,bubble,bubble|pretzel|water bottle|perfume|teapot,False
+465,dtd_57,-1,25,velvet,velvet|bath towel|wool|handkerchief|doormat,False
+466,dtd_954,-1,30,vault,vault|wreck|mosquito net|velvet|stingray,False
+467,dtd_158,-1,24,velvet,velvet|electric ray|wool|doormat|scuba diver,False
+468,dtd_125,-1,30,bubble,bubble|cup|red wine|strainer|wine bottle,False
+469,dtd_1791,-1,19,envelope,envelope|pencil box|window screen|handkerchief|shower curtain,False
+470,dtd_1349,-1,30,armadillo,armadillo|honeycomb|Komodo dragon|hognose snake|thunder snake,False
+471,dtd_1582,-1,19,velvet,velvet|quilt|shower curtain|zebra|pillow,False
+472,dtd_1235,-1,24,shower curtain,shower curtain|strainer|window shade|coral fungus|hamper,False
+473,dtd_1039,-1,19,chainlink fence,chainlink fence|chain|chain mail|strainer|padlock,False
+474,dtd_1198,-1,19,envelope,envelope|panpipe|drumstick|broom|handkerchief,False
+475,dtd_871,-1,24,spider web,spider web|Petri dish|doormat|window screen|shower curtain,False
+476,dtd_561,-1,30,feather boa,feather boa|gown|hoopskirt|quilt|mosquito net,False
+477,dtd_423,-1,1,bib,bib|velvet|pencil box|diaper|balloon,False
+478,dtd_303,-1,13,jigsaw puzzle,jigsaw puzzle|chainlink fence|shower curtain|quilt|window screen,False
+479,dtd_793,-1,19,prayer rug,prayer rug|doormat|handkerchief|puck|bolo tie,False
+480,dtd_553,-1,8,bow tie,bow tie|Band Aid|suit|mask|necklace,False
+481,dtd_1835,-1,10,thunder snake,thunder snake|hog|tick|Band Aid|spindle,False
+482,dtd_1236,-1,24,shower curtain,shower curtain|bib|wallet|bubble|window screen,False
+483,dtd_1019,-1,19,chainlink fence,chainlink fence|window screen|tile roof|strainer|honeycomb,False
+484,dtd_533,-1,19,puffer,puffer|eel|banded gecko|lionfish|conch,False
+485,dtd_510,-1,9,tailed frog,tailed frog|poncho|mortar|French loaf|breastplate,False
+486,dtd_861,-1,37,stole,stole|dishrag|doormat|manhole cover|syringe,False
+487,dtd_411,-1,24,bib,bib|envelope|binder|strainer|apron,False
+488,dtd_379,-1,19,conch,conch|tile roof|water bottle|honeycomb|radio telescope,False
+489,dtd_1022,-1,18,strainer,strainer|thimble|dishrag|chain mail|honeycomb,False
+490,dtd_520,-1,24,Band Aid,Band Aid|bath towel|lipstick|nipple|harmonica,False
+491,dtd_1565,-1,19,zebra,zebra|lionfish|tiger|tiger cat|spider web,False
+492,dtd_446,-1,24,bath towel,bath towel|velvet|hammer|prayer rug|mailbox,False
+493,dtd_780,-1,33,French horn,French horn|coil|chain|knot|nail,False
+494,dtd_1599,-1,19,skunk,skunk|zebra|hair slide|guinea pig|feather boa,False
+495,dtd_1464,-1,8,poncho,poncho|prayer rug|jigsaw puzzle|dishrag|stole,False
+496,dtd_1650,-1,19,safety pin,safety pin|envelope|slot|tray|pick,False
+497,dtd_1338,-1,24,honeycomb,honeycomb|thimble|Komodo dragon|peacock|chain mail,True
+498,dtd_1581,-1,19,zebra,zebra|lionfish|chambered nautilus|prairie chicken|rock beauty,False
+499,dtd_398,-1,30,shower cap,shower cap|plastic bag|water bottle|paper towel|snowmobile,False
+500,dtd_1644,-1,19,fire screen,fire screen|shower curtain|wall clock|prayer rug|lampshade,False
+501,dtd_1687,-1,21,head cabbage,head cabbage|velvet|vine snake|harvestman|ant,True
+502,dtd_396,-1,26,sea snake,sea snake|coral reef|hen-of-the-woods|chiton|sea urchin,False
+503,dtd_321,-1,24,thatch,thatch|doormat|tile roof|screw|wool,False
+504,dtd_903,-1,10,window shade,window shade|redshank|window screen|radiator|envelope,False
+505,dtd_1568,-1,19,zebra,zebra|grille|shower curtain|Windsor tie|park bench,False
+506,dtd_1820,-1,19,velvet,velvet|chocolate sauce|shower curtain|coil|tile roof,False
+507,dtd_801,-1,24,dishrag,dishrag|wool|stole|mitten|cardigan,False
+508,dtd_931,-1,21,walking stick,walking stick|wolf spider|centipede|nail|ant,False
+509,dtd_226,-1,24,crossword puzzle,crossword puzzle|shoji|pug|matchstick|Labrador retriever,False
+510,dtd_647,-1,19,window screen,window screen|shoji|solar dish|Windsor tie|dome,False
+511,dtd_522,-1,19,Band Aid,Band Aid|cellular telephone|bow tie|whistle|syringe,False
+512,dtd_1550,-1,34,trilobite,trilobite|horned viper|tile roof|cliff dwelling|potpie,False
+513,dtd_628,-1,19,sleeping bag,sleeping bag|gown|swimming trunks|hoopskirt|jersey,False
+514,dtd_1262,-1,24,swab,swab|dishrag|necklace|chain|stole,False
+515,dtd_550,-1,24,centipede,centipede|night snake|thunder snake|safety pin|hognose snake,False
+516,dtd_1477,-1,26,pretzel,pretzel|bagel|bakery|mortar|pizza,False
+517,dtd_255,-1,19,spider web,spider web|barn spider|garden spider|lampshade|zebra,False
+518,dtd_1765,-1,10,window shade,window shade|radiator|hamper|doormat|window screen,False
+519,dtd_148,-1,8,bubble,bubble|fountain|strainer|stage|beer glass,False
+520,dtd_1144,-1,29,pomegranate,pomegranate|strawberry|chocolate sauce|hip|plate,True
+521,dtd_389,-1,30,breastplate,breastplate|vault|cuirass|shower cap|vestment,False
+522,dtd_717,-1,8,ashcan,ashcan|space heater|rain barrel|shower curtain|soap dispenser,False
+523,dtd_250,-1,30,spider web,spider web|barn spider|garden spider|black and gold garden spider|wolf spider,False
+524,dtd_644,-1,19,oscilloscope,oscilloscope|window shade|solar dish|web site|window screen,False
+525,dtd_933,-1,10,velvet,velvet|croquet ball|soccer ball|stingray|megalith,False
+526,dtd_1014,-1,13,shower curtain,shower curtain|spider web|ladybug|cardigan|pillow,False
+527,dtd_1053,-1,9,handkerchief,handkerchief|pillow|manhole cover|bib|breastplate,False
+528,dtd_364,-1,30,fiddler crab,fiddler crab|sea cucumber|chiton|coral reef|black grouse,True
+529,dtd_508,-1,37,dishrag,dishrag|mitten|stole|wool|bib,False
+530,dtd_1072,-1,26,bib,bib|strawberry|apron|sarong|brain coral,True
+531,dtd_1055,-1,26,manhole cover,manhole cover|doormat|chain|shield|chain mail,False
+532,dtd_1066,-1,8,shower curtain,shower curtain|prayer rug|handkerchief|pillow|quilt,False
+533,dtd_612,-1,19,Afghan hound,Afghan hound|briard|vault|wig|Lhasa,False
+534,dtd_1153,-1,7,wreck,wreck|chest|crate|strainer|tub,False
+535,dtd_580,-1,19,lampshade,lampshade|shower curtain|wool|pillow|window shade,False
+536,dtd_400,-1,8,bib,bib|apron|shower curtain|crib|bassinet,False
+537,dtd_725,-1,19,honeycomb,honeycomb|envelope|binder|rubber eraser|dishrag,False
+538,dtd_251,-1,22,spider web,spider web|barn spider|garden spider|black and gold garden spider|electric fan,False
+539,dtd_948,-1,30,stingray,stingray|jellyfish|head cabbage|Petri dish|terrapin,True
+540,dtd_555,-1,8,Band Aid,Band Aid|dough|hourglass|wok|caldron,False
+541,dtd_1639,-1,29,pajama,pajama|suit|stole|abaya|jean,False
+542,dtd_1589,-1,24,velvet,velvet|tile roof|bib|quilt|poncho,False
+543,dtd_1449,-1,19,coral reef,coral reef|artichoke|broccoli|cucumber|greenhouse,True
+544,dtd_698,-1,24,solar dish,solar dish|swimming trunks|radiator|doormat|shopping cart,False
+545,dtd_1560,-1,19,maze,maze|coil|manhole cover|garter snake|zebra,False
+546,dtd_447,-1,30,triceratops,triceratops|king crab|tarantula|porcupine|beaver,True
+547,dtd_1413,-1,19,coil,coil|strainer|honeycomb|hamper|electric fan,False
+548,dtd_345,-1,19,mailbag,mailbag|purse|wallet|chest|buckle,False
+549,dtd_1037,-1,10,window screen,window screen|honeycomb|strainer|dishrag|fire screen,False
+550,dtd_524,-1,8,yellow lady's slipper,yellow lady's slipper|vine snake|ear|artichoke|green snake,True
+551,dtd_1192,-1,10,window shade,window shade|lampshade|shower curtain|window screen|tray,False
+552,dtd_1092,-1,26,saltshaker,saltshaker|electric ray|strainer|iron|Petri dish,False
+553,dtd_1653,-1,19,shower curtain,shower curtain|brain coral|lampshade|vase|binder,False
+554,dtd_479,-1,30,porcupine,porcupine|broom|echidna|beaver|ear,False
+555,dtd_1507,-1,30,velvet,velvet|stingray|wool|handkerchief|electric ray,False
+556,dtd_1600,-1,29,thimble,thimble|strainer|fire screen|mask|chain mail,False
+557,dtd_766,-1,19,manhole cover,manhole cover|shield|waffle iron|doormat|bottlecap,False
+558,dtd_1343,-1,10,fountain,fountain|bath towel|mortar|mixing bowl|caldron,False
+559,dtd_1244,-1,37,fountain,fountain|baseball|doormat|nail|soccer ball,False
+560,dtd_1857,-1,10,tile roof,tile roof|window screen|radiator|loudspeaker|black widow,True
+561,dtd_794,-1,30,vault,vault|manhole cover|dome|sliding door|window screen,False
+562,dtd_1775,-1,19,sandbar,sandbar|wool|dishrag|hamper|coil,False
+563,dtd_9,-1,24,window shade,window shade|grille|park bench|space heater|tray,False
+564,dtd_1766,-1,19,tile roof,tile roof|hamper|window screen|window shade|doormat,False
+565,dtd_1166,-1,19,shower curtain,shower curtain|theater curtain|chime|crutch|swing,False
+566,dtd_692,-1,16,matchstick,matchstick|marimba|solar dish|tile roof|upright,False
+567,dtd_1424,-1,21,snail,snail|coil|knot|chambered nautilus|horned viper,False
+568,dtd_1310,-1,30,volcano,volcano|leatherback turtle|electric ray|Indian elephant|megalith,True
+569,dtd_823,-1,19,cardigan,cardigan|mosquito net|shower curtain|wool|poncho,False
+570,dtd_1428,-1,19,chambered nautilus,chambered nautilus|coil|banana|mushroom|wooden spoon,True
+571,dtd_82,-1,30,dishrag,dishrag|paper towel|stole|wool|poncho,False
+572,dtd_944,-1,25,dough,dough|potpie|trilobite|horned viper|sidewinder,False
+573,dtd_1339,-1,3,honeycomb,honeycomb|Indian cobra|king snake|golf ball|horned viper,False
+574,dtd_1500,-1,19,chiton,chiton|ice cream|hamster|pomegranate|conch,False
+575,dtd_340,-1,19,window screen,window screen|electric fan|strainer|fire screen|mosquito net,False
+576,dtd_1029,-1,19,honeycomb,honeycomb|strainer|chain mail|window screen|chainlink fence,False
+577,dtd_562,-1,19,tile roof,tile roof|window shade|wool|pillow|bath towel,False
+578,dtd_1595,-1,19,sandal,sandal|buckle|holster|mailbag|miniskirt,False
+579,dtd_359,-1,30,Scottish deerhound,Scottish deerhound|chainlink fence|knot|Irish wolfhound|warthog,False
+580,dtd_281,-1,20,chainlink fence,chainlink fence|stone wall|honeycomb|cauliflower|swab,True
+581,dtd_1513,-1,8,padlock,padlock|nail|chain|shower curtain|radiator,False
+582,dtd_1365,-1,30,capuchin,capuchin|spider monkey|kit fox|water buffalo|gorilla,False
+583,dtd_624,-1,10,window screen,window screen|handkerchief|mosquito net|velvet|bib,False
+584,dtd_943,-1,30,bath towel,bath towel|washbasin|velvet|handkerchief|jean,False
+585,dtd_614,-1,19,window shade,window shade|window screen|mosquito net|sliding door|shoji,False
+586,dtd_816,-1,24,stole,stole|dishrag|cardigan|wool|poncho,False
+587,dtd_53,-1,19,cliff,cliff|fountain|groom|megalith|American alligator,False
+588,dtd_221,-1,24,shower curtain,shower curtain|wool|quilt|prayer rug|mailbag,False
+589,dtd_711,-1,24,matchstick,matchstick|grand piano|rule|marimba|nail,False
+590,dtd_1172,-1,24,bassinet,bassinet|hoopskirt|cradle|swab|shower curtain,False
+591,dtd_685,-1,7,theater curtain,theater curtain|lampshade|umbrella|maze|mushroom,True
+592,dtd_752,-1,19,honeycomb,honeycomb|strainer|window screen|tile roof|loudspeaker,True
+593,dtd_1296,-1,9,sea cucumber,sea cucumber|electric ray|manhole cover|stingray|chiton,True
+594,dtd_654,-1,19,book jacket,book jacket|cash machine|shopping basket|hamper|remote control,False
+595,dtd_180,-1,19,honeycomb,honeycomb|velvet|waffle iron|tile roof|wool,False
+596,dtd_58,-1,24,pizza,pizza|velvet|honeycomb|sarong|meat loaf,False
+597,dtd_365,-1,29,bee,bee|ant|hair slide|necklace|flatworm,False
+598,dtd_170,-1,19,tile roof,tile roof|solar dish|dome|honeycomb|planetarium,False
+599,dtd_581,-1,19,honeycomb,honeycomb|shower curtain|ear|lampshade|bath towel,False
+600,dtd_33,-1,24,doormat,doormat|picket fence|wool|velvet|bath towel,False
+601,dtd_98,-1,22,brain coral,brain coral|maze|hamper|chain mail|brass,False
+602,dtd_375,-1,30,head cabbage,head cabbage|wok|plastic bag|toilet tissue|burrito,True
+603,dtd_1623,-1,19,trench coat,trench coat|suit|swimming trunks|velvet|cardigan,False
+604,dtd_1471,-1,24,poncho,poncho|pinwheel|mitten|starfish|stole,False
+605,dtd_1656,-1,6,envelope,envelope|mixing bowl|laptop|bib|wall clock,False
+606,dtd_1259,-1,25,honeycomb,honeycomb|corn|coral fungus|jackfruit|fig,True
+607,dtd_927,-1,21,earthstar,earthstar|spider web|hen-of-the-woods|mushroom|stinkhorn,True
+608,dtd_1854,-1,25,doormat,doormat|envelope|maze|Windsor tie|poncho,False
+609,dtd_790,-1,29,prayer rug,prayer rug|maze|doormat|crossword puzzle|handkerchief,False
+610,dtd_1859,-1,19,shower curtain,shower curtain|Windsor tie|tray|strainer|bib,False
+611,dtd_453,-1,19,hay,hay|coral fungus|swab|komondor|dishrag,True
+612,dtd_377,-1,30,water jug,water jug|plastic bag|ashcan|water bottle|bubble,False
+613,dtd_112,-1,19,hamper,hamper|shopping basket|mailbag|cuirass|breastplate,False
+614,dtd_317,-1,19,spider web,spider web|black widow|barn spider|wolf spider|garden spider,False
+615,dtd_900,-1,18,pillow,pillow|bib|wool|quilt|handkerchief,False
+616,dtd_635,-1,19,velvet,velvet|jersey|head cabbage|sweatshirt|swimming trunks,True
+617,dtd_1631,-1,19,cardigan,cardigan|breastplate|cuirass|sea urchin|wallet,False
+618,dtd_923,-1,8,fiddler crab,fiddler crab|sea cucumber|sea snake|flatworm|starfish,True
+619,dtd_1119,-1,19,strainer,strainer|window screen|loudspeaker|honeycomb|space heater,True
+620,dtd_828,-1,30,cardigan,cardigan|overskirt|hoopskirt|stole|tarantula,False
+621,dtd_1182,-1,7,broom,broom|paintbrush|swab|candle|rubber eraser,False
+622,dtd_691,-1,10,window screen,window screen|window shade|lampshade|radiator|wall clock,False
+623,dtd_252,-1,19,spider web,spider web|barn spider|garden spider|black and gold garden spider|chainlink fence,False
+624,dtd_1404,-1,3,broccoli,broccoli|bonnet|poncho|wig|honeycomb,True
+625,dtd_905,-1,10,shower curtain,shower curtain|window shade|bath towel|rain barrel|handkerchief,False
+626,dtd_1272,-1,19,cliff,cliff|megalith|stone wall|agama|walking stick,False
+627,dtd_714,-1,24,window screen,window screen|fire screen|wall clock|kite|switch,False
+628,dtd_445,-1,24,hay,hay|echidna|dung beetle|broom|thatch,True
+629,dtd_1370,-1,7,wool,wool|paintbrush|wig|sarong|hair slide,False
+630,dtd_1277,-1,24,whiptail,whiptail|diamondback|alligator lizard|jean|tripod,False
+631,dtd_1276,-1,30,brain coral,brain coral|jackfruit|water bottle|sea urchin|eel,True
+632,dtd_1347,-1,19,Indian cobra,Indian cobra|tench|goldfish|golf ball|wool,False
+633,dtd_1536,-1,10,theater curtain,theater curtain|shower curtain|wardrobe|radiator|sliding door,False
+634,dtd_1447,-1,9,eggnog,eggnog|mixing bowl|trifle|strainer|Dutch oven,False
+635,dtd_977,-1,4,abacus,abacus|wool|matchstick|confectionery|barrel,False
+636,dtd_611,-1,30,gown,gown|plastic bag|shower curtain|hoopskirt|sea anemone,False
+637,dtd_760,-1,30,vault,vault|manhole cover|dome|fire screen|window screen,False
+638,dtd_634,-1,9,radiator,radiator|picket fence|breastplate|bulletproof vest|crate,False
+639,dtd_1302,-1,30,snowplow,snowplow|tank|amphibian|snowmobile|leatherback turtle,True
+640,dtd_413,-1,24,swimming trunks,swimming trunks|apron|shower curtain|bib|quilt,False
+641,dtd_1830,-1,30,plastic bag,plastic bag|head cabbage|shower cap|diaper|bonnet,True
+642,dtd_1117,-1,19,window screen,window screen|loudspeaker|fire screen|tile roof|radiator,True
+643,dtd_1300,-1,9,breakwater,breakwater|tennis ball|park bench|wreck|stone wall,False
+644,dtd_596,-1,25,broccoli,broccoli|head cabbage|rapeseed|pot|bee,True
+645,dtd_372,-1,30,plastic bag,plastic bag|beaker|spatula|dough|water bottle,False
+646,dtd_406,-1,24,honeycomb,honeycomb|envelope|shower curtain|digital clock|binder,False
+647,dtd_273,-1,30,spider web,spider web|garden spider|barn spider|black and gold garden spider|wolf spider,False
+648,dtd_1704,-1,4,fig,fig|mushroom|buckeye|ladybug|tree frog,True
+649,dtd_1819,-1,19,velvet,velvet|coil|wooden spoon|sea anemone|dough,False
+650,dtd_1222,-1,24,strainer,strainer|bib|shower curtain|pillow|tray,False
+651,dtd_584,-1,30,vase,vase|picket fence|greenhouse|bonnet|chainlink fence,False
+652,dtd_1421,-1,19,coil,coil|maze|strainer|manhole cover|space heater,False
+653,dtd_65,-1,19,head cabbage,head cabbage|alp|plastic bag|cucumber|spaghetti squash,True
+654,dtd_1871,-1,19,brassiere,brassiere|pillow|bathing cap|bow tie|Windsor tie,False
+655,dtd_277,-1,19,umbrella,umbrella|lampshade|wall clock|tray|dome,False
+656,dtd_1247,-1,3,shovel,shovel|crutch|pole|bannister|umbrella,False
+657,dtd_464,-1,30,bittern,bittern|hay|ear|whiptail|thatch,True
+658,dtd_959,-1,19,guacamole,guacamole|pizza|broccoli|mashed potato|wool,True
+659,dtd_1876,-1,19,thatch,thatch|vault|crate|carton|chest,False
+660,dtd_1051,-1,19,shower curtain,shower curtain|sarong|vestment|manhole cover|velvet,False
+661,dtd_525,-1,19,wig,wig|mask|face powder|Band Aid|wool,False
+662,dtd_244,-1,30,water tower,water tower|flagpole|pole|schooner|missile,False
+663,dtd_1116,-1,19,window screen,window screen|shower curtain|radiator|window shade|loudspeaker,True
+664,dtd_312,-1,7,shower curtain,shower curtain|worm fence|fur coat|nail|picket fence,False
+665,dtd_967,-1,8,silky terrier,silky terrier|croquet ball|tennis ball|soccer ball|golf ball,False
+666,dtd_454,-1,30,knot,knot|thatch|hen-of-the-woods|Tibetan terrier|quilt,False
+667,dtd_583,-1,25,rapeseed,rapeseed|little blue heron|white stork|limpkin|American black bear,True
+668,dtd_1267,-1,24,bannister,bannister|knot|maze|parking meter|chainlink fence,False
+669,dtd_397,-1,30,ice cream,ice cream|cauliflower|head cabbage|guacamole|plate,True
+670,dtd_331,-1,10,handkerchief,handkerchief|window shade|window screen|envelope|fire screen,False
+671,dtd_1265,-1,24,sea urchin,sea urchin|poncho|shower cap|bonnet|lampshade,False
+672,dtd_1374,-1,19,dough,dough|wok|conch|sea cucumber|trilobite,True
+673,dtd_1114,-1,19,space heater,space heater|window shade|radiator|grille|window screen,False
+674,dtd_1376,-1,19,ear,ear|vault|corn|sax|thatch,True
+675,dtd_330,-1,37,soccer ball,soccer ball|doormat|tennis ball|nail|baseball,False
+676,dtd_1544,-1,30,komondor,komondor|hen-of-the-woods|wool|swab|poncho,False
+677,dtd_261,-1,19,spider web,spider web|barn spider|garden spider|wolf spider|hamper,False
+678,dtd_753,-1,19,window screen,window screen|honeycomb|strainer|chain mail|tile roof,False
+679,dtd_876,-1,22,prayer rug,prayer rug|stole|quilt|doormat|poncho,False
+680,dtd_76,-1,11,bee,bee|ant|hip|cucumber|sulphur butterfly,True
+681,dtd_67,-1,30,window screen,window screen|handkerchief|book jacket|coral reef|envelope,False
+682,dtd_805,-1,9,window screen,window screen|loudspeaker|dishrag|cardigan|lacewing,True
+683,dtd_1619,-1,8,menu,menu|prayer rug|necklace|jigsaw puzzle|envelope,False
+684,dtd_1409,-1,22,spider monkey,spider monkey|howler monkey|colobus|langur|indri,False
+685,dtd_815,-1,24,mitten,mitten|cardigan|dishrag|wool|chain,False
+686,dtd_1852,-1,24,doormat,doormat|maze|Windsor tie|street sign|chain,True
+687,dtd_1124,-1,24,doormat,doormat|switch|envelope|sandbar|knot,False
+688,dtd_1505,-1,16,velvet,velvet|handkerchief|bath towel|pencil box|shower curtain,False
+689,dtd_1218,-1,24,pillow,pillow|bib|apron|shower cap|quilt,False
+690,dtd_1794,-1,24,Windsor tie,Windsor tie|obelisk|nail|shower curtain|iron,False
+691,dtd_264,-1,26,spider web,spider web|barn spider|tennis ball|earthstar|chainlink fence,False
+692,dtd_1473,-1,8,shower curtain,shower curtain|jigsaw puzzle|tray|bubble|soup bowl,False
+693,dtd_506,-1,24,shower curtain,shower curtain|ladle|shovel|sunglasses|dumbbell,False
+694,dtd_92,-1,19,buckle,buckle|sundial|drum|shield|chocolate sauce,False
+695,dtd_41,-1,13,wool,wool|chiton|velvet|electric ray|sea cucumber,True
+696,dtd_1427,-1,19,dishrag,dishrag|prayer rug|pillow|wool|Christmas stocking,False
+697,dtd_1131,-1,8,padlock,padlock|wardrobe|shower curtain|theater curtain|lampshade,False
+698,dtd_724,-1,19,honeycomb,honeycomb|digital clock|lampshade|fire screen|window screen,False
+699,dtd_1363,-1,18,carbonara,carbonara|spaghetti squash|pizza|mashed potato|frying pan,True
+700,dtd_1356,-1,4,green snake,green snake|green mamba|night snake|Indian cobra|vine snake,True
+701,dtd_74,-1,24,ski,ski|hen-of-the-woods|pickelhaube|stone wall|alp,False
+702,dtd_353,-1,19,wool,wool|hoopskirt|cardigan|quilt|mosquito net,False
+703,dtd_339,-1,19,wallet,wallet|loudspeaker|binder|fire screen|purse,True
+704,dtd_144,-1,16,beer glass,beer glass|lemon|orange|rapeseed|honeycomb,True
+705,dtd_1719,-1,22,chainlink fence,chainlink fence|Windsor tie|umbrella|wool|bath towel,False
+706,dtd_1777,-1,10,window screen,window screen|hamper|tile roof|fire screen|window shade,False
+707,dtd_1344,-1,9,boa constrictor,boa constrictor|honeycomb|horned viper|rock python|diamondback,False
+708,dtd_1332,-1,19,king snake,king snake|rock python|boa constrictor|night snake|ear,False
+709,dtd_898,-1,19,oil filter,oil filter|plate rack|bucket|mixing bowl|Band Aid,False
+710,dtd_770,-1,30,quilt,quilt|prayer rug|doormat|pillow|stole,False
+711,dtd_174,-1,19,tile roof,tile roof|radiator|abacus|screw|wool,False
+712,dtd_1652,-1,19,mask,mask|vase|banana|pinwheel|bee,True
+713,dtd_1862,-1,19,tile roof,tile roof|window screen|grille|strainer|nail,False
+714,dtd_179,-1,26,strawberry,strawberry|strainer|umbrella|hamper|bucket,True
+715,dtd_323,-1,30,church,church|boathouse|breakwater|barn|castle,False
+716,dtd_1152,-1,26,pomegranate,pomegranate|strainer|sea urchin|corn|strawberry,True
+717,dtd_85,-1,19,folding chair,folding chair|radiator|solar dish|coil|bannister,False
+718,dtd_857,-1,9,handkerchief,handkerchief|spider web|manhole cover|fountain|volcano,False
+719,dtd_1823,-1,30,hen-of-the-woods,hen-of-the-woods|snowmobile|pot|motor scooter|ski,False
+720,dtd_135,-1,25,cliff dwelling,cliff dwelling|cliff|stole|spider web|valley,False
+721,dtd_1832,-1,24,velvet,velvet|hoopskirt|gown|sleeping bag|quilt,False
+722,dtd_1328,-1,24,dishrag,dishrag|cardigan|stole|paper towel|poncho,False
+723,dtd_1758,-1,19,maze,maze|honeycomb|brain coral|coral reef|trilobite,False
+724,dtd_318,-1,30,jigsaw puzzle,jigsaw puzzle|honeycomb|wall clock|manhole cover|paper towel,False
+725,dtd_894,-1,19,shower curtain,shower curtain|tile roof|window screen|window shade|coil,False
+726,dtd_1718,-1,19,harvestman,harvestman|umbrella|parachute|centipede|vault,False
+727,dtd_1797,-1,24,window screen,window screen|tile roof|hamper|doormat|shower curtain,False
+728,dtd_1320,-1,30,honeycomb,honeycomb|water bottle|wine bottle|American alligator|chain mail,False
+729,dtd_594,-1,19,bee,bee|honeycomb|hoopskirt|gown|shower cap,False
+730,dtd_773,-1,19,prayer rug,prayer rug|wardrobe|shield|file|doormat,False
+731,dtd_1703,-1,4,walking stick,walking stick|chainlink fence|harvestman|maze|knot,False
+732,dtd_994,-1,30,Scottish deerhound,Scottish deerhound|Scotch terrier|miniature schnauzer|wool|Kerry blue terrier,False
+733,dtd_983,-1,9,frilled lizard,frilled lizard|fur coat|ringlet|coral fungus|poncho,False
+734,dtd_34,-1,19,window shade,window shade|window screen|zebra|fire screen|space heater,False
+735,dtd_1173,-1,19,umbrella,umbrella|balloon|pinwheel|parachute|hair slide,False
+736,dtd_228,-1,24,shower curtain,shower curtain|quilt|wool|pillow|fire screen,False
+737,dtd_61,-1,25,sea snake,sea snake|sea cucumber|water snake|electric ray|cockroach,True
+738,dtd_1369,-1,8,fountain,fountain|cockroach|dough|ant|quill,False
+739,dtd_507,-1,24,cardigan,cardigan|suit|wool|sweatshirt|bow tie,False
+740,dtd_1383,-1,19,head cabbage,head cabbage|sea anemone|vase|mask|goblet,True
+741,dtd_1442,-1,26,window screen,window screen|jigsaw puzzle|fountain|doormat|book jacket,False
+742,dtd_113,-1,23,knot,knot|chain|buckle|stole|chain mail,False
+743,dtd_1367,-1,7,dishrag,dishrag|doormat|prayer rug|wool|tile roof,False
+744,dtd_1672,-1,24,hook,hook|nematode|chain|bannister|fire screen,False
+745,dtd_1314,-1,30,valley,valley|terrapin|sea lion|ice bear|cliff,False
+746,dtd_262,-1,19,spider web,spider web|barn spider|garden spider|black and gold garden spider|electric fan,False
+747,dtd_1511,-1,30,cliff,cliff|ant|cliff dwelling|shovel|hen-of-the-woods,False
+748,dtd_521,-1,26,cucumber,cucumber|zucchini|buckeye|custard apple|acorn squash,True
+749,dtd_81,-1,8,dishrag,dishrag|doormat|stole|wool|poncho,False
+750,dtd_1521,-1,34,tile roof,tile roof|cliff|wreck|breakwater|pole,False
+751,dtd_1833,-1,19,swimming trunks,swimming trunks|wallet|velvet|book jacket|mailbag,False
+752,dtd_1286,-1,30,leatherback turtle,leatherback turtle|bluetick|loggerhead|Lakeland terrier|Airedale,True
+753,dtd_1102,-1,19,window shade,window shade|electric fan|coil|window screen|shopping basket,False
+754,dtd_1615,-1,6,space bar,space bar|typewriter keyboard|waffle iron|hand-held computer|accordion,False
+755,dtd_970,-1,30,Airedale,Airedale|Angora|spider monkey|wire-haired fox terrier|wool,False
+756,dtd_1534,-1,7,cliff,cliff|cliff dwelling|wreck|vault|stone wall,False
+757,dtd_70,-1,18,cleaver,cleaver|hammer|wooden spoon|hatchet|spatula,False
+758,dtd_1141,-1,8,sea snake,sea snake|electric ray|sea cucumber|coral reef|flatworm,True
+759,dtd_124,-1,24,bubble,bubble|chain|screw|nail|chain mail,False
+760,dtd_980,-1,30,terrapin,terrapin|wig|Bouvier des Flandres|hog|loggerhead,False
+761,dtd_161,-1,24,dishrag,dishrag|wool|stole|bonnet|bath towel,False
+762,dtd_307,-1,9,stone wall,stone wall|nail|agama|cicada|hen-of-the-woods,False
+763,dtd_360,-1,30,bulletproof vest,bulletproof vest|hen-of-the-woods|pot|stone wall|military uniform,False
+764,dtd_907,-1,24,handkerchief,handkerchief|apron|bib|shower curtain|book jacket,False
+765,dtd_147,-1,4,bubble,bubble|jellyfish|Petri dish|chime|ladle,False
+766,dtd_936,-1,19,Gila monster,Gila monster|bald eagle|spider web|diamondback|chainlink fence,False
+767,dtd_1516,-1,19,packet,packet|toyshop|thimble|mountain bike|racket,False
+768,dtd_1816,-1,19,wool,wool|knot|tile roof|velvet|swab,False
+769,dtd_1191,-1,10,Windsor tie,Windsor tie|window shade|radiator|grille|window screen,False
+770,dtd_20,-1,10,shower curtain,shower curtain|mosquito net|pajama|bassinet|lampshade,False
+771,dtd_1157,-1,7,toaster,toaster|milk can|coffeepot|water jug|ashcan,False
+772,dtd_649,-1,19,window screen,window screen|shoji|crossword puzzle|fire screen|analog clock,False
+773,dtd_1221,-1,24,bib,bib|apron|envelope|Windsor tie|binder,False
+774,dtd_1009,-1,19,honeycomb,honeycomb|window screen|doormat|strainer|grille,False
+775,dtd_1457,-1,26,quilt,quilt|jigsaw puzzle|confectionery|trifle|pizza,False
+776,dtd_965,-1,19,window shade,window shade|wool|toilet tissue|shower curtain|bath towel,False
+777,dtd_127,-1,25,sea urchin,sea urchin|bubble|jellyfish|Petri dish|shower curtain,False
+778,dtd_235,-1,24,crossword puzzle,crossword puzzle|tray|poncho|shoji|doormat,False
+779,dtd_820,-1,24,dishrag,dishrag|mitten|cardigan|stole|wool,False
+780,dtd_1234,-1,24,strainer,strainer|bib|bubble|wallet|umbrella,False
+781,dtd_1645,-1,7,wool,wool|confectionery|maraca|carousel|wig,False
+782,dtd_1416,-1,19,coil,coil|maze|space heater|strainer|loudspeaker,True
+783,dtd_1463,-1,26,corn,corn|Dutch oven|pizza|jigsaw puzzle|confectionery,True
+784,dtd_589,-1,19,hen-of-the-woods,hen-of-the-woods|chain mail|mushroom|ruddy turnstone|mashed potato,True
+785,dtd_504,-1,24,chain mail,chain mail|armadillo|ski mask|strainer|loudspeaker,True
+786,dtd_641,-1,19,window screen,window screen|shoji|strainer|sliding door|wolf spider,False
+787,dtd_1737,-1,19,waffle iron,waffle iron|drumstick|pretzel|dough|potpie,False
+788,dtd_1156,-1,24,dishrag,dishrag|plow|sandbar|thatch|wild boar,False
+789,dtd_275,-1,1,spider web,spider web|garden spider|black and gold garden spider|barn spider|harvestman,False
+790,dtd_1785,-1,24,dishrag,dishrag|chain mail|window screen|wool|shower curtain,False
+791,dtd_278,-1,19,velvet,velvet|dome|poncho|hoopskirt|wool,False
+792,dtd_802,-1,24,dishrag,dishrag|wool|sock|baseball|velvet,False
+793,dtd_1722,-1,5,honeycomb,honeycomb|candle|shower curtain|carousel|orange,True
+794,dtd_1353,-1,29,chainlink fence,chainlink fence|tile roof|triceratops|sundial|vault,True
+795,dtd_830,-1,19,dishrag,dishrag|cardigan|wool|knot|mitten,False
+796,dtd_650,-1,37,honeycomb,honeycomb|shower curtain|chain mail|bubble|window screen,False
+797,dtd_465,-1,30,diamondback,diamondback|stinkhorn|wood rabbit|earthstar|coyote,False
+798,dtd_846,-1,19,bonnet,bonnet|handkerchief|shower cap|dough|paper towel,False
+799,dtd_664,-1,19,tile roof,tile roof|crate|stone wall|wool|parking meter,False
+800,dtd_211,-1,24,crossword puzzle,crossword puzzle|wall clock|shoji|shower curtain|ice lolly,False
+801,dtd_1873,-1,19,wall clock,wall clock|tile roof|window screen|shower curtain|loudspeaker,True
+802,dtd_248,-1,19,spider web,spider web|electric fan|coil|barn spider|black and gold garden spider,False
+803,dtd_195,-1,19,ear,ear|corn|panpipe|honeycomb|abacus,True
+804,dtd_434,-1,6,wool,wool|poncho|shower curtain|wallet|cup,False
+805,dtd_1174,-1,19,window shade,window shade|tile roof|shoji|bannister|envelope,False
+806,dtd_481,-1,25,switch,switch|velvet|bath towel|fountain|doormat,False
+807,dtd_193,-1,19,acorn squash,acorn squash|spaghetti squash|butternut squash|cauliflower|custard apple,True
+808,dtd_1334,-1,32,tile roof,tile roof|stole|chain|wool|dishrag,False
+809,dtd_513,-1,24,paper towel,paper towel|dishrag|bath towel|wool|cardigan,False
+810,dtd_778,-1,33,chain mail,chain mail|buckle|coil|pretzel|hair slide,False
+811,dtd_715,-1,19,oil filter,oil filter|cassette|modem|spotlight|car wheel,False
+812,dtd_1358,-1,5,coil,coil|wool|cardigan|thimble|stole,False
+813,dtd_1622,-1,26,strainer,strainer|cuirass|breastplate|sea urchin|saltshaker,False
+814,dtd_1285,-1,30,cliff dwelling,cliff dwelling|knot|frilled lizard|quill|ibex,False
+815,dtd_874,-1,30,leatherback turtle,leatherback turtle|handkerchief|quilt|doormat|honeycomb,True
+816,dtd_1125,-1,9,velvet,velvet|French loaf|wool|sea cucumber|starfish,True
+817,dtd_1395,-1,19,paintbrush,paintbrush|butcher shop|shower curtain|coral reef|feather boa,False
+818,dtd_1543,-1,7,chest,chest|prayer rug|tray|birdhouse|barn,False
+819,dtd_1725,-1,19,waffle iron,waffle iron|muzzle|pretzel|combination lock|manhole cover,False
+820,dtd_1121,-1,24,dung beetle,dung beetle|doormat|nail|baseball|ant,True
+821,dtd_190,-1,24,chain mail,chain mail|brain coral|sandbar|coral reef|tile roof,False
+822,dtd_268,-1,22,spider web,spider web|barn spider|garden spider|maze|black and gold garden spider,False
+823,dtd_393,-1,25,king crab,king crab|coral fungus|pizza|potpie|frying pan,False
+824,dtd_1462,-1,30,pizza,pizza|frying pan|potpie|mashed potato|hot pot,True
+825,dtd_1738,-1,25,honeycomb,honeycomb|orange|waffle iron|French loaf|pizza,True
+826,dtd_543,-1,19,orange,orange|lemon|grocery store|jackfruit|Granny Smith,True
+827,dtd_7,-1,24,web site,web site|envelope|screw|hook|theater curtain,False
+828,dtd_1388,-1,19,cliff,cliff|coral fungus|ear|hen-of-the-woods|echidna,False
+829,dtd_1868,-1,24,brain coral,brain coral|quilt|doormat|tile roof|sandbar,False
+830,dtd_220,-1,24,pillow,pillow|lampshade|shower curtain|honeycomb|tray,False
+831,dtd_196,-1,0,coral fungus,coral fungus|hen-of-the-woods|gyromitra|mushroom|conch,True
+832,dtd_909,-1,19,radiator,radiator|grille|space heater|solar dish|wall clock,False
+833,dtd_1129,-1,15,gong,gong|hook|switch|chime|disk brake,False
+834,dtd_882,-1,10,radiator,radiator|oil filter|window shade|chime|shower curtain,False
+835,dtd_1498,-1,19,shower curtain,shower curtain|coral fungus|honeycomb|window screen|ant,False
+836,dtd_361,-1,30,cauliflower,cauliflower|coral reef|volcano|brain coral|plastic bag,True
+837,dtd_296,-1,21,mask,mask|totem pole|jigsaw puzzle|hog|sunscreen,False
+838,dtd_1564,-1,19,zebra,zebra|maze|tiger|rock beauty|velvet,False
+839,dtd_951,-1,10,hoopskirt,hoopskirt|shower curtain|poncho|gown|overskirt,False
+840,dtd_1708,-1,26,pot,pot|head cabbage|sea anemone|cicada|custard apple,True
+841,dtd_1476,-1,13,French loaf,French loaf|chocolate sauce|dough|frying pan|pizza,False
+842,dtd_298,-1,30,bee eater,bee eater|coucal|house finch|water snake|walking stick,False
+843,dtd_1681,-1,22,walking stick,walking stick|centipede|harvestman|nail|bow,False
+844,dtd_762,-1,19,doormat,doormat|manhole cover|shield|fire screen|maze,False
+845,dtd_1219,-1,24,bib,bib|velvet|Windsor tie|handkerchief|purse,False
+846,dtd_946,-1,30,carousel,carousel|brain coral|velvet|starfish|mask,False
+847,dtd_1691,-1,19,harvestman,harvestman|leaf beetle|head cabbage|walking stick|tick,True
+848,dtd_1869,-1,19,envelope,envelope|maze|book jacket|tray|tile roof,False
+849,dtd_1253,-1,26,ant,ant|honeycomb|fiddler crab|chiton|tailed frog,False
+850,dtd_1770,-1,15,sombrero,sombrero|strainer|mortar|cowboy hat|paper towel,False
+851,dtd_210,-1,19,strainer,strainer|window screen|honeycomb|space heater|loudspeaker,True
+852,dtd_1805,-1,24,broom,broom|tick|bath towel|swab|velvet,False
+853,dtd_1128,-1,30,puck,puck|tick|nematode|lacewing|ant,False
+854,dtd_669,-1,26,tile roof,tile roof|window screen|chainlink fence|yurt|worm fence,False
+855,dtd_509,-1,19,basketball,basketball|Dutch oven|lens cap|caldron|rain barrel,False
+856,dtd_975,-1,19,Australian terrier,Australian terrier|lion|Sussex spaniel|briard|silky terrier,False
+857,dtd_132,-1,26,bubble,bubble|sea urchin|water bottle|necklace|fig,True
+858,dtd_811,-1,37,dishrag,dishrag|wool|mitten|cardigan|doormat,False
+859,dtd_604,-1,19,theater curtain,theater curtain|mosquito net|four-poster|bookcase|wardrobe,False
+860,dtd_1827,-1,19,safety pin,safety pin|hen-of-the-woods|sax|thatch|chain,False
+861,dtd_1377,-1,10,thatch,thatch|lakeside|beaver|coral reef|sandbar,False
+862,dtd_422,-1,24,shower curtain,shower curtain|bib|pillow|tray|envelope,False
+863,dtd_942,-1,35,wool,wool|velvet|tray|plastic bag|toilet tissue,False
+864,dtd_535,-1,30,eel,eel|electric ray|puffer|sea cucumber|brain coral,True
+865,dtd_732,-1,19,balloon,balloon|lampshade|baseball|space heater|matchstick,False
+866,dtd_483,-1,13,ant,ant|cockroach|nail|black widow|harvestman,False
+867,dtd_1137,-1,24,ant,ant|manhole cover|sandbar|stingray|electric ray,False
+868,dtd_189,-1,21,ear,ear|corn|pineapple|orange|banana,True
+869,dtd_1554,-1,10,wig,wig|gown|Lhasa|potter's wheel|Afghan hound,False
+870,dtd_682,-1,9,window shade,window shade|radiator|window screen|bannister|solar dish,False
+871,dtd_477,-1,33,jellyfish,jellyfish|sea cucumber|handkerchief|tray|cauliflower,True
+872,dtd_972,-1,30,honeycomb,honeycomb|hay|apiary|fiddler crab|ear,True
+873,dtd_859,-1,24,doormat,doormat|quilt|honeycomb|fire screen|mosquito net,False
+874,dtd_1268,-1,26,dough,dough|honeycomb|rubber eraser|apiary|pillow,False
+875,dtd_1185,-1,7,hamper,hamper|panpipe|window shade|four-poster|rocking chair,False
+876,dtd_1484,-1,30,safe,safe|wreck|chest|stove|prison,False
+877,dtd_254,-1,22,spider web,spider web|greenhouse|dome|strainer|maze,False
+878,dtd_941,-1,24,bottlecap,bottlecap|honeycomb|Dutch oven|bib|pot,False
+879,dtd_1443,-1,25,leafhopper,leafhopper|sea snake|stingray|velvet|water snake,True
+880,dtd_1319,-1,30,cliff dwelling,cliff dwelling|cliff|meerkat|bighorn|mongoose,False
+881,dtd_366,-1,30,shower cap,shower cap|plastic bag|Petri dish|oxygen mask|jellyfish,False
+882,dtd_462,-1,9,platypus,platypus|coho|barracouta|armadillo|hay,True
+883,dtd_665,-1,19,strainer,strainer|honeycomb|window screen|electric fan|space heater,False
+884,dtd_658,-1,24,dishrag,dishrag|wool|mitten|stole|prayer rug,False
+885,dtd_675,-1,19,strainer,strainer|honeycomb|window screen|electric fan|space heater,False
+886,dtd_1636,-1,19,fire screen,fire screen|strainer|window screen|loudspeaker|shower curtain,True
+887,dtd_668,-1,19,honeycomb,honeycomb|shopping basket|shopping cart|space heater|waffle iron,False
+888,dtd_1752,-1,19,waffle iron,waffle iron|honeycomb|matchstick|corn|orange,True
+889,dtd_1803,-1,24,ear,ear|corn|shower curtain|chain mail|hen-of-the-woods,True
+890,dtd_493,-1,19,sweatshirt,sweatshirt|velvet|jersey|cardigan|poncho,False
+891,dtd_171,-1,19,bib,bib|golf ball|bathing cap|diaper|swimming trunks,False
+892,dtd_157,-1,25,lemon,lemon|spaghetti squash|orange|soup bowl|sea anemone,True
+893,dtd_1475,-1,26,bonnet,bonnet|wool|shower cap|coil|chain mail,False
+894,dtd_747,-1,19,honeycomb,honeycomb|tile roof|window screen|manhole cover|doormat,False
+895,dtd_1397,-1,7,mask,mask|feather boa|comic book|microphone|panpipe,True
+896,dtd_1633,-1,19,Granny Smith,Granny Smith|honeycomb|jackfruit|chain mail|ear,True
+897,dtd_1793,-1,23,cardigan,cardigan|dishrag|stole|poncho|wool,False
+898,dtd_104,-1,24,dishrag,dishrag|stole|poncho|wool|chain mail,False
+899,dtd_693,-1,8,bannister,bannister|pole|drumstick|ladle|nail,False
+900,dtd_1255,-1,8,sea cucumber,sea cucumber|ant|fiddler crab|chiton|flatworm,True
+901,dtd_1847,-1,19,hamper,hamper|tile roof|thatch|dome|vault,False
+902,dtd_150,-1,19,flatworm,flatworm|bubble|sea slug|jellyfish|bagel,False
+903,dtd_279,-1,24,spider web,spider web|garden spider|black and gold garden spider|barn spider|jigsaw puzzle,False
+904,dtd_961,-1,19,dishrag,dishrag|wool|stole|brain coral|bath towel,False
+905,dtd_718,-1,24,doormat,doormat|envelope|Windsor tie|carton|solar dish,False
+906,dtd_1080,-1,19,binder,binder|wallet|envelope|Band Aid|knee pad,False
+907,dtd_28,-1,19,bath towel,bath towel|mailbag|zucchini|wool|maze,True
+908,dtd_1008,-1,8,dome,dome|chainlink fence|honeycomb|window screen|grille,False
+909,dtd_1828,-1,19,wool,wool|sandbar|hen-of-the-woods|quilt|thatch,False
+910,dtd_530,-1,30,jigsaw puzzle,jigsaw puzzle|Weimaraner|Egyptian cat|bubble|hog,False
+911,dtd_438,-1,24,bib,bib|rubber eraser|pencil box|wallet|shower curtain,False
+912,dtd_1208,-1,24,shower curtain,shower curtain|strainer|dalmatian|golf ball|paper towel,False
+913,dtd_1018,-1,19,bath towel,bath towel|handkerchief|chainlink fence|jersey|sweatshirt,False
+914,dtd_1573,-1,19,zebra,zebra|tiger|velvet|shower curtain|quilt,False
+915,dtd_1243,-1,24,sandbar,sandbar|dung beetle|leatherback turtle|doormat|thatch,True
+916,dtd_620,-1,19,handkerchief,handkerchief|artichoke|head cabbage|velvet|plastic bag,True
+917,dtd_470,-1,24,hay,hay|doormat|thatch|ear|corn,True
+918,dtd_708,-1,7,typewriter keyboard,typewriter keyboard|pick|screw|analog clock|radiator,False
+919,dtd_355,-1,7,mask,mask|book jacket|zebra|wig|chambered nautilus,False
+920,dtd_141,-1,26,bagel,bagel|pretzel|French loaf|honeycomb|bubble,False
+921,dtd_1515,-1,30,stingray,stingray|electric ray|sea snake|sandbar|schipperke,False
+922,dtd_940,-1,24,cliff,cliff|valley|suspension bridge|viaduct|megalith,False
+923,dtd_1335,-1,19,honeycomb,honeycomb|apiary|corn|ear|jackfruit,True
+924,dtd_1331,-1,21,golf ball,golf ball|honeycomb|Indian cobra|strainer|chain mail,False
+925,dtd_1274,-1,37,doormat,doormat|Band Aid|spatula|matchstick|syringe,False
+926,dtd_666,-1,24,hoopskirt,hoopskirt|shoji|solar dish|strainer|dome,False
+927,dtd_1036,-1,19,strainer,strainer|honeycomb|window screen|tile roof|fire screen,False
+928,dtd_640,-1,19,chainlink fence,chainlink fence|strainer|electric fan|window screen|chain mail,False
+929,dtd_1295,-1,29,great white shark,great white shark|plastic bag|leatherback turtle|jellyfish|wombat,True
+930,dtd_35,-1,19,pillow,pillow|poncho|wool|sock|bib,False
+931,dtd_1680,-1,22,harvestman,harvestman|umbrella|wolf spider|spider web|barn spider,False
+932,dtd_50,-1,25,fountain,fountain|hay|doormat|stone wall|megalith,True
+933,dtd_886,-1,19,wooden spoon,wooden spoon|shoji|matchstick|window shade|sliding door,False
+934,dtd_1764,-1,24,dishrag,dishrag|velvet|wool|bib|envelope,False
+935,dtd_1279,-1,30,brain coral,brain coral|sea urchin|electric ray|mitten|wool,False
+936,dtd_1423,-1,24,pinwheel,pinwheel|balloon|coil|tray|bubble,False
+937,dtd_350,-1,19,book jacket,book jacket|manhole cover|sweatshirt|lighter|pick,False
+938,dtd_395,-1,30,water bottle,water bottle|pop bottle|bubble|snorkel|sea snake,False
+939,dtd_838,-1,34,cardigan,cardigan|wool|mitten|stole|swab,False
+940,dtd_1099,-1,19,shower curtain,shower curtain|bib|strainer|spotlight|apron,False
+941,dtd_1164,-1,10,broom,broom|swab|paintbrush|shower curtain|wool,False
+942,dtd_755,-1,19,honeycomb,honeycomb|bee|orange|jackfruit|corn,True
+943,dtd_348,-1,25,dishrag,dishrag|jigsaw puzzle|swab|mitten|stole,False
+944,dtd_1155,-1,8,sandbar,sandbar|sea cucumber|brass|dung beetle|cliff,True
+945,dtd_428,-1,24,cup,cup|shower curtain|bib|strainer|lampshade,False
+946,dtd_854,-1,24,brass,brass|stole|dishrag|cardigan|wool,False
+947,dtd_537,-1,19,hook,hook|butcher shop|shovel|chain|coral fungus,False
+948,dtd_1774,-1,23,dishrag,dishrag|poncho|wool|cardigan|stole,False
+949,dtd_1735,-1,10,dishrag,dishrag|window screen|loudspeaker|bib|tick,True
+950,dtd_95,-1,19,wool,wool|hair slide|spindle|hen-of-the-woods|nematode,False
+951,dtd_1278,-1,26,coral fungus,coral fungus|honeycomb|spaghetti squash|French loaf|carbonara,True
+952,dtd_1064,-1,19,pillow,pillow|doormat|prayer rug|bib|bottlecap,False
+953,dtd_1709,-1,10,leaf beetle,leaf beetle|walking stick|harvestman|cricket|leafhopper,True
+954,dtd_1402,-1,26,cardoon,cardoon|birdhouse|pot|greenhouse|thatch,False
+955,dtd_1142,-1,8,ant,ant|water snake|starfish|goldfish|nail,False
+956,dtd_1258,-1,19,brain coral,brain coral|coral reef|radiator|maze|sea cucumber,True
+957,dtd_1836,-1,3,wool,wool|stole|spindle|thatch|peacock,True
+958,dtd_1807,-1,24,sleeping bag,sleeping bag|handkerchief|envelope|velvet|quilt,False
+959,dtd_1311,-1,30,leatherback turtle,leatherback turtle|electric ray|stingray|volcano|loggerhead,True
+960,dtd_1605,-1,24,strainer,strainer|jigsaw puzzle|velvet|electric ray|stingray,False
+961,dtd_1617,-1,19,hand-held computer,hand-held computer|space bar|typewriter keyboard|waffle iron|modem,False
+962,dtd_1132,-1,10,spotlight,spotlight|switch|window screen|shower curtain|geyser,False
+963,dtd_603,-1,10,toilet tissue,toilet tissue|handkerchief|paper towel|envelope|shower curtain,False
+964,dtd_726,-1,19,honeycomb,honeycomb|jigsaw puzzle|lampshade|table lamp|envelope,False
+965,dtd_1047,-1,24,bib,bib|handkerchief|purse|mailbag|velvet,False
+966,dtd_408,-1,24,wallet,wallet|envelope|pencil box|shower curtain|purse,False
+967,dtd_1750,-1,7,honeycomb,honeycomb|waffle iron|strawberry|sea urchin|orange,True
+968,dtd_1531,-1,9,cliff dwelling,cliff dwelling|cliff|damselfly|lumbermill|wreck,False
+969,dtd_860,-1,19,quilt,quilt|honeycomb|handkerchief|prayer rug|doormat,False
+970,dtd_242,-1,19,spider web,spider web|ptarmigan|ruffed grouse|red fox|American egret,False
+971,dtd_704,-1,10,radiator,radiator|theater curtain|shower curtain|window shade|wall clock,False
+972,dtd_1352,-1,19,armadillo,armadillo|gar|Indian cobra|barracouta|thunder snake,False
+973,dtd_126,-1,14,tennis ball,tennis ball|Granny Smith|acorn|shield|baseball,True
+974,dtd_1251,-1,19,French loaf,French loaf|bagel|dough|sea cucumber|meat loaf,True
+975,dtd_1514,-1,30,shower curtain,shower curtain|jellyfish|tick|bib|bubble,False
+976,dtd_1203,-1,1,chain mail,chain mail|poncho|apron|honeycomb|cardigan,False
+977,dtd_1058,-1,24,prayer rug,prayer rug|manhole cover|brass|doormat|vestment,False
+978,dtd_608,-1,35,spindle,spindle|wool|handkerchief|bonnet|stole,False
+979,dtd_1489,-1,19,shower curtain,shower curtain|lampshade|jack-o'-lantern|rain barrel|feather boa,False
+980,dtd_1318,-1,19,unicycle,unicycle|mountain bike|tricycle|bicycle-built-for-two|moped,False
+981,dtd_1108,-1,30,mixing bowl,mixing bowl|thimble|ashcan|king snake|strainer,False
+982,dtd_910,-1,19,window shade,window shade|cardigan|window screen|fire screen|buckle,False
+983,dtd_1598,-1,24,zebra,zebra|shower curtain|grille|picket fence|radiator,False
+984,dtd_1642,-1,19,wool,wool|coil|spindle|peacock|bubble,True
+985,dtd_1512,-1,30,quill,quill|feather boa|violin|stage|drumstick,False
+986,dtd_1875,-1,19,envelope,envelope|Windsor tie|doormat|pencil box|book jacket,False
+987,dtd_1229,-1,24,shower curtain,shower curtain|honeycomb|cup|ping-pong ball|mixing bowl,False
+988,dtd_283,-1,37,stone wall,stone wall|chainlink fence|coil|tile roof|nail,False
+989,dtd_1575,-1,19,zebra,zebra|maze|tiger|rock beauty|velvet,False
+990,dtd_1877,-1,16,dishrag,dishrag|paper towel|envelope|Christmas stocking|quilt,False
+991,dtd_1387,-1,19,wig,wig|wool|plastic bag|spindle|carousel,False
+992,dtd_1158,-1,30,buckeye,buckeye|pomegranate|hip|grocery store|bell pepper,True
+993,dtd_1233,-1,24,bib,bib|shower curtain|wallet|handkerchief|cup,False
+994,dtd_758,-1,19,honeycomb,honeycomb|golf ball|cup|tray|swab,False
+995,dtd_922,-1,24,nail,nail|lacewing|cicada|leafhopper|ladybug,True
+996,dtd_1549,-1,34,cliff,cliff|stone wall|thatch|valley|breakwater,False
+997,dtd_999,-1,7,swab,swab|wool|komondor|poncho|stole,False
+998,dtd_1130,-1,8,sandbar,sandbar|sea cucumber|brass|dung beetle|cliff,True
+999,dtd_1692,-1,19,bow,bow|chainlink fence|vault|walking stick|harvestman,False
+1000,dtd_100,-1,3,shopping basket,shopping basket|hamper|tile roof|wool|coil,False
+1001,dtd_878,-1,30,honeycomb,honeycomb|coil|poncho|spider web|strainer,False
+1002,dtd_1035,-1,6,chainlink fence,chainlink fence|padlock|prison|worm fence|window screen,False
+1003,dtd_1618,-1,24,strainer,strainer|mailbag|velvet|Windsor tie|spotlight,False
+1004,dtd_1865,-1,19,chainlink fence,chainlink fence|bib|handkerchief|shopping basket|wool,False
+1005,dtd_399,-1,30,plastic bag,plastic bag|plane|dough|cleaver|shovel,False
+1006,dtd_930,-1,13,shower cap,shower cap|potpie|manhole cover|trilobite|dough,False
+1007,dtd_1067,-1,26,wallet,wallet|pillow|purse|mailbag|handkerchief,False
+1008,dtd_1837,-1,10,spindle,spindle|dough|bagel|wooden spoon|redbone,False
+1009,dtd_542,-1,19,sunscreen,sunscreen|Band Aid|bow tie|ice lolly|bathing cap,False
+1010,dtd_482,-1,26,pot,pot|daisy|picket fence|bubble|poncho,True
+1011,dtd_91,-1,30,dough,dough|French loaf|corn|conch|ear,True
+1012,dtd_1263,-1,14,bagel,bagel|pretzel|French loaf|dough|gyromitra,False
+1013,dtd_1700,-1,30,chainlink fence,chainlink fence|bannister|nematode|coil|park bench,False
+1014,dtd_473,-1,29,frilled lizard,frilled lizard|gyromitra|plastic bag|teddy|hare,False
+1015,dtd_1856,-1,24,tile roof,tile roof|doormat|window screen|window shade|digital clock,False
+1016,dtd_25,-1,19,shower curtain,shower curtain|wallet|hoopskirt|window shade|zebra,False
+1017,dtd_1375,-1,19,shower curtain,shower curtain|toyshop|bubble|perfume|goldfish,False
+1018,dtd_1786,-1,19,window screen,window screen|shower curtain|bib|dishrag|pencil box,False
+1019,dtd_243,-1,22,spider web,spider web|barn spider|garden spider|black and gold garden spider|maze,False
+1020,dtd_1016,-1,4,chain mail,chain mail|honeycomb|fire screen|window screen|chainlink fence,False
+1021,dtd_1386,-1,19,goldfish,goldfish|butcher shop|coral reef|shower cap|sea anemone,False
+1022,dtd_1426,-1,19,maze,maze|strainer|spider web|slide rule|bonnet,False
+1023,dtd_435,-1,24,strainer,strainer|window screen|shower curtain|honeycomb|spotlight,False
+1024,dtd_367,-1,9,megalith,megalith|dough|breastplate|cliff|honeycomb,False
+1025,dtd_1579,-1,19,zebra,zebra|tiger|tiger cat|quilt|shower curtain,False
+1026,dtd_912,-1,24,fountain pen,fountain pen|bannister|envelope|paintbrush|window shade,False
+1027,dtd_1026,-1,19,window screen,window screen|window shade|tile roof|honeycomb|space heater,False
+1028,dtd_1266,-1,24,face powder,face powder|French loaf|rocking chair|toilet seat|eggnog,False
+1029,dtd_1337,-1,19,rock python,rock python|boa constrictor|night snake|horned viper|sea snake,False
+1030,dtd_63,-1,19,hot pot,hot pot|Granny Smith|soup bowl|bakery|pizza,False
+1031,dtd_1874,-1,19,miniskirt,miniskirt|chain mail|backpack|mailbag|apron,False
+1032,dtd_134,-1,19,bubble,bubble|pick|strainer|shower curtain|brassiere,False
+1033,dtd_1695,-1,22,quilt,quilt|bath towel|sleeping bag|pillow|tick,False
+1034,dtd_835,-1,24,stole,stole|dishrag|poncho|cardigan|bonnet,False
+1035,dtd_145,-1,25,eggnog,eggnog|Petri dish|dough|bagel|flatworm,False
+1036,dtd_1829,-1,30,hen-of-the-woods,hen-of-the-woods|shower cap|isopod|plastic bag|lampshade,False
+1037,dtd_201,-1,24,cleaver,cleaver|shoji|kite|lighter|envelope,False
+1038,dtd_1655,-1,19,shower curtain,shower curtain|tray|fire screen|chain|tile roof,False
+1039,dtd_1287,-1,19,geyser,geyser|stingray|seashore|sandbar|water bottle,False
+1040,dtd_731,-1,30,stingray,stingray|jellyfish|brain coral|electric ray|honeycomb,False
+1041,dtd_645,-1,24,oscilloscope,oscilloscope|rubber eraser|rule|fountain pen|digital clock,False
+1042,dtd_696,-1,10,carton,carton|balloon|planetarium|handkerchief|envelope,False
+1043,dtd_427,-1,8,bib,bib|prayer rug|poncho|shower curtain|apron,False
+1044,dtd_1096,-1,10,window screen,window screen|strainer|loudspeaker|honeycomb|fire screen,True
+1045,dtd_1487,-1,19,bath towel,bath towel|handkerchief|wool|French loaf|velvet,False
+1046,dtd_1551,-1,21,cliff,cliff|cliff dwelling|lumbermill|hay|thatch,True
+1047,dtd_1195,-1,23,agaric,agaric|umbrella|mushroom|sea anemone|daisy,True
+1048,dtd_490,-1,24,switch,switch|wall clock|envelope|lampshade|orange,True
+1049,dtd_1771,-1,24,tile roof,tile roof|hamper|chainlink fence|space heater|window screen,False
+1050,dtd_233,-1,24,crossword puzzle,crossword puzzle|shoji|prison|sliding door|solar dish,False
+1051,dtd_705,-1,7,radiator,radiator|window shade|chainlink fence|tile roof|chain,False
+1052,dtd_676,-1,19,window screen,window screen|chainlink fence|honeycomb|strainer|crossword puzzle,False
+1053,dtd_270,-1,19,spider web,spider web|sundial|maze|dome|bannister,False
+1054,dtd_232,-1,24,chainlink fence,chainlink fence|honeycomb|fire screen|crossword puzzle|Windsor tie,False
+1055,dtd_297,-1,22,chainlink fence,chainlink fence|jigsaw puzzle|stone wall|maze|manhole cover,False
+1056,dtd_989,-1,24,bison,bison|cliff|ram|hyena|marmot,False
+1057,dtd_1625,-1,19,trench coat,trench coat|bulletproof vest|mailbag|chiffonier|pajama,False
+1058,dtd_1399,-1,30,sarong,sarong|feather boa|maypole|vase|ear,False
+1059,dtd_1501,-1,30,dugong,dugong|ice bear|jellyfish|tiger shark|puffer,False
+1060,dtd_1083,-1,19,strainer,strainer|golf ball|dome|manhole cover|toilet tissue,False
+1061,dtd_381,-1,30,plastic bag,plastic bag|toilet tissue|paper towel|cliff dwelling|conch,False
+1062,dtd_1366,-1,19,shower curtain,shower curtain|swimming trunks|shower cap|sarong|velvet,False
+1063,dtd_740,-1,19,window screen,window screen|loudspeaker|doormat|strainer|honeycomb,True
+1064,dtd_0,-1,24,theater curtain,theater curtain|radiator|window shade|shower curtain|oil filter,False
+1065,dtd_1483,-1,29,Dutch oven,Dutch oven|oil filter|bucket|disk brake|frying pan,False
+1066,dtd_1012,-1,25,strainer,strainer|window screen|honeycomb|chainlink fence|chain mail,False
+1067,dtd_501,-1,24,velvet,velvet|toilet tissue|poncho|doormat|stole,False
+1068,dtd_1275,-1,8,mushroom,mushroom|hen-of-the-woods|stinkhorn|earthstar|bolete,True
+1069,dtd_595,-1,19,quilt,quilt|handkerchief|pillow|bib|velvet,False
+1070,dtd_159,-1,19,alp,alp|bubble|sandbar|seashore|volcano,False
+1071,dtd_1806,-1,30,head cabbage,head cabbage|quilt|shower cap|gown|sleeping bag,True
+1072,dtd_1282,-1,13,sea snake,sea snake|chiton|water snake|night snake|hognose snake,False
+1073,dtd_266,-1,22,spider web,spider web|chainlink fence|barn spider|parachute|dome,False
+1074,dtd_546,-1,30,shower cap,shower cap|Band Aid|bow tie|bath towel|ice lolly,False
+1075,dtd_75,-1,12,spiny lobster,spiny lobster|sea urchin|rock beauty|sea snake|American black bear,False
+1076,dtd_1461,-1,30,military uniform,military uniform|apron|proboscis monkey|pajama|jersey,False
+1077,dtd_873,-1,30,handkerchief,handkerchief|shower cap|spider web|bubble|jigsaw puzzle,False
+1078,dtd_1739,-1,19,honeycomb,honeycomb|space heater|tile roof|candle|waffle iron,False
+1079,dtd_529,-1,18,wig,wig|lipstick|lab coat|hair spray|Band Aid,False
+1080,dtd_1665,-1,19,mask,mask|sock|pillow|running shoe|pencil box,False
+1081,dtd_1730,-1,19,waffle iron,waffle iron|potpie|French loaf|dough|pretzel,False
+1082,dtd_1175,-1,19,toilet tissue,toilet tissue|gown|shower curtain|hoopskirt|hamper,False
+1083,dtd_1270,-1,30,stone wall,stone wall|sidewinder|tailed frog|horned viper|cauliflower,True
+1084,dtd_30,-1,24,yurt,yurt|envelope|solar dish|tile roof|park bench,False
+1085,dtd_216,-1,24,Windsor tie,Windsor tie|pillow|shower curtain|pencil box|crossword puzzle,False
+1086,dtd_224,-1,10,shower curtain,shower curtain|window screen|crossword puzzle|handkerchief|shoji,False
+1087,dtd_742,-1,19,honeycomb,honeycomb|jackfruit|apiary|orange|ear,True
+1088,dtd_1683,-1,24,cliff,cliff|agama|alp|dung beetle|leatherback turtle,True
+1089,dtd_866,-1,24,stole,stole|chainlink fence|dishrag|wool|broccoli,True
+1090,dtd_154,-1,19,corn,corn|honeycomb|bagel|ear|apiary,True
+1091,dtd_1519,-1,30,ant,ant|dough|hen-of-the-woods|cliff dwelling|cliff,False
+1092,dtd_17,-1,7,theater curtain,theater curtain|shower curtain|radiator|apron|pencil box,False
+1093,dtd_797,-1,30,gong,gong|shield|buckle|necklace|breastplate,False
+1094,dtd_1508,-1,8,sarong,sarong|coral reef|chain|poncho|feather boa,False
+1095,dtd_844,-1,24,honeycomb,honeycomb|prayer rug|tile roof|ant|doormat,False
+1096,dtd_1779,-1,19,window screen,window screen|honeycomb|strainer|tile roof|fire screen,False
+1097,dtd_1469,-1,26,bakery,bakery|brassiere|bottlecap|maraca|bonnet,False
+1098,dtd_1167,-1,7,shower curtain,shower curtain|window shade|wardrobe|theater curtain|crate,False
+1099,dtd_1211,-1,24,honeycomb,honeycomb|shower curtain|lampshade|binder|apiary,False
+1100,dtd_1306,-1,21,echidna,echidna|porcupine|sea cucumber|leatherback turtle|Gila monster,True
+1101,dtd_1841,-1,24,dishrag,dishrag|pillow|wool|quilt|shower curtain,False
+1102,dtd_795,-1,19,doormat,doormat|maze|honeycomb|chainlink fence|brain coral,False
+1103,dtd_738,-1,19,honeycomb,honeycomb|jackfruit|ear|corn|apiary,True
+1104,dtd_1269,-1,8,dishrag,dishrag|carton|French loaf|honeycomb|Band Aid,False
+1105,dtd_1348,-1,19,honeycomb,honeycomb|chain mail|trilobite|armadillo|doormat,False
+1106,dtd_443,-1,30,hay,hay|bittern|ear|harvester|thatch,True
+1107,dtd_1238,-1,24,shower curtain,shower curtain|bib|pencil box|strainer|pillow,False
+1108,dtd_1590,-1,19,zebra,zebra|lionfish|chambered nautilus|rock beauty|coil,False
+1109,dtd_1398,-1,19,great white shark,great white shark|sturgeon|stingray|electric ray|tiger shark,False
+1110,dtd_301,-1,26,fountain,fountain|syringe|lionfish|ladle|coil,False
+1111,dtd_1063,-1,19,velvet,velvet|shower curtain|bib|handkerchief|pillow,False
+1112,dtd_430,-1,30,pillow,pillow|handkerchief|shower curtain|crib|quilt,False
+1113,dtd_1225,-1,24,shower curtain,shower curtain|apron|pajama|bib|pencil box,False
+1114,dtd_683,-1,19,doormat,doormat|prayer rug|window shade|dishrag|window screen,False
+1115,dtd_280,-1,21,chainlink fence,chainlink fence|honeycomb|doormat|fire screen|window screen,False
+1116,dtd_227,-1,19,shower curtain,shower curtain|window screen|radiator|tile roof|fire screen,False
+1117,dtd_709,-1,24,maze,maze|patio|doormat|brass|tile roof,False
+1118,dtd_577,-1,23,vase,vase|ant|cricket|bee|snail,False
+1119,dtd_137,-1,19,fountain,fountain|scuba diver|great white shark|bubble|grey whale,False
+1120,dtd_1679,-1,19,balloon,balloon|parachute|coil|pinwheel|space heater,False
+1121,dtd_674,-1,19,hamper,hamper|shopping basket|window screen|crate|fire screen,False
+1122,dtd_1493,-1,25,isopod,isopod|sea cucumber|flatworm|bustard|coyote,True
+1123,dtd_761,-1,9,dishrag,dishrag|stole|honeycomb|wool|Windsor tie,False
+1124,dtd_1817,-1,19,quilt,quilt|wool|sandbar|hamper|velvet,False
+1125,dtd_1696,-1,30,head cabbage,head cabbage|pot|zucchini|cucumber|sea anemone,True
+1126,dtd_1341,-1,19,strainer,strainer|window screen|honeycomb|dishrag|chain mail,False
+1127,dtd_1661,-1,19,electric fan,electric fan|spider web|coil|window screen|strainer,False
+1128,dtd_1317,-1,26,geyser,geyser|volcano|valley|maze|leatherback turtle,True
+1129,dtd_437,-1,24,shower curtain,shower curtain|paintbrush|pick|rubber eraser|envelope,False
+1130,dtd_829,-1,9,bonnet,bonnet|wool|planetarium|dome|croquet ball,False
+1131,dtd_1400,-1,19,chainlink fence,chainlink fence|chain|coil|vine snake|knot,True
+1132,dtd_302,-1,13,stone wall,stone wall|honeycomb|tile roof|nail|cauliflower,True
+1133,dtd_498,-1,9,ladybug,ladybug|nail|tick|shower curtain|Band Aid,False
+1134,dtd_1834,-1,29,brassiere,brassiere|honeycomb|plastic bag|hair slide|pinwheel,False
+1135,dtd_1176,-1,19,broom,broom|mosquito net|hoopskirt|lampshade|gown,False
+1136,dtd_1408,-1,30,coil,coil|knot|microphone|electric fan|pillow,True
+1137,dtd_1430,-1,19,coil,coil|maze|strainer|wall clock|puck,False
+1138,dtd_1020,-1,23,solar dish,solar dish|lipstick|stole|tile roof|handkerchief,False
+1139,dtd_187,-1,30,stone wall,stone wall|nail|chain|tile roof|coral fungus,False
+1140,dtd_810,-1,24,dishrag,dishrag|bib|apron|wool|hoopskirt,False
+1141,dtd_1527,-1,21,cliff,cliff|stone wall|cliff dwelling|megalith|marmot,False
+1142,dtd_526,-1,19,sunscreen,sunscreen|bathing cap|swimming trunks|Band Aid|dumbbell,False
+1143,dtd_591,-1,23,pajama,pajama|shower curtain|shopping basket|dishrag|hamper,False
+1144,dtd_627,-1,10,cloak,cloak|shower curtain|gown|poncho|bassinet,False
+1145,dtd_1190,-1,19,window shade,window shade|lampshade|table lamp|swab|shovel,False
+1146,dtd_1041,-1,19,apron,apron|bib|handkerchief|velvet|pitcher,False
+1147,dtd_444,-1,30,feather boa,feather boa|West Highland white terrier|Angora|cairn|Maltese dog,False
+1148,dtd_1313,-1,30,cockroach,cockroach|loggerhead|terrapin|fly|leatherback turtle,True
+1149,dtd_1482,-1,9,prayer rug,prayer rug|chest|black widow|velvet|ant,False
+1150,dtd_173,-1,18,shower curtain,shower curtain|screw|wool|bolo tie|abacus,False
+1151,dtd_169,-1,34,stone wall,stone wall|megalith|ibex|cliff|honeycomb,False
+1152,dtd_475,-1,9,hay,hay|ram|thresher|Brittany spaniel|thatch,True
+1153,dtd_648,-1,10,window screen,window screen|fire screen|shower curtain|window shade|strainer,False
+1154,dtd_1769,-1,24,strainer,strainer|dishrag|honeycomb|space heater|paper towel,False
+1155,dtd_960,-1,30,spider web,spider web|coyote|hyena|bustard|cheetah,False
+1156,dtd_1417,-1,10,coil,coil|loudspeaker|mixing bowl|spotlight|potter's wheel,True
+1157,dtd_1561,-1,19,zebra,zebra|tiger cat|tiger|coil|rock beauty,False
+1158,dtd_883,-1,19,wool,wool|tray|shoji|corn|drumstick,True
+1159,dtd_1783,-1,19,window screen,window screen|honeycomb|loudspeaker|strainer|fire screen,True
+1160,dtd_1763,-1,19,tile roof,tile roof|hamper|shopping basket|shower curtain|radiator,False
+1161,dtd_799,-1,19,prayer rug,prayer rug|maze|wardrobe|shield|wallet,False
+1162,dtd_178,-1,24,sea lion,sea lion|Arabian camel|mongoose|dung beetle|wild boar,True
+1163,dtd_1199,-1,7,hoopskirt,hoopskirt|overskirt|apron|umbrella|miniskirt,False
+1164,dtd_1384,-1,35,spindle,spindle|wreck|volcano|snorkel|tricycle,False
+1165,dtd_1297,-1,20,maze,maze|stone wall|coil|manhole cover|leatherback turtle,True
+1166,dtd_1651,-1,26,apron,apron|stole|shower curtain|sarong|velvet,False
+1167,dtd_23,-1,24,parachute,parachute|pillow|poncho|balloon|umbrella,False
+1168,dtd_1418,-1,19,coil,coil|plate rack|microphone|dumbbell|barrel,True
+1169,dtd_539,-1,8,dugong,dugong|thunder snake|Mexican hairless|Bedlington terrier|hog,False
+1170,dtd_402,-1,24,shower curtain,shower curtain|tray|Petri dish|apron|bib,False
+1171,dtd_601,-1,19,mosquito net,mosquito net|yurt|greenhouse|four-poster|sulphur-crested cockatoo,False
+1172,dtd_837,-1,19,wool,wool|knot|velvet|coil|bath towel,False
+1173,dtd_1200,-1,1,envelope,envelope|bib|pencil box|pillow|binder,False
+1174,dtd_1684,-1,7,cliff,cliff|megalith|alp|promontory|agama,False
+1175,dtd_1431,-1,8,conch,conch|coil|cup|espresso|maze,False
+1176,dtd_1160,-1,19,window shade,window shade|shower curtain|lampshade|bow tie|Windsor tie,False
+1177,dtd_1109,-1,8,strainer,strainer|bubble|ant|envelope|broom,False
+1178,dtd_775,-1,19,book jacket,book jacket|rubber eraser|envelope|nematode|fire screen,False
+1179,dtd_106,-1,35,hair slide,hair slide|chain mail|chain|necklace|coil,False
+1180,dtd_720,-1,19,honeycomb,honeycomb|jackfruit|apiary|fire screen|ear,True
+1181,dtd_586,-1,26,coral reef,coral reef|cauliflower|coral fungus|sea anemone|daisy,True
+1182,dtd_1284,-1,30,coyote,coyote|geyser|viaduct|sandbar|grey fox,False
+1183,dtd_1795,-1,10,velvet,velvet|switch|envelope|doormat|dishrag,False
+1184,dtd_551,-1,30,bow tie,bow tie|Windsor tie|suit|oboe|seat belt,False
+1185,dtd_449,-1,19,thatch,thatch|ear|corn|broom|paintbrush,True
+1186,dtd_1552,-1,19,trilobite,trilobite|dough|head cabbage|African elephant|Dutch oven,True
+1187,dtd_1045,-1,7,pillow,pillow|vase|comic book|jigsaw puzzle|wallet,False
+1188,dtd_18,-1,19,radiator,radiator|solar dish|shower curtain|theater curtain|envelope,False
+1189,dtd_1147,-1,24,nail,nail|tennis ball|bottlecap|screw|toilet tissue,False
+1190,dtd_1093,-1,19,window screen,window screen|strainer|honeycomb|dishrag|bib,False
+1191,dtd_1050,-1,19,mask,mask|carousel|pillow|sombrero|confectionery,False
+1192,dtd_164,-1,19,corn,corn|ear|hen-of-the-woods|mushroom|butternut squash,True
+1193,dtd_623,-1,10,shower curtain,shower curtain|paper towel|bath towel|poncho|toilet tissue,False
+1194,dtd_821,-1,34,dishrag,dishrag|stole|mitten|cardigan|wool,False
+1195,dtd_502,-1,36,nail,nail|safety pin|wool|screw|cardigan,False
+1196,dtd_1209,-1,24,shower curtain,shower curtain|bib|envelope|wallet|pillow,False
+1197,dtd_1076,-1,26,dishrag,dishrag|wool|stole|handkerchief|pizza,False
+1198,dtd_1032,-1,21,dome,dome|chainlink fence|vault|greenhouse|radio telescope,False
+1199,dtd_222,-1,24,tile roof,tile roof|doormat|quilt|fire screen|window screen,False
+1200,dtd_1610,-1,19,mitten,mitten|necklace|sock|wool|pillow,False
+1201,dtd_899,-1,19,rock beauty,rock beauty|brain coral|green mamba|coral reef|lorikeet,False
+1202,dtd_686,-1,27,sandbar,sandbar|seashore|tile roof|pier|lumbermill,False
+1203,dtd_1340,-1,19,gar,gar|barracouta|armadillo|thunder snake|radiator,False
+1204,dtd_103,-1,19,knot,knot|wool|coil|matchstick|wooden spoon,False
+1205,dtd_781,-1,35,coil,coil|brain coral|knot|wool|pretzel,False
+1206,dtd_484,-1,24,matchstick,matchstick|daisy|jigsaw puzzle|coral reef|trifle,True
+1207,dtd_1667,-1,35,wool,wool|theater curtain|wig|velvet|quill,False
+1208,dtd_672,-1,6,honeycomb,honeycomb|tile roof|apiary|cup|strainer,False
+1209,dtd_1239,-1,19,window screen,window screen|strainer|paper towel|shower curtain|purse,False
+1210,dtd_83,-1,19,coil,coil|hamper|brain coral|shopping basket|honeycomb,False
+1211,dtd_1433,-1,21,nematode,nematode|brain coral|jellyfish|centipede|chambered nautilus,False
+1212,dtd_1602,-1,11,honeycomb,honeycomb|doormat|corn|window screen|fire screen,True
+1213,dtd_719,-1,19,tile roof,tile roof|thatch|window shade|broom|theater curtain,False
+1214,dtd_89,-1,21,rock python,rock python|wool|mask|purse|crash helmet,False
+1215,dtd_626,-1,10,shower curtain,shower curtain|swab|organ|window shade|sliding door,False
+1216,dtd_1323,-1,25,honeycomb,honeycomb|strainer|apiary|thimble|ladybug,False
+1217,dtd_142,-1,7,shower curtain,shower curtain|zucchini|water bottle|spider web|stole,True
+1218,dtd_291,-1,13,honeycomb,honeycomb|stone wall|chainlink fence|swab|tile roof,False
+1219,dtd_258,-1,21,jigsaw puzzle,jigsaw puzzle|slide rule|dome|sundial|shield,False
+1220,dtd_1524,-1,21,stone wall,stone wall|cliff|megalith|breakwater|cliff dwelling,False
+1221,dtd_990,-1,30,valley,valley|cliff|dam|promontory|suspension bridge,False
+1222,dtd_888,-1,10,window shade,window shade|web site|envelope|window screen|radiator,False
+1223,dtd_329,-1,10,window screen,window screen|fire screen|handkerchief|shower curtain|window shade,False
+1224,dtd_1733,-1,30,shower curtain,shower curtain|French loaf|potpie|lampshade|wool,False
+1225,dtd_827,-1,3,wool,wool|dishrag|mitten|Christmas stocking|doormat,False
+1226,dtd_496,-1,37,stole,stole|wool|poncho|apron|velvet,False
+1227,dtd_1245,-1,32,horned viper,horned viper|sidewinder|agama|tailed frog|cliff dwelling,False
+1228,dtd_1342,-1,10,green snake,green snake|green mamba|wool|night snake|boa constrictor,False
+1229,dtd_358,-1,10,loudspeaker,loudspeaker|switch|window screen|fire screen|lighter,True
+1230,dtd_1260,-1,14,stinkhorn,stinkhorn|pretzel|custard apple|jackfruit|gyromitra,True
+1231,dtd_1647,-1,19,chain mail,chain mail|dishrag|tile roof|brass|honeycomb,False
+1232,dtd_1038,-1,10,strainer,strainer|chain mail|window screen|loudspeaker|honeycomb,True
+1233,dtd_162,-1,32,manhole cover,manhole cover|honeycomb|corn|coral reef|doormat,True
+1234,dtd_1396,-1,19,dogsled,dogsled|bobsled|racer|ski|picket fence,False
+1235,dtd_578,-1,19,shower curtain,shower curtain|strawberry|candle|theater curtain|lampshade,True
+1236,dtd_1154,-1,8,doormat,doormat|electric ray|sea urchin|dung beetle|brain coral,True
+1237,dtd_982,-1,30,fur coat,fur coat|otterhound|Scottish deerhound|komondor|meerkat,False
+1238,dtd_768,-1,35,vestment,vestment|altar|throne|vault|vase,False
+1239,dtd_1533,-1,7,thatch,thatch|tile roof|lumbermill|crate|nail,False
+1240,dtd_1861,-1,19,dishrag,dishrag|honeycomb|lampshade|ear|corn,True
+1241,dtd_414,-1,24,bib,bib|wallet|strainer|pencil box|envelope,False
+1242,dtd_153,-1,26,bubble,bubble|jellyfish|shower curtain|coral reef|binder,False
+1243,dtd_887,-1,7,umbrella,umbrella|handkerchief|quilt|Windsor tie|accordion,False
+1244,dtd_209,-1,24,quilt,quilt|shower curtain|fire screen|crossword puzzle|hamper,False
+1245,dtd_1362,-1,19,eel,eel|chain mail|flatworm|coil|tray,False
+1246,dtd_1223,-1,19,window screen,window screen|honeycomb|strainer|fire screen|chainlink fence,False
+1247,dtd_621,-1,10,toilet tissue,toilet tissue|paper towel|bath towel|mortar|sea anemone,False
+1248,dtd_1664,-1,10,dishrag,dishrag|envelope|bib|velvet|handkerchief,False
+1249,dtd_1004,-1,19,strainer,strainer|chainlink fence|fire screen|electric fan|chain mail,False
+1250,dtd_1100,-1,8,vault,vault|umbrella|dome|spotlight|window screen,False
+1251,dtd_1621,-1,19,apron,apron|prayer rug|poncho|mitten|miniskirt,False
+1252,dtd_1230,-1,24,window screen,window screen|strainer|shower curtain|switch|quail,False
+1253,dtd_292,-1,30,jigsaw puzzle,jigsaw puzzle|tile roof|chainlink fence|padlock|honeycomb,False
+1254,dtd_1659,-1,19,shower curtain,shower curtain|lampshade|wine bottle|theater curtain|honeycomb,False
+1255,dtd_265,-1,19,pillow,pillow|envelope|sundial|dome|handkerchief,False
+1256,dtd_833,-1,34,dishrag,dishrag|stole|brain coral|cardigan|wool,False
+1257,dtd_1537,-1,30,stone wall,stone wall|chain|lumbermill|cliff|sandbar,False
+1258,dtd_1231,-1,24,shower curtain,shower curtain|pillow|wallet|bib|pencil box,False
+1259,dtd_1453,-1,24,indri,indri|howler monkey|jigsaw puzzle|spider monkey|three-toed sloth,False
+1260,dtd_541,-1,8,flatworm,flatworm|puffer|hog|thunder snake|centipede,False
+1261,dtd_1104,-1,19,pencil box,pencil box|rule|tray|wallet|envelope,False
+1262,dtd_1788,-1,19,dishrag,dishrag|window screen|fire screen|lampshade|honeycomb,False
+1263,dtd_727,-1,19,shower curtain,shower curtain|theater curtain|fire screen|honeycomb|window screen,False
+1264,dtd_1643,-1,10,rapeseed,rapeseed|golf ball|doormat|soccer ball|fly,True
+1265,dtd_253,-1,30,spider web,spider web|barn spider|black and gold garden spider|radio telescope|black widow,False
+1266,dtd_1535,-1,35,vault,vault|cliff dwelling|triumphal arch|hen-of-the-woods|carousel,False
+1267,dtd_1148,-1,9,window screen,window screen|jigsaw puzzle|prayer rug|book jacket|brass,False
+1268,dtd_94,-1,4,pencil box,pencil box|wallet|binder|ballpoint|Windsor tie,False
+1269,dtd_259,-1,19,barn spider,barn spider|spider web|garden spider|black and gold garden spider|wolf spider,False
+1270,dtd_1587,-1,7,shower curtain,shower curtain|wool|velvet|apron|stole,False
+1271,dtd_1538,-1,30,vault,vault|cliff|ibex|thatch|trilobite,False
+1272,dtd_1373,-1,23,pinwheel,pinwheel|sarong|volcano|balloon|caldron,False
+1273,dtd_1616,-1,24,shower curtain,shower curtain|honeycomb|window shade|solar dish|toilet tissue,False
+1274,dtd_756,-1,19,honeycomb,honeycomb|apiary|ear|thimble|jackfruit,True
+1275,dtd_1635,-1,19,cuirass,cuirass|chain mail|breastplate|strainer|thimble,False
+1276,dtd_257,-1,22,spider web,spider web|barn spider|electric fan|space heater|chainlink fence,False
+1277,dtd_1224,-1,24,bib,bib|pillow|tray|envelope|wallet,False
+1278,dtd_560,-1,30,feather boa,feather boa|orange|shower curtain|wig|lampshade,True
+1279,dtd_885,-1,19,tick,tick|quilt|velvet|wool|tile roof,False
+1280,dtd_767,-1,19,doormat,doormat|honeycomb|prayer rug|brain coral|Windsor tie,False
+1281,dtd_597,-1,7,shoe shop,shoe shop|chiton|military uniform|isopod|cockroach,False
+1282,dtd_316,-1,21,chainlink fence,chainlink fence|doormat|honeycomb|chain mail|tile roof,False
+1283,dtd_1539,-1,19,vault,vault|thatch|ibex|trilobite|cliff,False
+1284,dtd_694,-1,24,window shade,window shade|window screen|bannister|tile roof|solar dish,False
+1285,dtd_552,-1,8,face powder,face powder|bow tie|Windsor tie|Band Aid|lipstick,False
+1286,dtd_1415,-1,30,terrapin,terrapin|paper towel|beer glass|cannon|puffer,False
+1287,dtd_1161,-1,19,backpack,backpack|pencil box|hamper|purse|banana,True
+1288,dtd_918,-1,30,maze,maze|doormat|bath towel|window shade|swab,False
+1289,dtd_956,-1,19,velvet,velvet|sea snake|wreck|cliff|volcano,False
+1290,dtd_1715,-1,19,head cabbage,head cabbage|leaf beetle|harvestman|ladybug|maze,True
+1291,dtd_998,-1,29,wool,wool|stole|swab|mitten|spindle,False
+1292,dtd_1567,-1,16,feather boa,feather boa|tiger|rapeseed|zebra|fur coat,True
+1293,dtd_834,-1,30,brain coral,brain coral|wool|dishrag|knot|velvet,False
+1294,dtd_1466,-1,30,chocolate sauce,chocolate sauce|ice cream|shower cap|bonnet|tailed frog,False
+1295,dtd_1486,-1,25,potpie,potpie|dough|mashed potato|stingray|frying pan,True
+1296,dtd_1821,-1,30,hoopskirt,hoopskirt|shower cap|head cabbage|overskirt|diaper,True
+1297,dtd_1079,-1,29,pillow,pillow|velvet|breastplate|vestment|buckle,False
+1298,dtd_1040,-1,24,breastplate,breastplate|handkerchief|dome|manhole cover|pillow,False
+1299,dtd_1196,-1,10,dishrag,dishrag|bath towel|velvet|paper towel|wool,False
+1300,dtd_38,-1,24,binder,binder|book jacket|shower curtain|radiator|window shade,False
+1301,dtd_1052,-1,24,shower curtain,shower curtain|doormat|comic book|buckle|chain,False
+1302,dtd_945,-1,30,black widow,black widow|sleeping bag|cliff|sweatshirt|velvet,False
+1303,dtd_721,-1,30,window screen,window screen|dishrag|strainer|doormat|fountain pen,False
+1304,dtd_488,-1,24,doormat,doormat|brass|wool|poncho|bath towel,False
+1305,dtd_392,-1,25,lionfish,lionfish|butternut squash|chiton|anemone fish|hermit crab,True
+1306,dtd_1237,-1,24,shower curtain,shower curtain|honeycomb|abacus|cup|tray,False
+1307,dtd_376,-1,26,butternut squash,butternut squash|pizza|king crab|plate|wooden spoon,True
+1308,dtd_32,-1,19,bulletproof vest,bulletproof vest|mailbag|barrel|steel drum|parachute,False
+1309,dtd_168,-1,23,ear,ear|corn|abacus|knot|dishrag,True
+1310,dtd_1789,-1,24,dishrag,dishrag|paper towel|lacewing|wool|cardigan,False
+1311,dtd_695,-1,16,spatula,spatula|ice lolly|chocolate sauce|honeycomb|waffle iron,False
+1312,dtd_1292,-1,24,ant,ant|sea cucumber|king snake|chain|necklace,True
+1313,dtd_1321,-1,19,hoopskirt,hoopskirt|velvet|brassiere|purse|overskirt,False
+1314,dtd_1853,-1,19,tile roof,tile roof|nail|picket fence|envelope|grille,False
+1315,dtd_587,-1,30,shower cap,shower cap|feather boa|head cabbage|cauliflower|toilet tissue,True
+1316,dtd_1518,-1,25,Petri dish,Petri dish|shower curtain|sea urchin|paper towel|lipstick,False
+1317,dtd_1577,-1,19,zebra,zebra|flatworm|coil|velvet|shower curtain,False
+1318,dtd_1707,-1,10,ladybug,ladybug|daisy|green lizard|leafhopper|ant,True
+1319,dtd_549,-1,8,dough,dough|tick|Band Aid|black widow|ant,False
+1320,dtd_1717,-1,22,chainlink fence,chainlink fence|manhole cover|window screen|crossword puzzle|fire screen,False
+1321,dtd_344,-1,24,bib,bib|apron|racket|toilet seat|tray,False
+1322,dtd_436,-1,8,bib,bib|apron|shower curtain|crib|bassinet,False
+1323,dtd_1858,-1,35,Windsor tie,Windsor tie|tray|envelope|bib|abacus,False
+1324,dtd_1061,-1,19,handkerchief,handkerchief|velvet|vestment|quilt|sarong,False
+1325,dtd_494,-1,9,breastplate,breastplate|cuirass|vase|hamper|chain mail,False
+1326,dtd_783,-1,19,book jacket,book jacket|maze|envelope|spider web|matchstick,False
+1327,dtd_1254,-1,19,chain mail,chain mail|velvet|honeycomb|doormat|chain,False
+1328,dtd_952,-1,37,cliff,cliff|stone wall|agama|cliff dwelling|banded gecko,False
+1329,dtd_1436,-1,21,coil,coil|maze|manhole cover|hair slide|ringneck snake,False
+1330,dtd_1169,-1,30,pelican,pelican|Afghan hound|West Highland white terrier|standard schnauzer|Arctic fox,False
+1331,dtd_1849,-1,19,velvet,velvet|computer keyboard|jigsaw puzzle|pick|screw,False
+1332,dtd_1118,-1,24,envelope,envelope|pencil box|Band Aid|pillow|shower curtain,False
+1333,dtd_884,-1,19,window shade,window shade|swab|web site|shoji|envelope,False
+1334,dtd_689,-1,19,window shade,window shade|radiator|window screen|space heater|shoji,False
+1335,dtd_1778,-1,19,window screen,window screen|shower curtain|fire screen|window shade|loudspeaker,True
+1336,dtd_505,-1,15,bonnet,bonnet|dishrag|wool|mitten|Windsor tie,False
+1337,dtd_1048,-1,29,vestment,vestment|manhole cover|breastplate|prayer rug|sarong,False
+1338,dtd_1401,-1,7,coil,coil|wool|balloon|maraca|sombrero,False
+1339,dtd_1159,-1,24,fiddler crab,fiddler crab|cliff|rock crab|ibex|ringneck snake,False
+1340,dtd_338,-1,9,quilt,quilt|prayer rug|paper towel|handkerchief|envelope,False
+1341,dtd_1445,-1,4,orange,orange|buckeye|grocery store|French loaf|bagel,True
+1342,dtd_849,-1,24,shower curtain,shower curtain|spider web|pillow|stole|wool,False
+1343,dtd_688,-1,24,radiator,radiator|window shade|window screen|fire screen|wardrobe,False
+1344,dtd_442,-1,24,wool,wool|velvet|quilt|cliff dwelling|hoopskirt,False
+1345,dtd_516,-1,19,cardigan,cardigan|jean|wool|window shade|velvet,False
+1346,dtd_517,-1,24,chain mail,chain mail|dishrag|fire screen|shopping basket|lampshade,False
+1347,dtd_203,-1,24,shower curtain,shower curtain|tray|crossword puzzle|abacus|space heater,False
+1348,dtd_1056,-1,19,pillow,pillow|vestment|prayer rug|lampshade|apron,False
+1349,dtd_1146,-1,8,wreck,wreck|caldron|bucket|milk can|tub,False
+1350,dtd_207,-1,24,crossword puzzle,crossword puzzle|pillow|pencil box|shower curtain|window shade,False
+1351,dtd_1031,-1,19,chain mail,chain mail|honeycomb|prayer rug|window screen|fire screen,False
+1352,dtd_939,-1,10,dam,dam|langur|paintbrush|disk brake|wig,False
+1353,dtd_272,-1,24,spider web,spider web|fire screen|barn spider|window screen|garden spider,False
+1354,dtd_456,-1,30,Angora,Angora|komondor|spider web|wig|shower cap,False
+1355,dtd_8,-1,10,switch,switch|tick|wall clock|loudspeaker|lens cap,True
+1356,dtd_1844,-1,19,maze,maze|book jacket|shopping basket|pillow|bottlecap,False
+1357,dtd_1301,-1,24,rhinoceros beetle,rhinoceros beetle|water buffalo|otter|dung beetle|Staffordshire bullterrier,True
+1358,dtd_660,-1,19,bib,bib|shower curtain|strainer|tile roof|dishrag,False
+1359,dtd_495,-1,32,iPod,iPod|Band Aid|screw|syringe|switch,False
+1360,dtd_96,-1,12,knot,knot|wool|stole|sock|mitten,False
+1361,dtd_1603,-1,19,wallet,wallet|mailbag|sandal|brassiere|mask,False
+1362,dtd_426,-1,24,cup,cup|shower curtain|bib|lampshade|wine bottle,False
+1363,dtd_1744,-1,7,thimble,thimble|hamper|honeycomb|shopping basket|lighter,False
+1364,dtd_474,-1,19,bittern,bittern|hay|ear|corn|dung beetle,True
+1365,dtd_579,-1,19,shower curtain,shower curtain|tile roof|stole|window shade|quilt,False
+1366,dtd_319,-1,13,jigsaw puzzle,jigsaw puzzle|fire screen|honeycomb|quilt|handkerchief,False
+1367,dtd_191,-1,30,custard apple,custard apple|artichoke|head cabbage|cauliflower|Granny Smith,True
+1368,dtd_1033,-1,19,chainlink fence,chainlink fence|window screen|tile roof|strainer|honeycomb,False
+1369,dtd_544,-1,19,bagel,bagel|orange|pomegranate|bell pepper|butternut squash,True
+1370,dtd_1207,-1,24,cup,cup|shower curtain|envelope|lampshade|tray,False
+1371,dtd_979,-1,24,hyena,hyena|badger|ram|marmot|wombat,False
+1372,dtd_1042,-1,19,shower curtain,shower curtain|swimming trunks|fire screen|sarong|bib,False
+1373,dtd_341,-1,30,king crab,king crab|Dungeness crab|spiny lobster|echidna|manhole cover,False
+1374,dtd_699,-1,10,window screen,window screen|puck|golf ball|thimble|fountain pen,False
+1375,dtd_165,-1,26,bottlecap,bottlecap|necklace|hair slide|vase|hen-of-the-woods,False
+1376,dtd_343,-1,24,window screen,window screen|fire screen|strainer|loudspeaker|window shade,True
+1377,dtd_1034,-1,30,gibbon,gibbon|spider monkey|dingo|marmoset|malinois,False
+1378,dtd_1291,-1,30,horned viper,horned viper|seashore|maze|breakwater|mountain bike,False
+1379,dtd_380,-1,30,hen-of-the-woods,hen-of-the-woods|pomegranate|admiral|cabbage butterfly|monarch,True
+1380,dtd_1506,-1,19,knot,knot|shower cap|disk brake|necklace|stopwatch,False
+1381,dtd_582,-1,24,shower curtain,shower curtain|oscilloscope|window shade|wool|stole,False
+1382,dtd_1060,-1,24,doormat,doormat|envelope|bib|shower curtain|pretzel,False
+1383,dtd_1133,-1,24,syringe,syringe|nail|screw|doormat|soccer ball,False
+1384,dtd_985,-1,30,Airedale,Airedale|Lakeland terrier|teddy|soft-coated wheaten terrier|miniature poodle,True
+1385,dtd_853,-1,19,bonnet,bonnet|shower cap|necklace|handkerchief|brain coral,False
+1386,dtd_3,-1,19,wardrobe,wardrobe|sliding door|shoji|medicine chest|window shade,False
+1387,dtd_172,-1,13,coral fungus,coral fungus|ant|sea urchin|hen-of-the-woods|cauliflower,True
+1388,dtd_410,-1,24,shower curtain,shower curtain|bib|pillow|iron|apron,False
+1389,dtd_1414,-1,19,prayer rug,prayer rug|pillow|coil|wool|shower curtain,False
+1390,dtd_632,-1,19,sleeping bag,sleeping bag|velvet|jersey|abaya|cloak,False
+1391,dtd_1711,-1,23,weevil,weevil|leaf beetle|ringlet|cabbage butterfly|cricket,True
+1392,dtd_420,-1,8,bib,bib|prayer rug|poncho|shower curtain|apron,False
+1393,dtd_734,-1,3,honeycomb,honeycomb|face powder|envelope|doormat|book jacket,False
+1394,dtd_1757,-1,21,manhole cover,manhole cover|waffle iron|doormat|prayer rug|honeycomb,False
+1395,dtd_263,-1,22,spider web,spider web|barn spider|honeycomb|chainlink fence|tray,False
+1396,dtd_739,-1,19,honeycomb,honeycomb|bee|apiary|stinkhorn|hen-of-the-woods,False
+1397,dtd_439,-1,25,shower curtain,shower curtain|window screen|poncho|honeycomb|bubble,False
+1398,dtd_1177,-1,14,coil,coil|shower cap|gong|shield|wall clock,False
+1399,dtd_306,-1,24,spider web,spider web|wolf spider|umbrella|vault|barn spider,False
+1400,dtd_86,-1,24,poncho,poncho|strainer|hamper|chain mail|shopping basket,False
+1401,dtd_1545,-1,20,stone wall,stone wall|maze|tile roof|cliff dwelling|lumbermill,False
+1402,dtd_1107,-1,9,paper towel,paper towel|thimble|hamper|candle|oil filter,False
+1403,dtd_349,-1,24,mask,mask|bonnet|wig|ski mask|great grey owl,False
+1404,dtd_707,-1,19,organ,organ|solar dish|shoji|tile roof|matchstick,False
+1405,dtd_485,-1,37,tennis ball,tennis ball|golf ball|soccer ball|matchstick|baseball,False
+1406,dtd_88,-1,7,gar,gar|eel|starfish|Indian cobra|sturgeon,False
+1407,dtd_891,-1,19,window shade,window shade|window screen|radiator|grille|space heater,False
+1408,dtd_528,-1,19,confectionery,confectionery|quilt|apron|packet|meat loaf,False
+1409,dtd_325,-1,18,church,church|bell cote|stupa|castle|obelisk,False
+1410,dtd_1780,-1,19,window screen,window screen|strainer|honeycomb|loudspeaker|fire screen,True
+1411,dtd_1043,-1,9,prayer rug,prayer rug|velvet|wool|shower curtain|poncho,False
+1412,dtd_274,-1,30,spider web,spider web|coral fungus|marmot|mushroom|ptarmigan,True
+1413,dtd_1281,-1,19,cliff dwelling,cliff dwelling|cliff|Arabian camel|trilobite|valley,False
+1414,dtd_992,-1,8,fiddler crab,fiddler crab|doormat|magpie|sandbar|American coot,False
+1415,dtd_1706,-1,24,cabbage butterfly,cabbage butterfly|sulphur butterfly|ringlet|lycaenid|daisy,True
+1416,dtd_996,-1,19,wool,wool|mitten|stole|dishrag|fur coat,False
+1417,dtd_809,-1,24,bath towel,bath towel|wool|velvet|corn|French loaf,True
+1418,dtd_1095,-1,19,strainer,strainer|chain mail|armadillo|loudspeaker|honeycomb,True
+1419,dtd_467,-1,30,hay,hay|bittern|ear|corn|European gallinule,True
+1420,dtd_1626,-1,19,poncho,poncho|stole|cardigan|chain mail|suit,False
+1421,dtd_1867,-1,19,grand piano,grand piano|chainlink fence|rule|window screen|electric fan,False
+1422,dtd_84,-1,24,dishrag,dishrag|poncho|stole|chain mail|wool,False
+1423,dtd_415,-1,24,strainer,strainer|shower curtain|flatworm|thimble|chain mail,False
+1424,dtd_1548,-1,10,tray,tray|window shade|upright|envelope|screwdriver,False
+1425,dtd_202,-1,24,shoji,shoji|window screen|honeycomb|shower curtain|table lamp,False
+1426,dtd_917,-1,9,sock,sock|wool|pillow|pajama|quilt,False
+1427,dtd_814,-1,35,dishrag,dishrag|purse|bib|wool|bonnet,False
+1428,dtd_1044,-1,21,manhole cover,manhole cover|doormat|brain coral|velvet|pillow,False
+1429,dtd_638,-1,10,theater curtain,theater curtain|shower curtain|wardrobe|mosquito net|altar,False
+1430,dtd_710,-1,19,chiffonier,chiffonier|sliding door|window shade|file|wardrobe,False
+1431,dtd_897,-1,19,grille,grille|coil|tray|shower curtain|shopping basket,False
+1432,dtd_407,-1,24,diaper,diaper|strainer|bib|cup|saltshaker,False
+1433,dtd_480,-1,8,hermit crab,hermit crab|dung beetle|fiddler crab|sea cucumber|sea slug,True
+1434,dtd_1249,-1,8,ant,ant|sea cucumber|dung beetle|fiddler crab|cockroach,True
+1435,dtd_1729,-1,19,waffle iron,waffle iron|manhole cover|maze|vault|honeycomb,False
+1436,dtd_892,-1,19,coil,coil|tile roof|folding chair|quilt|window shade,False
+1437,dtd_845,-1,24,hognose snake,hognose snake|diamondback|sidewinder|king snake|night snake,False
+1438,dtd_1688,-1,19,orange,orange|lampshade|jack-o'-lantern|chiffonier|umbrella,True
+1439,dtd_690,-1,24,dishrag,dishrag|window shade|radiator|doormat|window screen,False
+1440,dtd_105,-1,19,Windsor tie,Windsor tie|wool|tile roof|velvet|shower curtain,False
+1441,dtd_1452,-1,24,paintbrush,paintbrush|jigsaw puzzle|sea cucumber|puffer|safety pin,True
+1442,dtd_1138,-1,26,buckeye,buckeye|pomegranate|red wine|hip|bottlecap,False
+1443,dtd_1762,-1,10,dishrag,dishrag|bib|poncho|wool|stole,False
+1444,dtd_1613,-1,11,pretzel,pretzel|doormat|dough|bubble|bakery,False
+1445,dtd_832,-1,24,cardigan,cardigan|dishrag|stole|poncho|wool,False
+1446,dtd_1721,-1,19,lampshade,lampshade|honeycomb|dome|window screen|chainlink fence,False
+1447,dtd_1065,-1,19,shower curtain,shower curtain|mask|velvet|sarong|prayer rug,False
+1448,dtd_798,-1,19,prayer rug,prayer rug|doormat|velvet|bottlecap|book jacket,False
+1449,dtd_1085,-1,19,strainer,strainer|window screen|shower curtain|screwdriver|thimble,False
+1450,dtd_1105,-1,19,strainer,strainer|doormat|window screen|thimble|manhole cover,False
+1451,dtd_1110,-1,19,seat belt,seat belt|shower curtain|window screen|loudspeaker|strainer,True
+1452,dtd_1241,-1,25,dough,dough|eggnog|corn|honeycomb|cauliflower,True
+1453,dtd_1406,-1,19,armadillo,armadillo|hamper|coil|sombrero|Indian cobra,False
+1454,dtd_1271,-1,24,sandbar,sandbar|sea cucumber|sea snake|leatherback turtle|starfish,True
+1455,dtd_916,-1,19,theater curtain,theater curtain|radiator|window shade|shower curtain|shoji,False
+1456,dtd_527,-1,19,sunscreen,sunscreen|sunglass|paintbrush|ice lolly|lipstick,False
+1457,dtd_199,-1,26,pomegranate,pomegranate|grocery store|acorn|fig|orange,True
+1458,dtd_288,-1,20,shower curtain,shower curtain|stole|jigsaw puzzle|prayer rug|fountain,False
+1459,dtd_1184,-1,19,quilt,quilt|sleeping bag|hoopskirt|gown|velvet,False
+1460,dtd_511,-1,7,suit,suit|wool|cardigan|walking stick|jean,False
+1461,dtd_1608,-1,19,apron,apron|bib|mailbag|purse|chain,False
+1462,dtd_1062,-1,35,coffee mug,coffee mug|clog|ocarina|thimble|toilet tissue,False
+1463,dtd_771,-1,19,maze,maze|brain coral|stole|bonnet|spider web,False
+1464,dtd_896,-1,24,cinema,cinema|shopping basket|coil|beacon|space shuttle,False
+1465,dtd_633,-1,19,shower curtain,shower curtain|vestment|vase|barometer|chime,False
+1466,dtd_1220,-1,24,wallet,wallet|bib|shower curtain|pencil box|cup,False
+1467,dtd_120,-1,19,wooden spoon,wooden spoon|bagel|sea urchin|espresso|strainer,False
+1468,dtd_928,-1,3,black widow,black widow|barn spider|garden spider|spider web|harvestman,False
+1469,dtd_1474,-1,30,sunscreen,sunscreen|bathtub|radiator|flatworm|sea cucumber,True
+1470,dtd_929,-1,25,velvet,velvet|bath towel|cliff|dam|wool,False
+1471,dtd_131,-1,24,bubble,bubble|strainer|remote control|reel|chain,False
+1472,dtd_455,-1,25,feather boa,feather boa|wool|wig|teddy|komondor,False
+1473,dtd_1136,-1,15,brain coral,brain coral|jackfruit|French loaf|vase|electric ray,True
+1474,dtd_1606,-1,16,bubble,bubble|strainer|iron|umbrella|manhole cover,False
+1475,dtd_1120,-1,24,honeycomb,honeycomb|apiary|stole|broccoli|wool,True
+1476,dtd_774,-1,30,brass,brass|shower curtain|jigsaw puzzle|fire screen|manhole cover,False
+1477,dtd_308,-1,29,coho,coho|feather boa|jigsaw puzzle|great white shark|tiger shark,False
+1478,dtd_311,-1,22,harvestman,harvestman|alligator lizard|walking stick|whiptail|long-horned beetle,True
+1479,dtd_285,-1,19,tile roof,tile roof|honeycomb|chain|chainlink fence|jigsaw puzzle,False
+1480,dtd_1542,-1,10,paintbrush,paintbrush|theater curtain|toilet seat|wardrobe|tray,False
+1481,dtd_1851,-1,19,maze,maze|prayer rug|dishrag|envelope|tray,False
+1482,dtd_469,-1,21,hay,hay|broom|pot|sombrero|wooden spoon,True
+1483,dtd_702,-1,19,Windsor tie,Windsor tie|radiator|doormat|solar dish|knee pad,False
+1484,dtd_1350,-1,19,radiator,radiator|honeycomb|prison|lampshade|strainer,False
+1485,dtd_1638,-1,19,strainer,strainer|window screen|spotlight|shower curtain|loudspeaker,True
+1486,dtd_66,-1,30,fig,fig|custard apple|tennis ball|Granny Smith|acorn squash,True
+1487,dtd_1143,-1,33,sea cucumber,sea cucumber|wool|stole|coral reef|electric ray,True
+1488,dtd_247,-1,19,spider web,spider web|chainlink fence|wallet|analog clock|oscilloscope,False
+1489,dtd_993,-1,24,French loaf,French loaf|burrito|bath towel|wool|potpie,False
+1490,dtd_736,-1,19,honeycomb,honeycomb|microphone|chain mail|strainer|tile roof,True
+1491,dtd_991,-1,3,pencil box,pencil box|wool|leafhopper|rubber eraser|pillow,True
+1492,dtd_1637,-1,11,electric ray,electric ray|dome|umbrella|wallet|saltshaker,False
+1493,dtd_1558,-1,7,cliff,cliff|valley|stone wall|cliff dwelling|ibex,False
+1494,dtd_1435,-1,19,zebra,zebra|coil|maze|shower curtain|theater curtain,False
+1495,dtd_1796,-1,24,dishrag,dishrag|stole|wool|bib|poncho,False
+1496,dtd_563,-1,30,shower cap,shower cap|vase|gown|plastic bag|bee,False
+1497,dtd_1410,-1,19,coil,coil|gong|dome|magnetic compass|manhole cover,False
+1498,dtd_588,-1,16,pajama,pajama|sarong|stole|swimming trunks|cardigan,False
+1499,dtd_1726,-1,19,honeycomb,honeycomb|waffle iron|ear|corn|ice cream,True
+1500,dtd_471,-1,26,sea urchin,sea urchin|echidna|pineapple|cardoon|sea anemone,True
+1501,dtd_716,-1,19,radiator,radiator|shower curtain|window shade|sliding door|theater curtain,False
+1502,dtd_864,-1,8,cardigan,cardigan|stole|poncho|wool|sarong,False
+1503,dtd_1713,-1,30,cabbage butterfly,cabbage butterfly|buckeye|fig|tree frog|dragonfly,True
+1504,dtd_1135,-1,24,ballplayer,ballplayer|doormat|baseball|cliff|umbrella,False
+1505,dtd_984,-1,25,bustard,bustard|mongoose|hyena|coyote|armadillo,False
+1506,dtd_1054,-1,21,wallet,wallet|scabbard|quilt|pencil box|doormat,False
+1507,dtd_79,-1,30,acorn,acorn|earthstar|hen-of-the-woods|wolf spider|tailed frog,True
+1508,dtd_1825,-1,19,stone wall,stone wall|chainlink fence|hen-of-the-woods|chain mail|doormat,False
+1509,dtd_796,-1,24,vestment,vestment|stole|switch|apron|backpack,False
+1510,dtd_1555,-1,7,maze,maze|water snake|sea snake|sandbar|nail,False
+1511,dtd_1446,-1,19,scale,scale|lampshade|golf ball|wall clock|toilet seat,False
+1512,dtd_869,-1,19,doormat,doormat|wallet|buckle|shield|dishrag,False
+1513,dtd_1330,-1,19,tench,tench|gar|barracouta|honeycomb|Indian cobra,False
+1514,dtd_54,-1,25,head cabbage,head cabbage|guacamole|stone wall|broccoli|coral reef,True
+1515,dtd_1419,-1,19,cabbage butterfly,cabbage butterfly|garden spider|bee|mantis|cardoon,True
+1516,dtd_1870,-1,19,nail,nail|screw|screwdriver|envelope|wall clock,False
+1517,dtd_332,-1,13,thatch,thatch|maze|cliff|dung beetle|cliff dwelling,True
+1518,dtd_143,-1,19,candle,candle|water bottle|packet|lotion|perfume,False
+1519,dtd_43,-1,30,coral reef,coral reef|shower curtain|stingray|honeycomb|jellyfish,False
+1520,dtd_1165,-1,7,window shade,window shade|shower curtain|window screen|radiator|rule,False
+1521,dtd_890,-1,10,window shade,window shade|radiator|wall clock|lampshade|envelope,False
+1522,dtd_333,-1,24,wallet,wallet|pillow|purse|binder|toilet tissue,False
+1523,dtd_789,-1,19,whiptail,whiptail|rock python|manhole cover|hognose snake|night snake,False
+1524,dtd_1170,-1,24,shower curtain,shower curtain|theater curtain|broom|harp|four-poster,False
+1525,dtd_1525,-1,19,cliff dwelling,cliff dwelling|cliff|stupa|triumphal arch|monastery,False
+1526,dtd_1084,-1,19,honeycomb,honeycomb|strainer|window screen|Windsor tie|chain mail,False
+1527,dtd_1860,-1,19,window screen,window screen|tile roof|grille|space heater|chainlink fence,False
+1528,dtd_450,-1,6,green lizard,green lizard|garter snake|coucal|cardoon|daisy,True
+1529,dtd_540,-1,19,pinwheel,pinwheel|leatherback turtle|tailed frog|starfish|maillot,True
+1530,dtd_1290,-1,8,sea cucumber,sea cucumber|stingray|dough|sandbar|ant,True
+1531,dtd_599,-1,19,artichoke,artichoke|coil|maze|shield|dial telephone,True
+1532,dtd_293,-1,21,chainlink fence,chainlink fence|honeycomb|maze|matchstick|jigsaw puzzle,False
+1533,dtd_1250,-1,24,hermit crab,hermit crab|sandbar|ladybug|screw|fiddler crab,False
+1534,dtd_1145,-1,24,honeycomb,honeycomb|paper towel|poncho|stole|wool,False
+1535,dtd_40,-1,26,prayer rug,prayer rug|jigsaw puzzle|dishrag|sarong|wool,False
+1536,dtd_1864,-1,24,jersey,jersey|sweatshirt|Windsor tie|poncho|necklace,False
+1537,dtd_212,-1,24,wool,wool|pillow|fire screen|quilt|lampshade,False
+1538,dtd_1586,-1,19,shower curtain,shower curtain|envelope|binder|chain|tray,False
+1539,dtd_1252,-1,19,walking stick,walking stick|long-horned beetle|nail|whiptail|wolf spider,True
+1540,dtd_276,-1,22,spider web,spider web|barn spider|garden spider|electric fan|dome,False
+1541,dtd_451,-1,30,coral fungus,coral fungus|wool|swab|hay|bonnet,True
+1542,dtd_662,-1,19,manhole cover,manhole cover|doormat|thimble|honeycomb|dome,False
+1543,dtd_1256,-1,24,doormat,doormat|golf ball|baseball|soccer ball|tennis ball,False
+1544,dtd_852,-1,24,strainer,strainer|bubble|pretzel|coil|sea slug,False
+1545,dtd_1494,-1,19,chain,chain|necklace|bolo tie|whistle|coil,False
+1546,dtd_386,-1,19,wreck,wreck|tiger shark|electric ray|grey whale|scuba diver,False
+1547,dtd_175,-1,24,hermit crab,hermit crab|dung beetle|leatherback turtle|conch|syringe,True
+1548,dtd_1787,-1,19,sandbar,sandbar|wool|dishrag|hamper|doormat,False
+1549,dtd_240,-1,21,spider web,spider web|barn spider|garden spider|black and gold garden spider|tennis ball,False
+1550,dtd_387,-1,30,conch,conch|shower cap|dough|plastic bag|breastplate,False
+1551,dtd_889,-1,19,web site,web site|window shade|shoji|swab|envelope,False
+1552,dtd_988,-1,30,komondor,komondor|dough|ram|wool|swab,False
+1553,dtd_188,-1,30,honeycomb,honeycomb|dishrag|matchstick|apiary|chain mail,False
+1554,dtd_1123,-1,24,stone wall,stone wall|tile roof|parking meter|wall clock|umbrella,False
+1555,dtd_1628,-1,11,shower curtain,shower curtain|paper towel|toilet tissue|strainer|brass,False
+1556,dtd_1732,-1,19,waffle iron,waffle iron|manhole cover|triumphal arch|mailbag|shopping cart,False
+1557,dtd_284,-1,20,chainlink fence,chainlink fence|wool|dishrag|doormat|honeycomb,False
+1558,dtd_466,-1,24,stole,stole|dishrag|poncho|wool|cardigan,False
+1559,dtd_1612,-1,24,typewriter keyboard,typewriter keyboard|chain mail|space bar|thimble|strainer,False
+1560,dtd_512,-1,8,cardigan,cardigan|suit|wool|bath towel|velvet,False
+1561,dtd_491,-1,26,starfish,starfish|electric ray|diamondback|alligator lizard|tennis ball,False
+1562,dtd_478,-1,30,broom,broom|thatch|komondor|hoopskirt|volcano,False
+1563,dtd_185,-1,26,sea urchin,sea urchin|acorn|agaric|pineapple|fig,True
+1564,dtd_500,-1,16,cardigan,cardigan|poncho|boa constrictor|wool|horned viper,False
+1565,dtd_290,-1,30,honeycomb,honeycomb|chainlink fence|dough|swab|lampshade,False
+1566,dtd_128,-1,30,great white shark,great white shark|coral reef|dugong|sea snake|wreck,False
+1567,dtd_1046,-1,24,envelope,envelope|binder|book jacket|handkerchief|shower curtain,False
+1568,dtd_183,-1,30,acorn squash,acorn squash|banana|wool|spindle|butternut squash,True
+1569,dtd_1001,-1,4,chainlink fence,chainlink fence|electric fan|window screen|strainer|toucan,False
+1570,dtd_585,-1,21,dishrag,dishrag|brain coral|stole|honeycomb|coral fungus,False
+1571,dtd_619,-1,30,window shade,window shade|shower curtain|wardrobe|mosquito net|sliding door,False
+1572,dtd_784,-1,7,vestment,vestment|tray|vault|prayer rug|altar,False
+1573,dtd_590,-1,30,vase,vase|ant|sea anemone|picket fence|pot,False
+1574,dtd_1283,-1,29,plastic bag,plastic bag|loggerhead|terrapin|stingray|goldfish,False
+1575,dtd_1074,-1,24,Windsor tie,Windsor tie|swimming trunks|bib|sarong|pajama,False
+1576,dtd_27,-1,19,flagpole,flagpole|sombrero|pillow|shower curtain|theater curtain,False
+1577,dtd_1529,-1,19,butcher shop,butcher shop|coral fungus|cliff|cliff dwelling|shower curtain,False
+1578,dtd_1091,-1,19,strainer,strainer|window screen|honeycomb|chain mail|shower curtain,False
+1579,dtd_974,-1,30,ram,ram|wool|coyote|snow leopard|fur coat,False
+1580,dtd_231,-1,19,crossword puzzle,crossword puzzle|basketball|toucan|shower curtain|acoustic guitar,False
+1581,dtd_1878,-1,19,barrel,barrel|coil|spindle|maze|wooden spoon,False
+1582,dtd_777,-1,29,scabbard,scabbard|buckle|shield|brass|nematode,False
+1583,dtd_1781,-1,19,apiary,apiary|wool|corn|thatch|stole,True
+1584,dtd_299,-1,13,cliff dwelling,cliff dwelling|swab|syringe|stone wall|switch,False
+1585,dtd_1090,-1,19,prayer rug,prayer rug|chain mail|honeycomb|doormat|Petri dish,False
+1586,dtd_1194,-1,19,window shade,window shade|flagpole|shower curtain|maze|tile roof,False
+1587,dtd_1361,-1,30,comic book,comic book|feather boa|mask|coho|paintbrush,False
+1588,dtd_51,-1,30,coral reef,coral reef|sea snake|brain coral|sea cucumber|ant,True
+1589,dtd_1556,-1,7,wreck,wreck|lumbermill|sandbar|breakwater|lakeside,False
+1590,dtd_1846,-1,24,screw,screw|tile roof|strainer|radiator|space heater,False
+1591,dtd_1782,-1,19,tile roof,tile roof|hamper|shopping basket|shower curtain|radiator,False
+1592,dtd_971,-1,30,Tibetan terrier,Tibetan terrier|standard schnauzer|silky terrier|Yorkshire terrier|miniature schnauzer,False
+1593,dtd_556,-1,30,orangutan,orangutan|mask|standard poodle|jigsaw puzzle|hog,False
+1594,dtd_310,-1,24,green mamba,green mamba|cliff dwelling|bee eater|pot|beer bottle,False
+1595,dtd_1113,-1,30,honeycomb,honeycomb|strainer|chain mail|doormat|loudspeaker,True
+1596,dtd_934,-1,19,spider web,spider web|plastic bag|shower curtain|barn|barn spider,False
+1597,dtd_656,-1,24,paper towel,paper towel|tray|shower curtain|crib|quilt,False
+1598,dtd_1592,-1,7,poncho,poncho|stole|tiger|cowboy hat|trilobite,False
+1599,dtd_1206,-1,25,pillow,pillow|bib|strainer|shower curtain|bubble,False
+1600,dtd_215,-1,19,crossword puzzle,crossword puzzle|fire screen|chainlink fence|poncho|tray,False
+1601,dtd_825,-1,24,wool,wool|mitten|bonnet|stole|cardigan,False
+1602,dtd_1187,-1,19,shower curtain,shower curtain|radiator|wooden spoon|theater curtain|pedestal,False
+1603,dtd_1082,-1,19,window screen,window screen|honeycomb|loudspeaker|fire screen|chain mail,True
+1604,dtd_995,-1,30,wool,wool|trilobite|wild boar|swab|brain coral,False
+1605,dtd_234,-1,24,shower curtain,shower curtain|lampshade|honeycomb|pillow|quilt,False
+1606,dtd_964,-1,19,dung beetle,dung beetle|hay|brain coral|ringneck snake|honeycomb,True
+1607,dtd_1627,-1,30,electric fan,electric fan|shield|breastplate|chain mail|loudspeaker,True
+1608,dtd_1640,-1,18,shower curtain,shower curtain|envelope|wall clock|tray|bib,False
+1609,dtd_22,-1,24,pillow,pillow|bath towel|shower curtain|poncho|window shade,False
+1610,dtd_606,-1,19,vestment,vestment|pitcher|bath towel|shower curtain|cardigan,False
+1611,dtd_1814,-1,19,hay,hay|ear|wool|swab|thatch,True
+1612,dtd_1759,-1,21,dome,dome|chainlink fence|greenhouse|solar dish|crossword puzzle,False
+1613,dtd_840,-1,7,stole,stole|shower curtain|poncho|fur coat|apiary,False
+1614,dtd_133,-1,8,bubble,bubble|spider web|fountain|sea anemone|balloon,False
+1615,dtd_1497,-1,26,hip,hip|great white shark|volcano|geyser|ice bear,False
+1616,dtd_122,-1,8,dishrag,dishrag|paper towel|eggnog|honeycomb|apiary,False
+1617,dtd_1660,-1,19,shower curtain,shower curtain|bubble|quilt|peacock|wool,True
+1618,dtd_618,-1,10,mosquito net,mosquito net|Weimaraner|wool|velvet|clumber,False
+1619,dtd_1731,-1,19,French loaf,French loaf|waffle iron|honeycomb|cheeseburger|conch,False
+1620,dtd_46,-1,25,volcano,volcano|parachute|geyser|wing|killer whale,False
+1621,dtd_1517,-1,9,velvet,velvet|barrel|cleaver|lighter|paper towel,False
+1622,dtd_1149,-1,7,radiator,radiator|frying pan|dough|wok|shovel,False
+1623,dtd_687,-1,19,daisy,daisy|yellow lady's slipper|cucumber|zucchini|sulphur butterfly,True
+1624,dtd_895,-1,24,window shade,window shade|grille|window screen|folding chair|electric fan,False
+1625,dtd_390,-1,30,hermit crab,hermit crab|conch|coral reef|chiton|rock crab,False
+1626,dtd_383,-1,8,coral fungus,coral fungus|cauliflower|hen-of-the-woods|dough|conch,True
+1627,dtd_765,-1,19,digital clock,digital clock|maze|digital watch|doormat|scoreboard,False
+1628,dtd_1801,-1,19,gown,gown|velvet|overskirt|hoopskirt|cloak,False
+1629,dtd_1546,-1,30,barrel,barrel|stone wall|breakwater|cliff|tile roof,False
+1630,dtd_1831,-1,19,velvet,velvet|buckle|mailbag|purse|flatworm,False
+1631,dtd_1485,-1,21,cliff dwelling,cliff dwelling|cliff|stone wall|seashore|breakwater,False
+1632,dtd_1723,-1,23,dishrag,dishrag|wool|stole|shower curtain|waffle iron,False
+1633,dtd_1226,-1,8,strainer,strainer|shower curtain|envelope|iron|pillow,False
+1634,dtd_241,-1,22,spider web,spider web|barn spider|garden spider|black and gold garden spider|radio telescope,False
+1635,dtd_1756,-1,19,honeycomb,honeycomb|waffle iron|orange|brain coral|wool,True
+1636,dtd_769,-1,19,buckle,buckle|tray|prayer rug|manhole cover|lampshade,False
+1637,dtd_598,-1,19,ice cream,ice cream|head cabbage|dough|cauliflower|trifle,True
+1638,dtd_572,-1,24,tile roof,tile roof|stole|ear|overskirt|fur coat,False
+1639,dtd_615,-1,19,coral reef,coral reef|plastic bag|wool|stole|bell pepper,True
+1640,dtd_565,-1,19,wood rabbit,wood rabbit|hare|pot|guacamole|limpkin,False
+1641,dtd_978,-1,35,fur coat,fur coat|wool|spindle|hyena|tabby,False
+1642,dtd_904,-1,24,trilobite,trilobite|coil|maze|doormat|hamper,False
+1643,dtd_6,-1,19,radiator,radiator|space heater|plate rack|pedestal|chime,False
+1644,dtd_1298,-1,29,valley,valley|leatherback turtle|hen-of-the-woods|alp|geyser,True
+1645,dtd_652,-1,24,oscilloscope,oscilloscope|window screen|chainlink fence|fire screen|maze,False
+1646,dtd_1011,-1,18,strainer,strainer|hamper|honeycomb|coil|cowboy hat,False
+1647,dtd_194,-1,30,custard apple,custard apple|walking stick|head cabbage|bell pepper|mantis,True
+1648,dtd_1495,-1,30,trilobite,trilobite|mashed potato|dough|jellyfish|stingray,True
+1649,dtd_336,-1,18,buckle,buckle|wallet|puck|mailbag|purse,False
+1650,dtd_1228,-1,19,handkerchief,handkerchief|pencil box|pillow|buckle|ping-pong ball,False
+1651,dtd_1753,-1,19,honeycomb,honeycomb|ear|corn|stinkhorn|waffle iron,True
+1652,dtd_637,-1,19,bow tie,bow tie|Windsor tie|seat belt|backpack|shower curtain,False
+1653,dtd_1669,-1,19,lampshade,lampshade|fire screen|shower curtain|binder|jigsaw puzzle,False
+1654,dtd_71,-1,19,pomegranate,pomegranate|prayer rug|feather boa|velvet|tray,False
+1655,dtd_363,-1,30,pop bottle,pop bottle|vase|oxygen mask|water jug|pitcher,False
+1656,dtd_1641,-1,7,wool,wool|confectionery|maraca|carousel|wig,False
+1657,dtd_1772,-1,24,window screen,window screen|tile roof|hamper|window shade|shopping basket,False
+1658,dtd_378,-1,19,scuba diver,scuba diver|coral reef|snorkel|sea snake|goldfish,False
+1659,dtd_911,-1,24,shower curtain,shower curtain|shoji|window shade|handkerchief|sliding door,False
+1660,dtd_463,-1,24,dishrag,dishrag|stole|doormat|wool|hay,True
+1661,dtd_1212,-1,24,pillow,pillow|bib|shower curtain|pencil box|tray,False
+1662,dtd_1842,-1,19,pillow,pillow|handkerchief|tray|apron|bib,False
+1663,dtd_1804,-1,30,quilt,quilt|head cabbage|gown|sleeping bag|lampshade,True
+1664,dtd_1620,-1,1,apron,apron|bib|strainer|poncho|shower curtain,False
+1665,dtd_1189,-1,19,shopping basket,shopping basket|tray|rain barrel|sleeping bag|hamper,False
+1666,dtd_679,-1,19,window screen,window screen|fire screen|chainlink fence|prison|shoji,False
+1667,dtd_1345,-1,0,horned viper,horned viper|diamondback|sea snake|chiton|alligator lizard,False
+1668,dtd_1444,-1,8,poncho,poncho|jigsaw puzzle|dishrag|prayer rug|stole,False
+1669,dtd_1450,-1,26,jigsaw puzzle,jigsaw puzzle|dishrag|prayer rug|honeycomb|wool,False
+1670,dtd_867,-1,19,chain mail,chain mail|doormat|wine bottle|chain|honeycomb,False
+1671,dtd_1451,-1,24,oscilloscope,oscilloscope|jigsaw puzzle|window screen|wall clock|brass,False
+1672,dtd_448,-1,21,stole,stole|brain coral|lampshade|jack-o'-lantern|mask,False
+1673,dtd_667,-1,19,window screen,window screen|strainer|manhole cover|honeycomb|doormat,False
+1674,dtd_503,-1,24,dishrag,dishrag|wool|mitten|stole|coil,False
+1675,dtd_62,-1,24,dung beetle,dung beetle|ant|whiptail|sidewinder|cockroach,True
+1676,dtd_1593,-1,7,coral fungus,coral fungus|pot|vase|bolo tie|quill,False
+1677,dtd_374,-1,30,paper towel,paper towel|plastic bag|toilet tissue|coral reef|flatworm,False
+1678,dtd_661,-1,6,window screen,window screen|chainlink fence|tile roof|strainer|honeycomb,False
+1679,dtd_684,-1,19,racket,racket|abacus|king snake|screwdriver|tray,False
+1680,dtd_80,-1,19,fur coat,fur coat|vulture|corn|knot|ear,True
+1681,dtd_121,-1,4,velvet,velvet|wool|rapeseed|bath towel|screw,True
+1682,dtd_146,-1,19,bubble,bubble|jellyfish|bagel|flatworm|ice cream,False
+1683,dtd_921,-1,19,dough,dough|dung beetle|cockroach|agama|potpie,True
+1684,dtd_335,-1,10,mitten,mitten|Christmas stocking|poncho|cardigan|safety pin,False
+1685,dtd_1359,-1,19,tile roof,tile roof|honeycomb|hen-of-the-woods|bee|doormat,False
+1686,dtd_643,-1,19,window screen,window screen|shoji|fire screen|rule|cleaver,False
+1687,dtd_1570,-1,19,quilt,quilt|velvet|mailbag|hoopskirt|gown,False
+1688,dtd_1648,-1,24,rule,rule|doormat|picket fence|thatch|brass,False
+1689,dtd_1720,-1,19,brain coral,brain coral|honeycomb|starfish|ear|hamper,False
+1690,dtd_1572,-1,10,pitcher,pitcher|goblet|shower curtain|coffeepot|water jug,False
+1691,dtd_114,-1,7,dishrag,dishrag|stole|corn|confectionery|prayer rug,True
+1692,dtd_879,-1,24,rock python,rock python|sidewinder|boa constrictor|night snake|horned viper,False
+1693,dtd_1761,-1,19,dishrag,dishrag|honeycomb|wool|brain coral|stole,False
+1694,dtd_116,-1,18,jackfruit,jackfruit|orange|honeycomb|corn|ear,True
+1695,dtd_1429,-1,10,coil,coil|mixing bowl|bubble|water bottle|beer bottle,False
+1696,dtd_1509,-1,9,velvet,velvet|lionfish|Christmas stocking|sea snake|wool,False
+1697,dtd_1813,-1,10,gown,gown|quilt|hoopskirt|shower curtain|sleeping bag,False
+1698,dtd_1354,-1,19,coho,coho|strainer|tench|eel|window screen,False
+1699,dtd_492,-1,34,walking stick,walking stick|hook|shield|harvestman|nail,False
+1700,dtd_16,-1,19,solar dish,solar dish|window shade|sliding door|grille|shower curtain,False
+1701,dtd_1799,-1,24,tile roof,tile roof|strainer|window screen|chain mail|loudspeaker,True
+1702,dtd_1654,-1,19,mask,mask|wig|oboe|wall clock|nematode,False
+1703,dtd_1315,-1,30,geyser,geyser|valley|volcano|manhole cover|maze,False
+1704,dtd_111,-1,18,French loaf,French loaf|loggerhead|honeycomb|snail|orange,True
+1705,dtd_1694,-1,10,head cabbage,head cabbage|artichoke|quill|cardoon|ear,True
+1706,dtd_472,-1,30,thatch,thatch|fur coat|Sussex spaniel|three-toed sloth|Newfoundland,False
+1707,dtd_819,-1,26,dishrag,dishrag|wool|prayer rug|stole|quilt,False
+1708,dtd_986,-1,30,komondor,komondor|Afghan hound|fur coat|soft-coated wheaten terrier|Irish wolfhound,True
+1709,dtd_646,-1,19,window screen,window screen|loudspeaker|fire screen|tile roof|honeycomb,True
+1710,dtd_1879,-1,19,shower curtain,shower curtain|tile roof|tray|dome|honeycomb,False
+1711,dtd_1481,-1,35,wool,wool|teddy|toy poodle|stole|coral fungus,False
+1712,dtd_1364,-1,29,volcano,volcano|coral reef|geyser|jellyfish|starfish,False
+1713,dtd_557,-1,19,golf ball,golf ball|custard apple|earthstar|eel|snail,True
+1714,dtd_1204,-1,24,wallet,wallet|stole|wool|Windsor tie|sarong,False
+1715,dtd_236,-1,24,swimming trunks,swimming trunks|apron|sarong|pajama|shower curtain,False
+1716,dtd_1000,-1,19,chainlink fence,chainlink fence|African crocodile|American alligator|padlock|honeycomb,False
+1717,dtd_1183,-1,19,shower curtain,shower curtain|window shade|shoji|bassinet|vault,False
+1718,dtd_31,-1,19,shower curtain,shower curtain|backpack|spatula|mailbag|picket fence,False
+1719,dtd_1438,-1,35,coil,coil|chain|safety pin|nail|spatula,False
+1720,dtd_813,-1,7,sock,sock|cardigan|mitten|stole|dishrag,False
+1721,dtd_11,-1,19,radiator,radiator|space heater|theater curtain|pick|grille,False
+1722,dtd_1242,-1,24,swab,swab|shovel|brass|doormat|broom,False
+1723,dtd_1566,-1,19,velvet,velvet|chambered nautilus|zebra|jellyfish|chocolate sauce,False
+1724,dtd_697,-1,7,radiator,radiator|theater curtain|tile roof|wall clock|shower curtain,False
+1725,dtd_60,-1,7,shower curtain,shower curtain|sarong|apron|ice lolly|paintbrush,False
+1726,dtd_73,-1,21,tailed frog,tailed frog|honeycomb|chiton|mortar|chambered nautilus,False
+1727,dtd_213,-1,24,crossword puzzle,crossword puzzle|poncho|wool|stole|pillow,False
+1728,dtd_538,-1,8,puffer,puffer|flatworm|burrito|axolotl|sea slug,False
+1729,dtd_1740,-1,19,bookcase,bookcase|honeycomb|library|crate|carton,False
+1730,dtd_1768,-1,24,dishrag,dishrag|bottlecap|abacus|wool|honeycomb,False
+1731,dtd_1499,-1,19,pillow,pillow|fire screen|shower curtain|mask|lampshade,False
+1732,dtd_600,-1,19,hoopskirt,hoopskirt|mosquito net|coil|gown|bassinet,False
+1733,dtd_1405,-1,18,rock python,rock python|horned viper|night snake|sidewinder|king snake,False
+1734,dtd_1227,-1,24,wallet,wallet|shower curtain|cup|bib|paper towel,False
+1735,dtd_712,-1,19,shower curtain,shower curtain|cloak|mosquito net|bassinet|hoopskirt,False
+1736,dtd_1111,-1,19,window screen,window screen|fire screen|loudspeaker|pole|broom,True
+1737,dtd_87,-1,23,knot,knot|wool|coil|swab|dishrag,False
+1738,dtd_1863,-1,19,dishrag,dishrag|prison|shower curtain|poncho|tile roof,False
+1739,dtd_737,-1,19,honeycomb,honeycomb|chain mail|window screen|fire screen|strainer,False
+1740,dtd_1629,-1,19,strainer,strainer|shower curtain|bubble|window screen|chain mail,False
+1741,dtd_1103,-1,19,paper towel,paper towel|loudspeaker|lighter|Band Aid|honeycomb,True
+1742,dtd_373,-1,25,plastic bag,plastic bag|shower cap|tarantula|crayfish|shower curtain,False
+1743,dtd_1727,-1,19,waffle iron,waffle iron|honeycomb|butternut squash|manhole cover|French loaf,True
+1744,dtd_636,-1,18,shower curtain,shower curtain|mosquito net|theater curtain|syringe|gown,False
+1745,dtd_791,-1,26,swimming trunks,swimming trunks|prayer rug|comic book|doormat|mailbag,False
+1746,dtd_229,-1,24,lampshade,lampshade|honeycomb|balloon|table lamp|vase,False
+1747,dtd_1171,-1,19,theater curtain,theater curtain|shower curtain|tile roof|apron|window shade,False
+1748,dtd_246,-1,19,dishwasher,dishwasher|spider web|solar dish|greenhouse|radio telescope,False
+1749,dtd_1843,-1,24,stole,stole|prayer rug|jackfruit|poncho|honeycomb,True
+1750,dtd_847,-1,9,stole,stole|shower curtain|quilt|mosquito net|handkerchief,False
+1751,dtd_416,-1,24,envelope,envelope|wallet|shower curtain|strainer|cup,False
+1752,dtd_1294,-1,30,leatherback turtle,leatherback turtle|dung beetle|sandbar|volcano|lakeside,True
+1753,dtd_1193,-1,19,window shade,window shade|cuirass|electric fan|trilobite|breastplate,False
+1754,dtd_45,-1,10,velvet,velvet|spaghetti squash|tick|nematode|rapeseed,True
+1755,dtd_1316,-1,19,stingray,stingray|sea cucumber|electric ray|flatworm|leatherback turtle,True
+1756,dtd_1201,-1,19,window screen,window screen|shower curtain|wall clock|window shade|fire screen,False
+1757,dtd_976,-1,30,soft-coated wheaten terrier,soft-coated wheaten terrier|cairn|Tibetan terrier|Yorkshire terrier|otterhound,True
+1758,dtd_963,-1,19,briard,briard|hair slide|Lhasa|Afghan hound|wig,False
+1759,dtd_1585,-1,24,tiger,tiger|tiger cat|zebra|jaguar|tabby,False
+1760,dtd_56,-1,28,chiton,chiton|stone wall|jigsaw puzzle|sea urchin|starfish,False
+1761,dtd_1578,-1,19,zebra,zebra|flatworm|shower curtain|poncho|tiger,False
+1762,dtd_642,-1,19,window screen,window screen|oscilloscope|strainer|fly|rule,False
+1763,dtd_1773,-1,19,window screen,window screen|strainer|honeycomb|fire screen|shower curtain,False
+1764,dtd_915,-1,19,thimble,thimble|mixing bowl|pot|cup|vase,False
+1765,dtd_1467,-1,30,bee,bee|ant|picket fence|candle|grasshopper,True
+1766,dtd_843,-1,6,stole,stole|poncho|shower curtain|sea urchin|chain mail,False
+1767,dtd_1584,-1,19,zebra,zebra|maze|rock beauty|spider web|theater curtain,False
+1768,dtd_1596,-1,19,shower curtain,shower curtain|tile roof|zebra|chocolate sauce|lighter,False
+1769,dtd_419,-1,10,toilet seat,toilet seat|ping-pong ball|mixing bowl|Petri dish|tennis ball,False
+1770,dtd_1389,-1,19,cardoon,cardoon|wool|jellyfish|shower cap|sea anemone,False
+1771,dtd_1168,-1,30,cup,cup|espresso|coffeepot|pitcher|coffee mug,False
+1772,dtd_1025,-1,19,window screen,window screen|strainer|loudspeaker|fire screen|chain mail,True
+1773,dtd_433,-1,19,bib,bib|sleeping bag|diaper|crib|balloon,False
+1774,dtd_412,-1,8,bubble,bubble|shower curtain|strainer|Petri dish|honeycomb,False
+1775,dtd_315,-1,13,jigsaw puzzle,jigsaw puzzle|pillow|necklace|dishrag|cardigan,False
+1776,dtd_1682,-1,22,wool,wool|velvet|toy poodle|prayer rug|fire screen,False
+1777,dtd_48,-1,25,velvet,velvet|tick|fly|Granny Smith|honeycomb,False
+1778,dtd_1666,-1,24,shower curtain,shower curtain|envelope|bib|quilt|paper towel,False
+1779,dtd_745,-1,30,honeycomb,honeycomb|bottlecap|prayer rug|coil|Windsor tie,False
+1780,dtd_489,-1,7,poncho,poncho|mitten|wool|dishrag|paper towel,False
+1781,dtd_671,-1,24,handkerchief,handkerchief|oscilloscope|ballpoint|bath towel|fountain pen,False
+1782,dtd_1810,-1,30,tick,tick|pomegranate|Band Aid|hamster|hog,False
+1783,dtd_792,-1,35,buckle,buckle|shield|doormat|manhole cover|radiator,False
+1784,dtd_1472,-1,11,ice cream,ice cream|bakery|shower cap|trifle|sea anemone,False
+1785,dtd_1624,-1,19,Windsor tie,Windsor tie|chain mail|cardigan|bow tie|abaya,False
+1786,dtd_901,-1,19,flagpole,flagpole|parachute|coil|lampshade|folding chair,False
+1787,dtd_1751,-1,19,pretzel,pretzel|potpie|French loaf|gyromitra|honeycomb,False
+1788,dtd_68,-1,29,triceratops,triceratops|padlock|knot|hook|chimpanzee,True
+1789,dtd_267,-1,22,spider web,spider web|barn spider|garden spider|black and gold garden spider|maze,False
+1790,dtd_1809,-1,19,velvet,velvet|sea anemone|dough|wooden spoon|anemone fish,False
+1791,dtd_55,-1,30,geyser,geyser|window screen|airship|traffic light|water tower,False
+1792,dtd_1826,-1,10,Indian elephant,Indian elephant|African elephant|wool|hamper|quill,False
+1793,dtd_432,-1,26,honeycomb,honeycomb|bib|dishrag|jigsaw puzzle|sarong,False
+1794,dtd_1351,-1,19,shower curtain,shower curtain|vase|honeycomb|theater curtain|spider web,False
+1795,dtd_1071,-1,19,velvet,velvet|wool|pillow|handkerchief|mask,False
+1796,dtd_1456,-1,24,fountain,fountain|bubble|spotlight|spider web|matchstick,False
+1797,dtd_568,-1,19,sea anemone,sea anemone|coral reef|cardoon|pot|daisy,True
+1798,dtd_1181,-1,10,sea anemone,sea anemone|brain coral|shower curtain|anemone fish|sea urchin,False
+1799,dtd_382,-1,30,ice cream,ice cream|chiton|custard apple|cauliflower|pizza,True
+1800,dtd_356,-1,7,monastery,monastery|church|palace|castle|fountain,False
+1801,dtd_1440,-1,26,goldfish,goldfish|swimming trunks|handkerchief|shower cap|shower curtain,False
+1802,dtd_987,-1,30,affenpinscher,affenpinscher|toy poodle|Kerry blue terrier|miniature schnauzer|Scotch terrier,False
+1803,dtd_1594,-1,19,flagpole,flagpole|shower curtain|mailbag|parachute|balloon,False
+1804,dtd_460,-1,30,hay,hay|coral fungus|nematode|chain|centipede,True
+1805,dtd_409,-1,24,bib,bib|shower curtain|pillow|tray|pencil box,False
+1806,dtd_24,-1,24,shower curtain,shower curtain|poncho|beacon|window shade|pillow,False
+1807,dtd_37,-1,19,grille,grille|window shade|sliding door|radiator|space heater,False
+1808,dtd_238,-1,24,window shade,window shade|shower curtain|bannister|wall clock|fire screen,False
+1809,dtd_576,-1,19,head cabbage,head cabbage|artichoke|cauliflower|custard apple|guacamole,True
+1810,dtd_256,-1,10,spider web,spider web|barn spider|garden spider|black and gold garden spider|electric fan,False
+1811,dtd_1420,-1,30,pot,pot|vase|rain barrel|bucket|barrow,False
+1812,dtd_59,-1,24,guacamole,guacamole|sea snake|velvet|coral reef|ant,False
+1813,dtd_925,-1,19,diamondback,diamondback|hognose snake|sidewinder|horned viper|night snake,False
+1814,dtd_848,-1,24,dishrag,dishrag|stole|shower curtain|broccoli|cauliflower,True
+1815,dtd_497,-1,36,syringe,syringe|screw|ant|nail|dung beetle,True
+1816,dtd_713,-1,19,shoji,shoji|carton|marimba|envelope|bannister,False
+1817,dtd_559,-1,30,mask,mask|sunscreen|wig|face powder|macaque,False
+1818,dtd_937,-1,9,fly,fly|nail|ant|harvestman|water ouzel,False
+1819,dtd_966,-1,35,toy poodle,toy poodle|Bouvier des Flandres|Irish water spaniel|miniature poodle|standard poodle,False
+1820,dtd_1087,-1,19,digital clock,digital clock|window screen|loudspeaker|analog clock|sax,True
+1821,dtd_225,-1,9,purse,purse|bib|wallet|pencil box|mailbag,False
+1822,dtd_287,-1,13,coral fungus,coral fungus|stone wall|hen-of-the-woods|dishrag|honeycomb,False
+1823,dtd_803,-1,7,mitten,mitten|Christmas stocking|bonnet|stole|wool,False
+1824,dtd_441,-1,9,velvet,velvet|prayer rug|doormat|pizza|megalith,False
+1825,dtd_324,-1,10,handkerchief,handkerchief|window screen|shower curtain|fire screen|window shade,False
+1826,dtd_1454,-1,16,spider web,spider web|fountain|picket fence|spotlight|harp,False
+1827,dtd_639,-1,30,window shade,window shade|shower curtain|shoji|window screen|sliding door,False
+1828,dtd_973,-1,9,wool,wool|chest|velvet|cardigan|nail,False
+1829,dtd_881,-1,10,window shade,window shade|shovel|rule|envelope|rubber eraser,False
+1830,dtd_858,-1,19,pillow,pillow|handkerchief|quilt|stole|tray,False
+1831,dtd_1710,-1,26,crayfish,crayfish|king crab|pizza|chainlink fence|confectionery,False
+1832,dtd_804,-1,24,stole,stole|wool|dishrag|velvet|sock,False
+1833,dtd_981,-1,29,tailed frog,tailed frog|diamondback|hognose snake|hen-of-the-woods|echidna,False
+1834,dtd_1822,-1,26,hen-of-the-woods,hen-of-the-woods|chain|thatch|coral fungus|porcupine,False
+1835,dtd_567,-1,19,spaghetti squash,spaghetti squash|head cabbage|cauliflower|bell pepper|cucumber,True
+1836,dtd_1749,-1,19,honeycomb,honeycomb|ear|jackfruit|starfish|corn,True
+1837,dtd_204,-1,19,web site,web site|envelope|traffic light|digital clock|analog clock,False
+1838,dtd_197,-1,14,piggy bank,piggy bank|whistle|dumbbell|rubber eraser|pill bottle,False
+1839,dtd_629,-1,19,window shade,window shade|sliding door|shower curtain|shoji|window screen,False
+1840,dtd_384,-1,30,plastic bag,plastic bag|trilobite|honeycomb|shower cap|paper towel,False
+1841,dtd_69,-1,26,admiral,admiral|indigo bunting|coucal|goldfinch|robin,False
+1842,dtd_458,-1,30,hay,hay|komondor|shower cap|porcupine|standard poodle,True
+1843,dtd_138,-1,19,beer glass,beer glass|ice lolly|paper towel|toilet tissue|mushroom,True
+1844,dtd_1288,-1,20,leatherback turtle,leatherback turtle|stingray|sea snake|loggerhead|manhole cover,True
+1845,dtd_140,-1,26,bubble,bubble|jellyfish|Petri dish|spider web|balloon,False
+1846,dtd_532,-1,19,strawberry,strawberry|soup bowl|consomme|Crock Pot|meat loaf,True
+1847,dtd_239,-1,19,velvet,velvet|coil|handkerchief|stethoscope|mailbag,False
+1848,dtd_729,-1,19,honeycomb,honeycomb|apiary|bee|lumbermill|conch,False
+1849,dtd_622,-1,10,wig,wig|wool|mosquito net|guinea pig|corn,True
+1850,dtd_1591,-1,10,theater curtain,theater curtain|car mirror|crash helmet|traffic light|seat belt,False
+1851,dtd_1699,-1,19,dragonfly,dragonfly|barn spider|harvestman|ant|garden spider,False
+1852,dtd_1360,-1,30,handkerchief,handkerchief|wool|spindle|plastic bag|feather boa,False
+1853,dtd_1597,-1,7,broom,broom|shower curtain|theater curtain|chime|maypole,False
+1854,dtd_186,-1,4,confectionery,confectionery|wool|strawberry|cauliflower|teddy,True
+1855,dtd_1097,-1,19,loudspeaker,loudspeaker|switch|bulletproof vest|chain mail|mailbag,True
+1856,dtd_394,-1,30,coral fungus,coral fungus|hen-of-the-woods|cauliflower|coral reef|custard apple,True
+1857,dtd_305,-1,22,harvestman,harvestman|spider web|vault|barn spider|wolf spider,False
+1858,dtd_746,-1,24,shower curtain,shower curtain|quilt|jigsaw puzzle|honeycomb|toilet tissue,False
+1859,dtd_1792,-1,30,cuirass,cuirass|hamper|barrel|bulletproof vest|breastplate,False
+1860,dtd_1784,-1,10,window screen,window screen|loudspeaker|fire screen|lens cap|strainer,True
+1861,dtd_1180,-1,24,bath towel,bath towel|velvet|shower curtain|dishrag|swab,False
+1862,dtd_515,-1,34,suit,suit|cardigan|wool|military uniform|sweatshirt,False
+1863,dtd_1088,-1,8,strainer,strainer|paper towel|space heater|honeycomb|manhole cover,False
+1864,dtd_1305,-1,25,leatherback turtle,leatherback turtle|puck|bottlecap|quill|ptarmigan,True
+1865,dtd_206,-1,24,shoji,shoji|digital clock|hair slide|whistle|tray,False
+1866,dtd_958,-1,19,coral reef,coral reef|sea snake|brain coral|sea cucumber|electric ray,True
+1867,dtd_166,-1,26,rotisserie,rotisserie|meat loaf|chiton|screw|frying pan,False
+1868,dtd_90,-1,19,spindle,spindle|hen-of-the-woods|artichoke|coil|abacus,True
+1869,dtd_733,-1,25,honeycomb,honeycomb|jackfruit|apiary|anemone fish|sea anemone,True
+1870,dtd_997,-1,19,maze,maze|alp|stone wall|cliff|valley,False
+1871,dtd_1188,-1,10,broom,broom|paintbrush|theater curtain|wool|mosquito net,False
+1872,dtd_1690,-1,26,wool,wool|strawberry|stole|yellow lady's slipper|lorikeet,True
+1873,dtd_1815,-1,19,velvet,velvet|hoopskirt|overskirt|cloak|sarong,False
+1874,dtd_625,-1,24,bassinet,bassinet|cocktail shaker|water jug|vase|backpack,False
+1875,dtd_1379,-1,19,swing,swing|carousel|ashcan|milk can|goblet,False
+1876,dtd_1734,-1,19,waffle iron,waffle iron|potpie|coral reef|honeycomb|French loaf,False
+1877,dtd_1007,-1,8,chainlink fence,chainlink fence|stole|jigsaw puzzle|chain mail|tile roof,False
+1878,dtd_831,-1,19,cardigan,cardigan|wool|mitten|poncho|stole,False
+1879,dtd_1741,-1,19,waffle iron,waffle iron|manhole cover|wool|prayer rug|thimble,False

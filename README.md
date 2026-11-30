@@ -1,38 +1,17 @@
----
-title: SmartFarming AI
-emoji: 🌿
-colorFrom: green
-colorTo: blue
-sdk: gradio
-sdk_version: 4.44.0
-app_file: app.py
-app_port: 7860
-pinned: false
-license: mit
----
-
 # SmartFarming AI 🌿
 **Multimodal Generative AI for Smart Farming with Explainable Vision Transformers & Continuous Learning**
 
 *Final Year B.Tech IT Project (BIT-753) — ABESEC Ghaziabad*
 
-[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/rishav1727/SmartFarmingAI)
-[![GitHub Actions CI](https://github.com/rishav1727/SmartFarmingAI/actions/workflows/deploy.yml/badge.svg)](https://github.com/rishav1727/SmartFarmingAI/actions)
+[![GitHub Actions CI](https://github.com/rishav1727/SmartFarmingAI/actions/workflows/main_smartfarming-api-rishav.yml/badge.svg)](https://github.com/rishav1727/SmartFarmingAI/actions)
 
 ---
 
-## 🚀 One-Click Cloud Deployment
+## 🚀 Cloud Architecture
 
-You can deploy the entire stack (FastAPI Backend + 3D WebGL Digital Twin + Free PostgreSQL Database) with one click on Render:
-
-1. Click the **Deploy to Render** button above.
-2. Render automatically provisions:
-   - **Web Service:** Docker container running FastAPI & Uvicorn.
-   - **Managed Database:** Free PostgreSQL instance with auto-injected `DATABASE_URL`.
-3. Set optional environment variables in Render Dashboard:
-   - `WEIGHTS_URL` / `HF_MODEL_REPO`: To pull custom fine-tuned weights on boot.
-   - `SUPABASE_URL` & `SUPABASE_KEY`: If using Supabase Object Storage for training images.
-   - `OPENAI_API_KEY`: For generative treatment advisor (hybrid local fallback RAG is active by default).
+- **Frontend (Vercel):** Static dashboard (`public/`) with 3D WebGL Digital Twin, Grad-CAM visualizer, and multi-language RAG advisor, proxied via `vercel.json`.
+- **Backend (Microsoft Azure App Service):** FastAPI + Uvicorn serving Vision Transformer (`ViT-B/16`) inference, OOD safety guardrail, and RAG endpoints.
+- **Database & Storage:** PostgreSQL (`DATABASE_URL` via Neon/Azure) with local SQLite fallback, and optional Supabase Storage for community field uploads.
 
 ---
 

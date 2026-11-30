@@ -10,8 +10,8 @@ from src.model import get_model
 class DiseasePredictor:
     def __init__(self, model_weights_path=None):
         import gc
-        if os.environ.get("RENDER") or os.environ.get("LOW_MEMORY_MODE", "1") == "1":
-            torch.set_num_threads(min(2, os.cpu_count() or 1))
+        if os.environ.get("LOW_MEMORY_MODE", "1") == "1":
+            torch.set_num_threads(min(4, os.cpu_count() or 2))
             
         self.device = DEVICE
         self.class_names = self._load_class_names()
@@ -65,7 +65,7 @@ class DiseasePredictor:
                 os.path.join(MODEL_DIR, "model.pth")
             ])
 
-        is_cloud = os.environ.get("RENDER", "") != "" or os.environ.get("LOW_MEMORY_MODE", "1") == "1"
+        is_cloud = os.environ.get("LOW_MEMORY_MODE", "1") == "1"
         if is_cloud:
             try:
                 self.model = torch.ao.quantization.quantize_dynamic(
@@ -156,7 +156,7 @@ class DiseasePredictor:
                     crop_indices.append(idx)
 
         # Adaptive views for Vision Transformer
-        is_cloud = os.environ.get("RENDER", "") != "" or os.environ.get("LOW_MEMORY_MODE", "1") == "1"
+        is_cloud = os.environ.get("LOW_MEMORY_MODE", "1") == "1"
         
         if is_cloud:
             views = {
@@ -209,7 +209,7 @@ class DiseasePredictor:
         winning_tensor = None
         best_top3 = []
 
-        with torch.no_grad():
+        with torch.inference_mode():
             for view_name, transform in views.items():
                 img_tensor = transform(image).unsqueeze(0).to(self.device).float()
                 outputs = self.model(img_tensor)
@@ -266,7 +266,7 @@ class DiseasePredictor:
                             
                             # Get TOP-5 MobileNet predictions for better coverage
                             imagenet_tensor = TF.resize(winning_tensor, [224, 224])
-                            with torch.no_grad():
+                            with torch.inference_mode():
                                 mn_out = self.mobilenet_classifier(imagenet_tensor)
                                 mn_prob = torch.nn.functional.softmax(mn_out[0], dim=0)
                                 mn_top_prob, mn_top_catids = torch.topk(mn_prob, 5)

@@ -1,0 +1,2170 @@
+idx,path_or_id,true_label,pred_label,mn_top1,mn_top5,whitelist_pass
+0,hf_test_5754,24,24,bath towel,bath towel|bonnet|handkerchief|sleeping bag|diaper,False
+1,hf_test_9230,34,34,head cabbage,head cabbage|cauliflower|cucumber|broccoli|zucchini,True
+2,hf_test_5367,21,21,trilobite,trilobite|jellyfish|electric ray|head cabbage|bonnet,True
+3,hf_test_8487,32,32,African chameleon,African chameleon|head cabbage|tailed frog|tree frog|pot,True
+4,hf_test_6058,24,24,tennis ball,tennis ball|leafhopper|bath towel|doormat|zucchini,True
+5,hf_test_7503,28,28,African chameleon,African chameleon|bonnet|tree frog|tailed frog|goblet,True
+6,hf_test_10151,35,35,head cabbage,head cabbage|bell pepper|cauliflower|plastic bag|cucumber,True
+7,hf_test_7209,27,27,head cabbage,head cabbage|broccoli|lacewing|pot|zucchini,True
+8,hf_test_2742,13,13,dishrag,dishrag|mitten|hair slide|bonnet|poncho,False
+9,hf_test_3670,15,15,acorn squash,acorn squash|cucumber|shield|tick|umbrella,True
+10,hf_test_9825,35,35,head cabbage,head cabbage|swab|wool|quill|coil,True
+11,hf_test_1669,9,9,wig,wig|zucchini|vase|mosquito net|cucumber,True
+12,hf_test_4314,16,16,artichoke,artichoke|sulphur butterfly|leafhopper|walking stick|cucumber,True
+13,hf_test_928,4,4,head cabbage,head cabbage|cucumber|pick|lemon|acorn,True
+14,hf_test_10628,37,37,sulphur butterfly,sulphur butterfly|leafhopper|head cabbage|umbrella|bath towel,True
+15,hf_test_9851,35,35,mitten,mitten|head cabbage|knot|Egyptian cat|tabby,True
+16,hf_test_6258,24,24,bath towel,bath towel|sleeping bag|bonnet|apron|umbrella,False
+17,hf_test_6538,24,24,handkerchief,handkerchief|umbrella|envelope|poncho|wool,False
+18,hf_test_1232,6,6,leafhopper,leafhopper|tree frog|broccoli|ant|cucumber,True
+19,hf_test_10356,35,35,head cabbage,head cabbage|spindle|shower cap|wool|pick,True
+20,hf_test_541,3,3,lacewing,lacewing|leafhopper|leaf beetle|mantis|tick,True
+21,hf_test_6459,24,24,apron,apron|poncho|bath towel|cardigan|sweatshirt,False
+22,hf_test_5392,21,21,African chameleon,African chameleon|cauliflower|chiton|tree frog|broccoli,True
+23,hf_test_8313,31,31,head cabbage,head cabbage|cucumber|electric ray|bath towel|African chameleon,True
+24,hf_test_8084,30,30,hair slide,hair slide|cauliflower|strawberry|pot|acorn,True
+25,hf_test_4927,19,19,bonnet,bonnet|bath towel|conch|stingray|electric ray,False
+26,hf_test_8767,32,32,African chameleon,African chameleon|leafhopper|conch|lacewing|acorn,True
+27,hf_test_7444,28,28,bonnet,bonnet|bath towel|mitten|head cabbage|quill,True
+28,hf_test_5080,20,20,tree frog,tree frog|African chameleon|tailed frog|cucumber|zucchini,True
+29,hf_test_5066,20,20,tree frog,tree frog|head cabbage|guacamole|trilobite|bath towel,True
+30,hf_test_10556,37,37,African chameleon,African chameleon|head cabbage|tree frog|cucumber|bonnet,True
+31,hf_test_2983,15,15,cucumber,cucumber|Granny Smith|head cabbage|tennis ball|acorn,True
+32,hf_test_4934,19,19,diaper,diaper|head cabbage|bonnet|bath towel|tree frog,True
+33,hf_test_436,3,3,bonnet,bonnet|head cabbage|bath towel|dough|artichoke,True
+34,hf_test_1696,9,9,pitcher,pitcher|vase|pop bottle|beer bottle|sock,False
+35,hf_test_2637,13,13,buckeye,buckeye|handkerchief|bath towel|walking stick|paper towel,False
+36,hf_test_2310,11,11,head cabbage,head cabbage|tree frog|conch|artichoke|cucumber,True
+37,hf_test_31,0,0,broccoli,broccoli|leafhopper|African chameleon|cricket|lacewing,True
+38,hf_test_248,1,1,tennis ball,tennis ball|artichoke|broccoli|bath towel|bonnet,True
+39,hf_test_10798,37,37,broccoli,broccoli|head cabbage|bonnet|stole|mitten,True
+40,hf_test_8083,30,30,head cabbage,head cabbage|tabby|pug|cauliflower|bath towel,True
+41,hf_test_3629,15,15,handkerchief,handkerchief|bath towel|bonnet|head cabbage|conch,True
+42,hf_test_4917,19,19,bath towel,bath towel|bonnet|diaper|stole|swab,False
+43,hf_test_7756,29,29,broccoli,broccoli|tree frog|zucchini|cucumber|pot,True
+44,hf_test_7949,30,30,conch,conch|tailed frog|African chameleon|cicada|tree frog,True
+45,hf_test_10590,37,37,head cabbage,head cabbage|bonnet|knot|stole|mitten,True
+46,hf_test_10164,35,35,bonnet,bonnet|mitten|swab|hair slide|dishrag,False
+47,hf_test_9083,33,33,sleeping bag,sleeping bag|trilobite|head cabbage|chiton|shower cap,True
+48,hf_test_10648,37,37,bath towel,bath towel|walking stick|lacewing|leafhopper|sundial,True
+49,hf_test_8361,31,31,African chameleon,African chameleon|tailed frog|lacewing|electric ray|tree frog,True
+50,hf_test_9814,35,35,head cabbage,head cabbage|handkerchief|bath towel|velvet|bonnet,True
+51,hf_test_9888,35,35,cucumber,cucumber|coil|head cabbage|custard apple|wool,True
+52,hf_test_6428,24,24,bath towel,bath towel|broccoli|handkerchief|umbrella|poncho,True
+53,hf_test_8619,32,32,head cabbage,head cabbage|swab|broccoli|stole|trilobite,True
+54,hf_test_1329,7,7,vase,vase|ashcan|pot|cocktail shaker|pitcher,False
+55,hf_test_5364,21,21,head cabbage,head cabbage|bath towel|bonnet|broccoli|diaper,True
+56,hf_test_7879,30,30,tailed frog,tailed frog|African chameleon|American chameleon|ladle|tree frog,True
+57,hf_test_3332,15,15,goblet,goblet|acorn squash|cabbage butterfly|bonnet|hourglass,True
+58,hf_test_8573,32,32,tailed frog,tailed frog|African chameleon|broccoli|head cabbage|cauliflower,True
+59,hf_test_4061,16,16,quill,quill|lacewing|sleeping bag|leafhopper|hair slide,True
+60,hf_test_6785,25,25,broccoli,broccoli|mitten|cucumber|head cabbage|zucchini,True
+61,hf_test_5968,24,24,bonnet,bonnet|bath towel|broccoli|poncho|wool,True
+62,hf_test_4406,16,16,flatworm,flatworm|hair slide|sea cucumber|sea slug|sulphur butterfly,True
+63,hf_test_1830,9,9,stole,stole|zucchini|padlock|mosquito net|cucumber,True
+64,hf_test_1835,9,9,stole,stole|cucumber|sarong|broom|zucchini,True
+65,hf_test_3502,15,15,head cabbage,head cabbage|sulphur butterfly|shower cap|sleeping bag|parachute,True
+66,hf_test_6184,24,24,head cabbage,head cabbage|sleeping bag|quill|umbrella|bath towel,True
+67,hf_test_10012,35,35,custard apple,custard apple|wool|acorn squash|spindle|head cabbage,True
+68,hf_test_1611,8,8,gong,gong|breastplate|shovel|chime|conch,False
+69,hf_test_7828,29,29,quill,quill|spindle|head cabbage|sleeping bag|sea cucumber,True
+70,hf_test_10047,35,35,head cabbage,head cabbage|hair slide|coil|swab|whistle,True
+71,hf_test_2971,15,15,sleeping bag,sleeping bag|parachute|umbrella|acorn squash|velvet,True
+72,hf_test_4500,17,17,quill,quill|leafhopper|conch|bath towel|acorn,True
+73,hf_test_6625,25,25,broccoli,broccoli|weevil|mitten|leaf beetle|poncho,True
+74,hf_test_1689,9,9,zucchini,zucchini|tree frog|cucumber|tailed frog|American chameleon,True
+75,hf_test_7393,28,28,tailed frog,tailed frog|tree frog|bullfrog|handkerchief|jigsaw puzzle,True
+76,hf_test_4263,16,16,sulphur butterfly,sulphur butterfly|quill|rule|banana|paddle,True
+77,hf_test_3154,15,15,pick,pick|cucumber|sulphur butterfly|tennis ball|Granny Smith,True
+78,hf_test_5910,24,24,bath towel,bath towel|bonnet|poncho|sleeping bag|electric ray,False
+79,hf_test_10743,37,37,head cabbage,head cabbage|sleeping bag|cauliflower|custard apple|bath towel,True
+80,hf_test_4625,18,18,stingray,stingray|bonnet|bath towel|electric ray|mitten,False
+81,hf_test_10620,37,37,head cabbage,head cabbage|bath towel|broccoli|bonnet|leafhopper,True
+82,hf_test_241,1,1,walking stick,walking stick|poncho|bonnet|umbrella|broccoli,True
+83,hf_test_3895,15,15,tennis ball,tennis ball|Granny Smith|shield|chime|gong,False
+84,hf_test_4394,16,16,sleeping bag,sleeping bag|shower cap|quill|handkerchief|head cabbage,True
+85,hf_test_10402,35,35,head cabbage,head cabbage|knot|bell pepper|leafhopper|custard apple,True
+86,hf_test_6994,26,26,strawberry,strawberry|pot|hair slide|handkerchief|bath towel,True
+87,hf_test_3117,15,15,bonnet,bonnet|bath towel|acorn squash|diaper|ocarina,True
+88,hf_test_8568,32,32,African chameleon,African chameleon|frilled lizard|broccoli|tailed frog|pot,True
+89,hf_test_4393,16,16,hair slide,hair slide|American chameleon|banded gecko|green lizard|ballpoint,False
+90,hf_test_6781,25,25,broccoli,broccoli|head cabbage|leafhopper|cauliflower|bath towel,True
+91,hf_test_5293,21,21,poncho,poncho|sleeping bag|swab|stole|head cabbage,True
+92,hf_test_1853,10,10,tree frog,tree frog|American chameleon|green lizard|tick|damselfly,True
+93,hf_test_6685,25,25,broccoli,broccoli|guacamole|strawberry|mitten|dishrag,True
+94,hf_test_1484,8,8,Christmas stocking,Christmas stocking|jean|conch|sock|handkerchief,False
+95,hf_test_7023,26,26,pot,pot|buckeye|custard apple|acorn|tailed frog,True
+96,hf_test_5177,20,20,head cabbage,head cabbage|walking stick|broccoli|custard apple|tennis ball,True
+97,hf_test_5536,24,24,bonnet,bonnet|sundial|bath towel|purse|broccoli,True
+98,hf_test_6355,24,24,bonnet,bonnet|bath towel|mortarboard|purse|wool,False
+99,hf_test_392,3,3,lacewing,lacewing|walking stick|leafhopper|bath towel|leaf beetle,True
+100,hf_test_6566,25,25,broccoli,broccoli|mitten|custard apple|wool|poncho,True
+101,hf_test_847,4,4,lacewing,lacewing|cucumber|zucchini|leafhopper|quill,True
+102,hf_test_8135,30,30,tailed frog,tailed frog|tree frog|African chameleon|cucumber|zucchini,True
+103,hf_test_7599,28,28,bonnet,bonnet|strawberry|quill|swab|bath towel,True
+104,hf_test_6132,24,24,wool,wool|poncho|bonnet|bib|electric ray,False
+105,hf_test_5290,21,21,lacewing,lacewing|sundial|head cabbage|shower cap|jigsaw puzzle,True
+106,hf_test_1581,8,8,megalith,megalith|fountain|breastplate|cuirass|cello,False
+107,hf_test_8920,33,33,bonnet,bonnet|bath towel|mitten|head cabbage|stole,True
+108,hf_test_5812,24,24,poncho,poncho|bath towel|handkerchief|bonnet|stingray,False
+109,hf_test_9566,35,35,goblet,goblet|head cabbage|parachute|swab|bonnet,True
+110,hf_test_40,0,0,leaf beetle,leaf beetle|tree frog|buckeye|ladybug|lacewing,True
+111,hf_test_5380,21,21,head cabbage,head cabbage|African chameleon|bonnet|sundial|broccoli,True
+112,hf_test_8794,33,33,bonnet,bonnet|electric ray|bath towel|head cabbage|mitten,True
+113,hf_test_2931,15,15,quill,quill|sulphur butterfly|conch|cabbage butterfly|stingray,True
+114,hf_test_7951,30,30,head cabbage,head cabbage|bonnet|bath towel|zucchini|mitten,True
+115,hf_test_8042,30,30,custard apple,custard apple|head cabbage|lacewing|buckeye|cucumber,True
+116,hf_test_2929,15,15,pick,pick|hair slide|paddle|scabbard|velvet,False
+117,hf_test_6330,24,24,bath towel,bath towel|apron|bonnet|wool|doormat,False
+118,hf_test_9018,33,33,head cabbage,head cabbage|mitten|bonnet|broccoli|bath towel,True
+119,hf_test_10261,35,35,head cabbage,head cabbage|swab|bonnet|quill|spindle,True
+120,hf_test_4253,16,16,tailed frog,tailed frog|quill|tree frog|spaghetti squash|pineapple,True
+121,hf_test_917,4,4,lacewing,lacewing|sundial|shield|leafhopper|nematode,True
+122,hf_test_3753,15,15,parachute,parachute|balloon|pick|umbrella|sulphur butterfly,False
+123,hf_test_5150,20,20,head cabbage,head cabbage|bath towel|sundial|leaf beetle|walking stick,True
+124,hf_test_119,0,0,African chameleon,African chameleon|leafhopper|bath towel|leaf beetle|walking stick,True
+125,hf_test_349,3,3,lacewing,lacewing|walking stick|leafhopper|acorn|leaf beetle,True
+126,hf_test_10317,35,35,head cabbage,head cabbage|bell pepper|spindle|cucumber|coil,True
+127,hf_test_8572,32,32,custard apple,custard apple|African chameleon|tailed frog|tree frog|cucumber,True
+128,hf_test_2342,12,12,handkerchief,handkerchief|head cabbage|pot|dishrag|swimming trunks,True
+129,hf_test_8446,32,32,head cabbage,head cabbage|cauliflower|artichoke|pot|strawberry,True
+130,hf_test_929,4,4,head cabbage,head cabbage|sleeping bag|bonnet|sock|bath towel,True
+131,hf_test_733,4,4,bath towel,bath towel|head cabbage|parachute|sleeping bag|umbrella,True
+132,hf_test_4567,18,18,custard apple,custard apple|head cabbage|African chameleon|conch|sock,True
+133,hf_test_471,3,3,head cabbage,head cabbage|broccoli|tree frog|bath towel|lacewing,True
+134,hf_test_9997,35,35,head cabbage,head cabbage|trilobite|coil|custard apple|wool,True
+135,hf_test_9260,34,34,bonnet,bonnet|broccoli|bath towel|mitten|electric ray,True
+136,hf_test_5528,24,24,bath towel,bath towel|bib|purse|wool|doormat,False
+137,hf_test_2504,12,12,head cabbage,head cabbage|pot|strawberry|broccoli|conch,True
+138,hf_test_318,3,3,broccoli,broccoli|head cabbage|bath towel|bonnet|quill,True
+139,hf_test_1984,10,10,Granny Smith,Granny Smith|Maltese dog|zucchini|Tibetan terrier|guinea pig,True
+140,hf_test_7019,26,26,head cabbage,head cabbage|custard apple|tree frog|guacamole|broccoli,True
+141,hf_test_9081,33,33,head cabbage,head cabbage|chiton|cauliflower|trilobite|lacewing,True
+142,hf_test_2629,13,13,broccoli,broccoli|purse|clog|mitten|wool,True
+143,hf_test_9818,35,35,quill,quill|head cabbage|trilobite|spindle|isopod,True
+144,hf_test_5765,24,24,bonnet,bonnet|electric ray|stingray|leafhopper|quill,True
+145,hf_test_8815,33,33,head cabbage,head cabbage|bonnet|cucumber|velvet|bath towel,True
+146,hf_test_7199,27,27,broccoli,broccoli|head cabbage|cauliflower|tree frog|pot,True
+147,hf_test_7492,28,28,head cabbage,head cabbage|sleeping bag|artichoke|tree frog|African chameleon,True
+148,hf_test_5148,20,20,tree frog,tree frog|leafhopper|African chameleon|sulphur butterfly|walking stick,True
+149,hf_test_9381,34,34,bonnet,bonnet|African chameleon|bath towel|mitten|tree frog,True
+150,hf_test_7071,26,26,dishrag,dishrag|custard apple|head cabbage|guacamole|chiton,True
+151,hf_test_6682,25,25,broccoli,broccoli|poncho|mitten|wool|doormat,True
+152,hf_test_657,4,4,head cabbage,head cabbage|bath towel|cucumber|shower cap|bonnet,True
+153,hf_test_2362,12,12,pot,pot|broccoli|head cabbage|strawberry|buckeye,True
+154,hf_test_3929,15,15,head cabbage,head cabbage|acorn squash|chiton|shield|sulphur butterfly,True
+155,hf_test_9152,34,34,head cabbage,head cabbage|bath towel|pot|broccoli|cucumber,True
+156,hf_test_2197,11,11,buckeye,buckeye|strawberry|pot|cucumber|zucchini,True
+157,hf_test_2112,11,11,acorn,acorn|buckeye|artichoke|walking stick|strawberry,True
+158,hf_test_6896,25,25,mitten,mitten|broccoli|head cabbage|wool|bath towel,True
+159,hf_test_3403,15,15,quill,quill|bonnet|bell pepper|sulphur butterfly|custard apple,True
+160,hf_test_5474,23,23,broccoli,broccoli|head cabbage|leafhopper|stole|poncho,True
+161,hf_test_9960,35,35,bell pepper,bell pepper|handkerchief|cucumber|bath towel|acorn squash,True
+162,hf_test_1249,6,6,broccoli,broccoli|walking stick|leafhopper|quill|lacewing,True
+163,hf_test_9800,35,35,head cabbage,head cabbage|wool|mitten|stole|spindle,True
+164,hf_test_7426,28,28,mitten,mitten|handkerchief|electric ray|conch|bath towel,False
+165,hf_test_7907,30,30,tree frog,tree frog|African chameleon|tailed frog|bath towel|green lizard,True
+166,hf_test_262,2,2,African chameleon,African chameleon|tree frog|handkerchief|tailed frog|pot,True
+167,hf_test_9300,34,34,cucumber,cucumber|zucchini|head cabbage|pot|broccoli,True
+168,hf_test_8644,32,32,head cabbage,head cabbage|custard apple|sleeping bag|artichoke|cauliflower,True
+169,hf_test_4796,19,19,acorn squash,acorn squash|bonnet|quill|bath towel|handkerchief,True
+170,hf_test_2289,11,11,buckeye,buckeye|pot|acorn|strawberry|cucumber,True
+171,hf_test_10803,37,37,broccoli,broccoli|head cabbage|cauliflower|pot|buckeye,True
+172,hf_test_10160,35,35,head cabbage,head cabbage|cauliflower|artichoke|swab|cucumber,True
+173,hf_test_5775,24,24,electric ray,electric ray|stingray|bonnet|bath towel|pick,False
+174,hf_test_1321,7,7,vase,vase|pot|artichoke|goblet|stole,True
+175,hf_test_5841,24,24,shower cap,shower cap|bonnet|parachute|head cabbage|velvet,True
+176,hf_test_6192,24,24,sleeping bag,sleeping bag|bonnet|trilobite|pick|head cabbage,True
+177,hf_test_1140,5,5,walking stick,walking stick|lacewing|African chameleon|leafhopper|cucumber,True
+178,hf_test_4533,18,18,head cabbage,head cabbage|shower cap|custard apple|artichoke|sleeping bag,True
+179,hf_test_3190,15,15,sulphur butterfly,sulphur butterfly|pick|bonnet|electric ray|sundial,False
+180,hf_test_2010,10,10,head cabbage,head cabbage|Granny Smith|mixing bowl|nematode|Petri dish,True
+181,hf_test_7694,29,29,African chameleon,African chameleon|tree frog|buckeye|conch|frilled lizard,True
+182,hf_test_3261,15,15,tennis ball,tennis ball|balloon|head cabbage|pick|Granny Smith,True
+183,hf_test_9247,34,34,tree frog,tree frog|buckeye|broccoli|pot|tailed frog,True
+184,hf_test_2817,14,14,broccoli,broccoli|head cabbage|cauliflower|leaf beetle|pot,True
+185,hf_test_10634,37,37,head cabbage,head cabbage|broccoli|artichoke|bath towel|cauliflower,True
+186,hf_test_3199,15,15,conch,conch|sulphur butterfly|pick|quill|electric ray,False
+187,hf_test_6434,24,24,sleeping bag,sleeping bag|sock|trilobite|bib|bonnet,False
+188,hf_test_1123,5,5,quill,quill|custard apple|bonnet|swab|broom,True
+189,hf_test_1578,8,8,flatworm,flatworm|walking stick|quill|sea slug|ladybug,False
+190,hf_test_1847,9,9,zucchini,zucchini|tree frog|lacewing|cucumber|ear,True
+191,hf_test_1959,10,10,velvet,velvet|head cabbage|wool|sleeping bag|chambered nautilus,True
+192,hf_test_2803,13,13,mitten,mitten|artichoke|purse|dishrag|strawberry,True
+193,hf_test_8319,31,31,African chameleon,African chameleon|head cabbage|common iguana|tailed frog|conch,True
+194,hf_test_3750,15,15,velvet,velvet|pick|handkerchief|parachute|shower cap,False
+195,hf_test_10558,37,37,tennis ball,tennis ball|head cabbage|sulphur butterfly|umbrella|apron,True
+196,hf_test_9833,35,35,head cabbage,head cabbage|bell pepper|hair slide|goblet|cauliflower,True
+197,hf_test_6643,25,25,leafhopper,leafhopper|broccoli|head cabbage|mitten|apron,True
+198,hf_test_4670,18,18,conch,conch|head cabbage|vase|bonnet|African chameleon,True
+199,hf_test_5172,20,20,tree frog,tree frog|broccoli|artichoke|buckeye|African chameleon,True
+200,hf_test_1761,9,9,barn spider,barn spider|cucumber|tree frog|garden spider|shower curtain,True
+201,hf_test_3137,15,15,pick,pick|sulphur butterfly|sleeping bag|head cabbage|parachute,True
+202,hf_test_4303,16,16,African chameleon,African chameleon|Christmas stocking|broccoli|strawberry|buckeye,True
+203,hf_test_7036,26,26,pineapple,pineapple|strawberry|dishrag|custard apple|pot,True
+204,hf_test_2395,12,12,buckeye,buckeye|pot|artichoke|head cabbage|pineapple,True
+205,hf_test_8936,33,33,head cabbage,head cabbage|cucumber|pineapple|pot|trilobite,True
+206,hf_test_8456,32,32,head cabbage,head cabbage|guacamole|custard apple|cauliflower|broccoli,True
+207,hf_test_8852,33,33,African chameleon,African chameleon|bonnet|bath towel|head cabbage|lacewing,True
+208,hf_test_8095,30,30,tree frog,tree frog|buckeye|bullfrog|conch|tennis ball,True
+209,hf_test_2309,11,11,strawberry,strawberry|buckeye|acorn|pot|cucumber,True
+210,hf_test_531,3,3,lacewing,lacewing|bath towel|leafhopper|sleeping bag|quill,True
+211,hf_test_8193,30,30,cucumber,cucumber|zucchini|head cabbage|African chameleon|custard apple,True
+212,hf_test_7763,29,29,sock,sock|sleeping bag|head cabbage|handkerchief|tree frog,True
+213,hf_test_7335,28,28,African chameleon,African chameleon|bonnet|tailed frog|tree frog|artichoke,True
+214,hf_test_8162,30,30,diaper,diaper|bath towel|bonnet|stole|broccoli,True
+215,hf_test_753,4,4,head cabbage,head cabbage|lemon|tennis ball|leafhopper|pot,True
+216,hf_test_3223,15,15,cucumber,cucumber|lacewing|sundial|custard apple|head cabbage,True
+217,hf_test_2979,15,15,pick,pick|sulphur butterfly|paddle|umbrella|electric ray,False
+218,hf_test_1638,8,8,kimono,kimono|conch|hook|shovel|megalith,False
+219,hf_test_3023,15,15,tennis ball,tennis ball|custard apple|pick|bonnet|sulphur butterfly,True
+220,hf_test_10788,37,37,head cabbage,head cabbage|broccoli|bonnet|tree frog|African chameleon,True
+221,hf_test_9762,35,35,head cabbage,head cabbage|broccoli|cucumber|bonnet|sleeping bag,True
+222,hf_test_7853,30,30,buckeye,buckeye|conch|fig|strawberry|acorn,True
+223,hf_test_4699,18,18,bonnet,bonnet|electric ray|stingray|diaper|bow tie,False
+224,hf_test_7396,28,28,sulphur butterfly,sulphur butterfly|head cabbage|lacewing|leafhopper|buckeye,True
+225,hf_test_1437,8,8,conch,conch|hook|cannon|teapot|electric ray,False
+226,hf_test_1047,5,5,cucumber,cucumber|Christmas stocking|stingray|pick|electric ray,True
+227,hf_test_7259,28,28,custard apple,custard apple|head cabbage|artichoke|African chameleon|cauliflower,True
+228,hf_test_5626,24,24,lacewing,lacewing|bath towel|leafhopper|head cabbage|sleeping bag,True
+229,hf_test_1639,8,8,starfish,starfish|fountain|pitcher|vase|abaya,False
+230,hf_test_4350,16,16,sock,sock|green lizard|diaper|American chameleon|Christmas stocking,False
+231,hf_test_1710,9,9,stole,stole|sock|zucchini|African chameleon|spindle,True
+232,hf_test_10011,35,35,bonnet,bonnet|head cabbage|swab|trilobite|diaper,True
+233,hf_test_7118,26,26,broccoli,broccoli|head cabbage|guacamole|pot|artichoke,True
+234,hf_test_9617,35,35,knot,knot|coil|cucumber|mitten|bell pepper,True
+235,hf_test_259,2,2,artichoke,artichoke|bath towel|leafhopper|hair slide|handkerchief,True
+236,hf_test_7242,28,28,diaper,diaper|stole|bath towel|broccoli|poncho,True
+237,hf_test_8772,33,33,cucumber,cucumber|bath towel|sarong|velvet|stole,True
+238,hf_test_8200,30,30,handkerchief,handkerchief|hair slide|tree frog|swab|quill,True
+239,hf_test_582,3,3,quill,quill|bath towel|lacewing|bonnet|stingray,False
+240,hf_test_2812,14,14,broccoli,broccoli|leaf beetle|cauliflower|zucchini|pot,True
+241,hf_test_2165,11,11,broccoli,broccoli|cucumber|head cabbage|pot|strawberry,True
+242,hf_test_3826,15,15,custard apple,custard apple|head cabbage|shower cap|cucumber|sleeping bag,True
+243,hf_test_10054,35,35,head cabbage,head cabbage|artichoke|strawberry|hair slide|leafhopper,True
+244,hf_test_3233,15,15,head cabbage,head cabbage|conch|tick|hair slide|cucumber,True
+245,hf_test_3811,15,15,velvet,velvet|handkerchief|bath towel|diaper|stingray,False
+246,hf_test_9628,35,35,hair slide,hair slide|spindle|hook|coil|head cabbage,True
+247,hf_test_6239,24,24,broccoli,broccoli|bath towel|purse|zucchini|bonnet,True
+248,hf_test_897,4,4,head cabbage,head cabbage|cucumber|custard apple|bath towel|cauliflower,True
+249,hf_test_9483,35,35,head cabbage,head cabbage|parachute|tennis ball|spindle|shower cap,True
+250,hf_test_383,3,3,lacewing,lacewing|leafhopper|bath towel|head cabbage|Band Aid,True
+251,hf_test_4793,19,19,bath towel,bath towel|walking stick|head cabbage|bonnet|sleeping bag,True
+252,hf_test_4005,16,16,handkerchief,handkerchief|sleeping bag|diaper|velvet|bath towel,False
+253,hf_test_957,5,5,custard apple,custard apple|head cabbage|cauliflower|artichoke|acorn squash,True
+254,hf_test_10371,35,35,African chameleon,African chameleon|spindle|terrapin|mitten|snail,False
+255,hf_test_3600,15,15,pick,pick|sulphur butterfly|head cabbage|tennis ball|balloon,True
+256,hf_test_5031,20,20,head cabbage,head cabbage|tree frog|leafhopper|leaf beetle|tennis ball,True
+257,hf_test_9856,35,35,head cabbage,head cabbage|handkerchief|tailed frog|cucumber|quill,True
+258,hf_test_7864,30,30,quill,quill|swab|broom|conch|sulphur butterfly,False
+259,hf_test_9578,35,35,bonnet,bonnet|head cabbage|goblet|spindle|hair slide,True
+260,hf_test_36,0,0,leaf beetle,leaf beetle|tree frog|leafhopper|ant|tennis ball,True
+261,hf_test_7072,26,26,head cabbage,head cabbage|poncho|broccoli|pot|artichoke,True
+262,hf_test_7338,28,28,head cabbage,head cabbage|pot|African chameleon|tree frog|leafhopper,True
+263,hf_test_5439,22,22,head cabbage,head cabbage|leafhopper|walking stick|sundial|cucumber,True
+264,hf_test_7106,26,26,pot,pot|strawberry|acorn|head cabbage|artichoke,True
+265,hf_test_3202,15,15,acorn squash,acorn squash|bonnet|cucumber|bath towel|cabbage butterfly,True
+266,hf_test_491,3,3,quill,quill|lacewing|walking stick|bath towel|safety pin,False
+267,hf_test_9298,34,34,broccoli,broccoli|head cabbage|tree frog|bath towel|tailed frog,True
+268,hf_test_4781,19,19,bath towel,bath towel|umbrella|broccoli|quill|apron,True
+269,hf_test_673,4,4,bath towel,bath towel|head cabbage|bonnet|tree frog|zucchini,True
+270,hf_test_7985,30,30,pot,pot|paper towel|handkerchief|hair slide|frilled lizard,False
+271,hf_test_1720,9,9,mosquito net,mosquito net|shower curtain|fountain|zucchini|window screen,True
+272,hf_test_10068,35,35,head cabbage,head cabbage|sleeping bag|plastic bag|bonnet|velvet,True
+273,hf_test_9525,35,35,quill,quill|spindle|head cabbage|hair slide|snail,True
+274,hf_test_1458,8,8,African chameleon,African chameleon|banded gecko|tree frog|tailed frog|conch,True
+275,hf_test_6029,24,24,bath towel,bath towel|broccoli|head cabbage|purse|doormat,True
+276,hf_test_3238,15,15,head cabbage,head cabbage|shower cap|parachute|cucumber|bonnet,True
+277,hf_test_7975,30,30,tabby,tabby|African chameleon|bath towel|tailed frog|tree frog,True
+278,hf_test_7615,28,28,African chameleon,African chameleon|bonnet|artichoke|head cabbage|handkerchief,True
+279,hf_test_5809,24,24,bonnet,bonnet|bath towel|sleeping bag|velvet|shower cap,False
+280,hf_test_2811,14,14,cauliflower,cauliflower|broccoli|pot|strawberry|buckeye,True
+281,hf_test_5490,23,23,pot,pot|head cabbage|buckeye|tree frog|cucumber,True
+282,hf_test_8023,30,30,conch,conch|African chameleon|tailed frog|cauliflower|broccoli,True
+283,hf_test_7125,26,26,bonnet,bonnet|broccoli|African chameleon|tree frog|head cabbage,True
+284,hf_test_1795,9,9,zucchini,zucchini|stole|lacewing|sleeping bag|bath towel,True
+285,hf_test_8745,32,32,handkerchief,handkerchief|bath towel|velvet|tree frog|tailed frog,True
+286,hf_test_1600,8,8,pillow,pillow|Christmas stocking|sock|pitcher|stole,False
+287,hf_test_3791,15,15,velvet,velvet|head cabbage|pick|handkerchief|bath towel,True
+288,hf_test_5979,24,24,head cabbage,head cabbage|bonnet|bath towel|stole|trilobite,True
+289,hf_test_9035,33,33,head cabbage,head cabbage|bonnet|broccoli|mitten|velvet,True
+290,hf_test_8316,31,31,custard apple,custard apple|pineapple|head cabbage|artichoke|cucumber,True
+291,hf_test_7432,28,28,zucchini,zucchini|head cabbage|tree frog|cauliflower|acorn squash,True
+292,hf_test_3232,15,15,head cabbage,head cabbage|Granny Smith|cucumber|velvet|tennis ball,True
+293,hf_test_10464,36,36,head cabbage,head cabbage|tree frog|tailed frog|broccoli|mitten,True
+294,hf_test_5421,22,22,head cabbage,head cabbage|bonnet|apron|bath towel|shield,True
+295,hf_test_5054,20,20,chiton,chiton|broccoli|conch|custard apple|mitten,True
+296,hf_test_642,4,4,head cabbage,head cabbage|bath towel|sleeping bag|lemon|cucumber,True
+297,hf_test_4932,19,19,bath towel,bath towel|head cabbage|broccoli|bonnet|mitten,True
+298,hf_test_10526,36,36,head cabbage,head cabbage|trilobite|quill|cardoon|swab,True
+299,hf_test_9466,35,35,African chameleon,African chameleon|bonnet|lacewing|leafhopper|artichoke,True
+300,hf_test_6075,24,24,bath towel,bath towel|sleeping bag|bonnet|velvet|sundial,False
+301,hf_test_6644,25,25,head cabbage,head cabbage|broccoli|leafhopper|pot|tennis ball,True
+302,hf_test_9652,35,35,head cabbage,head cabbage|swab|cauliflower|stole|mitten,True
+303,hf_test_1832,9,7,zucchini,zucchini|artichoke|poncho|stole|ear,True
+304,hf_test_9957,35,35,head cabbage,head cabbage|swab|bonnet|tailed frog|knot,True
+305,hf_test_1102,5,5,lacewing,lacewing|African chameleon|leafhopper|cricket|quill,True
+306,hf_test_10744,37,37,head cabbage,head cabbage|bonnet|cucumber|swab|bath towel,True
+307,hf_test_4419,16,16,jackfruit,jackfruit|sleeping bag|pineapple|mask|chiton,True
+308,hf_test_1199,6,6,leafhopper,leafhopper|lacewing|tennis ball|quill|leaf beetle,True
+309,hf_test_7497,28,28,bath towel,bath towel|sulphur butterfly|head cabbage|leafhopper|swab,True
+310,hf_test_4616,18,18,goblet,goblet|electric ray|pitcher|bonnet|African chameleon,False
+311,hf_test_10734,37,37,head cabbage,head cabbage|leafhopper|broccoli|pot|bath towel,True
+312,hf_test_7933,30,30,African chameleon,African chameleon|cauliflower|conch|tree frog|jellyfish,True
+313,hf_test_1663,9,9,zucchini,zucchini|cucumber|tree frog|leafhopper|American chameleon,True
+314,hf_test_6744,25,25,broccoli,broccoli|handkerchief|poncho|stole|mitten,True
+315,hf_test_1811,9,9,tree frog,tree frog|shovel|American chameleon|velvet|cloak,True
+316,hf_test_2584,12,12,pot,pot|paper towel|head cabbage|buckeye|handkerchief,True
+317,hf_test_1186,6,6,leafhopper,leafhopper|lacewing|zucchini|bath towel|cucumber,True
+318,hf_test_6876,25,25,broccoli,broccoli|head cabbage|pot|leafhopper|tree frog,True
+319,hf_test_2789,13,13,broccoli,broccoli|mitten|head cabbage|purse|cauliflower,True
+320,hf_test_2551,12,12,strawberry,strawberry|broccoli|pot|buckeye|jigsaw puzzle,True
+321,hf_test_4296,16,16,American chameleon,American chameleon|African chameleon|green lizard|hair slide|cauliflower,True
+322,hf_test_3293,15,15,cucumber,cucumber|zucchini|quill|acorn squash|bath towel,True
+323,hf_test_7818,29,29,African chameleon,African chameleon|tree frog|leafhopper|bonnet|tailed frog,True
+324,hf_test_8308,31,31,leafhopper,leafhopper|lacewing|cucumber|quill|tree frog,True
+325,hf_test_4970,19,19,diaper,diaper|head cabbage|bath towel|cucumber|bonnet,True
+326,hf_test_800,4,4,sulphur butterfly,sulphur butterfly|bath towel|tennis ball|umbrella|sundial,False
+327,hf_test_1797,9,9,artichoke,artichoke|zucchini|tree frog|bee eater|cucumber,True
+328,hf_test_10,0,0,guacamole,guacamole|custard apple|cucumber|hair slide|mitten,True
+329,hf_test_10020,35,35,bonnet,bonnet|custard apple|swab|shower cap|head cabbage,True
+330,hf_test_4802,19,19,bonnet,bonnet|sleeping bag|sweatshirt|bath towel|electric ray,False
+331,hf_test_7237,28,28,African chameleon,African chameleon|quill|bonnet|stole|handkerchief,False
+332,hf_test_4733,19,19,bath towel,bath towel|velvet|sleeping bag|sock|apron,False
+333,hf_test_2779,13,13,broccoli,broccoli|mitten|poncho|dishrag|buckeye,True
+334,hf_test_9648,35,35,head cabbage,head cabbage|bonnet|wool|handkerchief|hair slide,True
+335,hf_test_3534,15,15,stingray,stingray|gong|cucumber|sulphur butterfly|pick,True
+336,hf_test_4954,19,19,bath towel,bath towel|handkerchief|velvet|kimono|quill,False
+337,hf_test_1110,5,5,custard apple,custard apple|artichoke|head cabbage|bonnet|walking stick,True
+338,hf_test_9853,35,35,head cabbage,head cabbage|shower cap|sleeping bag|bonnet|bath towel,True
+339,hf_test_9174,34,34,head cabbage,head cabbage|broccoli|cucumber|cauliflower|bath towel,True
+340,hf_test_5582,24,24,bath towel,bath towel|pick|apron|sweatshirt|broccoli,True
+341,hf_test_8002,30,30,tree frog,tree frog|tailed frog|zucchini|cucumber|bath towel,True
+342,hf_test_7522,28,28,sundial,sundial|broccoli|strawberry|head cabbage|tree frog,True
+343,hf_test_1524,8,8,zucchini,zucchini|acorn squash|Granny Smith|leaf beetle|cucumber,True
+344,hf_test_4395,16,16,quill,quill|sulphur butterfly|slug|banded gecko|banana,True
+345,hf_test_3543,15,15,head cabbage,head cabbage|cucumber|Granny Smith|tennis ball|handkerchief,True
+346,hf_test_2562,12,12,handkerchief,handkerchief|strawberry|pot|pineapple|Christmas stocking,True
+347,hf_test_4705,18,18,walking stick,walking stick|leafhopper|mantis|head cabbage|cucumber,True
+348,hf_test_1515,8,8,shovel,shovel|barn|hatchet|birdhouse|mosquito net,False
+349,hf_test_3849,15,15,sulphur butterfly,sulphur butterfly|head cabbage|conch|tennis ball|cucumber,True
+350,hf_test_8271,31,31,African chameleon,African chameleon|lacewing|leafhopper|electric ray|handkerchief,True
+351,hf_test_2083,11,11,pot,pot|buckeye|paper towel|head cabbage|acorn,True
+352,hf_test_763,4,4,leafhopper,leafhopper|zucchini|lacewing|pick|acorn,True
+353,hf_test_5332,21,21,head cabbage,head cabbage|sleeping bag|bath towel|shower cap|handkerchief,True
+354,hf_test_7833,29,29,African chameleon,African chameleon|tailed frog|frilled lizard|common iguana|conch,False
+355,hf_test_8207,30,30,African chameleon,African chameleon|American chameleon|tree frog|common iguana|green lizard,True
+356,hf_test_1385,7,7,stole,stole|mitten|sock|sarong|African chameleon,False
+357,hf_test_7280,28,28,sleeping bag,sleeping bag|head cabbage|quill|bonnet|mitten,True
+358,hf_test_6308,24,24,head cabbage,head cabbage|bath towel|apron|broccoli|handkerchief,True
+359,hf_test_5995,24,24,bath towel,bath towel|sleeping bag|sock|poncho|stole,False
+360,hf_test_10842,37,37,head cabbage,head cabbage|cauliflower|tailed frog|tree frog|sundial,True
+361,hf_test_3760,15,15,pick,pick|electric ray|paddle|hair slide|velvet,False
+362,hf_test_8006,30,30,American chameleon,American chameleon|buckeye|green lizard|African chameleon|tree frog,True
+363,hf_test_3698,15,15,handkerchief,handkerchief|sulphur butterfly|head cabbage|sleeping bag|cucumber,True
+364,hf_test_6033,24,24,bonnet,bonnet|African chameleon|pot|doormat|broccoli,True
+365,hf_test_1164,6,6,leafhopper,leafhopper|lacewing|acorn|leaf beetle|cicada,True
+366,hf_test_7717,29,29,African chameleon,African chameleon|banded gecko|tailed frog|weevil|tree frog,True
+367,hf_test_8085,30,30,tailed frog,tailed frog|loggerhead|quill|tree frog|hair slide,True
+368,hf_test_9502,35,35,head cabbage,head cabbage|artichoke|quill|hair slide|wool,True
+369,hf_test_8555,32,32,African chameleon,African chameleon|tree frog|tailed frog|buckeye|green lizard,True
+370,hf_test_6218,24,24,bath towel,bath towel|broccoli|sleeping bag|bonnet|apron,True
+371,hf_test_10146,35,35,head cabbage,head cabbage|swab|vase|pitcher|bell pepper,True
+372,hf_test_2340,12,12,head cabbage,head cabbage|handkerchief|buckeye|broccoli|strawberry,True
+373,hf_test_4977,19,19,bath towel,bath towel|bonnet|broccoli|wool|electric ray,True
+374,hf_test_2318,11,11,tree frog,tree frog|bullfrog|strawberry|broccoli|artichoke,True
+375,hf_test_6378,24,24,bath towel,bath towel|bonnet|walking stick|quill|umbrella,False
+376,hf_test_6044,24,24,head cabbage,head cabbage|bath towel|apron|bonnet|shower cap,True
+377,hf_test_6919,26,26,head cabbage,head cabbage|artichoke|pot|tree frog|broccoli,True
+378,hf_test_8635,32,32,African chameleon,African chameleon|frilled lizard|common iguana|tailed frog|cauliflower,True
+379,hf_test_7243,28,28,sleeping bag,sleeping bag|head cabbage|stole|mitten|wool,True
+380,hf_test_185,1,1,walking stick,walking stick|quill|lacewing|trilobite|bath towel,False
+381,hf_test_4600,18,18,acorn squash,acorn squash|custard apple|bell pepper|bath towel|head cabbage,True
+382,hf_test_10037,35,35,trilobite,trilobite|wool|mitten|head cabbage|velvet,True
+383,hf_test_5800,24,24,bath towel,bath towel|bonnet|stole|wool|purse,False
+384,hf_test_727,4,4,bath towel,bath towel|zucchini|tree frog|cucumber|head cabbage,True
+385,hf_test_1486,8,8,sleeping bag,sleeping bag|handkerchief|umbrella|mailbag|shovel,False
+386,hf_test_4295,16,16,zucchini,zucchini|cucumber|African chameleon|bath towel|tree frog,True
+387,hf_test_9002,33,33,head cabbage,head cabbage|bonnet|broccoli|custard apple|trilobite,True
+388,hf_test_1898,10,10,ear,ear|tree frog|zucchini|pineapple|American chameleon,True
+389,hf_test_233,1,1,zucchini,zucchini|broccoli|pot|head cabbage|leafhopper,True
+390,hf_test_7513,28,28,head cabbage,head cabbage|broccoli|cauliflower|mud turtle|tree frog,True
+391,hf_test_552,3,3,bath towel,bath towel|quill|walking stick|swab|head cabbage,True
+392,hf_test_6808,25,25,cucumber,cucumber|zucchini|broccoli|head cabbage|velvet,True
+393,hf_test_6068,24,24,purse,purse|poncho|bath towel|broccoli|bib,True
+394,hf_test_376,3,3,sleeping bag,sleeping bag|pick|wool|quill|sock,False
+395,hf_test_2195,11,11,buckeye,buckeye|handkerchief|pot|strawberry|head cabbage,True
+396,hf_test_1921,10,10,head cabbage,head cabbage|Granny Smith|artichoke|cucumber|wig,True
+397,hf_test_4685,18,18,African chameleon,African chameleon|walking stick|custard apple|pitcher|spindle,True
+398,hf_test_6395,24,24,purse,purse|bath towel|sock|sleeping bag|pick,False
+399,hf_test_18,0,0,leafhopper,leafhopper|buckeye|ant|walking stick|lacewing,True
+400,hf_test_6574,25,25,leafhopper,leafhopper|poncho|slug|stole|cardigan,True
+401,hf_test_913,4,4,head cabbage,head cabbage|bath towel|sleeping bag|umbrella|handkerchief,True
+402,hf_test_2268,11,11,head cabbage,head cabbage|artichoke|pot|cauliflower|conch,True
+403,hf_test_8497,32,32,buckeye,buckeye|tailed frog|tree frog|ant|cucumber,True
+404,hf_test_1786,9,9,jigsaw puzzle,jigsaw puzzle|prayer rug|poncho|apron|mosquito net,False
+405,hf_test_8028,30,30,cucumber,cucumber|zucchini|African chameleon|lacewing|tree frog,True
+406,hf_test_81,0,0,leafhopper,leafhopper|bath towel|lacewing|stole|cucumber,True
+407,hf_test_6188,24,24,bath towel,bath towel|sleeping bag|sulphur butterfly|lacewing|head cabbage,True
+408,hf_test_6688,25,25,hair slide,hair slide|jigsaw puzzle|broccoli|mitten|pot,True
+409,hf_test_9559,35,35,head cabbage,head cabbage|knot|bell pepper|spindle|hair slide,True
+410,hf_test_264,2,2,conch,conch|tree frog|bullfrog|African chameleon|tailed frog,True
+411,hf_test_9526,35,35,head cabbage,head cabbage|bell pepper|tennis ball|cucumber|Granny Smith,True
+412,hf_test_1118,5,5,leafhopper,leafhopper|cucumber|electric ray|custard apple|lacewing,True
+413,hf_test_4216,16,16,American chameleon,American chameleon|banded gecko|green lizard|hair slide|quill,False
+414,hf_test_1648,8,8,stole,stole|sock|abaya|wool|starfish,False
+415,hf_test_8939,33,33,head cabbage,head cabbage|bonnet|stole|tree frog|tailed frog,True
+416,hf_test_6150,24,24,bonnet,bonnet|bath towel|broccoli|African chameleon|head cabbage,True
+417,hf_test_8687,32,32,African chameleon,African chameleon|frilled lizard|common iguana|green lizard|American chameleon,False
+418,hf_test_5876,24,24,bath towel,bath towel|sundial|doormat|wool|pick,False
+419,hf_test_7991,30,30,head cabbage,head cabbage|African chameleon|tree frog|conch|cauliflower,True
+420,hf_test_1170,6,6,bath towel,bath towel|quill|walking stick|tennis ball|leafhopper,True
+421,hf_test_1978,10,10,tree frog,tree frog|velvet|American chameleon|green lizard|quill,True
+422,hf_test_4402,16,16,leafhopper,leafhopper|American chameleon|lacewing|zucchini|tree frog,True
+423,hf_test_100,0,0,African chameleon,African chameleon|green lizard|American chameleon|common iguana|lacewing,False
+424,hf_test_9092,33,33,head cabbage,head cabbage|sleeping bag|broccoli|velvet|trilobite,True
+425,hf_test_9369,34,34,broccoli,broccoli|African chameleon|bonnet|head cabbage|mitten,True
+426,hf_test_2736,13,13,artichoke,artichoke|mitten|sea urchin|buckeye|strawberry,True
+427,hf_test_1833,9,9,pitcher,pitcher|pop bottle|vase|ashcan|water jug,False
+428,hf_test_8586,32,32,African chameleon,African chameleon|head cabbage|tailed frog|tree frog|pot,True
+429,hf_test_3772,15,15,parachute,parachute|umbrella|sleeping bag|handkerchief|quill,False
+430,hf_test_417,3,3,bath towel,bath towel|mitten|African chameleon|hair slide|bonnet,False
+431,hf_test_2978,15,15,cucumber,cucumber|acorn squash|zucchini|umbrella|Granny Smith,True
+432,hf_test_2337,12,12,buckeye,buckeye|pineapple|conch|dishrag|African chameleon,True
+433,hf_test_5142,20,20,guacamole,guacamole|buckeye|custard apple|cauliflower|sulphur butterfly,True
+434,hf_test_5252,21,21,head cabbage,head cabbage|sleeping bag|mask|shower cap|cauliflower,True
+435,hf_test_10560,37,37,head cabbage,head cabbage|broccoli|tree frog|cauliflower|bonnet,True
+436,hf_test_1290,6,6,quill,quill|poncho|bath towel|tennis ball|buckeye,False
+437,hf_test_1498,8,8,conch,conch|pitcher|nipple|water jug|snail,False
+438,hf_test_7273,28,28,mitten,mitten|bonnet|handkerchief|sock|bath towel,False
+439,hf_test_9419,35,35,head cabbage,head cabbage|quill|trilobite|coil|bonnet,True
+440,hf_test_10417,35,35,head cabbage,head cabbage|lacewing|trilobite|bonnet|chiton,True
+441,hf_test_8468,32,32,African chameleon,African chameleon|head cabbage|tree frog|broccoli|tailed frog,True
+442,hf_test_2017,10,10,velvet,velvet|tree frog|pineapple|bell pepper|American chameleon,True
+443,hf_test_558,3,3,electric ray,electric ray|mitten|stingray|bonnet|bath towel,False
+444,hf_test_2973,15,15,sulphur butterfly,sulphur butterfly|umbrella|parachute|tennis ball|shower cap,False
+445,hf_test_7762,29,29,conch,conch|tailed frog|African chameleon|tree frog|head cabbage,True
+446,hf_test_5241,21,21,head cabbage,head cabbage|trilobite|walking stick|tennis ball|bath towel,True
+447,hf_test_2927,15,15,parachute,parachute|head cabbage|cucumber|bonnet|sulphur butterfly,True
+448,hf_test_8887,33,33,head cabbage,head cabbage|lacewing|leafhopper|cucumber|tree frog,True
+449,hf_test_6757,25,25,buckeye,buckeye|leafhopper|acorn|weevil|lacewing,True
+450,hf_test_10408,35,35,tennis ball,tennis ball|head cabbage|acorn squash|cucumber|bell pepper,True
+451,hf_test_9231,34,34,head cabbage,head cabbage|broccoli|cauliflower|conch|mask,True
+452,hf_test_7132,27,27,cucumber,cucumber|head cabbage|pot|zucchini|tree frog,True
+453,hf_test_19,0,30,bonnet,bonnet|mitten|hair slide|cauliflower|swab,True
+454,hf_test_4433,16,16,American chameleon,American chameleon|green lizard|leafhopper|hair slide|whistle,True
+455,hf_test_5830,24,24,bath towel,bath towel|apron|poncho|broccoli|stole,True
+456,hf_test_360,3,3,quill,quill|lacewing|leafhopper|bath towel|hair slide,True
+457,hf_test_4595,18,18,electric ray,electric ray|stingray|velvet|handkerchief|sweatshirt,False
+458,hf_test_5697,24,24,bonnet,bonnet|bath towel|poncho|wool|broccoli,True
+459,hf_test_3906,15,15,sulphur butterfly,sulphur butterfly|pick|handkerchief|lemon|parachute,True
+460,hf_test_5491,23,23,stole,stole|head cabbage|poncho|bath towel|swab,True
+461,hf_test_9237,34,34,head cabbage,head cabbage|pot|cucumber|cauliflower|bath towel,True
+462,hf_test_2710,13,13,mitten,mitten|custard apple|head cabbage|cauliflower|purse,True
+463,hf_test_8187,30,30,African chameleon,African chameleon|mitten|bonnet|purse|hair slide,False
+464,hf_test_9430,35,35,African chameleon,African chameleon|tailed frog|head cabbage|tree frog|green lizard,True
+465,hf_test_1212,6,6,African chameleon,African chameleon|leafhopper|walking stick|broccoli|acorn,True
+466,hf_test_10122,35,35,head cabbage,head cabbage|bonnet|parachute|custard apple|wool,True
+467,hf_test_452,3,3,tennis ball,tennis ball|bath towel|broccoli|head cabbage|bonnet,True
+468,hf_test_5063,20,20,custard apple,custard apple|bonnet|sarong|tailed frog|head cabbage,True
+469,hf_test_2270,11,11,pot,pot|artichoke|acorn|strawberry|buckeye,True
+470,hf_test_3092,15,15,head cabbage,head cabbage|Granny Smith|cucumber|tennis ball|acorn squash,True
+471,hf_test_7213,27,27,head cabbage,head cabbage|bath towel|broccoli|zucchini|acorn squash,True
+472,hf_test_6945,26,26,pizza,pizza|dishrag|bonnet|guacamole|shower cap,False
+473,hf_test_6343,24,24,umbrella,umbrella|bath towel|bonnet|sundial|head cabbage,True
+474,hf_test_4929,19,19,bath towel,bath towel|mailbag|sweatshirt|velvet|sleeping bag,False
+475,hf_test_9998,35,35,head cabbage,head cabbage|swab|quill|wool|hair slide,True
+476,hf_test_3027,15,15,sulphur butterfly,sulphur butterfly|parachute|pick|sleeping bag|umbrella,False
+477,hf_test_4036,16,16,hair slide,hair slide|paddle|necklace|sea cucumber|banded gecko,True
+478,hf_test_10724,37,37,swab,swab|bonnet|quill|head cabbage|trilobite,True
+479,hf_test_5260,21,21,stingray,stingray|head cabbage|electric ray|shower cap|jigsaw puzzle,True
+480,hf_test_7582,28,28,strawberry,strawberry|bath towel|head cabbage|conch|handkerchief,True
+481,hf_test_8168,30,30,cauliflower,cauliflower|hair slide|bonnet|African chameleon|guacamole,True
+482,hf_test_922,4,4,tennis ball,tennis ball|leafhopper|lacewing|lemon|zucchini,True
+483,hf_test_3156,15,15,conch,conch|bonnet|sulphur butterfly|quill|bath towel,False
+484,hf_test_3416,15,15,quill,quill|punching bag|umbrella|cucumber|ice lolly,True
+485,hf_test_799,4,4,head cabbage,head cabbage|tennis ball|ice cream|lemon|soap dispenser,True
+486,hf_test_8257,31,31,head cabbage,head cabbage|conch|bath towel|sleeping bag|leafhopper,True
+487,hf_test_6997,26,26,dishrag,dishrag|tailed frog|pot|buckeye|head cabbage,True
+488,hf_test_3689,15,15,sleeping bag,sleeping bag|sulphur butterfly|pick|velvet|parachute,False
+489,hf_test_10518,36,36,African chameleon,African chameleon|bullfrog|tree frog|tailed frog|broccoli,True
+490,hf_test_4496,17,17,custard apple,custard apple|bonnet|cucumber|necklace|quill,True
+491,hf_test_7720,29,29,bullfrog,bullfrog|tree frog|tailed frog|broccoli|African chameleon,True
+492,hf_test_2453,12,12,buckeye,buckeye|strawberry|African chameleon|conch|pot,True
+493,hf_test_4971,19,19,sleeping bag,sleeping bag|velvet|head cabbage|handkerchief|diaper,True
+494,hf_test_4703,18,18,bonnet,bonnet|African chameleon|head cabbage|bath towel|sleeping bag,True
+495,hf_test_5471,23,23,swab,swab|dishrag|quill|poncho|trilobite,False
+496,hf_test_1859,10,10,head cabbage,head cabbage|wig|velvet|spider web|Granny Smith,True
+497,hf_test_437,3,3,quill,quill|lacewing|letter opener|broom|hair slide,False
+498,hf_test_2031,10,10,tree frog,tree frog|American chameleon|green lizard|ant|grasshopper,True
+499,hf_test_8637,32,32,African chameleon,African chameleon|tailed frog|triceratops|broccoli|hair slide,True
+500,hf_test_4872,19,19,bath towel,bath towel|quill|acorn squash|poncho|bonnet,True
+501,hf_test_4754,19,19,bath towel,bath towel|bonnet|head cabbage|velvet|handkerchief,True
+502,hf_test_8528,32,32,African chameleon,African chameleon|conch|tailed frog|common iguana|tree frog,True
+503,hf_test_9001,33,33,head cabbage,head cabbage|broccoli|cauliflower|conch|tree frog,True
+504,hf_test_6487,24,24,handkerchief,handkerchief|bath towel|pick|head cabbage|tick,True
+505,hf_test_874,4,4,tennis ball,tennis ball|leafhopper|lacewing|head cabbage|walking stick,True
+506,hf_test_3352,15,15,head cabbage,head cabbage|cucumber|Granny Smith|shower cap|conch,True
+507,hf_test_801,4,4,head cabbage,head cabbage|bath towel|cucumber|conch|bonnet,True
+508,hf_test_1479,8,8,conch,conch|pitcher|birdhouse|artichoke|breastplate,True
+509,hf_test_9707,35,35,spindle,spindle|head cabbage|knot|coil|tennis ball,True
+510,hf_test_1936,10,10,velvet,velvet|zucchini|Granny Smith|fountain|acorn squash,True
+511,hf_test_10525,36,36,quill,quill|head cabbage|pot|swab|lacewing,True
+512,hf_test_5137,20,20,head cabbage,head cabbage|broccoli|walking stick|cauliflower|leafhopper,True
+513,hf_test_9372,34,34,head cabbage,head cabbage|broccoli|cauliflower|bath towel|swab,True
+514,hf_test_618,3,3,quill,quill|sleeping bag|head cabbage|bath towel|walking stick,True
+515,hf_test_6681,25,25,mitten,mitten|sock|cardigan|broccoli|poncho,True
+516,hf_test_1886,10,10,head cabbage,head cabbage|Granny Smith|ear|tree frog|American chameleon,True
+517,hf_test_1380,7,9,stole,stole|sarong|lacewing|zucchini|cucumber,True
+518,hf_test_8390,31,31,conch,conch|African chameleon|zucchini|swab|pot,True
+519,hf_test_6775,25,25,pot,pot|head cabbage|cucumber|broccoli|cauliflower,True
+520,hf_test_7708,29,29,tailed frog,tailed frog|bullfrog|head cabbage|rock python|quill,True
+521,hf_test_5179,20,20,tree frog,tree frog|guacamole|zucchini|custard apple|cucumber,True
+522,hf_test_2099,11,11,custard apple,custard apple|cauliflower|pot|head cabbage|broccoli,True
+523,hf_test_4653,18,18,head cabbage,head cabbage|artichoke|bell pepper|cucumber|cauliflower,True
+524,hf_test_9425,35,35,cucumber,cucumber|head cabbage|acorn squash|pot|bell pepper,True
+525,hf_test_7494,28,28,head cabbage,head cabbage|tree frog|broccoli|bonnet|bath towel,True
+526,hf_test_1014,5,5,bonnet,bonnet|shower cap|electric ray|custard apple|diaper,True
+527,hf_test_4763,19,19,bath towel,bath towel|head cabbage|pot|acorn squash|bell pepper,True
+528,hf_test_1636,8,8,sock,sock|slug|stole|bonnet|African chameleon,False
+529,hf_test_1121,5,5,shower cap,shower cap|sleeping bag|head cabbage|leafhopper|African chameleon,True
+530,hf_test_7571,28,28,mitten,mitten|broccoli|zucchini|hair slide|wool,True
+531,hf_test_3192,15,15,sulphur butterfly,sulphur butterfly|head cabbage|shower cap|parachute|sleeping bag,True
+532,hf_test_391,3,3,bath towel,bath towel|quill|head cabbage|broccoli|tennis ball,True
+533,hf_test_961,5,5,head cabbage,head cabbage|mitten|bonnet|chiton|velvet,True
+534,hf_test_9689,35,35,head cabbage,head cabbage|custard apple|hair slide|wool|cauliflower,True
+535,hf_test_2678,13,13,buckeye,buckeye|pot|artichoke|acorn|strawberry,True
+536,hf_test_6154,24,24,bonnet,bonnet|bath towel|brassiere|electric ray|sleeping bag,False
+537,hf_test_8979,33,33,head cabbage,head cabbage|swab|cucumber|trilobite|zucchini,True
+538,hf_test_2886,14,14,broccoli,broccoli|head cabbage|sea urchin|bath towel|mitten,True
+539,hf_test_10521,36,36,mitten,mitten|broccoli|bath towel|poncho|head cabbage,True
+540,hf_test_9782,35,35,head cabbage,head cabbage|hair slide|knot|thimble|wool,True
+541,hf_test_1645,8,8,stole,stole|kimono|sock|tree frog|megalith,True
+542,hf_test_3713,15,15,acorn squash,acorn squash|bonnet|bell pepper|velvet|cucumber,True
+543,hf_test_6107,24,24,sleeping bag,sleeping bag|umbrella|quill|poncho|apron,False
+544,hf_test_5070,20,20,head cabbage,head cabbage|bath towel|broccoli|walking stick|cauliflower,True
+545,hf_test_1020,5,5,swab,swab|spindle|bonnet|broom|wool,False
+546,hf_test_5497,23,23,head cabbage,head cabbage|swab|sea urchin|pot|quill,True
+547,hf_test_135,1,1,broccoli,broccoli|pot|bath towel|bonnet|custard apple,True
+548,hf_test_7526,28,28,head cabbage,head cabbage|cauliflower|sleeping bag|swab|shower cap,True
+549,hf_test_8864,33,36,head cabbage,head cabbage|mitten|pot|broccoli|tabby,True
+550,hf_test_5408,21,21,head cabbage,head cabbage|sleeping bag|lacewing|leafhopper|chiton,True
+551,hf_test_8512,32,32,bonnet,bonnet|mitten|African chameleon|bath towel|strawberry,True
+552,hf_test_4447,16,16,hair slide,hair slide|African chameleon|American chameleon|sock|sea cucumber,True
+553,hf_test_7609,28,28,African chameleon,African chameleon|handkerchief|bonnet|tree frog|leafhopper,True
+554,hf_test_5901,24,24,leafhopper,leafhopper|bath towel|tree frog|doormat|purse,True
+555,hf_test_4426,16,16,bath towel,bath towel|leaf beetle|leafhopper|artichoke|ant,True
+556,hf_test_9397,35,35,head cabbage,head cabbage|hair slide|lacewing|quill|knot,True
+557,hf_test_4505,17,17,sundial,sundial|quill|hair slide|bonnet|mortarboard,False
+558,hf_test_283,2,2,head cabbage,head cabbage|buckeye|pot|tree frog|leafhopper,True
+559,hf_test_2326,12,12,handkerchief,handkerchief|pot|buckeye|head cabbage|tailed frog,True
+560,hf_test_3321,15,15,head cabbage,head cabbage|quill|custard apple|bath towel|sundial,True
+561,hf_test_9797,35,35,custard apple,custard apple|cucumber|pineapple|head cabbage|bell pepper,True
+562,hf_test_5628,24,24,bonnet,bonnet|electric ray|sweatshirt|poncho|bath towel,False
+563,hf_test_915,4,4,head cabbage,head cabbage|cucumber|tennis ball|sea urchin|umbrella,True
+564,hf_test_7163,27,27,head cabbage,head cabbage|cucumber|cauliflower|pot|zucchini,True
+565,hf_test_6691,25,25,broccoli,broccoli|bath towel|head cabbage|hair slide|mitten,True
+566,hf_test_10455,35,35,head cabbage,head cabbage|sleeping bag|quill|swab|velvet,True
+567,hf_test_9284,34,34,head cabbage,head cabbage|broccoli|cucumber|cauliflower|pot,True
+568,hf_test_7311,28,28,head cabbage,head cabbage|African chameleon|tree frog|tailed frog|cucumber,True
+569,hf_test_8306,31,31,African chameleon,African chameleon|pot|cucumber|head cabbage|lacewing,True
+570,hf_test_804,4,4,tennis ball,tennis ball|pick|head cabbage|leafhopper|acorn,True
+571,hf_test_5838,24,24,pick,pick|bonnet|bath towel|mask|handkerchief,False
+572,hf_test_10565,37,37,head cabbage,head cabbage|cucumber|sundial|bath towel|bonnet,True
+573,hf_test_1982,10,10,head cabbage,head cabbage|American chameleon|velvet|tree frog|ant,True
+574,hf_test_7166,27,27,head cabbage,head cabbage|tree frog|cucumber|zucchini|bath towel,True
+575,hf_test_3540,15,15,bonnet,bonnet|quill|bath towel|head cabbage|tennis ball,True
+576,hf_test_4644,18,18,custard apple,custard apple|bonnet|acorn squash|conch|sundial,True
+577,hf_test_8073,30,30,head cabbage,head cabbage|African chameleon|lacewing|bath towel|leafhopper,True
+578,hf_test_612,3,3,conch,conch|tick|stingray|electric ray|acorn,True
+579,hf_test_8467,32,32,head cabbage,head cabbage|cauliflower|African chameleon|tree frog|tailed frog,True
+580,hf_test_6167,24,24,bath towel,bath towel|leafhopper|apron|broccoli|lacewing,True
+581,hf_test_7284,28,28,head cabbage,head cabbage|umbrella|broccoli|bath towel|pot,True
+582,hf_test_1374,7,7,stole,stole|lacewing|sarong|balloon|fountain,False
+583,hf_test_10596,37,37,bonnet,bonnet|bath towel|African chameleon|broccoli|head cabbage,True
+584,hf_test_3795,15,15,cucumber,cucumber|pick|Granny Smith|conch|custard apple,True
+585,hf_test_1188,6,6,quill,quill|poncho|bonnet|bath towel|African chameleon,False
+586,hf_test_815,4,4,head cabbage,head cabbage|bath towel|cucumber|sundial|tennis ball,True
+587,hf_test_56,0,0,head cabbage,head cabbage|artichoke|leafhopper|tree frog|leaf beetle,True
+588,hf_test_5297,21,21,sleeping bag,sleeping bag|sundial|leafhopper|lacewing|head cabbage,True
+589,hf_test_2953,15,15,shower cap,shower cap|bonnet|parachute|head cabbage|bathing cap,True
+590,hf_test_2902,15,15,head cabbage,head cabbage|sulphur butterfly|quill|parachute|broom,True
+591,hf_test_10260,35,35,tennis ball,tennis ball|acorn squash|cucumber|head cabbage|parachute,True
+592,hf_test_6614,25,25,broccoli,broccoli|mitten|cucumber|African chameleon|leafhopper,True
+593,hf_test_2505,12,12,African chameleon,African chameleon|pot|buckeye|broccoli|head cabbage,True
+594,hf_test_4217,16,16,quill,quill|leafhopper|American chameleon|green lizard|pillow,True
+595,hf_test_5656,24,24,sleeping bag,sleeping bag|bath towel|bonnet|purse|handkerchief,False
+596,hf_test_7462,28,28,tailed frog,tailed frog|tree frog|cauliflower|African chameleon|head cabbage,True
+597,hf_test_2773,13,13,artichoke,artichoke|custard apple|head cabbage|buckeye|mitten,True
+598,hf_test_9860,35,35,bonnet,bonnet|cucumber|African chameleon|head cabbage|tabby,True
+599,hf_test_6269,24,24,head cabbage,head cabbage|bath towel|pot|sleeping bag|stole,True
+600,hf_test_5210,20,20,head cabbage,head cabbage|tree frog|tailed frog|broccoli|bath towel,True
+601,hf_test_1866,10,10,tree frog,tree frog|ear|American chameleon|green lizard|ant,True
+602,hf_test_9951,35,35,tennis ball,tennis ball|knot|bell pepper|coil|hair slide,True
+603,hf_test_6080,24,24,bath towel,bath towel|bonnet|sleeping bag|quill|walking stick,False
+604,hf_test_8386,31,31,sleeping bag,sleeping bag|head cabbage|sarong|bath towel|quill,True
+605,hf_test_10140,35,35,trilobite,trilobite|cucumber|chiton|head cabbage|lacewing,True
+606,hf_test_4926,19,19,bonnet,bonnet|velvet|sweatshirt|bath towel|handkerchief,False
+607,hf_test_937,5,5,bonnet,bonnet|head cabbage|custard apple|swab|diaper,True
+608,hf_test_10720,37,37,broccoli,broccoli|head cabbage|conch|swab|bath towel,True
+609,hf_test_5572,24,24,bonnet,bonnet|electric ray|pick|stingray|bath towel,False
+610,hf_test_7375,28,28,head cabbage,head cabbage|shower cap|cauliflower|custard apple|diaper,True
+611,hf_test_10462,36,36,mitten,mitten|head cabbage|trilobite|bath towel|sleeping bag,True
+612,hf_test_3408,15,15,quill,quill|tick|sundial|stingray|bonnet,False
+613,hf_test_2221,11,11,pot,pot|zucchini|cucumber|broccoli|cauliflower,True
+614,hf_test_7164,27,27,head cabbage,head cabbage|bonnet|cucumber|broccoli|bath towel,True
+615,hf_test_5428,22,22,leafhopper,leafhopper|lacewing|sundial|walking stick|apron,True
+616,hf_test_1637,8,8,sock,sock|stole|kimono|poncho|Christmas stocking,False
+617,hf_test_1823,9,9,stole,stole|zucchini|poncho|sarong|velvet,True
+618,hf_test_10489,36,36,paper towel,paper towel|quill|stole|bath towel|leatherback turtle,True
+619,hf_test_6875,25,25,leafhopper,leafhopper|lacewing|tennis ball|broccoli|cucumber,True
+620,hf_test_8938,33,33,bonnet,bonnet|African chameleon|head cabbage|mitten|tailed frog,True
+621,hf_test_6123,24,24,bonnet,bonnet|bath towel|bib|sulphur butterfly|stingray,False
+622,hf_test_5546,24,24,umbrella,umbrella|wool|bonnet|poncho|electric ray,False
+623,hf_test_4892,19,19,bath towel,bath towel|bonnet|diaper|handkerchief|electric ray,False
+624,hf_test_10758,37,37,broccoli,broccoli|artichoke|head cabbage|African chameleon|hair slide,True
+625,hf_test_8250,31,31,African chameleon,African chameleon|conch|electric ray|bath towel|tailed frog,False
+626,hf_test_5885,24,24,poncho,poncho|broccoli|handkerchief|bath towel|wool,True
+627,hf_test_8047,30,30,custard apple,custard apple|tennis ball|sulphur butterfly|acorn squash|head cabbage,True
+628,hf_test_2826,14,14,pot,pot|buckeye|broccoli|head cabbage|zucchini,True
+629,hf_test_4664,18,18,head cabbage,head cabbage|bath towel|cucumber|velvet|stole,True
+630,hf_test_10453,35,35,knot,knot|bonnet|mitten|head cabbage|hook,True
+631,hf_test_4521,17,17,bath towel,bath towel|sweatshirt|pillow|velvet|diaper,False
+632,hf_test_8799,33,33,head cabbage,head cabbage|broccoli|African chameleon|artichoke|cauliflower,True
+633,hf_test_7773,29,29,African chameleon,African chameleon|tailed frog|gyromitra|guacamole|custard apple,True
+634,hf_test_5732,24,24,bath towel,bath towel|sleeping bag|pick|stingray|umbrella,False
+635,hf_test_4507,17,17,missile,missile|cucumber|projectile|African chameleon|American chameleon,True
+636,hf_test_3737,15,15,sleeping bag,sleeping bag|conch|parachute|umbrella|velvet,False
+637,hf_test_8294,31,31,African chameleon,African chameleon|tree frog|artichoke|tailed frog|head cabbage,True
+638,hf_test_538,3,3,leafhopper,leafhopper|hair slide|head cabbage|broccoli|necklace,True
+639,hf_test_9775,35,35,spindle,spindle|knot|bonnet|coil|parachute,False
+640,hf_test_2209,11,11,broccoli,broccoli|strawberry|pot|bath towel|cucumber,True
+641,hf_test_4674,18,18,African chameleon,African chameleon|bonnet|walking stick|handkerchief|tree frog,True
+642,hf_test_1041,5,5,bonnet,bonnet|broom|shower cap|electric ray|cucumber,True
+643,hf_test_2964,15,15,cucumber,cucumber|tennis ball|head cabbage|custard apple|acorn squash,True
+644,hf_test_3608,15,15,sulphur butterfly,sulphur butterfly|custard apple|head cabbage|parachute|quill,True
+645,hf_test_10314,35,35,cucumber,cucumber|head cabbage|sock|trilobite|mitten,True
+646,hf_test_6894,25,25,broccoli,broccoli|leaf beetle|guacamole|weevil|cauliflower,True
+647,hf_test_2750,13,13,dishrag,dishrag|mitten|broccoli|custard apple|artichoke,True
+648,hf_test_7255,28,28,sock,sock|sea cucumber|mitten|handkerchief|flatworm,True
+649,hf_test_1545,8,8,kimono,kimono|breastplate|hook|cuirass|sock,False
+650,hf_test_7806,29,29,African chameleon,African chameleon|custard apple|tailed frog|tree frog|leafhopper,True
+651,hf_test_5973,24,24,sweatshirt,sweatshirt|head cabbage|goblet|parachute|sleeping bag,True
+652,hf_test_9316,34,34,cauliflower,cauliflower|head cabbage|broccoli|knot|bonnet,True
+653,hf_test_6556,25,25,broccoli,broccoli|mitten|head cabbage|handkerchief|bath towel,True
+654,hf_test_2895,15,15,bell pepper,bell pepper|cucumber|Granny Smith|handkerchief|acorn squash,True
+655,hf_test_2655,13,13,pot,pot|African chameleon|buckeye|broccoli|poncho,True
+656,hf_test_335,3,3,sleeping bag,sleeping bag|head cabbage|wool|diaper|bath towel,True
+657,hf_test_5956,24,24,electric ray,electric ray|stingray|bonnet|mortarboard|shovel,False
+658,hf_test_6676,25,25,leafhopper,leafhopper|leaf beetle|cucumber|weevil|lacewing,True
+659,hf_test_5787,24,24,bonnet,bonnet|bath towel|walking stick|sulphur butterfly|umbrella,False
+660,hf_test_10212,35,35,head cabbage,head cabbage|bell pepper|knot|coil|hair slide,True
+661,hf_test_9472,35,35,head cabbage,head cabbage|custard apple|acorn squash|hair slide|bonnet,True
+662,hf_test_3219,15,15,tennis ball,tennis ball|cucumber|Granny Smith|umbrella|bath towel,True
+663,hf_test_2255,11,11,buckeye,buckeye|pot|strawberry|acorn|quill,True
+664,hf_test_6789,25,25,broccoli,broccoli|buckeye|pot|head cabbage|artichoke,True
+665,hf_test_1681,9,9,pitcher,pitcher|vase|goblet|pop bottle|water jug,False
+666,hf_test_3458,15,15,acorn squash,acorn squash|tennis ball|bath towel|zucchini|bonnet,True
+667,hf_test_4446,16,16,zucchini,zucchini|hair slide|leafhopper|lacewing|tree frog,True
+668,hf_test_6961,26,26,sea cucumber,sea cucumber|buckeye|pot|feather boa|coral fungus,True
+669,hf_test_1099,5,5,custard apple,custard apple|bonnet|artichoke|diaper|head cabbage,True
+670,hf_test_10678,37,37,head cabbage,head cabbage|swab|stole|bonnet|cardigan,True
+671,hf_test_510,3,3,bonnet,bonnet|head cabbage|sleeping bag|cauliflower|diaper,True
+672,hf_test_3289,15,15,acorn,acorn|pick|quill|cucumber|sleeping bag,True
+673,hf_test_9869,35,35,tailed frog,tailed frog|head cabbage|sarong|tree frog|bath towel,True
+674,hf_test_5431,22,22,head cabbage,head cabbage|broccoli|bath towel|bonnet|umbrella,True
+675,hf_test_7794,29,29,bath towel,bath towel|tailed frog|head cabbage|bullfrog|tree frog,True
+676,hf_test_4912,19,19,head cabbage,head cabbage|sleeping bag|quill|velvet|shower cap,True
+677,hf_test_5026,20,20,custard apple,custard apple|tailed frog|cauliflower|artichoke|bullfrog,True
+678,hf_test_3695,15,15,shield,shield|acorn squash|Granny Smith|cucumber|handkerchief,True
+679,hf_test_7602,28,28,strawberry,strawberry|buckeye|head cabbage|tree frog|broccoli,True
+680,hf_test_7964,30,30,conch,conch|custard apple|tabby|African chameleon|vase,True
+681,hf_test_7664,29,29,head cabbage,head cabbage|bath towel|sleeping bag|diaper|conch,True
+682,hf_test_5872,24,24,bath towel,bath towel|wool|broccoli|purse|mortarboard,True
+683,hf_test_817,4,4,head cabbage,head cabbage|bath towel|sleeping bag|leafhopper|lacewing,True
+684,hf_test_5525,24,24,electric ray,electric ray|tick|leafhopper|sulphur butterfly|conch,True
+685,hf_test_1543,8,8,conch,conch|stole|sarong|poncho|pot,False
+686,hf_test_7158,27,27,cucumber,cucumber|head cabbage|zucchini|bath towel|bonnet,True
+687,hf_test_8020,30,30,banded gecko,banded gecko|African chameleon|conch|frilled lizard|electric ray,False
+688,hf_test_10159,35,35,bath towel,bath towel|sarong|bonnet|plastic bag|head cabbage,True
+689,hf_test_2809,13,13,broccoli,broccoli|mitten|tree frog|artichoke|mask,True
+690,hf_test_5721,24,24,bath towel,bath towel|poncho|handkerchief|stole|velvet,False
+691,hf_test_2725,13,13,broccoli,broccoli|buckeye|cauliflower|cucumber|pot,True
+692,hf_test_4054,16,16,lacewing,lacewing|sulphur butterfly|sleeping bag|bath towel|African chameleon,False
+693,hf_test_10827,37,37,head cabbage,head cabbage|broccoli|cauliflower|cucumber|pot,True
+694,hf_test_178,1,1,tennis ball,tennis ball|bonnet|walking stick|bath towel|custard apple,True
+695,hf_test_1427,8,8,cuirass,cuirass|breastplate|pitcher|conch|chiton,False
+696,hf_test_4055,16,16,velvet,velvet|cucumber|artichoke|zucchini|bath towel,True
+697,hf_test_6995,26,26,broccoli,broccoli|head cabbage|cauliflower|tailed frog|artichoke,True
+698,hf_test_3075,15,15,bell pepper,bell pepper|cucumber|acorn squash|bonnet|electric ray,True
+699,hf_test_9703,35,35,head cabbage,head cabbage|tabby|bell pepper|velvet|strawberry,True
+700,hf_test_84,0,0,bonnet,bonnet|custard apple|guacamole|sea cucumber|chiton,True
+701,hf_test_4413,16,16,rule,rule|conch|chiton|vase|isopod,False
+702,hf_test_6695,25,25,broccoli,broccoli|cucumber|pot|cauliflower|head cabbage,True
+703,hf_test_10469,36,36,head cabbage,head cabbage|tree frog|cauliflower|tailed frog|conch,True
+704,hf_test_9726,35,35,head cabbage,head cabbage|hair slide|bell pepper|cucumber|nematode,True
+705,hf_test_828,4,4,head cabbage,head cabbage|bath towel|leafhopper|sulphur butterfly|tree frog,True
+706,hf_test_8990,33,33,head cabbage,head cabbage|cauliflower|cucumber|plastic bag|velvet,True
+707,hf_test_7083,26,26,head cabbage,head cabbage|tree frog|broccoli|zucchini|bonnet,True
+708,hf_test_8310,31,31,electric ray,electric ray|bath towel|head cabbage|handkerchief|African chameleon,True
+709,hf_test_8753,32,32,bonnet,bonnet|bath towel|stingray|broccoli|electric ray,True
+710,hf_test_5350,21,21,tailed frog,tailed frog|bullfrog|African chameleon|bath towel|tree frog,True
+711,hf_test_3858,15,15,parachute,parachute|shower cap|handkerchief|pick|velvet,False
+712,hf_test_1554,8,8,fig,fig|sock|pinwheel|kimono|bannister,True
+713,hf_test_4422,16,16,Christmas stocking,Christmas stocking|sock|leafhopper|sea cucumber|tennis ball,True
+714,hf_test_4836,19,19,bonnet,bonnet|sweatshirt|bath towel|stingray|handkerchief,False
+715,hf_test_7134,27,27,bath towel,bath towel|head cabbage|pot|tree frog|broccoli,True
+716,hf_test_4152,16,16,African chameleon,African chameleon|leafhopper|banded gecko|American chameleon|green lizard,True
+717,hf_test_9352,34,34,head cabbage,head cabbage|broccoli|cauliflower|bonnet|mitten,True
+718,hf_test_5668,24,24,bath towel,bath towel|poncho|sweatshirt|handkerchief|apron,False
+719,hf_test_4160,16,16,sleeping bag,sleeping bag|sulphur butterfly|bath towel|parachute|diaper,False
+720,hf_test_159,1,1,stingray,stingray|electric ray|sweatshirt|poncho|bib,False
+721,hf_test_1116,5,5,head cabbage,head cabbage|bonnet|cucumber|diaper|shower cap,True
+722,hf_test_2670,13,13,buckeye,buckeye|mitten|broccoli|cauliflower|artichoke,True
+723,hf_test_10350,35,35,trilobite,trilobite|cucumber|head cabbage|chiton|coil,True
+724,hf_test_6347,24,24,bath towel,bath towel|poncho|purse|handkerchief|apron,False
+725,hf_test_3244,15,15,punching bag,punching bag|bonnet|ladle|buckeye|acorn,True
+726,hf_test_2663,13,13,broccoli,broccoli|hair slide|artichoke|tailed frog|cucumber,True
+727,hf_test_1326,7,7,African chameleon,African chameleon|custard apple|purse|sock|Christmas stocking,True
+728,hf_test_6134,24,24,bath towel,bath towel|bonnet|poncho|sweatshirt|broccoli,True
+729,hf_test_8302,31,31,conch,conch|African chameleon|lacewing|electric ray|leafhopper,True
+730,hf_test_5024,20,20,custard apple,custard apple|guacamole|chiton|artichoke|zucchini,True
+731,hf_test_2377,12,12,pot,pot|head cabbage|conch|handkerchief|African chameleon,True
+732,hf_test_225,1,1,walking stick,walking stick|tree frog|ant|broccoli|bath towel,True
+733,hf_test_9751,35,35,head cabbage,head cabbage|coil|bell pepper|knot|hair slide,True
+734,hf_test_475,3,3,broccoli,broccoli|quill|bath towel|head cabbage|conch,True
+735,hf_test_5288,21,21,head cabbage,head cabbage|bonnet|African chameleon|sundial|walking stick,True
+736,hf_test_2334,12,12,pot,pot|head cabbage|dishrag|cucumber|handkerchief,True
+737,hf_test_2267,11,11,buckeye,buckeye|strawberry|pot|acorn|broccoli,True
+738,hf_test_8158,30,30,tailed frog,tailed frog|African chameleon|tree frog|broccoli|bullfrog,True
+739,hf_test_4130,16,16,African chameleon,African chameleon|tree frog|American chameleon|green lizard|banded gecko,True
+740,hf_test_7955,30,30,African chameleon,African chameleon|bonnet|bath towel|trilobite|tailed frog,False
+741,hf_test_1049,5,5,head cabbage,head cabbage|bonnet|shower cap|artichoke|hair slide,True
+742,hf_test_578,3,3,bath towel,bath towel|leafhopper|tree frog|zucchini|pot,True
+743,hf_test_4657,18,18,African chameleon,African chameleon|electric ray|stingray|bonnet|hair slide,False
+744,hf_test_10077,35,35,head cabbage,head cabbage|bonnet|quill|goblet|knot,True
+745,hf_test_7692,29,29,leafhopper,leafhopper|chiton|lacewing|cicada|cucumber,True
+746,hf_test_10269,35,35,sulphur butterfly,sulphur butterfly|bonnet|golf ball|custard apple|hair slide,True
+747,hf_test_9605,35,35,tennis ball,tennis ball|maze|cucumber|broccoli|brain coral,True
+748,hf_test_7908,30,30,bath towel,bath towel|bonnet|head cabbage|African chameleon|tailed frog,True
+749,hf_test_4025,16,16,sulphur butterfly,sulphur butterfly|sleeping bag|parachute|bath towel|quill,False
+750,hf_test_1270,6,6,leafhopper,leafhopper|lacewing|quill|tennis ball|cicada,True
+751,hf_test_3209,15,15,sleeping bag,sleeping bag|quill|parachute|sulphur butterfly|stingray,False
+752,hf_test_10692,37,37,head cabbage,head cabbage|bath towel|quill|leafhopper|handkerchief,True
+753,hf_test_8796,33,33,head cabbage,head cabbage|cucumber|bath towel|bonnet|lacewing,True
+754,hf_test_4829,19,19,bath towel,bath towel|bonnet|umbrella|stingray|quill,False
+755,hf_test_4473,17,17,mitten,mitten|Christmas stocking|sock|quill|bow tie,False
+756,hf_test_453,3,3,bath towel,bath towel|leafhopper|head cabbage|quill|hair slide,True
+757,hf_test_4012,16,16,African chameleon,African chameleon|mitten|sock|zucchini|velvet,True
+758,hf_test_2143,11,11,pot,pot|buckeye|acorn|tree frog|strawberry,True
+759,hf_test_64,0,0,lacewing,lacewing|African chameleon|green lizard|American chameleon|ant,False
+760,hf_test_7545,28,28,artichoke,artichoke|custard apple|head cabbage|pineapple|buckeye,True
+761,hf_test_9331,34,34,head cabbage,head cabbage|trilobite|stole|cauliflower|sock,True
+762,hf_test_1139,5,5,velvet,velvet|bonnet|shower cap|cucumber|head cabbage,True
+763,hf_test_9291,34,34,bath towel,bath towel|head cabbage|conch|sweatshirt|broccoli,True
+764,hf_test_5620,24,24,umbrella,umbrella|sundial|mortarboard|bonnet|leafhopper,True
+765,hf_test_4453,16,16,lacewing,lacewing|African chameleon|hair slide|bath towel|pot,False
+766,hf_test_10716,37,37,head cabbage,head cabbage|leafhopper|sulphur butterfly|umbrella|tree frog,True
+767,hf_test_8758,32,32,head cabbage,head cabbage|African chameleon|conch|strawberry|cauliflower,True
+768,hf_test_2062,10,10,velvet,velvet|mosquito net|lacewing|bath towel|damselfly,False
+769,hf_test_8421,32,32,quill,quill|African chameleon|head cabbage|hair slide|leafhopper,True
+770,hf_test_5612,24,24,bath towel,bath towel|bonnet|mitten|sarong|sock,False
+771,hf_test_1913,10,10,grey whale,grey whale|nematode|great white shark|hammerhead|sandbar,False
+772,hf_test_7160,27,27,head cabbage,head cabbage|broccoli|tree frog|bath towel|pot,True
+773,hf_test_3517,15,15,head cabbage,head cabbage|sleeping bag|cucumber|bath towel|handkerchief,True
+774,hf_test_6210,24,24,umbrella,umbrella|apron|sleeping bag|bath towel|poncho,False
+775,hf_test_1259,6,6,umbrella,umbrella|quill|parachute|bath towel|tennis ball,False
+776,hf_test_8262,31,31,head cabbage,head cabbage|bonnet|cauliflower|sulphur butterfly|quill,True
+777,hf_test_3208,15,15,parachute,parachute|handkerchief|head cabbage|sulphur butterfly|sleeping bag,True
+778,hf_test_5728,24,24,bonnet,bonnet|doormat|poncho|bath towel|umbrella,False
+779,hf_test_10015,35,35,tennis ball,tennis ball|spindle|parachute|head cabbage|cucumber,True
+780,hf_test_7608,28,28,tailed frog,tailed frog|cucumber|tree frog|cauliflower|ear,True
+781,hf_test_10217,35,35,head cabbage,head cabbage|bonnet|handkerchief|mitten|velvet,True
+782,hf_test_315,3,3,sock,sock|head cabbage|lacewing|bath towel|sleeping bag,True
+783,hf_test_5092,20,20,custard apple,custard apple|tennis ball|chiton|cauliflower|African chameleon,True
+784,hf_test_1331,7,7,zucchini,zucchini|velvet|wool|pitcher|acorn squash,True
+785,hf_test_9150,34,34,head cabbage,head cabbage|bath towel|cauliflower|broccoli|swab,True
+786,hf_test_563,3,3,bonnet,bonnet|bath towel|sock|stole|mitten,False
+787,hf_test_423,3,3,bath towel,bath towel|lacewing|quill|ladle|hair slide,False
+788,hf_test_6009,24,24,bonnet,bonnet|bath towel|sundial|umbrella|lacewing,False
+789,hf_test_9773,35,35,acorn squash,acorn squash|head cabbage|bonnet|cucumber|bath towel,True
+790,hf_test_2849,14,14,broccoli,broccoli|cauliflower|tree frog|conch|mitten,True
+791,hf_test_3093,15,15,cucumber,cucumber|acorn squash|zucchini|umbrella|leafhopper,True
+792,hf_test_7675,29,29,head cabbage,head cabbage|broccoli|tailed frog|tree frog|bath towel,True
+793,hf_test_2272,11,11,pot,pot|artichoke|cucumber|pineapple|custard apple,True
+794,hf_test_1093,5,5,bonnet,bonnet|custard apple|head cabbage|cauliflower|electric ray,True
+795,hf_test_381,3,3,broom,broom|umbrella|bonnet|quill|bath towel,False
+796,hf_test_304,2,2,leafhopper,leafhopper|tennis ball|African chameleon|tree frog|lacewing,True
+797,hf_test_1915,10,10,head cabbage,head cabbage|Petri dish|mixing bowl|plate rack|bottlecap,True
+798,hf_test_10718,37,37,head cabbage,head cabbage|mitten|bath towel|cucumber|tree frog,True
+799,hf_test_2355,12,12,head cabbage,head cabbage|custard apple|cauliflower|broccoli|guacamole,True
+800,hf_test_3844,15,15,bonnet,bonnet|electric ray|poncho|stingray|bath towel,False
+801,hf_test_4615,18,18,head cabbage,head cabbage|bath towel|poncho|acorn squash|bonnet,True
+802,hf_test_8226,30,30,cauliflower,cauliflower|acorn|triceratops|frilled lizard|pot,True
+803,hf_test_4693,18,18,bell pepper,bell pepper|custard apple|bonnet|head cabbage|conch,True
+804,hf_test_7709,29,29,African chameleon,African chameleon|zucchini|bullfrog|broccoli|conch,True
+805,hf_test_6476,24,24,bath towel,bath towel|sleeping bag|pick|lacewing|handkerchief,False
+806,hf_test_9768,35,35,head cabbage,head cabbage|wool|knot|handkerchief|hair slide,True
+807,hf_test_5604,24,24,sock,sock|stole|bath towel|poncho|handkerchief,False
+808,hf_test_2090,11,11,zucchini,zucchini|strawberry|cucumber|buckeye|broccoli,True
+809,hf_test_747,4,4,head cabbage,head cabbage|bath towel|zucchini|walking stick|cucumber,True
+810,hf_test_1436,8,8,goblet,goblet|conch|electric ray|strawberry|balloon,True
+811,hf_test_3315,15,15,punching bag,punching bag|acorn squash|umbrella|bath towel|chime,True
+812,hf_test_7068,26,26,custard apple,custard apple|pot|bonnet|strawberry|buckeye,True
+813,hf_test_3613,15,15,electric ray,electric ray|bonnet|quill|Granny Smith|stingray,False
+814,hf_test_145,1,1,pot,pot|strawberry|buckeye|tree frog|broccoli,True
+815,hf_test_8410,31,31,African chameleon,African chameleon|pot|hair slide|hip|banded gecko,False
+816,hf_test_3956,15,15,quill,quill|umbrella|parachute|bonnet|bath towel,False
+817,hf_test_5607,24,24,bath towel,bath towel|head cabbage|broccoli|sleeping bag|apron,True
+818,hf_test_3421,15,15,velvet,velvet|parachute|head cabbage|tennis ball|cucumber,True
+819,hf_test_5503,23,23,head cabbage,head cabbage|sea urchin|swab|quill|cucumber,True
+820,hf_test_6699,25,25,poncho,poncho|mitten|bonnet|broccoli|swab,True
+821,hf_test_8589,32,32,African chameleon,African chameleon|tree frog|bullfrog|electric ray|tailed frog,True
+822,hf_test_8867,33,33,head cabbage,head cabbage|quill|bonnet|trilobite|pot,True
+823,hf_test_6205,24,24,bath towel,bath towel|bonnet|electric ray|stingray|pick,False
+824,hf_test_1572,8,8,stole,stole|poncho|cuirass|breastplate|conch,False
+825,hf_test_6596,25,25,leafhopper,leafhopper|leaf beetle|cucumber|slug|tree frog,True
+826,hf_test_231,1,1,stingray,stingray|electric ray|broccoli|African chameleon|diaper,True
+827,hf_test_9493,35,35,head cabbage,head cabbage|bonnet|cauliflower|quill|coil,True
+828,hf_test_4081,16,16,African chameleon,African chameleon|American chameleon|green lizard|leafhopper|banded gecko,True
+829,hf_test_6041,24,24,stole,stole|bonnet|sock|bath towel|wool,False
+830,hf_test_3026,15,15,electric ray,electric ray|bonnet|Granny Smith|quill|handkerchief,False
+831,hf_test_8653,32,32,cauliflower,cauliflower|tree frog|leafhopper|buckeye|hair slide,True
+832,hf_test_2507,12,12,head cabbage,head cabbage|pot|broccoli|swab|buckeye,True
+833,hf_test_9601,35,35,African chameleon,African chameleon|head cabbage|bonnet|cucumber|paper towel,True
+834,hf_test_609,3,3,bath towel,bath towel|tennis ball|head cabbage|sulphur butterfly|leafhopper,True
+835,hf_test_1942,10,10,mosquito net,mosquito net|green lizard|zucchini|ear|tree frog,True
+836,hf_test_6678,25,25,mitten,mitten|flatworm|poncho|handkerchief|hair slide,False
+837,hf_test_6166,24,24,handkerchief,handkerchief|velvet|bath towel|acorn squash|head cabbage,True
+838,hf_test_974,5,5,sleeping bag,sleeping bag|mitten|velvet|cucumber|wool,True
+839,hf_test_773,4,4,leafhopper,leafhopper|tennis ball|lacewing|leaf beetle|head cabbage,True
+840,hf_test_10189,35,35,head cabbage,head cabbage|mitten|hair slide|swab|bonnet,True
+841,hf_test_6683,25,25,leafhopper,leafhopper|leaf beetle|slug|weevil|common newt,True
+842,hf_test_5312,21,21,shower cap,shower cap|sundial|jigsaw puzzle|head cabbage|purse,True
+843,hf_test_173,1,1,broccoli,broccoli|tree frog|tennis ball|ant|artichoke,True
+844,hf_test_3781,15,15,tennis ball,tennis ball|pick|lemon|sulphur butterfly|head cabbage,True
+845,hf_test_6912,26,26,head cabbage,head cabbage|broccoli|guacamole|dishrag|pizza,True
+846,hf_test_3475,15,15,acorn squash,acorn squash|cucumber|bonnet|bell pepper|conch,True
+847,hf_test_4159,16,16,leafhopper,leafhopper|lacewing|acorn|leaf beetle|ant,True
+848,hf_test_1896,10,10,tree frog,tree frog|zucchini|tailed frog|American chameleon|ant,True
+849,hf_test_10458,36,36,lacewing,lacewing|leafhopper|cucumber|head cabbage|bath towel,True
+850,hf_test_5154,20,20,artichoke,artichoke|head cabbage|broccoli|custard apple|tree frog,True
+851,hf_test_10738,37,37,leafhopper,leafhopper|sulphur butterfly|tree frog|tennis ball|broccoli,True
+852,hf_test_97,0,0,strawberry,strawberry|custard apple|guacamole|bonnet|quill,True
+853,hf_test_4204,16,16,artichoke,artichoke|zucchini|custard apple|pot|strawberry,True
+854,hf_test_9061,33,33,quill,quill|bonnet|pot|swab|African chameleon,False
+855,hf_test_9267,34,34,bonnet,bonnet|bath towel|broccoli|mitten|head cabbage,True
+856,hf_test_4443,16,16,banded gecko,banded gecko|sea cucumber|hair slide|stinkhorn|starfish,True
+857,hf_test_1869,10,10,ant,ant|stingray|tick|rain barrel|nematode,False
+858,hf_test_6907,25,25,poncho,poncho|mitten|guacamole|pot|broccoli,True
+859,hf_test_548,3,3,quill,quill|lacewing|walking stick|tennis ball|head cabbage,True
+860,hf_test_6849,25,25,poncho,poncho|mitten|broccoli|stole|cardigan,True
+861,hf_test_2375,12,12,head cabbage,head cabbage|broccoli|conch|sea urchin|cauliflower,True
+862,hf_test_10244,35,35,African chameleon,African chameleon|head cabbage|stole|poncho|bonnet,True
+863,hf_test_3508,15,15,cucumber,cucumber|sulphur butterfly|acorn squash|shield|shower cap,True
+864,hf_test_1468,8,8,sundial,sundial|umbrella|fountain|mosquito net|pinwheel,False
+865,hf_test_7222,28,28,head cabbage,head cabbage|sleeping bag|bath towel|strawberry|wool,True
+866,hf_test_8097,30,30,American chameleon,American chameleon|green lizard|African chameleon|tree frog|loggerhead,True
+867,hf_test_2999,15,15,Granny Smith,Granny Smith|quill|cucumber|shield|conch,True
+868,hf_test_9013,33,33,broccoli,broccoli|tree frog|bonnet|African chameleon|head cabbage,True
+869,hf_test_3571,15,15,cucumber,cucumber|pick|parachute|paddle|acorn squash,True
+870,hf_test_8338,31,31,head cabbage,head cabbage|cucumber|zucchini|swab|African chameleon,True
+871,hf_test_7555,28,28,tree frog,tree frog|head cabbage|tailed frog|electric ray|mud turtle,True
+872,hf_test_2241,11,11,pot,pot|buckeye|strawberry|guacamole|cucumber,True
+873,hf_test_5580,24,24,bath towel,bath towel|stingray|bonnet|sleeping bag|shower cap,False
+874,hf_test_4895,19,19,bath towel,bath towel|diaper|sweatshirt|bonnet|broccoli,True
+875,hf_test_4769,19,19,bath towel,bath towel|sleeping bag|sweatshirt|pick|apron,False
+876,hf_test_9385,34,34,head cabbage,head cabbage|broccoli|mitten|pot|cauliflower,True
+877,hf_test_9454,35,35,head cabbage,head cabbage|bell pepper|spindle|acorn squash|parachute,True
+878,hf_test_6776,25,25,broccoli,broccoli|poncho|cauliflower|head cabbage|mitten,True
+879,hf_test_1182,6,6,walking stick,walking stick|quill|pot|bath towel|envelope,False
+880,hf_test_5903,24,24,bath towel,bath towel|bonnet|stingray|mitten|wool,False
+881,hf_test_8395,31,31,African chameleon,African chameleon|quill|hair slide|banded gecko|green lizard,False
+882,hf_test_4280,16,16,sock,sock|Christmas stocking|hair slide|handkerchief|bow tie,False
+883,hf_test_9376,34,34,head cabbage,head cabbage|cucumber|broccoli|sundial|bonnet,True
+884,hf_test_5597,24,24,bonnet,bonnet|bath towel|stingray|cucumber|tree frog,True
+885,hf_test_1757,9,9,broom,broom|stole|sock|overskirt|mitten,False
+886,hf_test_9403,35,35,parachute,parachute|hair slide|head cabbage|tennis ball|trilobite,True
+887,hf_test_6106,24,24,broccoli,broccoli|bath towel|poncho|umbrella|walking stick,True
+888,hf_test_3105,15,15,pick,pick|parachute|handkerchief|tennis ball|velvet,False
+889,hf_test_9555,35,35,head cabbage,head cabbage|bonnet|shower cap|wool|sleeping bag,True
+890,hf_test_9410,35,35,head cabbage,head cabbage|coil|hair slide|swab|spindle,True
+891,hf_test_4104,16,16,banana,banana|hair slide|American chameleon|sea cucumber|nematode,True
+892,hf_test_9222,34,34,head cabbage,head cabbage|sleeping bag|swab|cauliflower|diaper,True
+893,hf_test_141,1,1,broccoli,broccoli|African chameleon|leafhopper|ant|sweatshirt,True
+894,hf_test_7695,29,29,bath towel,bath towel|African chameleon|bonnet|tailed frog|sulphur butterfly,False
+895,hf_test_6117,24,24,shower cap,shower cap|sleeping bag|bonnet|sundial|bath towel,False
+896,hf_test_615,3,3,quill,quill|bath towel|hair slide|swab|broccoli,True
+897,hf_test_2861,14,14,broccoli,broccoli|pot|buckeye|leafhopper|zucchini,True
+898,hf_test_5584,24,24,bath towel,bath towel|bonnet|sleeping bag|mitten|sock,False
+899,hf_test_6751,25,25,buckeye,buckeye|African chameleon|guacamole|acorn|sulphur butterfly,True
+900,hf_test_10476,36,36,African chameleon,African chameleon|tree frog|tailed frog|green lizard|leafhopper,True
+901,hf_test_7451,28,28,broccoli,broccoli|head cabbage|cauliflower|bath towel|strawberry,True
+902,hf_test_3846,15,15,Granny Smith,Granny Smith|tennis ball|pick|shower cap|shield,False
+903,hf_test_7316,28,28,head cabbage,head cabbage|pot|sleeping bag|bath towel|bonnet,True
+904,hf_test_2336,12,12,pot,pot|handkerchief|strawberry|broccoli|buckeye,True
+905,hf_test_132,1,1,tree frog,tree frog|ant|leafhopper|walking stick|cucumber,True
+906,hf_test_3181,15,15,electric ray,electric ray|stingray|gong|pick|chime,False
+907,hf_test_5875,24,24,sundial,sundial|head cabbage|umbrella|trilobite|shower cap,True
+908,hf_test_8481,32,32,leafhopper,leafhopper|hair slide|African chameleon|tree frog|broom,True
+909,hf_test_5207,20,20,broccoli,broccoli|apron|tree frog|cucumber|bath towel,True
+910,hf_test_5103,20,20,sulphur butterfly,sulphur butterfly|tennis ball|head cabbage|broccoli|leafhopper,True
+911,hf_test_6764,25,25,mitten,mitten|broccoli|poncho|bonnet|necklace,True
+912,hf_test_6182,24,24,bath towel,bath towel|head cabbage|sleeping bag|broccoli|pick,True
+913,hf_test_6803,25,25,mitten,mitten|leafhopper|guacamole|pot|cucumber,True
+914,hf_test_4855,19,19,walking stick,walking stick|leafhopper|leaf beetle|bath towel|cabbage butterfly,True
+915,hf_test_8962,33,33,head cabbage,head cabbage|cauliflower|swab|trilobite|quill,True
+916,hf_test_10134,35,35,head cabbage,head cabbage|cauliflower|custard apple|tennis ball|guacamole,True
+917,hf_test_1688,9,9,zucchini,zucchini|acorn squash|cucumber|lacewing|tree frog,True
+918,hf_test_4214,16,16,artichoke,artichoke|custard apple|diaper|bath towel|bullfrog,True
+919,hf_test_10821,37,37,apron,apron|handkerchief|bath towel|leafhopper|umbrella,True
+920,hf_test_3283,15,15,head cabbage,head cabbage|shower cap|sleeping bag|umbrella|plastic bag,True
+921,hf_test_9899,35,35,knot,knot|coil|wool|hair slide|mitten,False
+922,hf_test_5714,24,24,poncho,poncho|broccoli|wool|bath towel|bonnet,True
+923,hf_test_9087,33,33,mitten,mitten|sock|bonnet|electric ray|conch,False
+924,hf_test_4626,18,18,bath towel,bath towel|stingray|electric ray|conch|bullfrog,False
+925,hf_test_4777,19,19,bath towel,bath towel|bonnet|velvet|stole|sock,False
+926,hf_test_270,2,2,strawberry,strawberry|tree frog|artichoke|handkerchief|head cabbage,True
+927,hf_test_8820,33,33,tree frog,tree frog|head cabbage|sea cucumber|broccoli|trilobite,True
+928,hf_test_4194,16,16,hair slide,hair slide|pencil box|ocarina|cleaver|banana,True
+929,hf_test_69,0,0,pot,pot|acorn|broccoli|zucchini|tree frog,True
+930,hf_test_5383,21,21,bonnet,bonnet|tree frog|bath towel|lacewing|head cabbage,True
+931,hf_test_7404,28,28,head cabbage,head cabbage|cucumber|sundial|sleeping bag|bath towel,True
+932,hf_test_5340,21,21,leafhopper,leafhopper|stingray|lacewing|electric ray|African chameleon,True
+933,hf_test_6193,24,24,bath towel,bath towel|handkerchief|tree frog|head cabbage|broccoli,True
+934,hf_test_10372,35,35,cucumber,cucumber|bell pepper|African chameleon|tabby|acorn squash,True
+935,hf_test_9027,33,33,head cabbage,head cabbage|cauliflower|cucumber|broccoli|zucchini,True
+936,hf_test_4817,19,19,sleeping bag,sleeping bag|diaper|velvet|bonnet|sweatshirt,False
+937,hf_test_10228,35,35,head cabbage,head cabbage|custard apple|spindle|goblet|bonnet,True
+938,hf_test_4218,16,16,parachute,parachute|knot|American chameleon|swab|green mamba,False
+939,hf_test_9727,35,35,bonnet,bonnet|head cabbage|bath towel|handkerchief|lacewing,True
+940,hf_test_6847,25,25,leafhopper,leafhopper|leaf beetle|weevil|ladybug|fly,True
+941,hf_test_9857,35,35,bath towel,bath towel|head cabbage|sleeping bag|velvet|quill,True
+942,hf_test_6374,24,24,bath towel,bath towel|bonnet|stingray|poncho|sleeping bag,False
+943,hf_test_8984,33,33,head cabbage,head cabbage|stole|cucumber|velvet|cauliflower,True
+944,hf_test_6394,24,24,umbrella,umbrella|bonnet|wool|poncho|parachute,False
+945,hf_test_10028,35,35,head cabbage,head cabbage|bonnet|knot|cucumber|bath towel,True
+946,hf_test_9239,34,34,sundial,sundial|bath towel|broccoli|head cabbage|strawberry,True
+947,hf_test_9417,35,35,head cabbage,head cabbage|sleeping bag|cauliflower|swab|tailed frog,True
+948,hf_test_6168,24,24,bath towel,bath towel|bonnet|sleeping bag|trilobite|shower cap,False
+949,hf_test_709,4,4,head cabbage,head cabbage|sleeping bag|cucumber|shower cap|trilobite,True
+950,hf_test_6861,25,25,broccoli,broccoli|jigsaw puzzle|pot|poncho|starfish,True
+951,hf_test_2141,11,11,pot,pot|buckeye|strawberry|head cabbage|cucumber,True
+952,hf_test_2661,13,13,African chameleon,African chameleon|buckeye|purse|sea urchin|acorn,True
+953,hf_test_4758,19,19,bath towel,bath towel|bonnet|diaper|velvet|handkerchief,False
+954,hf_test_9373,34,34,head cabbage,head cabbage|broccoli|swab|bonnet|artichoke,True
+955,hf_test_9794,35,35,head cabbage,head cabbage|parachute|quill|bonnet|bath towel,True
+956,hf_test_3983,15,15,quill,quill|bonnet|head cabbage|broom|artichoke,True
+957,hf_test_9822,35,35,trilobite,trilobite|cucumber|tabby|chiton|head cabbage,True
+958,hf_test_2561,12,12,conch,conch|pot|African chameleon|mitten|umbrella,False
+959,hf_test_6694,25,25,cucumber,cucumber|mitten|purse|bib|broccoli,True
+960,hf_test_4606,18,18,head cabbage,head cabbage|vase|handkerchief|velvet|bell pepper,True
+961,hf_test_8157,30,30,tailed frog,tailed frog|tree frog|African chameleon|bullfrog|conch,True
+962,hf_test_8035,30,30,electric ray,electric ray|mitten|handkerchief|stole|hair slide,False
+963,hf_test_5832,24,24,bonnet,bonnet|bath towel|purse|broccoli|pick,True
+964,hf_test_2364,12,12,pot,pot|broccoli|head cabbage|strawberry|conch,True
+965,hf_test_6916,26,26,pot,pot|African chameleon|acorn|buckeye|chiton,True
+966,hf_test_8438,32,32,conch,conch|African chameleon|electric ray|bullfrog|mitten,False
+967,hf_test_6895,25,25,broccoli,broccoli|cauliflower|head cabbage|mitten|hair slide,True
+968,hf_test_2767,13,13,artichoke,artichoke|custard apple|buckeye|African chameleon|broccoli,True
+969,hf_test_2490,12,12,broccoli,broccoli|pot|jigsaw puzzle|guacamole|dishrag,True
+970,hf_test_509,3,3,broccoli,broccoli|head cabbage|bath towel|cauliflower|quill,True
+971,hf_test_6235,24,24,broccoli,broccoli|bonnet|sundial|handkerchief|trilobite,True
+972,hf_test_4174,16,16,head cabbage,head cabbage|chiton|cucumber|sleeping bag|artichoke,True
+973,hf_test_8535,32,32,tree frog,tree frog|broccoli|conch|bullfrog|electric ray,True
+974,hf_test_2187,11,11,pot,pot|head cabbage|walking stick|swab|buckeye,True
+975,hf_test_10148,35,35,head cabbage,head cabbage|wool|hair slide|bonnet|trilobite,True
+976,hf_test_9721,35,35,mitten,mitten|knot|broccoli|head cabbage|swab,True
+977,hf_test_6411,24,24,bath towel,bath towel|sleeping bag|bonnet|handkerchief|velvet,False
+978,hf_test_8821,33,33,head cabbage,head cabbage|cucumber|zucchini|broccoli|swab,True
+979,hf_test_4286,16,16,lacewing,lacewing|quill|sleeping bag|walking stick|leafhopper,True
+980,hf_test_5842,24,24,sleeping bag,sleeping bag|bonnet|shower cap|head cabbage|bath towel,True
+981,hf_test_5922,24,24,bath towel,bath towel|bonnet|poncho|apron|sock,False
+982,hf_test_6257,24,24,umbrella,umbrella|broccoli|envelope|sundial|poncho,True
+983,hf_test_9637,35,35,tennis ball,tennis ball|coil|fig|acorn|hair slide,True
+984,hf_test_1184,6,6,head cabbage,head cabbage|umbrella|tennis ball|lemon|custard apple,True
+985,hf_test_464,3,3,bath towel,bath towel|head cabbage|wool|mitten|pick,True
+986,hf_test_175,1,1,broccoli,broccoli|walking stick|tennis ball|leafhopper|head cabbage,True
+987,hf_test_6507,24,24,stingray,stingray|bath towel|handkerchief|bonnet|electric ray,False
+988,hf_test_9465,35,35,head cabbage,head cabbage|swab|knot|plastic bag|tailed frog,True
+989,hf_test_4730,19,19,bath towel,bath towel|bonnet|velvet|quill|walking stick,False
+990,hf_test_6236,24,24,bonnet,bonnet|sleeping bag|bath towel|bib|poncho,False
+991,hf_test_932,4,4,head cabbage,head cabbage|leafhopper|lacewing|cucumber|sundial,True
+992,hf_test_7058,26,26,broccoli,broccoli|dishrag|head cabbage|sea urchin|wool,True
+993,hf_test_7885,30,30,African chameleon,African chameleon|tailed frog|tree frog|bullfrog|bath towel,True
+994,hf_test_1816,9,9,cucumber,cucumber|swab|nematode|zucchini|broom,True
+995,hf_test_8132,30,30,handkerchief,handkerchief|diaper|bath towel|velvet|conch,False
+996,hf_test_1983,10,10,fountain,fountain|velvet|wig|dam|wool,False
+997,hf_test_1987,10,10,tree frog,tree frog|velvet|zucchini|dam|green lizard,True
+998,hf_test_2892,14,14,broccoli,broccoli|buckeye|acorn|leafhopper|leaf beetle,True
+999,hf_test_7490,28,28,African chameleon,African chameleon|tree frog|tailed frog|triceratops|mitten,True
+1000,hf_test_6412,24,24,bath towel,bath towel|wool|purse|bonnet|wallet,False
+1001,hf_test_4655,18,18,sleeping bag,sleeping bag|velvet|stingray|diaper|apron,False
+1002,hf_test_3479,15,15,acorn squash,acorn squash|velvet|cucumber|bell pepper|handkerchief,True
+1003,hf_test_7355,28,28,head cabbage,head cabbage|pot|strawberry|quill|handkerchief,True
+1004,hf_test_5742,24,24,bath towel,bath towel|broccoli|head cabbage|sundial|umbrella,True
+1005,hf_test_3723,15,15,acorn squash,acorn squash|cucumber|bell pepper|Granny Smith|zucchini,True
+1006,hf_test_1302,6,6,tennis ball,tennis ball|walking stick|bath towel|broccoli|buckeye,True
+1007,hf_test_7967,30,30,conch,conch|African chameleon|electric ray|custard apple|vase,True
+1008,hf_test_5893,24,24,bath towel,bath towel|apron|sundial|head cabbage|sock,True
+1009,hf_test_8086,30,30,tree frog,tree frog|cauliflower|tailed frog|American chameleon|banded gecko,True
+1010,hf_test_6214,24,24,bonnet,bonnet|stingray|sleeping bag|electric ray|purse,False
+1011,hf_test_7838,29,29,tailed frog,tailed frog|tree frog|African chameleon|handkerchief|artichoke,True
+1012,hf_test_10603,37,37,walking stick,walking stick|African chameleon|tree frog|head cabbage|cucumber,True
+1013,hf_test_5104,20,20,artichoke,artichoke|custard apple|tailed frog|African chameleon|tree frog,True
+1014,hf_test_8458,32,32,tailed frog,tailed frog|tree frog|broccoli|bullfrog|conch,True
+1015,hf_test_5000,19,19,bath towel,bath towel|bonnet|velvet|diaper|acorn squash,True
+1016,hf_test_5406,21,21,head cabbage,head cabbage|sleeping bag|shower cap|leafhopper|pick,True
+1017,hf_test_9840,35,35,head cabbage,head cabbage|hair slide|bonnet|shower cap|thimble,True
+1018,hf_test_9073,33,33,trilobite,trilobite|cucumber|head cabbage|chiton|lacewing,True
+1019,hf_test_1410,7,7,stole,stole|lacewing|sarong|broom|jigsaw puzzle,False
+1020,hf_test_9789,35,35,head cabbage,head cabbage|acorn squash|custard apple|cucumber|bell pepper,True
+1021,hf_test_573,3,3,quill,quill|hair slide|broom|pot|swab,False
+1022,hf_test_2908,15,15,head cabbage,head cabbage|cucumber|shower cap|pick|lemon,True
+1023,hf_test_8646,32,32,bonnet,bonnet|sulphur butterfly|diaper|head cabbage|mitten,True
+1024,hf_test_7761,29,29,head cabbage,head cabbage|bonnet|shower cap|paper towel|handkerchief,True
+1025,hf_test_5328,21,21,sundial,sundial|shield|head cabbage|leafhopper|jigsaw puzzle,True
+1026,hf_test_6126,24,24,bath towel,bath towel|doormat|sleeping bag|zucchini|cucumber,True
+1027,hf_test_2568,12,12,head cabbage,head cabbage|pot|cucumber|broccoli|zucchini,True
+1028,hf_test_9039,33,33,sleeping bag,sleeping bag|head cabbage|tick|bonnet|bath towel,True
+1029,hf_test_4791,19,19,bonnet,bonnet|sock|bath towel|stole|head cabbage,True
+1030,hf_test_4963,19,19,sleeping bag,sleeping bag|bath towel|velvet|head cabbage|shower cap,True
+1031,hf_test_2057,10,10,mosquito net,mosquito net|tree frog|velvet|wolf spider|ant,True
+1032,hf_test_1865,10,10,hammerhead,hammerhead|water snake|dugong|tree frog|stingray,True
+1033,hf_test_2387,12,12,head cabbage,head cabbage|buckeye|pot|strawberry|cucumber,True
+1034,hf_test_10750,37,37,head cabbage,head cabbage|cauliflower|swab|cucumber|bonnet,True
+1035,hf_test_10638,37,37,broccoli,broccoli|stole|bonnet|cucumber|bath towel,True
+1036,hf_test_6968,26,26,broccoli,broccoli|tree frog|head cabbage|tailed frog|cauliflower,True
+1037,hf_test_2806,13,13,buckeye,buckeye|hair slide|custard apple|guacamole|artichoke,True
+1038,hf_test_6298,24,24,bath towel,bath towel|pick|bonnet|tennis ball|wool,False
+1039,hf_test_5021,20,20,tree frog,tree frog|broccoli|bonnet|cucumber|leafhopper,True
+1040,hf_test_9924,35,35,pot,pot|cucumber|cauliflower|head cabbage|custard apple,True
+1041,hf_test_8829,33,33,head cabbage,head cabbage|cucumber|pot|cauliflower|sarong,True
+1042,hf_test_532,3,3,quill,quill|head cabbage|swab|broccoli|walking stick,True
+1043,hf_test_4017,16,16,necklace,necklace|banded gecko|green lizard|American chameleon|mortar,False
+1044,hf_test_2510,12,12,African chameleon,African chameleon|poncho|conch|buckeye|strawberry,True
+1045,hf_test_2695,13,13,head cabbage,head cabbage|custard apple|artichoke|cauliflower|strawberry,True
+1046,hf_test_9209,34,34,bath towel,bath towel|broccoli|bonnet|hair slide|cucumber,True
+1047,hf_test_4866,19,19,bath towel,bath towel|vase|cucumber|head cabbage|sweatshirt,True
+1048,hf_test_7623,28,28,head cabbage,head cabbage|buckeye|cauliflower|pot|artichoke,True
+1049,hf_test_10830,37,37,bath towel,bath towel|bonnet|stole|swab|broccoli,True
+1050,hf_test_4840,19,19,bath towel,bath towel|bonnet|diaper|sleeping bag|velvet,False
+1051,hf_test_1196,6,6,tennis ball,tennis ball|broccoli|umbrella|leafhopper|tree frog,True
+1052,hf_test_10804,37,37,sleeping bag,sleeping bag|head cabbage|leafhopper|lacewing|tree frog,True
+1053,hf_test_7201,27,27,head cabbage,head cabbage|swab|bath towel|pot|handkerchief,True
+1054,hf_test_10463,36,36,head cabbage,head cabbage|mitten|quill|lacewing|pot,True
+1055,hf_test_9248,34,34,head cabbage,head cabbage|conch|tailed frog|bullfrog|broccoli,True
+1056,hf_test_4990,19,19,sleeping bag,sleeping bag|bath towel|head cabbage|sweatshirt|bonnet,True
+1057,hf_test_7710,29,29,bath towel,bath towel|bonnet|tailed frog|acorn squash|African chameleon,True
+1058,hf_test_435,3,3,tennis ball,tennis ball|walking stick|broccoli|pot|buckeye,True
+1059,hf_test_4385,16,16,bonnet,bonnet|quill|sulphur butterfly|parachute|buckeye,False
+1060,hf_test_9618,35,35,bonnet,bonnet|bell pepper|knot|mitten|handkerchief,True
+1061,hf_test_1241,6,6,leafhopper,leafhopper|broccoli|bath towel|doormat|pot,True
+1062,hf_test_1417,8,8,abaya,abaya|gown|cloak|stole|overskirt,False
+1063,hf_test_1149,6,6,broccoli,broccoli|leafhopper|head cabbage|leaf beetle|zucchini,True
+1064,hf_test_3548,15,15,Granny Smith,Granny Smith|head cabbage|tennis ball|lemon|shield,True
+1065,hf_test_8377,31,31,African chameleon,African chameleon|head cabbage|bonnet|tailed frog|mitten,True
+1066,hf_test_2627,13,13,mitten,mitten|sock|dishrag|bonnet|wool,False
+1067,hf_test_1035,5,5,bonnet,bonnet|broom|custard apple|spindle|shower cap,True
+1068,hf_test_7251,28,28,bonnet,bonnet|goblet|conch|head cabbage|African chameleon,True
+1069,hf_test_3427,15,15,tennis ball,tennis ball|acorn squash|bonnet|sleeping bag|bath towel,True
+1070,hf_test_553,3,3,broccoli,broccoli|bath towel|hook|tennis ball|quill,True
+1071,hf_test_2161,11,11,head cabbage,head cabbage|strawberry|walking stick|buckeye|pot,True
+1072,hf_test_9786,35,35,head cabbage,head cabbage|hair slide|spindle|wool|acorn squash,True
+1073,hf_test_2140,11,11,broccoli,broccoli|zucchini|tree frog|buckeye|strawberry,True
+1074,hf_test_7249,28,28,head cabbage,head cabbage|strawberry|sundial|cauliflower|buckeye,True
+1075,hf_test_10119,35,35,bonnet,bonnet|cucumber|head cabbage|sleeping bag|bell pepper,True
+1076,hf_test_8178,30,30,tennis ball,tennis ball|sulphur butterfly|tick|head cabbage|lemon,True
+1077,hf_test_6287,24,24,bath towel,bath towel|sock|mitten|lacewing|stole,False
+1078,hf_test_8148,30,30,frilled lizard,frilled lizard|tailed frog|conch|triceratops|tree frog,True
+1079,hf_test_5672,24,24,bath towel,bath towel|sweatshirt|broccoli|poncho|handkerchief,True
+1080,hf_test_4555,18,18,head cabbage,head cabbage|bonnet|sleeping bag|cauliflower|shower cap,True
+1081,hf_test_3228,15,15,head cabbage,head cabbage|tennis ball|pick|sulphur butterfly|quill,True
+1082,hf_test_5110,20,20,artichoke,artichoke|bullfrog|tree frog|tailed frog|broccoli,True
+1083,hf_test_5412,21,21,head cabbage,head cabbage|bonnet|broccoli|African chameleon|trilobite,True
+1084,hf_test_9687,35,35,head cabbage,head cabbage|African chameleon|tree frog|cauliflower|cucumber,True
+1085,hf_test_10515,36,36,tailed frog,tailed frog|tree frog|African chameleon|starfish|bullfrog,True
+1086,hf_test_5989,24,24,sundial,sundial|bath towel|shower cap|head cabbage|bonnet,True
+1087,hf_test_2641,13,13,stole,stole|mitten|poncho|dishrag|cardigan,False
+1088,hf_test_1141,5,5,lacewing,lacewing|leafhopper|cricket|African chameleon|quill,True
+1089,hf_test_3298,15,15,tennis ball,tennis ball|custard apple|cucumber|acorn squash|Granny Smith,True
+1090,hf_test_1861,10,10,ant,ant|leaf beetle|wolf spider|American chameleon|velvet,True
+1091,hf_test_8312,31,31,head cabbage,head cabbage|custard apple|conch|cauliflower|bath towel,True
+1092,hf_test_10623,37,37,bonnet,bonnet|head cabbage|bath towel|broccoli|mitten,True
+1093,hf_test_146,1,1,tree frog,tree frog|buckeye|ant|tennis ball|walking stick,True
+1094,hf_test_4680,18,18,head cabbage,head cabbage|bath towel|handkerchief|sleeping bag|tree frog,True
+1095,hf_test_8478,32,32,conch,conch|broccoli|tree frog|mitten|African chameleon,True
+1096,hf_test_4831,19,19,head cabbage,head cabbage|cauliflower|lacewing|bath towel|leafhopper,True
+1097,hf_test_95,0,0,zucchini,zucchini|pot|head cabbage|sulphur butterfly|cabbage butterfly,True
+1098,hf_test_1311,6,6,leafhopper,leafhopper|sleeping bag|quill|umbrella|bath towel,True
+1099,hf_test_7706,29,29,African chameleon,African chameleon|buckeye|cricket|lacewing|leaf beetle,True
+1100,hf_test_8484,32,32,tree frog,tree frog|African chameleon|tailed frog|bullfrog|broccoli,True
+1101,hf_test_114,0,0,lacewing,lacewing|leafhopper|leaf beetle|cauliflower|walking stick,True
+1102,hf_test_8842,33,33,head cabbage,head cabbage|sleeping bag|trilobite|swab|bonnet,True
+1103,hf_test_5564,24,24,bath towel,bath towel|purse|sundial|umbrella|mortar,False
+1104,hf_test_2592,12,12,head cabbage,head cabbage|pot|strawberry|broccoli|handkerchief,True
+1105,hf_test_10191,35,35,bonnet,bonnet|head cabbage|parachute|spindle|hair slide,True
+1106,hf_test_8124,30,30,head cabbage,head cabbage|cauliflower|pot|swab|custard apple,True
+1107,hf_test_2932,15,15,parachute,parachute|velvet|pick|handkerchief|sulphur butterfly,False
+1108,hf_test_864,4,4,bath towel,bath towel|leafhopper|tree frog|head cabbage|artichoke,True
+1109,hf_test_6203,24,24,bath towel,bath towel|bonnet|stole|wool|mitten,False
+1110,hf_test_4342,16,16,American chameleon,American chameleon|green lizard|banded gecko|common iguana|African chameleon,False
+1111,hf_test_3917,15,15,quill,quill|head cabbage|parachute|tennis ball|pick,True
+1112,hf_test_6946,26,26,head cabbage,head cabbage|tree frog|tailed frog|African chameleon|pot,True
+1113,hf_test_10769,37,37,umbrella,umbrella|bath towel|sleeping bag|leafhopper|apron,True
+1114,hf_test_9421,35,35,head cabbage,head cabbage|bell pepper|African chameleon|bonnet|cucumber,True
+1115,hf_test_9570,35,35,head cabbage,head cabbage|cucumber|knot|coil|custard apple,True
+1116,hf_test_3955,15,15,pick,pick|sulphur butterfly|pinwheel|hair slide|rubber eraser,False
+1117,hf_test_6637,25,25,broccoli,broccoli|pot|buckeye|mitten|head cabbage,True
+1118,hf_test_4424,16,16,sea cucumber,sea cucumber|cucumber|ear|hair slide|wine bottle,True
+1119,hf_test_1580,8,8,megalith,megalith|hook|clog|sock|hammer,False
+1120,hf_test_3147,15,15,head cabbage,head cabbage|cucumber|shower cap|sleeping bag|Granny Smith,True
+1121,hf_test_10438,35,35,sulphur butterfly,sulphur butterfly|hair slide|bonnet|custard apple|cauliflower,True
+1122,hf_test_6049,24,24,poncho,poncho|handkerchief|bonnet|bath towel|wool,False
+1123,hf_test_2883,14,14,broccoli,broccoli|leaf beetle|buckeye|acorn|pot,True
+1124,hf_test_2379,12,12,head cabbage,head cabbage|strawberry|bath towel|conch|handkerchief,True
+1125,hf_test_3710,15,15,head cabbage,head cabbage|Granny Smith|quill|fig|cucumber,True
+1126,hf_test_9582,35,35,head cabbage,head cabbage|cucumber|wool|tabby|coil,True
+1127,hf_test_4,0,0,lacewing,lacewing|nematode|green lizard|bath towel|African chameleon,False
+1128,hf_test_9335,34,34,broccoli,broccoli|head cabbage|bonnet|cauliflower|bath towel,True
+1129,hf_test_9350,34,33,head cabbage,head cabbage|bath towel|cucumber|tree frog|broccoli,True
+1130,hf_test_2047,10,10,head cabbage,head cabbage|velvet|nematode|green snake|cucumber,True
+1131,hf_test_9514,35,35,tennis ball,tennis ball|parachute|quill|head cabbage|hair slide,True
+1132,hf_test_1646,8,8,fig,fig|tree frog|African chameleon|lacewing|acorn,True
+1133,hf_test_10825,37,37,starfish,starfish|broccoli|acorn|African chameleon|pot,True
+1134,hf_test_8307,31,31,African chameleon,African chameleon|tailed frog|tree frog|cucumber|head cabbage,True
+1135,hf_test_5200,20,20,artichoke,artichoke|custard apple|bullfrog|tree frog|bath towel,True
+1136,hf_test_9160,34,34,bath towel,bath towel|mitten|sock|head cabbage|tailed frog,True
+1137,hf_test_9292,34,34,head cabbage,head cabbage|cauliflower|cucumber|pot|broccoli,True
+1138,hf_test_5992,24,24,poncho,poncho|umbrella|apron|envelope|trilobite,False
+1139,hf_test_8292,31,31,leafhopper,leafhopper|lacewing|head cabbage|conch|cicada,True
+1140,hf_test_6629,25,25,pot,pot|broccoli|water snake|starfish|head cabbage,True
+1141,hf_test_1379,7,7,African chameleon,African chameleon|stole|conch|European gallinule|sarong,True
+1142,hf_test_9200,34,34,bonnet,bonnet|broccoli|bath towel|stole|head cabbage,True
+1143,hf_test_4384,16,16,sulphur butterfly,sulphur butterfly|ocarina|quill|paddle|bow tie,False
+1144,hf_test_1158,6,6,lacewing,lacewing|leafhopper|sulphur butterfly|walking stick|bath towel,True
+1145,hf_test_10564,37,37,tennis ball,tennis ball|head cabbage|leafhopper|tree frog|umbrella,True
+1146,hf_test_7659,29,29,head cabbage,head cabbage|vase|pitcher|mitten|pineapple,True
+1147,hf_test_8836,33,33,head cabbage,head cabbage|sarong|cucumber|sleeping bag|stole,True
+1148,hf_test_9632,35,35,head cabbage,head cabbage|sulphur butterfly|lacewing|quill|strawberry,True
+1149,hf_test_6450,24,24,bath towel,bath towel|poncho|bonnet|broccoli|umbrella,True
+1150,hf_test_8513,32,32,custard apple,custard apple|leafhopper|hair slide|artichoke|acorn,True
+1151,hf_test_3528,15,15,head cabbage,head cabbage|cucumber|snail|acorn squash|conch,True
+1152,hf_test_6148,24,24,bath towel,bath towel|sleeping bag|mitten|apron|bonnet,False
+1153,hf_test_1857,10,10,head cabbage,head cabbage|Granny Smith|fountain|tree frog|nematode,True
+1154,hf_test_5349,21,21,bath towel,bath towel|sleeping bag|bonnet|tree frog|head cabbage,True
+1155,hf_test_10265,35,35,head cabbage,head cabbage|shower cap|bath towel|sleeping bag|diaper,True
+1156,hf_test_5526,24,24,bath towel,bath towel|handkerchief|envelope|head cabbage|sundial,True
+1157,hf_test_10712,37,37,head cabbage,head cabbage|swab|broccoli|cauliflower|tree frog,True
+1158,hf_test_2242,11,11,walking stick,walking stick|acorn|pot|head cabbage|strawberry,True
+1159,hf_test_951,5,5,bonnet,bonnet|custard apple|head cabbage|shower cap|sleeping bag,True
+1160,hf_test_4630,18,18,bonnet,bonnet|bath towel|handkerchief|African chameleon|head cabbage,True
+1161,hf_test_7469,28,28,head cabbage,head cabbage|bath towel|quill|swab|sleeping bag,True
+1162,hf_test_2634,13,13,pot,pot|broccoli|head cabbage|custard apple|guacamole,True
+1163,hf_test_3869,15,15,pick,pick|parachute|velvet|sleeping bag|handkerchief,False
+1164,hf_test_8785,33,33,head cabbage,head cabbage|broccoli|sleeping bag|trilobite|stole,True
+1165,hf_test_613,3,3,head cabbage,head cabbage|bath towel|trilobite|bonnet|sock,True
+1166,hf_test_8057,30,30,African chameleon,African chameleon|bonnet|broccoli|cauliflower|conch,True
+1167,hf_test_6855,25,25,pot,pot|slug|leafhopper|starfish|leaf beetle,True
+1168,hf_test_10406,35,35,tennis ball,tennis ball|head cabbage|lemon|acorn|goblet,True
+1169,hf_test_4812,19,19,sleeping bag,sleeping bag|handkerchief|head cabbage|velvet|umbrella,True
+1170,hf_test_7902,30,30,tree frog,tree frog|tailed frog|conch|doormat|bath towel,True
+1171,hf_test_3687,15,15,velvet,velvet|handkerchief|parachute|shield|cucumber,True
+1172,hf_test_6700,25,25,broccoli,broccoli|head cabbage|pot|cauliflower|mortar,True
+1173,hf_test_2028,10,10,wig,wig|velvet|tree frog|wool|head cabbage,True
+1174,hf_test_4039,16,16,Band Aid,Band Aid|green lizard|American chameleon|sock|velvet,False
+1175,hf_test_6066,24,24,sleeping bag,sleeping bag|bath towel|electric ray|bonnet|stingray,False
+1176,hf_test_4709,18,18,stole,stole|head cabbage|African chameleon|bath towel|bonnet,True
+1177,hf_test_10693,37,37,broccoli,broccoli|buckeye|African chameleon|tailed frog|tree frog,True
+1178,hf_test_1843,9,9,zucchini,zucchini|cucumber|stole|acorn squash|spindle,True
+1179,hf_test_8756,32,32,African chameleon,African chameleon|hair slide|cauliflower|tree frog|leafhopper,True
+1180,hf_test_10349,35,35,head cabbage,head cabbage|mitten|whistle|wool|hair slide,True
+1181,hf_test_955,5,5,bonnet,bonnet|head cabbage|custard apple|sleeping bag|shower cap,True
+1182,hf_test_2144,11,11,strawberry,strawberry|buckeye|pot|acorn|tree frog,True
+1183,hf_test_772,4,4,head cabbage,head cabbage|cucumber|conch|mortar|velvet,True
+1184,hf_test_9812,35,35,mitten,mitten|sock|knot|cucumber|trilobite,True
+1185,hf_test_4984,19,19,head cabbage,head cabbage|cucumber|bonnet|bath towel|electric ray,True
+1186,hf_test_5344,21,21,head cabbage,head cabbage|bath towel|shower cap|sleeping bag|sundial,True
+1187,hf_test_4256,16,16,green lizard,green lizard|American chameleon|African chameleon|pot|quill,False
+1188,hf_test_2893,14,14,pot,pot|buckeye|head cabbage|cauliflower|strawberry,True
+1189,hf_test_664,4,4,head cabbage,head cabbage|leafhopper|lacewing|cucumber|lemon,True
+1190,hf_test_7447,28,28,tailed frog,tailed frog|banded gecko|tree frog|cauliflower|acorn,True
+1191,hf_test_9069,33,33,bonnet,bonnet|head cabbage|cucumber|conch|broccoli,True
+1192,hf_test_7095,26,26,broccoli,broccoli|head cabbage|poncho|stole|bonnet,True
+1193,hf_test_10220,35,35,lacewing,lacewing|quill|head cabbage|tennis ball|thimble,True
+1194,hf_test_6943,26,26,head cabbage,head cabbage|tailed frog|broccoli|artichoke|dishrag,True
+1195,hf_test_6490,24,24,bath towel,bath towel|apron|handkerchief|stole|poncho,False
+1196,hf_test_3874,15,15,pick,pick|velvet|handkerchief|parachute|sleeping bag,False
+1197,hf_test_6342,24,24,broccoli,broccoli|poncho|bath towel|wool|umbrella,True
+1198,hf_test_6746,25,25,broccoli,broccoli|mitten|cauliflower|jigsaw puzzle|pot,True
+1199,hf_test_6228,24,24,apron,apron|head cabbage|sleeping bag|shower cap|brassiere,True
+1200,hf_test_8607,32,32,African chameleon,African chameleon|tree frog|tailed frog|broccoli|green lizard,True
+1201,hf_test_4244,16,16,ocarina,ocarina|hair slide|banana|parachute|eft,True
+1202,hf_test_2110,11,11,buckeye,buckeye|pot|acorn|strawberry|leaf beetle,True
+1203,hf_test_8638,32,32,African chameleon,African chameleon|tree frog|cauliflower|head cabbage|tailed frog,True
+1204,hf_test_8258,31,31,leafhopper,leafhopper|lacewing|conch|head cabbage|plastic bag,True
+1205,hf_test_540,3,3,sleeping bag,sleeping bag|bath towel|sundial|head cabbage|walking stick,True
+1206,hf_test_2739,13,13,custard apple,custard apple|tennis ball|hair slide|brain coral|cauliflower,True
+1207,hf_test_10246,35,35,head cabbage,head cabbage|trilobite|coil|wool|cucumber,True
+1208,hf_test_5233,21,21,lacewing,lacewing|leafhopper|head cabbage|bath towel|acorn,True
+1209,hf_test_2230,11,11,pot,pot|strawberry|cucumber|zucchini|walking stick,True
+1210,hf_test_1924,10,10,tree frog,tree frog|velvet|green lizard|Granny Smith|American chameleon,True
+1211,hf_test_7620,28,28,head cabbage,head cabbage|tailed frog|African chameleon|tree frog|broccoli,True
+1212,hf_test_1276,6,6,leafhopper,leafhopper|head cabbage|quill|buckeye|cauliflower,True
+1213,hf_test_10478,36,36,head cabbage,head cabbage|bath towel|mitten|cucumber|sock,True
+1214,hf_test_2922,15,15,bath towel,bath towel|umbrella|acorn squash|velvet|handkerchief,True
+1215,hf_test_6665,25,25,poncho,poncho|broccoli|bath towel|mitten|wool,True
+1216,hf_test_9887,35,35,tennis ball,tennis ball|fig|cucumber|pick|acorn,True
+1217,hf_test_1043,5,5,head cabbage,head cabbage|shower cap|bonnet|lacewing|velvet,True
+1218,hf_test_286,2,2,quill,quill|walking stick|mitten|buckeye|handkerchief,False
+1219,hf_test_7086,26,26,head cabbage,head cabbage|pretzel|chiton|dishrag|tailed frog,True
+1220,hf_test_7461,28,28,quill,quill|bonnet|isopod|leaf beetle|vase,True
+1221,hf_test_2148,11,11,pot,pot|vase|buckeye|head cabbage|walking stick,True
+1222,hf_test_10392,35,35,knot,knot|cucumber|African chameleon|acorn|bell pepper,True
+1223,hf_test_3638,15,15,conch,conch|cucumber|handkerchief|head cabbage|pick,True
+1224,hf_test_2465,12,12,pot,pot|head cabbage|broccoli|strawberry|sea urchin,True
+1225,hf_test_3882,15,15,acorn squash,acorn squash|cucumber|conch|sulphur butterfly|tick,True
+1226,hf_test_901,4,4,head cabbage,head cabbage|lemon|pick|cucumber|tennis ball,True
+1227,hf_test_3857,15,15,handkerchief,handkerchief|velvet|swimming trunks|parachute|umbrella,False
+1228,hf_test_10741,37,37,bath towel,bath towel|sock|stole|conch|purse,False
+1229,hf_test_2854,14,14,hair slide,hair slide|walking stick|mitten|custard apple|broccoli,True
+1230,hf_test_208,1,1,broccoli,broccoli|walking stick|head cabbage|buckeye|custard apple,True
+1231,hf_test_3457,15,15,pick,pick|shower cap|bathing cap|velvet|Granny Smith,False
+1232,hf_test_1658,9,9,lacewing,lacewing|leafhopper|cucumber|pitcher|nematode,True
+1233,hf_test_5929,24,24,bath towel,bath towel|head cabbage|broccoli|envelope|pot,True
+1234,hf_test_4668,18,18,head cabbage,head cabbage|custard apple|bonnet|bath towel|shower cap,True
+1235,hf_test_2790,13,13,broccoli,broccoli|African chameleon|buckeye|pot|guacamole,True
+1236,hf_test_586,3,3,bath towel,bath towel|wool|mitten|stole|trilobite,False
+1237,hf_test_9641,35,35,bonnet,bonnet|parachute|coil|spindle|swab,False
+1238,hf_test_7817,29,29,African chameleon,African chameleon|tailed frog|bullfrog|banded gecko|tree frog,True
+1239,hf_test_1708,9,9,African chameleon,African chameleon|walking stick|stole|broom|swab,False
+1240,hf_test_2870,14,14,leafhopper,leafhopper|leaf beetle|buckeye|zucchini|walking stick,True
+1241,hf_test_6769,25,25,leaf beetle,leaf beetle|leafhopper|lacewing|broccoli|ant,True
+1242,hf_test_2369,12,12,conch,conch|buckeye|broccoli|strawberry|pot,True
+1243,hf_test_3449,15,15,cucumber,cucumber|sulphur butterfly|stingray|electric ray|head cabbage,True
+1244,hf_test_1592,8,8,birdhouse,birdhouse|padlock|radiator|picket fence|fig,True
+1245,hf_test_7372,28,28,bonnet,bonnet|mitten|wool|shower cap|diaper,False
+1246,hf_test_1644,8,8,sock,sock|cowboy boot|clog|vase|wool,False
+1247,hf_test_9777,35,35,head cabbage,head cabbage|bonnet|bath towel|handkerchief|bell pepper,True
+1248,hf_test_3043,15,15,acorn squash,acorn squash|cucumber|bath towel|handkerchief|bell pepper,True
+1249,hf_test_3423,15,15,acorn squash,acorn squash|cucumber|zucchini|bonnet|head cabbage,True
+1250,hf_test_1844,9,9,Granny Smith,Granny Smith|vase|pop bottle|gong|pitcher,False
+1251,hf_test_3090,15,15,acorn squash,acorn squash|cucumber|bell pepper|custard apple|cowboy hat,True
+1252,hf_test_2018,10,10,wig,wig|Maltese dog|fountain|papillon|guinea pig,False
+1253,hf_test_8052,30,30,handkerchief,handkerchief|African chameleon|cauliflower|head cabbage|custard apple,True
+1254,hf_test_3239,15,15,acorn squash,acorn squash|sleeping bag|handkerchief|bonnet|bell pepper,True
+1255,hf_test_4797,19,19,bonnet,bonnet|stingray|electric ray|umbrella|acorn squash,True
+1256,hf_test_5089,20,20,conch,conch|tailed frog|custard apple|bullfrog|tree frog,True
+1257,hf_test_7380,28,28,artichoke,artichoke|tree frog|custard apple|tailed frog|head cabbage,True
+1258,hf_test_8514,32,32,African chameleon,African chameleon|frilled lizard|conch|triceratops|broccoli,True
+1259,hf_test_808,4,4,head cabbage,head cabbage|leafhopper|pot|tennis ball|bath towel,True
+1260,hf_test_6070,24,24,wool,wool|poncho|bath towel|sweatshirt|mitten,False
+1261,hf_test_3367,15,15,head cabbage,head cabbage|acorn squash|cucumber|bell pepper|sleeping bag,True
+1262,hf_test_9644,35,35,head cabbage,head cabbage|quill|bonnet|swab|knot,True
+1263,hf_test_693,4,4,bath towel,bath towel|leafhopper|tennis ball|head cabbage|acorn,True
+1264,hf_test_147,1,1,bonnet,bonnet|electric ray|tennis ball|bubble|tick,False
+1265,hf_test_6864,25,25,leafhopper,leafhopper|head cabbage|lacewing|cucumber|broccoli,True
+1266,hf_test_344,3,3,bonnet,bonnet|trilobite|wool|diaper|cardigan,False
+1267,hf_test_8975,33,33,broccoli,broccoli|head cabbage|cauliflower|cucumber|custard apple,True
+1268,hf_test_6137,24,24,poncho,poncho|bath towel|wool|broccoli|bonnet,True
+1269,hf_test_8743,32,32,conch,conch|tree frog|electric ray|tailed frog|African chameleon,True
+1270,hf_test_7997,30,30,tailed frog,tailed frog|tree frog|head cabbage|bullfrog|handkerchief,True
+1271,hf_test_8746,32,32,strawberry,strawberry|tree frog|cricket|African chameleon|hair slide,True
+1272,hf_test_9252,34,34,head cabbage,head cabbage|cucumber|tree frog|broccoli|cauliflower,True
+1273,hf_test_10143,35,35,head cabbage,head cabbage|bonnet|wool|trilobite|sleeping bag,True
+1274,hf_test_7619,28,28,sulphur butterfly,sulphur butterfly|bath towel|African chameleon|leafhopper|bonnet,True
+1275,hf_test_5056,20,20,shower cap,shower cap|purse|stingray|bonnet|bath towel,False
+1276,hf_test_4952,19,19,quill,quill|bath towel|handkerchief|acorn squash|wool,True
+1277,hf_test_4691,18,18,bonnet,bonnet|handkerchief|bath towel|stole|apron,False
+1278,hf_test_4721,18,18,bell pepper,bell pepper|velvet|cucumber|bath towel|custard apple,True
+1279,hf_test_1755,9,9,zucchini,zucchini|mosquito net|cucumber|African chameleon|stole,True
+1280,hf_test_3596,15,15,conch,conch|sulphur butterfly|pick|bonnet|velvet,False
+1281,hf_test_3059,15,15,tennis ball,tennis ball|balloon|parachute|Granny Smith|green mamba,False
+1282,hf_test_8422,32,32,tree frog,tree frog|African chameleon|tailed frog|conch|head cabbage,True
+1283,hf_test_6549,25,25,broccoli,broccoli|mitten|poncho|stole|wool,True
+1284,hf_test_1510,8,8,clog,clog|bonnet|electric ray|sock|stole,False
+1285,hf_test_3178,15,15,head cabbage,head cabbage|tennis ball|quill|acorn squash|umbrella,True
+1286,hf_test_4392,16,16,pot,pot|cauliflower|artichoke|broccoli|diaper,True
+1287,hf_test_4262,16,16,zucchini,zucchini|walking stick|broccoli|African chameleon|lacewing,True
+1288,hf_test_6972,26,26,head cabbage,head cabbage|dishrag|broccoli|chiton|custard apple,True
+1289,hf_test_8161,30,30,hen-of-the-woods,hen-of-the-woods|gyromitra|cicada|cauliflower|head cabbage,True
+1290,hf_test_5378,21,21,bonnet,bonnet|trilobite|broccoli|cauliflower|chambered nautilus,True
+1291,hf_test_5949,24,24,bath towel,bath towel|lacewing|cabbage butterfly|leafhopper|zucchini,True
+1292,hf_test_6387,24,24,bath towel,bath towel|bonnet|wool|mitten|poncho,False
+1293,hf_test_8955,33,33,head cabbage,head cabbage|broccoli|bonnet|cauliflower|tailed frog,True
+1294,hf_test_2088,11,11,acorn,acorn|pot|buckeye|strawberry|tree frog,True
+1295,hf_test_7596,28,28,African chameleon,African chameleon|vase|mitten|bonnet|tailed frog,False
+1296,hf_test_3295,15,15,tennis ball,tennis ball|Granny Smith|parachute|custard apple|gong,True
+1297,hf_test_2286,11,11,broccoli,broccoli|strawberry|cauliflower|custard apple|head cabbage,True
+1298,hf_test_1058,5,5,quill,quill|bonnet|broom|lacewing|swab,False
+1299,hf_test_3609,15,15,head cabbage,head cabbage|tennis ball|quill|cucumber|Granny Smith,True
+1300,hf_test_704,4,4,head cabbage,head cabbage|lemon|leafhopper|cucumber|sulphur butterfly,True
+1301,hf_test_3073,15,15,pick,pick|velvet|parachute|handkerchief|sleeping bag,False
+1302,hf_test_768,4,4,cucumber,cucumber|head cabbage|bath towel|zucchini|leafhopper,True
+1303,hf_test_3003,15,15,cucumber,cucumber|pick|sleeping bag|acorn|conch,True
+1304,hf_test_2832,14,14,broccoli,broccoli|bath towel|head cabbage|tree frog|bonnet,True
+1305,hf_test_6311,24,24,head cabbage,head cabbage|bath towel|envelope|handkerchief|quill,True
+1306,hf_test_2724,13,13,broccoli,broccoli|head cabbage|cauliflower|cardigan|poncho,True
+1307,hf_test_8383,31,31,tree frog,tree frog|zucchini|cucumber|leafhopper|broccoli,True
+1308,hf_test_8290,31,31,African chameleon,African chameleon|tree frog|rock crab|conch|leafhopper,True
+1309,hf_test_8286,31,31,tailed frog,tailed frog|stole|sock|bath towel|handkerchief,False
+1310,hf_test_4782,19,19,head cabbage,head cabbage|sleeping bag|shower cap|bath towel|velvet,True
+1311,hf_test_9892,35,35,head cabbage,head cabbage|sock|sleeping bag|bell pepper|hair slide,True
+1312,hf_test_9815,35,35,head cabbage,head cabbage|sleeping bag|shower cap|bonnet|hair slide,True
+1313,hf_test_4410,16,16,sleeping bag,sleeping bag|diaper|hair slide|velvet|handkerchief,False
+1314,hf_test_2431,12,12,strawberry,strawberry|pot|buckeye|acorn|broccoli,True
+1315,hf_test_1553,8,8,wool,wool|stole|electric ray|poncho|shovel,False
+1316,hf_test_8463,32,32,conch,conch|buckeye|tree frog|cauliflower|leafhopper,True
+1317,hf_test_8152,30,30,bath towel,bath towel|bonnet|head cabbage|mitten|cucumber,True
+1318,hf_test_1956,10,10,fountain,fountain|mosquito net|shower curtain|tree frog|handkerchief,True
+1319,hf_test_9863,35,35,head cabbage,head cabbage|cucumber|custard apple|spindle|pick,True
+1320,hf_test_4661,18,18,head cabbage,head cabbage|walking stick|handkerchief|bath towel|African chameleon,True
+1321,hf_test_5942,24,24,mitten,mitten|Christmas stocking|stole|bonnet|doormat,False
+1322,hf_test_3492,15,15,sulphur butterfly,sulphur butterfly|stingray|electric ray|cucumber|conch,True
+1323,hf_test_6222,24,24,apron,apron|purse|bath towel|poncho|bib,False
+1324,hf_test_3941,15,15,head cabbage,head cabbage|cucumber|acorn squash|sleeping bag|Granny Smith,True
+1325,hf_test_10045,35,35,spindle,spindle|mitten|wool|bath towel|sock,False
+1326,hf_test_1935,10,10,mosquito net,mosquito net|wig|velvet|quill|Maltese dog,False
+1327,hf_test_5488,23,23,head cabbage,head cabbage|broccoli|pot|zucchini|cauliflower,True
+1328,hf_test_5038,20,20,walking stick,walking stick|leaf beetle|artichoke|custard apple|bath towel,True
+1329,hf_test_6618,25,25,leafhopper,leafhopper|leaf beetle|lacewing|cucumber|wolf spider,True
+1330,hf_test_10227,35,35,head cabbage,head cabbage|handkerchief|sleeping bag|bath towel|velvet,True
+1331,hf_test_4389,16,16,artichoke,artichoke|American chameleon|zucchini|tree frog|green lizard,True
+1332,hf_test_3471,15,15,cucumber,cucumber|bath towel|acorn squash|quill|zucchini,True
+1333,hf_test_1213,6,6,tennis ball,tennis ball|leafhopper|broccoli|zucchini|buckeye,True
+1334,hf_test_3424,15,15,head cabbage,head cabbage|tennis ball|parachute|umbrella|balloon,True
+1335,hf_test_3520,15,15,bonnet,bonnet|shower cap|umbrella|sulphur butterfly|Granny Smith,False
+1336,hf_test_346,3,3,lacewing,lacewing|quill|trilobite|walking stick|isopod,False
+1337,hf_test_3990,15,15,umbrella,umbrella|cucumber|head cabbage|sulphur butterfly|stingray,True
+1338,hf_test_851,4,4,bath towel,bath towel|mortar|head cabbage|vase|bonnet,True
+1339,hf_test_8079,30,30,African chameleon,African chameleon|tailed frog|head cabbage|bath towel|tree frog,True
+1340,hf_test_2926,15,15,cucumber,cucumber|conch|head cabbage|Granny Smith|custard apple,True
+1341,hf_test_7235,28,28,tree frog,tree frog|artichoke|zucchini|bonnet|conch,True
+1342,hf_test_1922,10,10,tree frog,tree frog|tailed frog|American chameleon|green lizard|tick,True
+1343,hf_test_9420,35,36,head cabbage,head cabbage|cucumber|mitten|broccoli|cauliflower,True
+1344,hf_test_8144,30,30,bath towel,bath towel|handkerchief|velvet|head cabbage|sock,True
+1345,hf_test_5563,24,24,bath towel,bath towel|head cabbage|apron|handkerchief|bonnet,True
+1346,hf_test_303,2,2,walking stick,walking stick|artichoke|cucumber|zucchini|head cabbage,True
+1347,hf_test_8982,33,33,head cabbage,head cabbage|bonnet|tailed frog|conch|cucumber,True
+1348,hf_test_2704,13,13,mitten,mitten|cardigan|purse|sock|bonnet,False
+1349,hf_test_9512,35,35,head cabbage,head cabbage|bonnet|quill|trilobite|isopod,True
+1350,hf_test_9522,35,35,parachute,parachute|sleeping bag|wool|coil|head cabbage,True
+1351,hf_test_9303,34,34,African chameleon,African chameleon|broccoli|green lizard|cucumber|American chameleon,True
+1352,hf_test_1684,9,9,sarong,sarong|cliff|stole|zucchini|broom,True
+1353,hf_test_6793,25,25,broccoli,broccoli|mitten|conch|poncho|stingray,True
+1354,hf_test_2622,13,13,guacamole,guacamole|buckeye|custard apple|cauliflower|broccoli,True
+1355,hf_test_2522,12,12,handkerchief,handkerchief|pot|dishrag|head cabbage|broccoli,True
+1356,hf_test_2841,14,14,walking stick,walking stick|bath towel|umbrella|broccoli|mitten,True
+1357,hf_test_10480,36,36,starfish,starfish|stole|bonnet|mitten|African chameleon,False
+1358,hf_test_9536,35,35,head cabbage,head cabbage|custard apple|handkerchief|spindle|cauliflower,True
+1359,hf_test_1361,7,7,stole,stole|sock|mitten|cliff|wool,False
+1360,hf_test_3802,15,15,tennis ball,tennis ball|bonnet|acorn squash|acorn|wool,True
+1361,hf_test_3462,15,15,cucumber,cucumber|Granny Smith|quill|acorn squash|head cabbage,True
+1362,hf_test_6142,24,24,poncho,poncho|bath towel|bonnet|broccoli|umbrella,True
+1363,hf_test_10309,35,35,cucumber,cucumber|head cabbage|knot|coil|quill,True
+1364,hf_test_10311,35,35,bonnet,bonnet|head cabbage|trilobite|knot|mitten,True
+1365,hf_test_1941,10,10,velvet,velvet|bath towel|quill|spider web|zucchini,True
+1366,hf_test_10188,35,35,tabby,tabby|spindle|mitten|African chameleon|bonnet,False
+1367,hf_test_6501,24,24,sleeping bag,sleeping bag|shower cap|bonnet|velvet|handkerchief,False
+1368,hf_test_9079,33,33,head cabbage,head cabbage|bath towel|cauliflower|broccoli|mitten,True
+1369,hf_test_5458,23,23,head cabbage,head cabbage|bath towel|stole|dishrag|swab,True
+1370,hf_test_3388,15,15,cucumber,cucumber|sundial|shield|Granny Smith|chime,True
+1371,hf_test_3978,15,15,cucumber,cucumber|shield|acorn squash|chiton|umbrella,True
+1372,hf_test_7382,28,28,quill,quill|head cabbage|handkerchief|bonnet|bath towel,True
+1373,hf_test_7228,28,28,head cabbage,head cabbage|tailed frog|tree frog|artichoke|cauliflower,True
+1374,hf_test_9902,35,35,African chameleon,African chameleon|bonnet|tailed frog|knot|bullfrog,False
+1375,hf_test_7777,29,29,conch,conch|African chameleon|head cabbage|handkerchief|tailed frog,True
+1376,hf_test_6674,25,25,broccoli,broccoli|starfish|poncho|head cabbage|mortar,True
+1377,hf_test_10166,35,35,trilobite,trilobite|head cabbage|quill|mitten|chiton,True
+1378,hf_test_10172,35,35,spindle,spindle|head cabbage|coil|bell pepper|acorn squash,True
+1379,hf_test_5852,24,24,pick,pick|handkerchief|stingray|bath towel|velvet,False
+1380,hf_test_10224,35,35,head cabbage,head cabbage|custard apple|sleeping bag|cauliflower|cucumber,True
+1381,hf_test_8096,30,30,head cabbage,head cabbage|conch|cucumber|tailed frog|tree frog,True
+1382,hf_test_8334,31,31,African chameleon,African chameleon|tailed frog|lacewing|handkerchief|pot,False
+1383,hf_test_2494,12,12,strawberry,strawberry|pot|head cabbage|broccoli|handkerchief,True
+1384,hf_test_489,3,3,bath towel,bath towel|walking stick|broccoli|pot|lacewing,True
+1385,hf_test_6324,24,24,bath towel,bath towel|doormat|broccoli|poncho|wool,True
+1386,hf_test_10098,35,35,knot,knot|spindle|hook|cucumber|mitten,True
+1387,hf_test_10059,35,35,spindle,spindle|parachute|tennis ball|goblet|head cabbage,True
+1388,hf_test_3974,15,15,head cabbage,head cabbage|cucumber|tennis ball|custard apple|Granny Smith,True
+1389,hf_test_9076,33,33,sulphur butterfly,sulphur butterfly|head cabbage|sleeping bag|plastic bag|lacewing,True
+1390,hf_test_4014,16,16,ocarina,ocarina|necklace|hair slide|hook|whistle,False
+1391,hf_test_2937,15,15,quill,quill|head cabbage|conch|cucumber|trilobite,True
+1392,hf_test_5662,24,24,bonnet,bonnet|handkerchief|wool|diaper|bath towel,False
+1393,hf_test_10588,37,37,head cabbage,head cabbage|sundial|broccoli|swab|bonnet,True
+1394,hf_test_5614,24,24,bonnet,bonnet|dishrag|apron|poncho|stole,False
+1395,hf_test_8570,32,32,head cabbage,head cabbage|bath towel|broccoli|cauliflower|handkerchief,True
+1396,hf_test_10843,37,37,bonnet,bonnet|head cabbage|leatherback turtle|broccoli|African chameleon,True
+1397,hf_test_26,0,0,conch,conch|tree frog|bullfrog|African chameleon|tailed frog,True
+1398,hf_test_6978,26,26,bonnet,bonnet|mitten|wool|dishrag|poncho,False
+1399,hf_test_445,3,3,bath towel,bath towel|mitten|head cabbage|umbrella|leafhopper,True
+1400,hf_test_6349,24,24,broccoli,broccoli|bonnet|head cabbage|sundial|bath towel,True
+1401,hf_test_7845,29,29,bonnet,bonnet|broccoli|tree frog|African chameleon|cucumber,True
+1402,hf_test_3311,15,15,acorn squash,acorn squash|cucumber|zucchini|tennis ball|acorn,True
+1403,hf_test_6240,24,24,electric ray,electric ray|bonnet|stingray|umbrella|pick,False
+1404,hf_test_4229,16,16,cucumber,cucumber|zucchini|acorn|broccoli|tree frog,True
+1405,hf_test_7674,29,29,African chameleon,African chameleon|hair slide|tailed frog|bonnet|gyromitra,False
+1406,hf_test_6224,24,24,handkerchief,handkerchief|purse|velvet|shower cap|bonnet,False
+1407,hf_test_8968,33,33,head cabbage,head cabbage|tree frog|bonnet|African chameleon|cucumber,True
+1408,hf_test_1207,6,6,leafhopper,leafhopper|walking stick|broccoli|lacewing|quill,True
+1409,hf_test_2416,12,12,head cabbage,head cabbage|custard apple|shower cap|dishrag|artichoke,True
+1410,hf_test_1763,9,9,stole,stole|jigsaw puzzle|pitcher|African chameleon|kimono,False
+1411,hf_test_9979,35,35,tennis ball,tennis ball|balloon|wool|parachute|spindle,False
+1412,hf_test_2868,14,14,broccoli,broccoli|tree frog|poncho|mitten|doormat,True
+1413,hf_test_5048,20,20,African chameleon,African chameleon|tree frog|custard apple|handkerchief|artichoke,True
+1414,hf_test_8915,33,33,head cabbage,head cabbage|sleeping bag|trilobite|cauliflower|broccoli,True
+1415,hf_test_4877,19,19,bell pepper,bell pepper|velvet|sweatshirt|apron|stole,True
+1416,hf_test_4524,17,17,bath towel,bath towel|bonnet|bow tie|conch|quill,False
+1417,hf_test_4124,16,16,parachute,parachute|sulphur butterfly|plastic bag|quill|orange,True
+1418,hf_test_4584,18,18,bonnet,bonnet|African chameleon|lacewing|leafhopper|electric ray,True
+1419,hf_test_1850,9,9,African chameleon,African chameleon|tree frog|green lizard|zucchini|tailed frog,True
+1420,hf_test_1415,7,7,zucchini,zucchini|leafhopper|cucumber|vase|stole,True
+1421,hf_test_3684,15,15,sulphur butterfly,sulphur butterfly|head cabbage|umbrella|acorn squash|conch,True
+1422,hf_test_9696,35,35,head cabbage,head cabbage|quill|coil|wool|trilobite,True
+1423,hf_test_7339,28,28,head cabbage,head cabbage|strawberry|lacewing|pot|walking stick,True
+1424,hf_test_9046,33,33,bonnet,bonnet|head cabbage|velvet|stole|tabby,True
+1425,hf_test_9407,35,35,parachute,parachute|tennis ball|head cabbage|quill|bonnet,True
+1426,hf_test_8831,33,33,head cabbage,head cabbage|broccoli|cauliflower|cucumber|velvet,True
+1427,hf_test_4155,16,16,tree frog,tree frog|sulphur butterfly|leaf beetle|acorn|American chameleon,True
+1428,hf_test_3819,15,15,head cabbage,head cabbage|sleeping bag|tennis ball|bath towel|sulphur butterfly,True
+1429,hf_test_263,2,2,African chameleon,African chameleon|hair slide|cricket|grasshopper|screwdriver,True
+1430,hf_test_6345,24,24,bath towel,bath towel|bonnet|umbrella|purse|cucumber,True
+1431,hf_test_7868,30,30,electric ray,electric ray|custard apple|bell pepper|cucumber|artichoke,True
+1432,hf_test_6704,25,25,leafhopper,leafhopper|leaf beetle|fly|weevil|acorn,True
+1433,hf_test_4349,16,16,American chameleon,American chameleon|banded gecko|green lizard|lacewing|hair slide,False
+1434,hf_test_7678,29,29,tree frog,tree frog|tailed frog|African chameleon|leafhopper|bell pepper,True
+1435,hf_test_5722,24,24,bath towel,bath towel|bonnet|broccoli|sleeping bag|poncho,True
+1436,hf_test_10708,37,37,cucumber,cucumber|head cabbage|broccoli|bath towel|pot,True
+1437,hf_test_646,4,4,bath towel,bath towel|leafhopper|sleeping bag|wool|head cabbage,True
+1438,hf_test_10334,35,35,African chameleon,African chameleon|green lizard|head cabbage|mitten|knot,True
+1439,hf_test_3560,15,15,pick,pick|shield|velvet|Granny Smith|cucumber,True
+1440,hf_test_6909,26,26,pot,pot|broccoli|head cabbage|hair slide|dishrag,True
+1441,hf_test_863,4,4,leafhopper,leafhopper|zucchini|lacewing|leaf beetle|bath towel,True
+1442,hf_test_3915,15,15,umbrella,umbrella|Granny Smith|shield|pick|parachute,False
+1443,hf_test_5238,21,21,head cabbage,head cabbage|tree frog|shield|African chameleon|brain coral,True
+1444,hf_test_6254,24,24,bonnet,bonnet|bath towel|velvet|purse|diaper,False
+1445,hf_test_3963,15,15,pick,pick|velvet|hair slide|cucumber|paddle,True
+1446,hf_test_3303,15,15,head cabbage,head cabbage|sulphur butterfly|bath towel|tennis ball|Granny Smith,True
+1447,hf_test_7003,26,26,African chameleon,African chameleon|tailed frog|bonnet|tree frog|rock crab,True
+1448,hf_test_8394,31,31,starfish,starfish|jigsaw puzzle|African chameleon|strawberry|hair slide,True
+1449,hf_test_4234,16,16,sleeping bag,sleeping bag|hair slide|head cabbage|quill|parachute,True
+1450,hf_test_911,4,4,lacewing,lacewing|cucumber|leafhopper|zucchini|bell pepper,True
+1451,hf_test_5077,20,20,custard apple,custard apple|African chameleon|electric ray|broccoli|tree frog,True
+1452,hf_test_4086,16,16,mitten,mitten|bath towel|sock|velvet|cardigan,False
+1453,hf_test_899,4,4,sundial,sundial|lacewing|head cabbage|shower cap|sleeping bag,True
+1454,hf_test_6421,24,24,bath towel,bath towel|poncho|wool|velvet|broccoli,True
+1455,hf_test_6939,26,26,buckeye,buckeye|pot|custard apple|broccoli|strawberry,True
+1456,hf_test_4100,16,16,quill,quill|sleeping bag|American chameleon|leafhopper|hair slide,True
+1457,hf_test_6380,24,24,sundial,sundial|head cabbage|bath towel|leafhopper|bonnet,True
+1458,hf_test_954,5,5,head cabbage,head cabbage|custard apple|bonnet|diaper|artichoke,True
+1459,hf_test_2087,11,11,head cabbage,head cabbage|broccoli|pot|artichoke|strawberry,True
+1460,hf_test_7035,26,26,pineapple,pineapple|strawberry|custard apple|dishrag|broccoli,True
+1461,hf_test_4460,17,17,quill,quill|projectile|zucchini|missile|mortar,True
+1462,hf_test_5547,24,24,bath towel,bath towel|bonnet|broccoli|stole|sleeping bag,True
+1463,hf_test_1438,8,8,megalith,megalith|stole|electric ray|cuirass|breastplate,False
+1464,hf_test_9669,35,35,bonnet,bonnet|mitten|stole|velvet|trilobite,False
+1465,hf_test_8918,33,33,tree frog,tree frog|conch|cauliflower|head cabbage|bath towel,True
+1466,hf_test_9313,34,34,head cabbage,head cabbage|swab|broccoli|pot|velvet,True
+1467,hf_test_9240,34,34,broccoli,broccoli|pot|head cabbage|buckeye|bath towel,True
+1468,hf_test_6012,24,24,broccoli,broccoli|bath towel|bonnet|poncho|electric ray,True
+1469,hf_test_10135,35,35,head cabbage,head cabbage|cucumber|shower cap|acorn squash|cauliflower,True
+1470,hf_test_7170,27,27,broccoli,broccoli|head cabbage|cauliflower|tree frog|zucchini,True
+1471,hf_test_450,3,3,head cabbage,head cabbage|bonnet|strawberry|buckeye|cauliflower,True
+1472,hf_test_1394,7,7,lorikeet,lorikeet|bee eater|stole|broom|paintbrush,False
+1473,hf_test_1171,6,6,leafhopper,leafhopper|tennis ball|fig|umbrella|African chameleon,True
+1474,hf_test_2113,11,11,pot,pot|buckeye|strawberry|African chameleon|broccoli,True
+1475,hf_test_7953,30,30,African chameleon,African chameleon|tree frog|leafhopper|walking stick|American chameleon,True
+1476,hf_test_1672,9,9,tree frog,tree frog|American chameleon|green lizard|tailed frog|cucumber,True
+1477,hf_test_5053,20,20,guacamole,guacamole|custard apple|head cabbage|buckeye|broccoli,True
+1478,hf_test_7979,30,30,tailed frog,tailed frog|bullfrog|conch|tree frog|rock beauty,True
+1479,hf_test_2204,11,11,strawberry,strawberry|buckeye|tree frog|cucumber|pot,True
+1480,hf_test_2563,12,12,buckeye,buckeye|pot|pineapple|conch|cucumber,True
+1481,hf_test_1156,6,6,leaf beetle,leaf beetle|head cabbage|pot|umbrella|tree frog,True
+1482,hf_test_1039,5,5,custard apple,custard apple|bonnet|head cabbage|quill|swab,True
+1483,hf_test_2003,10,10,Granny Smith,Granny Smith|Maltese dog|guinea pig|head cabbage|spider web,True
+1484,hf_test_7826,29,29,head cabbage,head cabbage|African chameleon|acorn|cucumber|zucchini,True
+1485,hf_test_6792,25,25,pot,pot|broccoli|head cabbage|tree frog|bath towel,True
+1486,hf_test_5429,22,22,head cabbage,head cabbage|bath towel|leafhopper|lacewing|bonnet,True
+1487,hf_test_4409,16,16,sea cucumber,sea cucumber|horned viper|banded gecko|slug|zucchini,True
+1488,hf_test_3441,15,15,pick,pick|mitten|sock|bath towel|stingray,False
+1489,hf_test_3711,15,15,pick,pick|Christmas stocking|hair slide|sulphur butterfly|velvet,False
+1490,hf_test_8895,33,33,sulphur butterfly,sulphur butterfly|head cabbage|conch|tree frog|broccoli,True
+1491,hf_test_7216,27,27,zucchini,zucchini|head cabbage|cucumber|daisy|tailed frog,True
+1492,hf_test_4830,19,19,bonnet,bonnet|cucumber|pick|handkerchief|electric ray,True
+1493,hf_test_1451,8,8,stole,stole|conch|pitcher|ocarina|sock,False
+1494,hf_test_625,3,3,mitten,mitten|bath towel|wool|sock|Christmas stocking,False
+1495,hf_test_5413,21,30,tree frog,tree frog|chiton|tailed frog|conch|custard apple,True
+1496,hf_test_3551,15,15,handkerchief,handkerchief|bath towel|acorn squash|velvet|bell pepper,True
+1497,hf_test_3355,15,15,head cabbage,head cabbage|artichoke|sulphur butterfly|shower cap|bonnet,True
+1498,hf_test_6964,26,26,brain coral,brain coral|chiton|custard apple|guacamole|hen-of-the-woods,True
+1499,hf_test_7144,27,27,broccoli,broccoli|head cabbage|bonnet|poncho|stole,True
+1500,hf_test_5948,24,24,umbrella,umbrella|handkerchief|head cabbage|bath towel|envelope,True
+1501,hf_test_513,3,3,head cabbage,head cabbage|sea urchin|lacewing|quill|sundial,True
+1502,hf_test_2016,10,10,tree frog,tree frog|velvet|mosquito net|green lizard|American chameleon,True
+1503,hf_test_2072,10,10,velvet,velvet|Weimaraner|quilt|mosquito net|pillow,False
+1504,hf_test_8948,33,33,head cabbage,head cabbage|cucumber|velvet|cauliflower|bonnet,True
+1505,hf_test_867,4,4,leafhopper,leafhopper|lacewing|pick|tennis ball|sulphur butterfly,True
+1506,hf_test_414,3,3,lacewing,lacewing|leafhopper|bath towel|quill|conch,True
+1507,hf_test_10812,37,37,head cabbage,head cabbage|bonnet|bath towel|broccoli|pot,True
+1508,hf_test_10286,35,35,head cabbage,head cabbage|coil|cucumber|wool|tennis ball,True
+1509,hf_test_1345,7,9,zucchini,zucchini|nematode|cucumber|stole|American chameleon,True
+1510,hf_test_2581,12,12,strawberry,strawberry|broccoli|conch|pot|buckeye,True
+1511,hf_test_7814,29,32,African chameleon,African chameleon|zucchini|pot|buckeye|cucumber,True
+1512,hf_test_2245,11,11,buckeye,buckeye|tree frog|tailed frog|bullfrog|artichoke,True
+1513,hf_test_4921,19,19,bath towel,bath towel|broccoli|umbrella|poncho|bonnet,True
+1514,hf_test_8147,30,30,head cabbage,head cabbage|pot|paper towel|artichoke|strawberry,True
+1515,hf_test_7578,28,28,head cabbage,head cabbage|artichoke|lacewing|leafhopper|African chameleon,True
+1516,hf_test_4213,16,16,mitten,mitten|nematode|sock|tiger shark|projectile,False
+1517,hf_test_9506,35,35,head cabbage,head cabbage|coil|wool|quill|knot,True
+1518,hf_test_4255,16,16,trilobite,trilobite|sleeping bag|chiton|custard apple|sea cucumber,True
+1519,hf_test_4071,16,16,quill,quill|lacewing|sleeping bag|handkerchief|ant,False
+1520,hf_test_9988,35,35,head cabbage,head cabbage|parachute|wool|quill|spindle,True
+1521,hf_test_5136,20,20,sundial,sundial|walking stick|shower cap|bath towel|harvestman,False
+1522,hf_test_1445,8,8,bolete,bolete|mushroom|starfish|fountain|coral fungus,True
+1523,hf_test_8566,32,32,broccoli,broccoli|African chameleon|artichoke|head cabbage|conch,True
+1524,hf_test_2234,11,11,buckeye,buckeye|pot|strawberry|African chameleon|cucumber,True
+1525,hf_test_8610,32,32,head cabbage,head cabbage|tree frog|African chameleon|pot|sarong,True
+1526,hf_test_3391,15,15,parachute,parachute|pick|quill|handkerchief|bonnet,False
+1527,hf_test_6546,25,25,paper towel,paper towel|broccoli|pot|cauliflower|head cabbage,True
+1528,hf_test_7127,26,26,guacamole,guacamole|custard apple|pot|buckeye|doormat,True
+1529,hf_test_1793,9,9,tree frog,tree frog|American chameleon|African chameleon|cucumber|green lizard,True
+1530,hf_test_10791,37,37,broccoli,broccoli|cucumber|head cabbage|stole|pot,True
+1531,hf_test_4138,16,16,necklace,necklace|knot|hair slide|cauliflower|head cabbage,True
+1532,hf_test_8208,30,30,bull mastiff,bull mastiff|trilobite|Staffordshire bullterrier|wombat|Great Dane,False
+1533,hf_test_1216,6,6,bath towel,bath towel|leafhopper|tennis ball|poncho|broccoli,True
+1534,hf_test_7732,29,29,head cabbage,head cabbage|tree frog|tailed frog|cauliflower|pot,True
+1535,hf_test_2896,15,15,cucumber,cucumber|acorn squash|velvet|bell pepper|handkerchief,True
+1536,hf_test_10698,37,37,head cabbage,head cabbage|tennis ball|bath towel|pick|sulphur butterfly,True
+1537,hf_test_1676,9,9,zucchini,zucchini|cucumber|acorn squash|wine bottle|artichoke,True
+1538,hf_test_1601,8,8,barrel,barrel|mosquito net|cucumber|fountain|apron,True
+1539,hf_test_10074,35,35,African chameleon,African chameleon|knot|head cabbage|bell pepper|whistle,True
+1540,hf_test_5699,24,24,head cabbage,head cabbage|sleeping bag|sundial|umbrella|shower cap,True
+1541,hf_test_8059,30,30,tree frog,tree frog|tailed frog|conch|frilled lizard|African chameleon,True
+1542,hf_test_9224,34,34,starfish,starfish|mitten|African chameleon|mask|tree frog,True
+1543,hf_test_10786,37,37,head cabbage,head cabbage|tree frog|tailed frog|cauliflower|broccoli,True
+1544,hf_test_3463,15,15,quill,quill|bonnet|cucumber|broom|head cabbage,True
+1545,hf_test_5459,23,23,swab,swab|dishrag|stole|broom|poncho,False
+1546,hf_test_8608,32,32,broccoli,broccoli|African chameleon|tailed frog|tree frog|flatworm,True
+1547,hf_test_539,3,3,broccoli,broccoli|bath towel|bonnet|mortar|wool,True
+1548,hf_test_6858,25,25,head cabbage,head cabbage|broccoli|pot|mitten|bonnet,True
+1549,hf_test_8563,32,32,bonnet,bonnet|electric ray|strawberry|head cabbage|tailed frog,True
+1550,hf_test_507,3,3,bath towel,bath towel|head cabbage|wool|broccoli|bonnet,True
+1551,hf_test_9320,34,34,velvet,velvet|bath towel|hair slide|mitten|stole,False
+1552,hf_test_4827,19,19,bath towel,bath towel|bonnet|sweatshirt|velvet|sleeping bag,False
+1553,hf_test_1570,8,8,conch,conch|breastplate|diaper|cuirass|leaf beetle,True
+1554,hf_test_5693,24,24,sleeping bag,sleeping bag|handkerchief|stingray|bonnet|umbrella,False
+1555,hf_test_9406,35,35,bonnet,bonnet|wool|spindle|parachute|quill,False
+1556,hf_test_7830,29,29,head cabbage,head cabbage|handkerchief|velvet|bath towel|quill,True
+1557,hf_test_5585,24,24,bath towel,bath towel|stingray|velvet|zucchini|bonnet,True
+1558,hf_test_143,1,1,head cabbage,head cabbage|sleeping bag|leafhopper|walking stick|sundial,True
+1559,hf_test_3807,15,15,tennis ball,tennis ball|pick|Granny Smith|balloon|lemon,True
+1560,hf_test_4245,16,16,tree frog,tree frog|artichoke|zucchini|cucumber|tailed frog,True
+1561,hf_test_2897,15,15,pick,pick|sulphur butterfly|velvet|Granny Smith|parachute,False
+1562,hf_test_5820,24,24,bath towel,bath towel|doormat|mortar|wool|mitten,False
+1563,hf_test_1446,8,8,conch,conch|stole|flatworm|tailed frog|electric ray,False
+1564,hf_test_3927,15,15,sleeping bag,sleeping bag|acorn squash|tennis ball|cucumber|custard apple,True
+1565,hf_test_4545,18,18,stole,stole|bath towel|poncho|head cabbage|velvet,True
+1566,hf_test_5482,23,23,head cabbage,head cabbage|bath towel|sleeping bag|quill|paper towel,True
+1567,hf_test_6642,25,25,broccoli,broccoli|poncho|mitten|doormat|cauliflower,True
+1568,hf_test_8175,30,30,tree frog,tree frog|African chameleon|tailed frog|whistle|handkerchief,True
+1569,hf_test_6661,25,25,broccoli,broccoli|poncho|mitten|cauliflower|wool,True
+1570,hf_test_856,4,4,head cabbage,head cabbage|shower cap|chiton|lacewing|trilobite,True
+1571,hf_test_2694,13,13,cauliflower,cauliflower|cucumber|broccoli|head cabbage|handkerchief,True
+1572,hf_test_156,1,1,walking stick,walking stick|pot|bath towel|leafhopper|harvestman,True
+1573,hf_test_7266,28,28,African chameleon,African chameleon|bonnet|head cabbage|tree frog|artichoke,True
+1574,hf_test_9883,35,35,head cabbage,head cabbage|custard apple|bonnet|cucumber|wool,True
+1575,hf_test_9057,33,33,head cabbage,head cabbage|broccoli|cauliflower|cucumber|bonnet,True
+1576,hf_test_4821,19,19,broccoli,broccoli|bath towel|head cabbage|poncho|bonnet,True
+1577,hf_test_8404,31,31,African chameleon,African chameleon|handkerchief|head cabbage|sleeping bag|leafhopper,True
+1578,hf_test_3801,15,15,conch,conch|sulphur butterfly|bonnet|electric ray|quill,False
+1579,hf_test_894,4,4,head cabbage,head cabbage|lacewing|bath towel|leafhopper|pick,True
+1580,hf_test_2346,12,12,buckeye,buckeye|conch|head cabbage|broccoli|pot,True
+1581,hf_test_6322,24,24,bonnet,bonnet|electric ray|doormat|stingray|sock,False
+1582,hf_test_6841,25,25,broccoli,broccoli|maze|stole|poncho|wool,True
+1583,hf_test_7244,28,28,buckeye,buckeye|pot|green lizard|sea cucumber|African chameleon,True
+1584,hf_test_525,3,3,quill,quill|hair slide|leafhopper|pick|tennis ball,True
+1585,hf_test_8696,32,32,head cabbage,head cabbage|African chameleon|tailed frog|acorn squash|bonnet,True
+1586,hf_test_9870,35,35,head cabbage,head cabbage|shower cap|sleeping bag|parachute|pick,True
+1587,hf_test_6299,24,24,bath towel,bath towel|swimming trunks|sweatshirt|poncho|bonnet,False
+1588,hf_test_8544,32,32,African chameleon,African chameleon|tailed frog|tree frog|bullfrog|banded gecko,True
+1589,hf_test_9159,34,34,frilled lizard,frilled lizard|bonnet|cauliflower|African chameleon|mitten,True
+1590,hf_test_6831,25,25,leafhopper,leafhopper|lacewing|weevil|leaf beetle|cucumber,True
+1591,hf_test_5049,20,20,custard apple,custard apple|bonnet|mitten|tailed frog|tennis ball,True
+1592,hf_test_5377,21,21,bonnet,bonnet|hair slide|handkerchief|sleeping bag|purse,False
+1593,hf_test_9699,35,35,head cabbage,head cabbage|custard apple|cucumber|quill|wool,True
+1594,hf_test_5369,21,21,tree frog,tree frog|African chameleon|tailed frog|lacewing|head cabbage,True
+1595,hf_test_3681,15,15,leafhopper,leafhopper|cucumber|acorn squash|tennis ball|zucchini,True
+1596,hf_test_3761,15,15,acorn squash,acorn squash|sleeping bag|velvet|umbrella|bell pepper,True
+1597,hf_test_8280,31,31,head cabbage,head cabbage|bath towel|African chameleon|swab|velvet,True
+1598,hf_test_4519,17,17,sock,sock|quill|bath towel|mitten|cowboy boot,False
+1599,hf_test_8133,30,30,custard apple,custard apple|tennis ball|acorn squash|wool|tabby,True
+1600,hf_test_5319,21,21,head cabbage,head cabbage|tree frog|custard apple|cucumber|pot,True
+1601,hf_test_3937,15,15,head cabbage,head cabbage|Granny Smith|tennis ball|parachute|cucumber,True
+1602,hf_test_1012,5,5,bonnet,bonnet|sleeping bag|bath towel|shower cap|African chameleon,False
+1603,hf_test_354,3,3,electric ray,electric ray|stingray|mitten|bonnet|quill,False
+1604,hf_test_7906,30,30,acorn,acorn|pot|jigsaw puzzle|cauliflower|banded gecko,True
+1605,hf_test_2341,12,12,buckeye,buckeye|pot|custard apple|poncho|walking stick,True
+1606,hf_test_7546,28,28,head cabbage,head cabbage|broccoli|cauliflower|tailed frog|African chameleon,True
+1607,hf_test_150,1,1,mitten,mitten|broccoli|poncho|buckeye|bonnet,True
+1608,hf_test_9780,35,35,head cabbage,head cabbage|velvet|shower cap|sleeping bag|bell pepper,True
+1609,hf_test_8542,32,32,tree frog,tree frog|lacewing|African chameleon|tailed frog|leafhopper,True
+1610,hf_test_5666,24,24,poncho,poncho|apron|bath towel|bonnet|doormat,False
+1611,hf_test_2246,11,11,head cabbage,head cabbage|artichoke|custard apple|cauliflower|pot,True
+1612,hf_test_6315,24,24,bath towel,bath towel|purse|bonnet|doormat|wool,False
+1613,hf_test_27,0,0,head cabbage,head cabbage|bath towel|bonnet|diaper|broccoli,True
+1614,hf_test_8373,31,31,African chameleon,African chameleon|lacewing|conch|tailed frog|banded gecko,False
+1615,hf_test_7841,29,29,African chameleon,African chameleon|conch|bath towel|bonnet|handkerchief,False
+1616,hf_test_9253,34,34,bonnet,bonnet|bath towel|bow tie|head cabbage|sweatshirt,True
+1617,hf_test_4015,16,16,quill,quill|hair slide|letter opener|handkerchief|necklace,False
+1618,hf_test_611,3,3,head cabbage,head cabbage|sundial|sea urchin|quill|trilobite,True
+1619,hf_test_4523,17,17,mortar,mortar|conch|sock|sundial|mitten,False
+1620,hf_test_9026,33,33,head cabbage,head cabbage|cucumber|sarong|pot|broccoli,True
+1621,hf_test_9611,35,35,head cabbage,head cabbage|cucumber|bell pepper|bonnet|cauliflower,True
+1622,hf_test_4841,19,19,head cabbage,head cabbage|shower cap|sleeping bag|diaper|bonnet,True
+1623,hf_test_2531,12,12,pot,pot|head cabbage|conch|buckeye|broccoli,True
+1624,hf_test_10071,35,35,head cabbage,head cabbage|hair slide|shower cap|velvet|bonnet,True
+1625,hf_test_7548,28,28,African chameleon,African chameleon|tailed frog|tree frog|cauliflower|mitten,True
+1626,hf_test_9126,34,34,bonnet,bonnet|head cabbage|mitten|bath towel|stole,True
+1627,hf_test_2542,12,12,broccoli,broccoli|strawberry|head cabbage|cucumber|pot,True
+1628,hf_test_4423,16,16,quill,quill|sock|hair slide|necklace|banded gecko,False
+1629,hf_test_5461,23,23,head cabbage,head cabbage|broccoli|bath towel|zucchini|pot,True
+1630,hf_test_7482,28,28,bonnet,bonnet|custard apple|head cabbage|electric ray|African chameleon,True
+1631,hf_test_361,3,3,head cabbage,head cabbage|cauliflower|broccoli|sundial|chiton,True
+1632,hf_test_8533,32,32,African chameleon,African chameleon|tree frog|tailed frog|leafhopper|custard apple,True
+1633,hf_test_4344,16,16,ladle,ladle|letter opener|hook|knot|chain,False
+1634,hf_test_4176,16,16,hair slide,hair slide|sea cucumber|custard apple|sock|chiton,True
+1635,hf_test_701,4,4,bath towel,bath towel|lacewing|leafhopper|mortarboard|head cabbage,True
+1636,hf_test_1509,8,8,conch,conch|disk brake|pitcher|sundial|breastplate,False
+1637,hf_test_7031,26,26,pot,pot|cucumber|buckeye|custard apple|artichoke,True
+1638,hf_test_8838,33,33,head cabbage,head cabbage|bath towel|sleeping bag|sock|tabby,True
+1639,hf_test_8774,33,33,cucumber,cucumber|bath towel|velvet|mitten|bonnet,True
+1640,hf_test_883,4,4,head cabbage,head cabbage|bath towel|shower cap|sulphur butterfly|trilobite,True
+1641,hf_test_8839,33,33,head cabbage,head cabbage|broccoli|trilobite|plastic bag|vase,True
+1642,hf_test_3524,15,15,pick,pick|head cabbage|shower cap|velvet|sleeping bag,True
+1643,hf_test_3210,15,15,head cabbage,head cabbage|quill|shower cap|sleeping bag|bonnet,True
+1644,hf_test_5680,24,24,umbrella,umbrella|quill|handkerchief|poncho|sleeping bag,False
+1645,hf_test_5226,21,21,shower cap,shower cap|head cabbage|sleeping bag|bonnet|African chameleon,True
+1646,hf_test_2590,12,12,strawberry,strawberry|pot|buckeye|walking stick|acorn,True
+1647,hf_test_9251,34,34,head cabbage,head cabbage|stole|broccoli|mitten|sock,True
+1648,hf_test_9114,34,34,head cabbage,head cabbage|custard apple|broccoli|hair slide|shower cap,True
+1649,hf_test_8924,33,33,head cabbage,head cabbage|sleeping bag|broccoli|bath towel|mitten,True
+1650,hf_test_6108,24,24,bonnet,bonnet|bath towel|stingray|electric ray|poncho,False
+1651,hf_test_10171,35,35,cucumber,cucumber|bell pepper|hair slide|bath towel|African chameleon,True
+1652,hf_test_833,4,4,cucumber,cucumber|head cabbage|zucchini|fig|tree frog,True
+1653,hf_test_5093,20,20,artichoke,artichoke|head cabbage|custard apple|tree frog|broccoli,True
+1654,hf_test_6056,24,24,stole,stole|apron|velvet|bath towel|wool,False
+1655,hf_test_3900,15,15,cucumber,cucumber|bell pepper|sleeping bag|conch|head cabbage,True
+1656,hf_test_3935,15,15,pick,pick|handkerchief|sulphur butterfly|bonnet|velvet,False
+1657,hf_test_9255,34,34,broccoli,broccoli|tree frog|bonnet|sleeping bag|megalith,True
+1658,hf_test_2911,15,15,sulphur butterfly,sulphur butterfly|shower cap|head cabbage|bonnet|balloon,True
+1659,hf_test_3766,15,15,conch,conch|velvet|sulphur butterfly|bell pepper|cucumber,True
+1660,hf_test_2501,12,12,head cabbage,head cabbage|strawberry|conch|broccoli|handkerchief,True
+1661,hf_test_3756,15,15,acorn squash,acorn squash|cucumber|sleeping bag|head cabbage|bath towel,True
+1662,hf_test_4667,18,18,bonnet,bonnet|fig|electric ray|velvet|brassiere,True
+1663,hf_test_5736,24,24,bath towel,bath towel|bonnet|lacewing|leafhopper|sundial,True
+1664,hf_test_2394,12,12,pot,pot|strawberry|buckeye|head cabbage|cucumber,True
+1665,hf_test_5062,20,20,custard apple,custard apple|artichoke|head cabbage|cauliflower|cucumber,True
+1666,hf_test_1327,7,7,custard apple,custard apple|acorn|stole|handkerchief|conch,True
+1667,hf_test_4031,16,16,hair slide,hair slide|African chameleon|banded gecko|quill|American chameleon,False
+1668,hf_test_8791,33,33,head cabbage,head cabbage|lacewing|sleeping bag|bonnet|stole,True
+1669,hf_test_1320,7,7,stole,stole|African chameleon|sarong|sock|cloak,False
+1670,hf_test_8227,31,31,quill,quill|lacewing|barracouta|leafhopper|handkerchief,True
+1671,hf_test_6471,24,24,bath towel,bath towel|apron|handkerchief|envelope|poncho,False
+1672,hf_test_1383,7,7,stole,stole|pillow|zucchini|cucumber|pitcher,True
+1673,hf_test_8527,32,32,African chameleon,African chameleon|tree frog|tailed frog|bullfrog|broccoli,True
+1674,hf_test_7636,28,28,conch,conch|tailed frog|stole|tree frog|bath towel,True
+1675,hf_test_8691,32,32,broccoli,broccoli|cauliflower|pot|African chameleon|buckeye,True
+1676,hf_test_3642,15,15,sulphur butterfly,sulphur butterfly|cucumber|Granny Smith|bath towel|strawberry,True
+1677,hf_test_1133,5,5,shower cap,shower cap|head cabbage|sleeping bag|velvet|custard apple,True
+1678,hf_test_2390,12,12,strawberry,strawberry|buckeye|pot|head cabbage|broccoli,True
+1679,hf_test_5715,24,24,bath towel,bath towel|velvet|poncho|handkerchief|wool,False
+1680,hf_test_4050,16,16,hair slide,hair slide|cucumber|African chameleon|banana|clog,True
+1681,hf_test_5533,24,24,stingray,stingray|electric ray|mortar|purse|bonnet,False
+1682,hf_test_10761,37,37,head cabbage,head cabbage|cauliflower|broccoli|cucumber|mitten,True
+1683,hf_test_6820,25,25,broccoli,broccoli|mitten|pot|poncho|cardigan,True
+1684,hf_test_2365,12,12,pot,pot|buckeye|African chameleon|walking stick|strawberry,True
+1685,hf_test_1057,5,5,bonnet,bonnet|sleeping bag|wool|bib|broom,False
+1686,hf_test_7671,29,29,broccoli,broccoli|head cabbage|African chameleon|conch|stole,True
+1687,hf_test_3436,15,15,tennis ball,tennis ball|cucumber|goblet|electric ray|acorn squash,True
+1688,hf_test_3074,15,15,head cabbage,head cabbage|shower cap|bonnet|sulphur butterfly|cucumber,True
+1689,hf_test_3251,15,15,sulphur butterfly,sulphur butterfly|quill|acorn squash|head cabbage|bonnet,True
+1690,hf_test_7234,28,28,head cabbage,head cabbage|cauliflower|buckeye|guacamole|artichoke,True
+1691,hf_test_4562,18,18,tree frog,tree frog|African chameleon|weevil|ant|cricket,True
+1692,hf_test_2696,13,13,Granny Smith,Granny Smith|tennis ball|bath towel|sleeping bag|handkerchief,False
+1693,hf_test_5663,24,24,bath towel,bath towel|poncho|broccoli|wool|stole,True
+1694,hf_test_9732,35,35,quill,quill|spindle|trilobite|head cabbage|isopod,True
+1695,hf_test_9414,35,35,head cabbage,head cabbage|trilobite|bonnet|custard apple|knot,True
+1696,hf_test_8552,32,32,tree frog,tree frog|African chameleon|buckeye|green lizard|leafhopper,True
+1697,hf_test_278,2,2,quill,quill|bonnet|lacewing|leafhopper|walking stick,True
+1698,hf_test_9866,35,35,tennis ball,tennis ball|custard apple|strawberry|bell pepper|wool,True
+1699,hf_test_1350,7,7,vase,vase|bonnet|conch|shower cap|stole,False
+1700,hf_test_7052,26,26,custard apple,custard apple|pot|head cabbage|dishrag|artichoke,True
+1701,hf_test_9909,35,35,head cabbage,head cabbage|bonnet|hair slide|coil|wool,True
+1702,hf_test_8954,33,33,bath towel,bath towel|sundial|umbrella|sleeping bag|mitten,False
+1703,hf_test_2781,13,13,head cabbage,head cabbage|broccoli|tree frog|buckeye|cauliflower,True
+1704,hf_test_105,0,0,African chameleon,African chameleon|grasshopper|American chameleon|acorn|pot,True
+1705,hf_test_1875,10,10,velvet,velvet|mosquito net|bib|diaper|wool,False
+1706,hf_test_574,3,3,bonnet,bonnet|quill|head cabbage|swab|trilobite,True
+1707,hf_test_4741,19,19,sleeping bag,sleeping bag|velvet|bonnet|diaper|sweatshirt,False
+1708,hf_test_1008,5,5,zucchini,zucchini|wool|cucumber|stole|mitten,True
+1709,hf_test_1130,5,5,bonnet,bonnet|hair slide|swab|dishrag|mitten,False
+1710,hf_test_9062,33,33,broccoli,broccoli|mitten|sock|velvet|cucumber,True
+1711,hf_test_7299,28,28,head cabbage,head cabbage|cauliflower|handkerchief|bath towel|artichoke,True
+1712,hf_test_8930,33,33,head cabbage,head cabbage|cauliflower|sleeping bag|cucumber|trilobite,True
+1713,hf_test_3893,15,15,parachute,parachute|pick|balloon|sulphur butterfly|bonnet,False
+1714,hf_test_1736,9,9,African chameleon,African chameleon|broom|frilled lizard|African crocodile|mitten,False
+1715,hf_test_1631,8,8,starfish,starfish|sock|stole|African chameleon|conch,False
+1716,hf_test_7617,28,28,buckeye,buckeye|artichoke|head cabbage|sleeping bag|handkerchief,True
+1717,hf_test_9164,34,34,head cabbage,head cabbage|bulletproof vest|stole|broccoli|sock,True
+1718,hf_test_10179,35,35,mitten,mitten|head cabbage|cucumber|broccoli|cauliflower,True
+1719,hf_test_1416,8,8,breastplate,breastplate|cuirass|pitcher|vase|conch,False
+1720,hf_test_5930,24,24,lacewing,lacewing|leafhopper|pot|bath towel|fig,True
+1721,hf_test_10711,37,37,handkerchief,handkerchief|bath towel|umbrella|sleeping bag|sulphur butterfly,False
+1722,hf_test_8629,32,32,broccoli,broccoli|cauliflower|head cabbage|mitten|tailed frog,True
+1723,hf_test_6276,24,24,bath towel,bath towel|apron|bonnet|head cabbage|sleeping bag,True
+1724,hf_test_3186,15,15,acorn squash,acorn squash|punching bag|bonnet|goblet|umbrella,True
+1725,hf_test_4938,19,19,head cabbage,head cabbage|sleeping bag|shower cap|walking stick|quill,True
+1726,hf_test_6752,25,25,broccoli,broccoli|guacamole|head cabbage|cauliflower|pot,True
+1727,hf_test_8539,32,32,African chameleon,African chameleon|leafhopper|lacewing|head cabbage|cicada,True
+1728,hf_test_9597,35,35,head cabbage,head cabbage|broccoli|cucumber|conch|handkerchief,True
+1729,hf_test_2044,10,10,velvet,velvet|head cabbage|mosquito net|wig|jersey,True
+1730,hf_test_7755,29,29,head cabbage,head cabbage|cauliflower|tree frog|custard apple|sleeping bag,True
+1731,hf_test_3664,15,15,bonnet,bonnet|handkerchief|velvet|parachute|shower cap,False
+1732,hf_test_2333,12,12,pot,pot|buckeye|handkerchief|head cabbage|broccoli,True
+1733,hf_test_9125,34,34,bonnet,bonnet|bath towel|stole|shower cap|head cabbage,True
+1734,hf_test_749,4,4,bath towel,bath towel|sock|conch|zucchini|broccoli,True
+1735,hf_test_7965,30,30,buckeye,buckeye|quill|pot|broom|swab,False
+1736,hf_test_8364,31,31,African chameleon,African chameleon|tree frog|acorn|head cabbage|broccoli,True
+1737,hf_test_10163,35,35,bonnet,bonnet|head cabbage|knot|coil|trilobite,True
+1738,hf_test_7395,28,28,strawberry,strawberry|handkerchief|quill|pot|buckeye,True
+1739,hf_test_3080,15,15,bath towel,bath towel|handkerchief|shower cap|sulphur butterfly|head cabbage,True
+1740,hf_test_7673,29,29,tailed frog,tailed frog|African chameleon|custard apple|tree frog|frilled lizard,True
+1741,hf_test_7442,28,28,head cabbage,head cabbage|bonnet|mitten|handkerchief|broccoli,True
+1742,hf_test_3583,15,15,cucumber,cucumber|bath towel|zucchini|acorn squash|head cabbage,True
+1743,hf_test_949,5,5,head cabbage,head cabbage|bonnet|custard apple|shower cap|cucumber,True
+1744,hf_test_10132,35,35,tennis ball,tennis ball|lemon|cucumber|head cabbage|bath towel,True
+1745,hf_test_3164,15,15,acorn squash,acorn squash|bell pepper|head cabbage|cucumber|custard apple,True
+1746,hf_test_2483,12,12,head cabbage,head cabbage|strawberry|pot|umbrella|broccoli,True
+1747,hf_test_4146,16,16,sulphur butterfly,sulphur butterfly|jigsaw puzzle|electric ray|lycaenid|piggy bank,False
+1748,hf_test_382,3,3,quill,quill|sea urchin|head cabbage|sundial|tennis ball,True
+1749,hf_test_2275,11,11,strawberry,strawberry|acorn|pot|leafhopper|buckeye,True
+1750,hf_test_987,5,5,bonnet,bonnet|trilobite|wool|electric ray|shower cap,False
+1751,hf_test_1262,6,6,tennis ball,tennis ball|quill|bath towel|umbrella|bonnet,False
+1752,hf_test_3627,15,15,bonnet,bonnet|sulphur butterfly|cucumber|electric ray|parachute,True
+1753,hf_test_2728,13,13,sock,sock|stole|sleeping bag|poncho|purse,False
+1754,hf_test_1839,9,9,cucumber,cucumber|zucchini|pitcher|acorn squash|artichoke,True
+1755,hf_test_7565,28,28,sleeping bag,sleeping bag|bonnet|shower cap|head cabbage|wool,True
+1756,hf_test_3431,15,15,head cabbage,head cabbage|cucumber|acorn squash|tree frog|sleeping bag,True
+1757,hf_test_4477,17,17,velvet,velvet|sock|bath towel|wool|bow tie,False
+1758,hf_test_3633,15,15,head cabbage,head cabbage|sulphur butterfly|cucumber|custard apple|bath towel,True
+1759,hf_test_2943,15,15,bonnet,bonnet|shower cap|head cabbage|sleeping bag|sulphur butterfly,True
+1760,hf_test_8615,32,32,leatherback turtle,leatherback turtle|electric ray|African chameleon|broccoli|triceratops,True
+1761,hf_test_7219,27,27,head cabbage,head cabbage|tree frog|zucchini|broccoli|bath towel,True
+1762,hf_test_6867,25,25,broccoli,broccoli|mitten|poncho|wool|cardigan,True
+1763,hf_test_4937,19,19,bath towel,bath towel|handkerchief|velvet|bonnet|sleeping bag,False
+1764,hf_test_2535,12,12,conch,conch|handkerchief|broccoli|African chameleon|head cabbage,True
+1765,hf_test_720,4,4,bath towel,bath towel|hair slide|leafhopper|lacewing|velvet,True
+1766,hf_test_880,4,4,cucumber,cucumber|sulphur butterfly|zucchini|head cabbage|bath towel,True
+1767,hf_test_9791,35,35,head cabbage,head cabbage|wool|custard apple|coil|tennis ball,True
+1768,hf_test_7525,28,28,African chameleon,African chameleon|tree frog|tailed frog|bonnet|head cabbage,True
+1769,hf_test_2457,12,12,pineapple,pineapple|custard apple|pot|strawberry|head cabbage,True
+1770,hf_test_10026,35,35,diaper,diaper|bonnet|plastic bag|head cabbage|cauliflower,True
+1771,hf_test_7413,28,28,head cabbage,head cabbage|bath towel|bonnet|mitten|pot,True
+1772,hf_test_6346,24,24,bath towel,bath towel|bonnet|head cabbage|broccoli|poncho,True
+1773,hf_test_8551,32,32,African chameleon,African chameleon|tree frog|tailed frog|conch|broccoli,True
+1774,hf_test_1388,7,7,stole,stole|broom|sarong|sock|mitten,False
+1775,hf_test_1169,6,6,lacewing,lacewing|walking stick|leafhopper|leaf beetle|cicada,True
+1776,hf_test_887,4,4,leafhopper,leafhopper|lemon|head cabbage|cucumber|pot,True
+1777,hf_test_6164,24,24,handkerchief,handkerchief|poncho|sweatshirt|velvet|bath towel,False
+1778,hf_test_2573,12,12,buckeye,buckeye|pot|acorn|strawberry|mortar,True
+1779,hf_test_8541,32,32,African chameleon,African chameleon|common iguana|electric ray|conch|stingray,False
+1780,hf_test_4950,19,19,bath towel,bath towel|sweatshirt|cucumber|sleeping bag|head cabbage,True
+1781,hf_test_9908,35,35,head cabbage,head cabbage|shower cap|spindle|tennis ball|wool,True
+1782,hf_test_183,1,1,broccoli,broccoli|walking stick|leafhopper|acorn squash|quill,True
+1783,hf_test_967,5,5,custard apple,custard apple|head cabbage|bonnet|cauliflower|artichoke,True
+1784,hf_test_9106,34,34,bonnet,bonnet|African chameleon|stole|mitten|bath towel,False
+1785,hf_test_2636,13,13,broccoli,broccoli|pot|buckeye|cauliflower|strawberry,True
+1786,hf_test_2105,11,11,tree frog,tree frog|leafhopper|lacewing|acorn|walking stick,True
+1787,hf_test_10632,37,37,leafhopper,leafhopper|sundial|lacewing|bath towel|head cabbage,True
+1788,hf_test_10296,35,35,bonnet,bonnet|African chameleon|head cabbage|goblet|quill,True
+1789,hf_test_8156,30,30,quill,quill|leafhopper|ear|sulphur butterfly|plastic bag,True
+1790,hf_test_5169,20,20,electric ray,electric ray|African chameleon|stingray|tailed frog|artichoke,True
+1791,hf_test_8247,31,31,African chameleon,African chameleon|knot|hair slide|bonnet|mitten,False
+1792,hf_test_7463,28,28,handkerchief,handkerchief|pot|lighter|lacewing|sarong,False
+1793,hf_test_2944,15,15,pick,pick|head cabbage|Granny Smith|tennis ball|handkerchief,True
+1794,hf_test_1765,9,9,pop bottle,pop bottle|pitcher|zucchini|wool|vase,True
+1795,hf_test_6020,24,24,bath towel,bath towel|leafhopper|sleeping bag|envelope|doormat,True
+1796,hf_test_2424,12,12,handkerchief,handkerchief|pot|strawberry|bath towel|buckeye,True
+1797,hf_test_8870,33,33,knot,knot|head cabbage|bonnet|African chameleon|pot,True
+1798,hf_test_8470,32,32,African chameleon,African chameleon|head cabbage|cucumber|conch|tailed frog,True
+1799,hf_test_2899,15,15,head cabbage,head cabbage|conch|pick|cucumber|bonnet,True
+1800,hf_test_3500,15,15,sulphur butterfly,sulphur butterfly|pick|head cabbage|lemon|tennis ball,True
+1801,hf_test_8708,32,32,broccoli,broccoli|tree frog|African chameleon|head cabbage|tailed frog,True
+1802,hf_test_9612,35,35,bonnet,bonnet|spindle|knot|head cabbage|swab,True
+1803,hf_test_3414,15,15,bath towel,bath towel|pick|head cabbage|quill|tennis ball,True
+1804,hf_test_5523,23,23,head cabbage,head cabbage|sea urchin|swab|bath towel|broccoli,True
+1805,hf_test_171,1,1,walking stick,walking stick|sundial|broccoli|umbrella|stingray,True
+1806,hf_test_427,3,3,leafhopper,leafhopper|walking stick|quill|acorn|pot,True
+1807,hf_test_5395,21,21,tailed frog,tailed frog|tree frog|bullfrog|African chameleon|bath towel,True
+1808,hf_test_4697,18,18,bath towel,bath towel|handkerchief|bonnet|African chameleon|tree frog,True
+1809,hf_test_1991,10,10,damselfly,damselfly|American chameleon|tree frog|green lizard|tick,True
+1810,hf_test_6890,25,25,leafhopper,leafhopper|leaf beetle|cucumber|zucchini|ladybug,True
+1811,hf_test_1954,10,10,head cabbage,head cabbage|Granny Smith|tree frog|green snake|eel,True
+1812,hf_test_7628,28,28,African chameleon,African chameleon|tailed frog|tree frog|frilled lizard|leafhopper,True
+1813,hf_test_8773,33,33,broom,broom|quill|trilobite|cicada|head cabbage,True
+1814,hf_test_1723,9,9,zucchini,zucchini|vase|stole|fur coat|spindle,True
+1815,hf_test_9242,34,34,broccoli,broccoli|head cabbage|trilobite|cauliflower|swab,True
+1816,hf_test_2303,11,11,pot,pot|buckeye|strawberry|broccoli|acorn,True
+1817,hf_test_2600,13,13,mitten,mitten|broccoli|hair slide|dishrag|buckeye,True
+1818,hf_test_1877,10,10,ear,ear|corn|head cabbage|zucchini|wig,True
+1819,hf_test_3914,15,15,pick,pick|cucumber|sulphur butterfly|stingray|conch,True
+1820,hf_test_5986,24,24,umbrella,umbrella|poncho|handkerchief|bath towel|sleeping bag,False
+1821,hf_test_2668,13,13,head cabbage,head cabbage|dishrag|stole|sock|cardigan,True
+1822,hf_test_9701,35,35,head cabbage,head cabbage|tennis ball|parachute|coil|shower cap,True
+1823,hf_test_3428,15,15,bonnet,bonnet|quill|sleeping bag|acorn squash|handkerchief,True
+1824,hf_test_8941,33,33,African chameleon,African chameleon|head cabbage|tailed frog|bonnet|knot,True
+1825,hf_test_7663,29,29,African chameleon,African chameleon|bullfrog|tree frog|tailed frog|broccoli,True
+1826,hf_test_981,5,5,bonnet,bonnet|custard apple|hook|strawberry|broom,True
+1827,hf_test_916,4,4,head cabbage,head cabbage|sulphur butterfly|lacewing|leafhopper|sleeping bag,True
+1828,hf_test_5270,21,21,head cabbage,head cabbage|tree frog|pot|sundial|cucumber,True
+1829,hf_test_10363,35,35,head cabbage,head cabbage|sleeping bag|velvet|shower cap|cauliflower,True
+1830,hf_test_1174,6,6,leafhopper,leafhopper|quill|sleeping bag|green lizard|cucumber,True
+1831,hf_test_7374,28,28,head cabbage,head cabbage|African chameleon|pot|strawberry|broccoli,True
+1832,hf_test_10113,35,35,head cabbage,head cabbage|swab|sleeping bag|shower cap|artichoke,True
+1833,hf_test_3122,15,15,parachute,parachute|cucumber|head cabbage|pick|quill,True
+1834,hf_test_8545,32,32,African chameleon,African chameleon|tree frog|head cabbage|tailed frog|custard apple,True
+1835,hf_test_9424,35,35,head cabbage,head cabbage|coil|swab|dishrag|bonnet,True
+1836,hf_test_7161,27,27,head cabbage,head cabbage|bath towel|pot|cucumber|tree frog,True
+1837,hf_test_3123,15,15,head cabbage,head cabbage|shower cap|custard apple|bonnet|diaper,True
+1838,hf_test_1279,6,6,broccoli,broccoli|leafhopper|pot|tennis ball|walking stick,True
+1839,hf_test_3130,15,15,quill,quill|head cabbage|tennis ball|cucumber|pick,True
+1840,hf_test_511,3,3,broccoli,broccoli|bonnet|hair slide|purse|umbrella,True
+1841,hf_test_1756,9,9,nematode,nematode|zucchini|cucumber|artichoke|tree frog,True
+1842,hf_test_9752,35,35,head cabbage,head cabbage|hair slide|spindle|wool|acorn squash,True
+1843,hf_test_299,2,2,handkerchief,handkerchief|leafhopper|hair slide|African chameleon|lacewing,True
+1844,hf_test_6848,25,25,artichoke,artichoke|broccoli|head cabbage|cauliflower|bath towel,True
+1845,hf_test_9745,35,35,coil,coil|wool|head cabbage|trilobite|mitten,True
+1846,hf_test_3902,15,15,pick,pick|velvet|sleeping bag|Granny Smith|cucumber,True
+1847,hf_test_4891,19,19,bath towel,bath towel|velvet|swimming trunks|wool|handkerchief,False
+1848,hf_test_5987,24,24,poncho,poncho|bath towel|handkerchief|velvet|apron,False
+1849,hf_test_9211,34,34,broccoli,broccoli|head cabbage|bath towel|mitten|African chameleon,True
+1850,hf_test_7730,29,29,African chameleon,African chameleon|artichoke|frilled lizard|bonnet|broccoli,True
+1851,hf_test_4556,18,18,bath towel,bath towel|head cabbage|cucumber|pineapple|handkerchief,True
+1852,hf_test_4232,16,16,mitten,mitten|walking stick|sock|velvet|handkerchief,False
+1853,hf_test_1908,10,10,zucchini,zucchini|velvet|mosquito net|tick|Granny Smith,True
+1854,hf_test_7109,26,26,broccoli,broccoli|head cabbage|bonnet|artichoke|rock crab,True
+1855,hf_test_6279,24,24,sleeping bag,sleeping bag|shower cap|velvet|bonnet|bath towel,False
+1856,hf_test_9580,35,35,head cabbage,head cabbage|tennis ball|cauliflower|pick|hair slide,True
+1857,hf_test_10300,35,35,parachute,parachute|spindle|goblet|balloon|bubble,False
+1858,hf_test_6293,24,24,bonnet,bonnet|bath towel|broccoli|necklace|hook,True
+1859,hf_test_770,4,4,head cabbage,head cabbage|bonnet|bath towel|quill|trilobite,True
+1860,hf_test_3818,15,15,tennis ball,tennis ball|parachute|sulphur butterfly|handkerchief|pick,False
+1861,hf_test_5746,24,24,bath towel,bath towel|head cabbage|broccoli|handkerchief|sundial,True
+1862,hf_test_4298,16,16,banded gecko,banded gecko|American chameleon|green lizard|eft|sea cucumber,True
+1863,hf_test_4288,16,16,banded gecko,banded gecko|American chameleon|mortar|African chameleon|green lizard,False
+1864,hf_test_520,3,3,bonnet,bonnet|bath towel|wool|mitten|quill,False
+1865,hf_test_4198,16,16,bow tie,bow tie|velvet|handkerchief|sock|diaper,False
+1866,hf_test_6083,24,24,bath towel,bath towel|purse|pick|wool|tennis ball,False
+1867,hf_test_3282,15,15,sleeping bag,sleeping bag|head cabbage|velvet|cucumber|plastic bag,True
+1868,hf_test_5805,24,24,lacewing,lacewing|sundial|head cabbage|leafhopper|bonnet,True
+1869,hf_test_1938,10,10,tree frog,tree frog|American chameleon|tick|Granny Smith|ant,True
+1870,hf_test_4529,18,18,bath towel,bath towel|conch|bonnet|bow tie|broccoli,True
+1871,hf_test_7327,28,28,bonnet,bonnet|quill|head cabbage|African chameleon|artichoke,True
+1872,hf_test_6274,24,24,head cabbage,head cabbage|bath towel|broccoli|umbrella|hair slide,True
+1873,hf_test_2783,13,13,buckeye,buckeye|poncho|African chameleon|mitten|broccoli,True
+1874,hf_test_2392,12,12,strawberry,strawberry|broccoli|jigsaw puzzle|handkerchief|conch,True
+1875,hf_test_6146,24,24,poncho,poncho|bath towel|stole|handkerchief|velvet,False
+1876,hf_test_3078,15,15,acorn squash,acorn squash|punching bag|bonnet|velvet|umbrella,True
+1877,hf_test_5122,20,20,head cabbage,head cabbage|tennis ball|apron|bath towel|custard apple,True
+1878,hf_test_7373,28,28,tailed frog,tailed frog|head cabbage|African chameleon|tree frog|strawberry,True
+1879,hf_test_7077,26,26,broccoli,broccoli|guacamole|head cabbage|sea urchin|custard apple,True
+1880,hf_test_5393,21,21,head cabbage,head cabbage|bath towel|tick|bonnet|bell pepper,True
+1881,hf_test_670,4,4,cucumber,cucumber|head cabbage|conch|acorn squash|leafhopper,True
+1882,hf_test_4485,17,17,bow tie,bow tie|sock|broccoli|American chameleon|hair slide,True
+1883,hf_test_1267,6,6,head cabbage,head cabbage|umbrella|custard apple|walking stick|cauliflower,True
+1884,hf_test_5201,20,20,head cabbage,head cabbage|walking stick|broccoli|leaf beetle|shower cap,True
+1885,hf_test_4689,18,18,mask,mask|poncho|bow tie|vase|sock,False
+1886,hf_test_7357,28,29,tree frog,tree frog|green lizard|African chameleon|tailed frog|banded gecko,True
+1887,hf_test_1751,9,9,zucchini,zucchini|cucumber|acorn squash|vase|stole,True
+1888,hf_test_7117,26,26,broccoli,broccoli|guacamole|head cabbage|cauliflower|pot,True
+1889,hf_test_5835,24,24,bath towel,bath towel|wool|pick|sleeping bag|doormat,False
+1890,hf_test_5689,24,24,bath towel,bath towel|doormat|broccoli|sleeping bag|poncho,True
+1891,hf_test_4776,19,19,velvet,velvet|diaper|purse|bath towel|handkerchief,False
+1892,hf_test_8580,32,32,buckeye,buckeye|hair slide|cauliflower|head cabbage|tree frog,True
+1893,hf_test_4707,18,18,bulletproof vest,bulletproof vest|head cabbage|conch|mask|sleeping bag,True
+1894,hf_test_5040,20,20,custard apple,custard apple|artichoke|sulphur butterfly|tree frog|leaf beetle,True
+1895,hf_test_10086,35,35,head cabbage,head cabbage|artichoke|plastic bag|cauliflower|swab,True
+1896,hf_test_214,1,1,head cabbage,head cabbage|cauliflower|walking stick|artichoke|sleeping bag,True
+1897,hf_test_8263,31,31,quill,quill|electric ray|lacewing|handkerchief|pot,False
+1898,hf_test_10390,35,35,quill,quill|head cabbage|mitten|hair slide|wool,True
+1899,hf_test_387,3,3,bath towel,bath towel|sleeping bag|wool|pick|envelope,False
+1900,hf_test_6069,24,24,bath towel,bath towel|bonnet|broccoli|velvet|purse,True
+1901,hf_test_3682,15,15,bonnet,bonnet|acorn squash|punching bag|cucumber|quill,True
+1902,hf_test_902,4,4,leafhopper,leafhopper|lacewing|acorn|sundial|pick,True
+1903,hf_test_7616,28,28,conch,conch|tailed frog|mitten|wool|stole,False
+1904,hf_test_3364,15,15,pick,pick|sulphur butterfly|shower cap|electric ray|cucumber,True
+1905,hf_test_4258,16,16,leafhopper,leafhopper|lacewing|green mamba|hair slide|necklace,True
+1906,hf_test_741,4,4,cucumber,cucumber|head cabbage|bath towel|trilobite|acorn squash,True
+1907,hf_test_4137,16,16,sleeping bag,sleeping bag|quill|bonnet|parachute|pillow,False
+1908,hf_test_983,5,5,head cabbage,head cabbage|lacewing|velvet|walking stick|bath towel,True
+1909,hf_test_1735,9,9,soft-coated wheaten terrier,soft-coated wheaten terrier|junco|padlock|shovel|stole,True
+1910,hf_test_4300,16,16,hair slide,hair slide|African chameleon|banded gecko|American chameleon|tree frog,True
+1911,hf_test_3060,15,15,sulphur butterfly,sulphur butterfly|sleeping bag|velvet|pick|plastic bag,False
+1912,hf_test_3535,15,15,head cabbage,head cabbage|tennis ball|pick|parachute|balloon,True
+1913,hf_test_3586,15,15,head cabbage,head cabbage|sulphur butterfly|broom|Granny Smith|guinea pig,True
+1914,hf_test_2102,11,11,acorn,acorn|strawberry|buckeye|hair slide|artichoke,True
+1915,hf_test_8652,32,32,head cabbage,head cabbage|tailed frog|tree frog|strawberry|buckeye,True
+1916,hf_test_9996,35,35,head cabbage,head cabbage|custard apple|sleeping bag|wool|cauliflower,True
+1917,hf_test_9633,35,35,head cabbage,head cabbage|sleeping bag|wool|quill|sock,True
+1918,hf_test_10468,36,36,African chameleon,African chameleon|mitten|lacewing|bath towel|electric ray,False
+1919,hf_test_10247,35,35,head cabbage,head cabbage|shower cap|wool|tennis ball|cauliflower,True
+1920,hf_test_4178,16,16,letter opener,letter opener|hair slide|quill|rule|scabbard,False
+1921,hf_test_10545,37,37,head cabbage,head cabbage|bath towel|broccoli|kimono|bonnet,True
+1922,hf_test_7854,30,30,African chameleon,African chameleon|tailed frog|tree frog|conch|bullfrog,True
+1923,hf_test_2588,12,12,strawberry,strawberry|buckeye|walking stick|pot|quill,True
+1924,hf_test_10162,35,35,head cabbage,head cabbage|tree frog|mitten|bonnet|bath towel,True
+1925,hf_test_6313,24,24,bath towel,bath towel|head cabbage|stole|sleeping bag|trilobite,True
+1926,hf_test_9975,35,35,lacewing,lacewing|leafhopper|cauliflower|cucumber|handkerchief,True
+1927,hf_test_8769,32,32,sulphur butterfly,sulphur butterfly|head cabbage|lacewing|cabbage butterfly|zucchini,True
+1928,hf_test_6973,26,26,head cabbage,head cabbage|broccoli|pot|cucumber|acorn squash,True
+1929,hf_test_1187,6,6,quill,quill|head cabbage|umbrella|leafhopper|walking stick,True
+1930,hf_test_2990,15,15,sulphur butterfly,sulphur butterfly|shower cap|cucumber|head cabbage|custard apple,True
+1931,hf_test_3306,15,15,bath towel,bath towel|bonnet|wool|sulphur butterfly|acorn squash,True
+1932,hf_test_9690,35,35,African chameleon,African chameleon|bonnet|frilled lizard|head cabbage|bell pepper,True
+1933,hf_test_7587,28,28,tailed frog,tailed frog|Airedale|African chameleon|conch|Lakeland terrier,False
+1934,hf_test_6552,25,25,broccoli,broccoli|pot|buckeye|mitten|leaf beetle,True
+1935,hf_test_5426,22,22,bath towel,bath towel|head cabbage|broccoli|apron|sundial,True
+1936,hf_test_1317,7,7,zucchini,zucchini|fur coat|cucumber|mitten|stole,True
+1937,hf_test_9681,35,35,head cabbage,head cabbage|cauliflower|tennis ball|swab|hair slide,True
+1938,hf_test_1228,6,6,broccoli,broccoli|head cabbage|tennis ball|pot|umbrella,True
+1939,hf_test_1423,8,8,conch,conch|triceratops|stole|poncho|bonnet,True
+1940,hf_test_4731,19,19,bonnet,bonnet|bath towel|velvet|handkerchief|purse,False
+1941,hf_test_5935,24,24,bath towel,bath towel|sundial|apron|umbrella|handkerchief,False
+1942,hf_test_8465,32,32,head cabbage,head cabbage|African chameleon|bath towel|tree frog|leafhopper,True
+1943,hf_test_9257,34,34,head cabbage,head cabbage|custard apple|cucumber|acorn squash|sundial,True
+1944,hf_test_1863,10,10,head cabbage,head cabbage|Granny Smith|velvet|tree frog|spider web,True
+1945,hf_test_8230,31,31,electric ray,electric ray|conch|head cabbage|mitten|cauliflower,True
+1946,hf_test_9519,35,35,tennis ball,tennis ball|head cabbage|spindle|coil|wool,True
+1947,hf_test_1459,8,8,conch,conch|bonnet|pitcher|green snake|tree frog,True
+1948,hf_test_6151,24,24,sock,sock|apron|sleeping bag|bath towel|bonnet,False
+1949,hf_test_10412,35,35,head cabbage,head cabbage|bonnet|bell pepper|cucumber|bath towel,True
+1950,hf_test_3575,15,15,umbrella,umbrella|punching bag|ocarina|balloon|electric ray,False
+1951,hf_test_8360,31,31,strawberry,strawberry|tree frog|broccoli|head cabbage|artichoke,True
+1952,hf_test_10379,35,35,head cabbage,head cabbage|pick|hair slide|thimble|tennis ball,True
+1953,hf_test_7966,30,30,tennis ball,tennis ball|cauliflower|tree frog|dung beetle|tailed frog,True
+1954,hf_test_9560,35,35,bonnet,bonnet|broom|swab|quill|electric ray,False
+1955,hf_test_7786,29,29,tailed frog,tailed frog|head cabbage|tree frog|pot|bath towel,True
+1956,hf_test_6113,24,24,bath towel,bath towel|cucumber|zucchini|purse|leafhopper,True
+1957,hf_test_9201,34,34,head cabbage,head cabbage|cauliflower|bath towel|broccoli|swab,True
+1958,hf_test_6727,25,25,pot,pot|pineapple|acorn|cucumber|bath towel,True
+1959,hf_test_7878,30,30,head cabbage,head cabbage|African chameleon|cauliflower|pot|tailed frog,True
+1960,hf_test_10813,37,37,swab,swab|stole|bonnet|quill|sarong,False
+1961,hf_test_2001,10,10,velvet,velvet|tree frog|nematode|tick|ear,True
+1962,hf_test_6935,26,26,pot,pot|broccoli|cauliflower|custard apple|mortar,True
+1963,hf_test_1490,8,8,conch,conch|African chameleon|fig|artichoke|goblet,True
+1964,hf_test_7916,30,30,broom,broom|tennis ball|sulphur butterfly|fig|plastic bag,True
+1965,hf_test_9820,35,35,trilobite,trilobite|head cabbage|chiton|bonnet|cucumber,True
+1966,hf_test_3603,15,15,velvet,velvet|bath towel|bonnet|handkerchief|cucumber,True
+1967,hf_test_10275,35,35,head cabbage,head cabbage|African chameleon|hair slide|swab|vase,True
+1968,hf_test_55,0,0,buckeye,buckeye|cucumber|pot|zucchini|broccoli,True
+1969,hf_test_9792,35,35,coil,coil|wool|parachute|head cabbage|spindle,True
+1970,hf_test_3149,15,15,cucumber,cucumber|acorn squash|bell pepper|head cabbage|velvet,True
+1971,hf_test_5189,20,20,head cabbage,head cabbage|artichoke|tree frog|African chameleon|custard apple,True
+1972,hf_test_6072,24,24,bath towel,bath towel|apron|sleeping bag|handkerchief|purse,False
+1973,hf_test_2406,12,12,pot,pot|buckeye|strawberry|swab|head cabbage,True
+1974,hf_test_10605,37,37,head cabbage,head cabbage|bath towel|sleeping bag|apron|leafhopper,True
+1975,hf_test_8957,33,33,tree frog,tree frog|broccoli|bath towel|sulphur butterfly|leafhopper,True
+1976,hf_test_5623,24,24,trilobite,trilobite|bib|bonnet|pick|megalith,False
+1977,hf_test_3891,15,15,acorn squash,acorn squash|stingray|cucumber|wool|velvet,True
+1978,hf_test_695,4,4,head cabbage,head cabbage|lemon|lacewing|zucchini|bath towel,True
+1979,hf_test_7576,28,28,African chameleon,African chameleon|tree frog|tailed frog|cauliflower|banded gecko,True
+1980,hf_test_124,0,0,leaf beetle,leaf beetle|leafhopper|lacewing|ant|ladybug,True
+1981,hf_test_10845,37,37,head cabbage,head cabbage|bonnet|cauliflower|stole|sleeping bag,True
+1982,hf_test_5894,24,24,bath towel,bath towel|broccoli|toilet seat|bonnet|sundial,True
+1983,hf_test_10566,37,37,apron,apron|bath towel|handkerchief|umbrella|sleeping bag,False
+1984,hf_test_1584,8,8,cuirass,cuirass|apron|poncho|stole|breastplate,False
+1985,hf_test_1355,7,7,stole,stole|paintbrush|sock|velvet|sarong,False
+1986,hf_test_2711,13,13,custard apple,custard apple|guacamole|artichoke|buckeye|cauliflower,True
+1987,hf_test_307,3,3,quill,quill|walking stick|head cabbage|acorn|bath towel,True
+1988,hf_test_9874,35,35,trilobite,trilobite|head cabbage|sleeping bag|bonnet|velvet,True
+1989,hf_test_5927,24,24,diaper,diaper|bonnet|velvet|bath towel|stingray,False
+1990,hf_test_2877,14,14,broccoli,broccoli|poncho|head cabbage|stole|sea urchin,True
+1991,hf_test_4153,16,16,tree frog,tree frog|tailed frog|zucchini|bath towel|broccoli,True
+1992,hf_test_8112,30,30,cauliflower,cauliflower|acorn|head cabbage|broccoli|custard apple,True
+1993,hf_test_8731,32,32,tree frog,tree frog|bath towel|tailed frog|broccoli|African chameleon,True
+1994,hf_test_3886,15,15,cucumber,cucumber|acorn squash|head cabbage|sleeping bag|artichoke,True
+1995,hf_test_9937,35,35,head cabbage,head cabbage|custard apple|bonnet|tennis ball|coil,True
+1996,hf_test_2645,13,13,mitten,mitten|broccoli|strawberry|cucumber|conch,True
+1997,hf_test_6220,24,24,bath towel,bath towel|envelope|doormat|wool|broccoli,True
+1998,hf_test_6086,24,24,bath towel,bath towel|doormat|sock|mitten|purse,False
+1999,hf_test_6005,24,24,bath towel,bath towel|sleeping bag|bonnet|sock|shower cap,False
+2000,hf_test_2294,11,11,broccoli,broccoli|head cabbage|pot|nail|sundial,True
+2001,hf_test_4537,18,18,head cabbage,head cabbage|African chameleon|tree frog|bath towel|cauliflower,True
+2002,hf_test_6838,25,25,head cabbage,head cabbage|pot|zucchini|artichoke|cucumber,True
+2003,hf_test_4467,17,17,sock,sock|hammerhead|velvet|can opener|letter opener,False
+2004,hf_test_9482,35,35,head cabbage,head cabbage|spindle|quill|bonnet|goblet,True
+2005,hf_test_5258,21,21,broccoli,broccoli|tree frog|head cabbage|bullfrog|soap dispenser,True
+2006,hf_test_10360,35,35,head cabbage,head cabbage|handkerchief|quill|paper towel|pot,True
+2007,hf_test_133,1,1,ant,ant|tick|leaf beetle|garden spider|bottlecap,True
+2008,hf_test_8107,30,30,bath towel,bath towel|bonnet|hair slide|head cabbage|stole,True
+2009,hf_test_1048,5,5,bonnet,bonnet|diaper|electric ray|wool|stingray,False
+2010,hf_test_1019,5,5,lacewing,lacewing|leafhopper|walking stick|cricket|grasshopper,True
+2011,hf_test_7185,27,27,head cabbage,head cabbage|bath towel|cauliflower|zucchini|mitten,True
+2012,hf_test_9263,34,34,bonnet,bonnet|broccoli|trilobite|head cabbage|African chameleon,True
+2013,hf_test_9636,35,35,wool,wool|mitten|spindle|tennis ball|bath towel,False
+2014,hf_test_3518,15,15,head cabbage,head cabbage|bonnet|sleeping bag|sulphur butterfly|quill,True
+2015,hf_test_7001,26,26,head cabbage,head cabbage|broccoli|tree frog|artichoke|pot,True
+2016,hf_test_4698,18,18,custard apple,custard apple|artichoke|tree frog|bullfrog|handkerchief,True
+2017,hf_test_4397,16,16,leafhopper,leafhopper|head cabbage|sleeping bag|tree frog|chiton,True
+2018,hf_test_649,4,4,bath towel,bath towel|sleeping bag|mitten|bonnet|pencil box,False
+2019,hf_test_192,1,1,bath towel,bath towel|umbrella|broccoli|walking stick|stingray,True
+2020,hf_test_80,0,0,chiton,chiton|leafhopper|lacewing|custard apple|leaf beetle,True
+2021,hf_test_3099,15,15,pick,pick|velvet|Granny Smith|tennis ball|shower cap,False
+2022,hf_test_6846,25,25,mitten,mitten|broccoli|poncho|wool|bonnet,True
+2023,hf_test_9834,35,35,head cabbage,head cabbage|parachute|shower cap|bonnet|swab,True
+2024,hf_test_8748,32,32,buckeye,buckeye|hair slide|conch|head cabbage|tree frog,True
+2025,hf_test_10403,35,35,head cabbage,head cabbage|trilobite|quill|sleeping bag|bonnet,True
+2026,hf_test_1496,8,8,stole,stole|breastplate|sarong|shield|vase,False
+2027,hf_test_9323,34,34,broccoli,broccoli|tailed frog|bath towel|tree frog|African chameleon,True
+2028,hf_test_6088,24,24,bonnet,bonnet|bath towel|umbrella|cabbage butterfly|wool,True
+2029,hf_test_4311,16,16,stole,stole|cucumber|pitcher|vase|bath towel,True
+2030,hf_test_3931,15,15,head cabbage,head cabbage|acorn squash|cucumber|lemon|pick,True
+2031,hf_test_7567,28,28,head cabbage,head cabbage|African chameleon|cauliflower|pot|artichoke,True
+2032,hf_test_4734,19,19,bib,bib|hair slide|brassiere|sleeping bag|mailbag,False
+2033,hf_test_10578,37,37,head cabbage,head cabbage|bonnet|African chameleon|cauliflower|pot,True
+2034,hf_test_6225,24,24,sundial,sundial|bath towel|sleeping bag|lacewing|velvet,False
+2035,hf_test_10669,37,37,bonnet,bonnet|stole|bath towel|wool|mitten,False
+2036,hf_test_8914,33,33,broccoli,broccoli|head cabbage|cauliflower|tree frog|bonnet,True
+2037,hf_test_4875,19,19,head cabbage,head cabbage|artichoke|sleeping bag|cauliflower|bath towel,True
+2038,hf_test_7012,26,26,guacamole,guacamole|plate|African chameleon|hermit crab|tailed frog,False
+2039,hf_test_9137,34,34,mitten,mitten|bath towel|wool|doormat|sulphur butterfly,False
+2040,hf_test_7512,28,28,head cabbage,head cabbage|bonnet|sulphur butterfly|cauliflower|handkerchief,True
+2041,hf_test_7575,28,28,African chameleon,African chameleon|custard apple|pineapple|chiton|artichoke,True
+2042,hf_test_632,3,3,leafhopper,leafhopper|acorn|leaf beetle|bath towel|Band Aid,True
+2043,hf_test_3438,15,15,zucchini,zucchini|cucumber|bonnet|stingray|bell pepper,True
+2044,hf_test_3574,15,15,head cabbage,head cabbage|bonnet|bell pepper|velvet|cucumber,True
+2045,hf_test_10175,35,35,head cabbage,head cabbage|spindle|shower cap|velvet|bonnet,True
+2046,hf_test_6754,25,25,broccoli,broccoli|mitten|conch|poncho|hair slide,True
+2047,hf_test_9390,35,35,African chameleon,African chameleon|artichoke|head cabbage|spindle|leafhopper,True
+2048,hf_test_7682,29,29,head cabbage,head cabbage|conch|handkerchief|bath towel|artichoke,True
+2049,hf_test_1289,6,6,leafhopper,leafhopper|lacewing|pot|sulphur butterfly|walking stick,True
+2050,hf_test_2232,11,11,acorn,acorn|custard apple|lacewing|artichoke|handkerchief,True
+2051,hf_test_6947,26,26,African chameleon,African chameleon|custard apple|pot|acorn|strawberry,True
+2052,hf_test_9501,35,35,head cabbage,head cabbage|artichoke|vase|tailed frog|hair slide,True
+2053,hf_test_3825,15,15,acorn squash,acorn squash|shield|Granny Smith|buckeye|cowboy hat,True
+2054,hf_test_2667,13,13,broccoli,broccoli|cauliflower|head cabbage|dishrag|buckeye,True
+2055,hf_test_6913,26,26,head cabbage,head cabbage|dishrag|chiton|bonnet|shower cap,True
+2056,hf_test_5813,24,24,bath towel,bath towel|bonnet|purse|zucchini|mortar,True
+2057,hf_test_1500,8,8,poncho,poncho|sarong|stole|breastplate|cuirass,False
+2058,hf_test_6416,24,24,sweatshirt,sweatshirt|apron|brassiere|poncho|bonnet,False
+2059,hf_test_8599,32,32,head cabbage,head cabbage|broccoli|cauliflower|pot|tree frog,True
+2060,hf_test_8452,32,32,broccoli,broccoli|African chameleon|starfish|mitten|electric ray,True
+2061,hf_test_5402,21,21,sleeping bag,sleeping bag|head cabbage|shower cap|bath towel|sock,True
+2062,hf_test_2096,11,11,broccoli,broccoli|strawberry|tree frog|cucumber|leafhopper,True
+2063,hf_test_4366,16,16,sulphur butterfly,sulphur butterfly|leafhopper|conch|rock beauty|hair slide,True
+2064,hf_test_1086,5,5,bonnet,bonnet|head cabbage|cucumber|custard apple|hook,True
+2065,hf_test_3052,15,15,sleeping bag,sleeping bag|umbrella|head cabbage|cucumber|shield,True
+2066,hf_test_2824,14,14,head cabbage,head cabbage|cauliflower|strawberry|tree frog|pot,True
+2067,hf_test_844,4,4,head cabbage,head cabbage|bath towel|cucumber|pick|sleeping bag,True
+2068,hf_test_6530,24,24,bath towel,bath towel|lacewing|bonnet|leafhopper|mortarboard,True
+2069,hf_test_3044,15,15,head cabbage,head cabbage|Granny Smith|tennis ball|umbrella|cucumber,True
+2070,hf_test_5866,24,24,tennis ball,tennis ball|doormat|pick|leafhopper|bath towel,True
+2071,hf_test_8511,32,32,tailed frog,tailed frog|tree frog|head cabbage|African chameleon|pot,True
+2072,hf_test_3890,15,15,handkerchief,handkerchief|velvet|sulphur butterfly|parachute|swimming trunks,False
+2073,hf_test_2688,13,13,broccoli,broccoli|buckeye|guacamole|tailed frog|poncho,True
+2074,hf_test_3537,15,15,quill,quill|sleeping bag|sulphur butterfly|head cabbage|umbrella,True
+2075,hf_test_4308,16,16,sleeping bag,sleeping bag|ear|mitten|sock|hair slide,False
+2076,hf_test_10609,37,37,trilobite,trilobite|stole|head cabbage|bonnet|swab,True
+2077,hf_test_2111,11,11,buckeye,buckeye|strawberry|pot|cucumber|zucchini,True
+2078,hf_test_345,3,3,bonnet,bonnet|broccoli|diaper|handkerchief|bath towel,True
+2079,hf_test_1579,8,8,cucumber,cucumber|nematode|leafhopper|daisy|ladybug,True
+2080,hf_test_8840,33,33,head cabbage,head cabbage|sulphur butterfly|sleeping bag|bath towel|strawberry,True
+2081,hf_test_9873,35,35,bonnet,bonnet|handkerchief|head cabbage|tennis ball|parachute,True
+2082,hf_test_2252,11,11,strawberry,strawberry|head cabbage|pot|cucumber|broccoli,True
+2083,hf_test_2657,13,13,broccoli,broccoli|guacamole|buckeye|custard apple|African chameleon,True
+2084,hf_test_7934,30,30,African chameleon,African chameleon|electric ray|mitten|tailed frog|hair slide,False
+2085,hf_test_1031,5,5,African chameleon,African chameleon|bonnet|hair slide|brassiere|American chameleon,False
+2086,hf_test_4121,16,16,sulphur butterfly,sulphur butterfly|electric ray|quill|parachute|pick,False
+2087,hf_test_8371,31,31,sleeping bag,sleeping bag|lacewing|leafhopper|electric ray|bath towel,True
+2088,hf_test_6155,24,24,bath towel,bath towel|stingray|doormat|wool|velvet,False
+2089,hf_test_2715,13,13,broccoli,broccoli|cauliflower|artichoke|guacamole|buckeye,True
+2090,hf_test_3631,15,15,pick,pick|tennis ball|parachute|sulphur butterfly|head cabbage,True
+2091,hf_test_6679,25,25,broccoli,broccoli|head cabbage|poncho|bath towel|mitten,True
+2092,hf_test_10841,37,37,head cabbage,head cabbage|trilobite|swab|quill|sleeping bag,True
+2093,hf_test_5209,20,20,tree frog,tree frog|sulphur butterfly|tailed frog|buckeye|head cabbage,True
+2094,hf_test_6652,25,25,mitten,mitten|bath towel|poncho|broccoli|tennis ball,True
+2095,hf_test_7206,27,27,cauliflower,cauliflower|handkerchief|tennis ball|head cabbage|sulphur butterfly,True
+2096,hf_test_6052,24,24,bath towel,bath towel|leafhopper|broccoli|lacewing|pick,True
+2097,hf_test_5643,24,24,bonnet,bonnet|bath towel|purse|sleeping bag|handkerchief,False
+2098,hf_test_2098,11,11,broccoli,broccoli|head cabbage|cauliflower|cucumber|strawberry,True
+2099,hf_test_4975,19,19,diaper,diaper|bath towel|stingray|bonnet|electric ray,False
+2100,hf_test_4322,16,16,African chameleon,African chameleon|hair slide|American chameleon|green lizard|grasshopper,True
+2101,hf_test_7926,30,30,tree frog,tree frog|tailed frog|African chameleon|bullfrog|doormat,True
+2102,hf_test_6065,24,24,bath towel,bath towel|sleeping bag|pick|sulphur butterfly|parachute,False
+2103,hf_test_4417,16,16,hair slide,hair slide|quill|letter opener|parachute|fountain pen,False
+2104,hf_test_3776,15,15,acorn squash,acorn squash|tick|bell pepper|punching bag|buckeye,True
+2105,hf_test_7458,28,28,bonnet,bonnet|lacewing|swab|head cabbage|hair slide,True
+2106,hf_test_9480,35,35,mitten,mitten|bonnet|wool|swab|knot,False
+2107,hf_test_730,4,4,head cabbage,head cabbage|cucumber|leafhopper|sundial|zucchini,True
+2108,hf_test_10737,37,37,bonnet,bonnet|broccoli|head cabbage|bath towel|African chameleon,True
+2109,hf_test_4748,19,19,bath towel,bath towel|bonnet|diaper|poncho|sleeping bag,False
+2110,hf_test_5280,21,21,head cabbage,head cabbage|bath towel|broccoli|tree frog|bonnet,True
+2111,hf_test_9167,34,34,head cabbage,head cabbage|pot|broccoli|cauliflower|swab,True
+2112,hf_test_10665,37,37,head cabbage,head cabbage|umbrella|broccoli|tennis ball|cauliflower,True
+2113,hf_test_11,0,0,head cabbage,head cabbage|cauliflower|strawberry|leaf beetle|walking stick,True
+2114,hf_test_8886,33,33,broccoli,broccoli|bath towel|head cabbage|bonnet|mitten,True
+2115,hf_test_5502,23,23,swab,swab|trilobite|bonnet|quill|dishrag,False
+2116,hf_test_2717,13,13,artichoke,artichoke|buckeye|head cabbage|mitten|broccoli,True
+2117,hf_test_7996,30,30,tree frog,tree frog|African chameleon|tailed frog|leafhopper|cucumber,True
+2118,hf_test_3366,15,15,tennis ball,tennis ball|parachute|balloon|Granny Smith|head cabbage,True
+2119,hf_test_9102,33,33,head cabbage,head cabbage|cucumber|bonnet|tree frog|trilobite,True
+2120,hf_test_10441,35,35,head cabbage,head cabbage|bonnet|stole|mitten|maze,True
+2121,hf_test_6010,24,24,poncho,poncho|bath towel|broccoli|bonnet|stole,True
+2122,hf_test_9108,34,34,head cabbage,head cabbage|pot|mitten|broccoli|stole,True
+2123,hf_test_9213,34,34,broccoli,broccoli|head cabbage|African chameleon|tailed frog|sock,True
+2124,hf_test_3728,15,15,acorn squash,acorn squash|cucumber|zucchini|bath towel|custard apple,True
+2125,hf_test_5996,24,24,apron,apron|poncho|bath towel|bib|cardigan,False
+2126,hf_test_7519,28,28,head cabbage,head cabbage|cauliflower|leafhopper|tree frog|tailed frog,True
+2127,hf_test_5784,24,24,sleeping bag,sleeping bag|sock|Christmas stocking|pick|wool,False
+2128,hf_test_5327,21,21,tree frog,tree frog|leafhopper|head cabbage|sulphur butterfly|sleeping bag,True
+2129,hf_test_8041,30,30,buckeye,buckeye|head cabbage|lacewing|quill|leafhopper,True
+2130,hf_test_4960,19,19,tennis ball,tennis ball|bath towel|Granny Smith|cucumber|custard apple,True
+2131,hf_test_5255,21,21,sundial,sundial|broccoli|bath towel|shield|chiton,True
+2132,hf_test_6190,24,24,bath towel,bath towel|apron|head cabbage|velvet|bonnet,True
+2133,hf_test_93,0,0,lacewing,lacewing|African chameleon|leafhopper|isopod|chiton,True
+2134,hf_test_5757,24,24,bath towel,bath towel|bonnet|umbrella|broccoli|electric ray,True
+2135,hf_test_6866,25,25,broccoli,broccoli|poncho|mitten|stole|jigsaw puzzle,True
+2136,hf_test_10635,37,37,head cabbage,head cabbage|bonnet|leafhopper|lacewing|tree frog,True
+2137,hf_test_9556,35,35,head cabbage,head cabbage|cucumber|acorn squash|knot|velvet,True
+2138,hf_test_5486,23,23,leafhopper,leafhopper|cucumber|pot|quill|lacewing,True
+2139,hf_test_5235,21,21,handkerchief,handkerchief|sock|bonnet|bath towel|mitten,False
+2140,hf_test_10117,35,35,knot,knot|head cabbage|tabby|bonnet|Egyptian cat,True
+2141,hf_test_3678,15,15,head cabbage,head cabbage|velvet|cucumber|handkerchief|sleeping bag,True
+2142,hf_test_6795,25,25,broccoli,broccoli|mitten|pot|hair slide|starfish,True
+2143,hf_test_2473,12,12,head cabbage,head cabbage|pot|broccoli|sea urchin|cauliflower,True
+2144,hf_test_8770,32,32,buckeye,buckeye|tree frog|bullfrog|cucumber|cauliflower,True
+2145,hf_test_10554,37,37,sleeping bag,sleeping bag|umbrella|sulphur butterfly|leafhopper|head cabbage,True
+2146,hf_test_5301,21,21,tree frog,tree frog|lacewing|leafhopper|pot|purse,True
+2147,hf_test_1074,5,5,African chameleon,African chameleon|mitten|velvet|bonnet|lacewing,False
+2148,hf_test_7533,28,28,head cabbage,head cabbage|African chameleon|custard apple|artichoke|parachute,True
+2149,hf_test_4465,17,17,quill,quill|projectile|missile|tiger shark|hammerhead,False
+2150,hf_test_8222,30,30,head cabbage,head cabbage|tailed frog|bath towel|mitten|broccoli,True
+2151,hf_test_3792,15,15,quill,quill|bonnet|trilobite|parachute|sulphur butterfly,False
+2152,hf_test_9575,35,35,vase,vase|goblet|pot|handkerchief|broccoli,True
+2153,hf_test_10828,37,37,tree frog,tree frog|sulphur butterfly|sweatshirt|umbrella|broccoli,True
+2154,hf_test_3229,15,15,acorn squash,acorn squash|bonnet|custard apple|umbrella|velvet,True
+2155,hf_test_8191,30,30,African chameleon,African chameleon|tailed frog|tree frog|head cabbage|bath towel,True
+2156,hf_test_2388,12,12,pot,pot|buckeye|strawberry|head cabbage|artichoke,True
+2157,hf_test_3658,15,15,acorn squash,acorn squash|cucumber|velvet|bath towel|bonnet,True
+2158,hf_test_5470,23,23,broccoli,broccoli|pot|head cabbage|doormat|sea urchin,True
+2159,hf_test_10570,37,37,bonnet,bonnet|mitten|broccoli|head cabbage|stole,True
+2160,hf_test_2497,12,12,pot,pot|strawberry|buckeye|broom|handkerchief,True
+2161,hf_test_3482,15,15,sulphur butterfly,sulphur butterfly|umbrella|acorn squash|tennis ball|cucumber,True
+2162,hf_test_483,3,3,quill,quill|sleeping bag|head cabbage|lacewing|bath towel,True
+2163,hf_test_6932,26,26,guacamole,guacamole|mitten|strawberry|African chameleon|custard apple,True
+2164,hf_test_2988,15,15,cucumber,cucumber|head cabbage|quill|acorn squash|zucchini,True
+2165,hf_test_10198,35,35,head cabbage,head cabbage|sleeping bag|plastic bag|shower cap|swab,True
+2166,hf_test_710,4,4,head cabbage,head cabbage|lemon|leafhopper|tennis ball|walking stick,True
+2167,hf_test_1306,6,6,leafhopper,leafhopper|pot|quill|bath towel|lacewing,True
+2168,hf_test_6187,24,24,head cabbage,head cabbage|bath towel|bonnet|shower cap|handkerchief,True

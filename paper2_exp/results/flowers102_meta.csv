@@ -1,0 +1,2001 @@
+idx,path_or_id,true_label,pred_label,mn_top1,mn_top5,whitelist_pass
+0,flowers102_3569,-1,30,pot,pot|picket fence|bee|ant|vase,False
+1,flowers102_3196,-1,30,cabbage butterfly,cabbage butterfly|sulphur butterfly|daisy|lycaenid|plastic bag,True
+2,flowers102_5472,-1,30,pot,pot|daisy|vase|conch|earthstar,True
+3,flowers102_10,-1,30,head cabbage,head cabbage|hen-of-the-woods|pot|daisy|sulphur butterfly,True
+4,flowers102_4711,-1,30,ant,ant|daisy|bee|picket fence|pinwheel,True
+5,flowers102_4572,-1,30,acorn,acorn|fig|daisy|orange|candle,True
+6,flowers102_1009,-1,19,indigo bunting,indigo bunting|bee|pot|starfish|acorn squash,True
+7,flowers102_5250,-1,19,grasshopper,grasshopper|zucchini|sulphur butterfly|pot|cricket,True
+8,flowers102_5403,-1,19,goldfish,goldfish|zucchini|bee|sulphur butterfly|greenhouse,True
+9,flowers102_432,-1,30,daisy,daisy|ant|bee|sulphur butterfly|cabbage butterfly,True
+10,flowers102_5475,-1,30,strawberry,strawberry|earthstar|agaric|knot|stinkhorn,True
+11,flowers102_1144,-1,30,vase,vase|picket fence|pot|worm fence|hip,False
+12,flowers102_563,-1,19,yellow lady's slipper,yellow lady's slipper|jack-o'-lantern|bell pepper|pot|sulphur butterfly,True
+13,flowers102_501,-1,23,cardoon,cardoon|artichoke|hummingbird|bee|dragonfly,True
+14,flowers102_139,-1,19,daisy,daisy|ant|pot|bee|picket fence,True
+15,flowers102_5433,-1,19,vase,vase|sulphur butterfly|zucchini|pot|coral fungus,True
+16,flowers102_1717,-1,19,sulphur butterfly,sulphur butterfly|bee|vase|ant|grasshopper,True
+17,flowers102_424,-1,30,daisy,daisy|bee|ant|sulphur butterfly|ladybug,True
+18,flowers102_2580,-1,30,daisy,daisy|pot|vase|bee|cabbage butterfly,True
+19,flowers102_1391,-1,29,hummingbird,hummingbird|ant|sulphur butterfly|cabbage butterfly|bee,True
+20,flowers102_2353,-1,30,head cabbage,head cabbage|pot|daisy|acorn|zucchini,True
+21,flowers102_1382,-1,26,ant,ant|pot|bee|cabbage butterfly|daisy,True
+22,flowers102_5131,-1,30,bee,bee|daisy|pot|ant|picket fence,True
+23,flowers102_2756,-1,19,daisy,daisy|bee|cricket|garden spider|grasshopper,True
+24,flowers102_534,-1,19,zucchini,zucchini|yellow lady's slipper|pot|daisy|cucumber,True
+25,flowers102_1290,-1,30,pot,pot|bee|hair slide|vase|snail,False
+26,flowers102_5277,-1,19,pot,pot|daisy|picket fence|zucchini|snail,True
+27,flowers102_5025,-1,26,daisy,daisy|ant|picket fence|bee|pot,True
+28,flowers102_5486,-1,30,vase,vase|daisy|pot|picket fence|ant,True
+29,flowers102_1480,-1,19,buckeye,buckeye|ringlet|sulphur butterfly|cabbage butterfly|ear,True
+30,flowers102_1054,-1,26,cardoon,cardoon|artichoke|sea urchin|buckeye|echidna,True
+31,flowers102_5745,-1,30,pot,pot|bee|coral fungus|ant|picket fence,False
+32,flowers102_787,-1,26,cardoon,cardoon|cabbage butterfly|bee|artichoke|hummingbird,True
+33,flowers102_3816,-1,30,hip,hip|ant|sulphur butterfly|bee|earthstar,False
+34,flowers102_2117,-1,19,rapeseed,rapeseed|daisy|bee|ant|sulphur butterfly,True
+35,flowers102_5360,-1,19,zucchini,zucchini|pot|head cabbage|vase|sulphur butterfly,True
+36,flowers102_2640,-1,26,daisy,daisy|vase|matchstick|banana|bee,True
+37,flowers102_4751,-1,30,harvestman,harvestman|ant|daisy|wolf spider|pot,True
+38,flowers102_3128,-1,19,ant,ant|daisy|bee|hip|sulphur butterfly,True
+39,flowers102_1750,-1,30,vase,vase|pot|bee|handkerchief|pillow,False
+40,flowers102_2465,-1,30,daisy,daisy|bee|ant|fly|picket fence,True
+41,flowers102_2364,-1,30,daisy,daisy|head cabbage|pot|acorn|zucchini,True
+42,flowers102_1898,-1,19,yellow lady's slipper,yellow lady's slipper|sulphur butterfly|chainlink fence|picket fence|pot,False
+43,flowers102_1060,-1,30,cardoon,cardoon|artichoke|bee|fly|ant,True
+44,flowers102_4416,-1,19,daisy,daisy|pot|harvestman|vase|cricket,True
+45,flowers102_2571,-1,26,pot,pot|picket fence|vase|sulphur butterfly|greenhouse,False
+46,flowers102_5046,-1,26,ant,ant|bee|sulphur butterfly|fly|daisy,True
+47,flowers102_2805,-1,26,bee,bee|daisy|buckeye|hip|hummingbird,True
+48,flowers102_1570,-1,30,daisy,daisy|bee|picket fence|pot|greenhouse,True
+49,flowers102_3016,-1,30,daisy,daisy|hip|zucchini|pot|vase,True
+50,flowers102_5122,-1,30,vase,vase|greenhouse|pot|pinwheel|picket fence,False
+51,flowers102_4639,-1,30,pot,pot|daisy|picket fence|bee|vase,True
+52,flowers102_4074,-1,30,pinwheel,pinwheel|pot|bee|ant|sulphur butterfly,False
+53,flowers102_3758,-1,30,vase,vase|daisy|pot|sulphur butterfly|bee,True
+54,flowers102_1413,-1,30,daisy,daisy|ant|bee|fly|pot,True
+55,flowers102_3741,-1,30,daisy,daisy|acorn squash|spaghetti squash|pot|slug,True
+56,flowers102_571,-1,30,hair slide,hair slide|strawberry|matchstick|coral fungus|pot,True
+57,flowers102_2042,-1,19,cauliflower,cauliflower|coral fungus|stinkhorn|buckeye|sea urchin,True
+58,flowers102_3069,-1,19,ant,ant|buckeye|pot|bee|walking stick,False
+59,flowers102_705,-1,26,bee,bee|ant|pot|picket fence|daisy,True
+60,flowers102_3012,-1,30,hip,hip|ant|coral fungus|daisy|bee,True
+61,flowers102_351,-1,30,hen-of-the-woods,hen-of-the-woods|earthstar|bee|pot|ant,False
+62,flowers102_2622,-1,30,daisy,daisy|pot|strawberry|zucchini|buckeye,True
+63,flowers102_736,-1,26,daisy,daisy|broccoli|head cabbage|mushroom|umbrella,True
+64,flowers102_5996,-1,30,picket fence,picket fence|ringlet|pot|cauliflower|bee,True
+65,flowers102_326,-1,26,bee,bee|pot|daisy|ant|vase,True
+66,flowers102_3571,-1,26,pot,pot|picket fence|greenhouse|daisy|chainlink fence,True
+67,flowers102_1505,-1,19,pomegranate,pomegranate|bee|ladybug|leaf beetle|picket fence,True
+68,flowers102_5845,-1,29,pot,pot|hip|greenhouse|mitten|picket fence,False
+69,flowers102_1456,-1,30,artichoke,artichoke|ant|daisy|sulphur butterfly|pot,True
+70,flowers102_5688,-1,26,vase,vase|pot|hair slide|hummingbird|bee,False
+71,flowers102_3209,-1,19,ant,ant|bee|sulphur butterfly|bell pepper|yellow lady's slipper,True
+72,flowers102_3277,-1,19,ant,ant|rapeseed|daisy|bee|picket fence,True
+73,flowers102_4432,-1,30,pot,pot|vase|picket fence|chainlink fence|daisy,True
+74,flowers102_3160,-1,19,daisy,daisy|bee|ant|rapeseed|pinwheel,True
+75,flowers102_2020,-1,19,sulphur butterfly,sulphur butterfly|hip|picket fence|hummingbird|pinwheel,False
+76,flowers102_484,-1,26,artichoke,artichoke|cardoon|daisy|bee|snail,True
+77,flowers102_406,-1,29,sulphur butterfly,sulphur butterfly|mushroom|agaric|lorikeet|ear,True
+78,flowers102_2731,-1,29,daisy,daisy|hip|bee|picket fence|pot,True
+79,flowers102_4822,-1,30,pot,pot|sulphur butterfly|daisy|zucchini|cabbage butterfly,True
+80,flowers102_5746,-1,19,sulphur butterfly,sulphur butterfly|butternut squash|yellow lady's slipper|plastic bag|ant,True
+81,flowers102_283,-1,19,rapeseed,rapeseed|bee|vase|ant|pot,True
+82,flowers102_2810,-1,30,daisy,daisy|bee|hummingbird|ant|pinwheel,True
+83,flowers102_5738,-1,19,cabbage butterfly,cabbage butterfly|bee|sulphur butterfly|pot|ant,True
+84,flowers102_2701,-1,19,sulphur butterfly,sulphur butterfly|ant|bee|picket fence|cabbage butterfly,True
+85,flowers102_3121,-1,26,hen-of-the-woods,hen-of-the-woods|earthstar|daisy|hip|stinkhorn,True
+86,flowers102_5885,-1,19,daisy,daisy|bee|pineapple|acorn|ant,True
+87,flowers102_635,-1,26,daisy,daisy|picket fence|bee|vase|pot,True
+88,flowers102_3394,-1,30,daisy,daisy|fly|bee|cabbage butterfly|ladybug,True
+89,flowers102_4380,-1,30,daisy,daisy|ant|bee|sulphur butterfly|fly,True
+90,flowers102_2374,-1,30,pot,pot|daisy|picket fence|greenhouse|hip,True
+91,flowers102_1342,-1,26,pot,pot|pinwheel|greenhouse|hair slide|vase,False
+92,flowers102_4708,-1,19,bee,bee|monarch|howler monkey|cabbage butterfly|admiral,True
+93,flowers102_963,-1,26,picket fence,picket fence|feather boa|greenhouse|lorikeet|pot,False
+94,flowers102_2139,-1,30,daisy,daisy|bee|fly|ringlet|cabbage butterfly,True
+95,flowers102_3895,-1,30,hip,hip|ant|bee|daisy|sulphur butterfly,True
+96,flowers102_2313,-1,30,pot,pot|picket fence|daisy|bee|ant,True
+97,flowers102_1577,-1,19,daisy,daisy|bee|fly|sulphur butterfly|ant,True
+98,flowers102_4817,-1,29,sulphur butterfly,sulphur butterfly|daisy|picket fence|greenhouse|monarch,True
+99,flowers102_5582,-1,29,pot,pot|cucumber|daisy|zucchini|acorn,True
+100,flowers102_1649,-1,19,yellow lady's slipper,yellow lady's slipper|sulphur butterfly|chainlink fence|cabbage butterfly|corn,True
+101,flowers102_4771,-1,30,daisy,daisy|bee|harvestman|fly|cabbage butterfly,True
+102,flowers102_1105,-1,26,picket fence,picket fence|pot|vase|bee|greenhouse,False
+103,flowers102_4141,-1,30,daisy,daisy|pot|fig|bee|banana,True
+104,flowers102_2680,-1,29,ant,ant|sulphur butterfly|bee|pot|leaf beetle,True
+105,flowers102_4201,-1,30,daisy,daisy|bee|sea anemone|artichoke|pot,True
+106,flowers102_3894,-1,19,stinkhorn,stinkhorn|hip|coral fungus|ant|earthstar,False
+107,flowers102_5596,-1,26,sea slug,sea slug|stole|flatworm|ice lolly|bonnet,False
+108,flowers102_140,-1,30,daisy,daisy|ant|pot|picket fence|bee,True
+109,flowers102_1340,-1,19,tray,tray|pot|admiral|sulphur butterfly|bee,False
+110,flowers102_5862,-1,19,hip,hip|ant|picket fence|sulphur butterfly|bee,False
+111,flowers102_5443,-1,19,goldfish,goldfish|sea slug|snail|bee|vase,False
+112,flowers102_3489,-1,19,daisy,daisy|pot|bee|picket fence|monarch,True
+113,flowers102_1752,-1,19,pinwheel,pinwheel|ant|bonnet|pot|sulphur butterfly,False
+114,flowers102_1827,-1,11,ant,ant|harvestman|cricket|leaf beetle|long-horned beetle,True
+115,flowers102_3375,-1,30,plastic bag,plastic bag|daisy|frilled lizard|bonnet|hoopskirt,True
+116,flowers102_4089,-1,19,daisy,daisy|umbrella|pot|greenhouse|head cabbage,True
+117,flowers102_1966,-1,19,sulphur butterfly,sulphur butterfly|bee|hip|daisy|rapeseed,True
+118,flowers102_5780,-1,30,ant,ant|grasshopper|cricket|green lizard|picket fence,True
+119,flowers102_5343,-1,30,pot,pot|daisy|greenhouse|bee|picket fence,True
+120,flowers102_3125,-1,26,picket fence,picket fence|pot|daisy|bee|ant,True
+121,flowers102_5927,-1,19,pomegranate,pomegranate|strawberry|bell pepper|sulphur butterfly|yellow lady's slipper,True
+122,flowers102_3206,-1,19,sulphur butterfly,sulphur butterfly|bee|daisy|bell pepper|yellow lady's slipper,True
+123,flowers102_733,-1,19,cabbage butterfly,cabbage butterfly|ringlet|lycaenid|daisy|pot,True
+124,flowers102_795,-1,26,daisy,daisy|cabbage butterfly|pot|bee|cardoon,True
+125,flowers102_4588,-1,30,banana,banana|daisy|vase|pot|pinwheel,True
+126,flowers102_3732,-1,30,bee,bee|vase|snail|daisy|piggy bank,True
+127,flowers102_2259,-1,30,picket fence,picket fence|pot|bee|daisy|sulphur butterfly,True
+128,flowers102_5561,-1,29,cardoon,cardoon|quill|daisy|artichoke|bee,True
+129,flowers102_3669,-1,30,bee,bee|ladybug|leaf beetle|ant|fly,True
+130,flowers102_1026,-1,30,artichoke,artichoke|cardoon|pot|vase|daisy,True
+131,flowers102_4450,-1,29,coral fungus,coral fungus|mantis|tree frog|yellow lady's slipper|walking stick,True
+132,flowers102_550,-1,19,zucchini,zucchini|bee|fly|ant|rapeseed,True
+133,flowers102_3632,-1,19,sulphur butterfly,sulphur butterfly|bee|cabbage butterfly|pinwheel|pot,True
+134,flowers102_2618,-1,30,daisy,daisy|bee|vase|jackfruit|snail,True
+135,flowers102_2578,-1,30,acorn squash,acorn squash|pot|bee|hip|zucchini,True
+136,flowers102_2587,-1,19,acorn squash,acorn squash|zucchini|cauliflower|butternut squash|head cabbage,True
+137,flowers102_5224,-1,30,daisy,daisy|ant|pot|picket fence|greenhouse,True
+138,flowers102_6003,-1,30,daisy,daisy|ant|bee|pot|ladybug,True
+139,flowers102_2197,-1,30,daisy,daisy|bee|cardoon|ladybug|ant,True
+140,flowers102_363,-1,19,pot,pot|picket fence|vase|tray|handkerchief,False
+141,flowers102_5717,-1,19,acorn,acorn|butternut squash|mushroom|coral fungus|fig,True
+142,flowers102_5941,-1,26,pot,pot|umbrella|monarch|broom|daisy,True
+143,flowers102_1398,-1,26,pot,pot|pinwheel|earthstar|hen-of-the-woods|green snake,False
+144,flowers102_1767,-1,19,pinwheel,pinwheel|umbrella|sulphur butterfly|pot|daisy,True
+145,flowers102_1397,-1,26,pot,pot|pinwheel|daisy|vase|starfish,True
+146,flowers102_1114,-1,14,picket fence,picket fence|daisy|ant|hummingbird|sulphur butterfly,True
+147,flowers102_2516,-1,30,ant,ant|bee|ladybug|lycaenid|cabbage butterfly,True
+148,flowers102_5044,-1,26,picket fence,picket fence|pinwheel|hair slide|daisy|vase,True
+149,flowers102_1476,-1,30,bee,bee|ant|ladybug|leaf beetle|fly,True
+150,flowers102_4738,-1,29,birdhouse,birdhouse|picket fence|pot|vase|greenhouse,False
+151,flowers102_4939,-1,30,yellow lady's slipper,yellow lady's slipper|earthstar|hip|bee|pot,False
+152,flowers102_4758,-1,30,daisy,daisy|bee|ant|picket fence|cabbage butterfly,True
+153,flowers102_4026,-1,19,pinwheel,pinwheel|pot|picket fence|greenhouse|daisy,True
+154,flowers102_5976,-1,30,pot,pot|picket fence|vase|greenhouse|cabbage butterfly,True
+155,flowers102_828,-1,19,yellow lady's slipper,yellow lady's slipper|cabbage butterfly|sulphur butterfly|bell pepper|ear,True
+156,flowers102_3287,-1,26,daisy,daisy|ant|bee|pot|hummingbird,True
+157,flowers102_3642,-1,30,daisy,daisy|acorn squash|pot|bee|sulphur butterfly,True
+158,flowers102_495,-1,23,cardoon,cardoon|artichoke|bee|earthstar|monarch,True
+159,flowers102_1188,-1,6,pot,pot|picket fence|hip|bee|greenhouse,False
+160,flowers102_2284,-1,19,pot,pot|picket fence|greenhouse|hip|window screen,False
+161,flowers102_3786,-1,19,hip,hip|ant|agaric|stinkhorn|earthstar,False
+162,flowers102_3975,-1,30,broccoli,broccoli|cauliflower|head cabbage|acorn|acorn squash,True
+163,flowers102_1079,-1,26,lorikeet,lorikeet|bee|sulphur butterfly|hummingbird|grasshopper,True
+164,flowers102_4968,-1,19,pot,pot|pinwheel|daisy|ant|greenhouse,True
+165,flowers102_5202,-1,30,daisy,daisy|goblet|ice lolly|pot|picket fence,True
+166,flowers102_5693,-1,19,pinwheel,pinwheel|sarong|bee|velvet|overskirt,False
+167,flowers102_3968,-1,30,hen-of-the-woods,hen-of-the-woods|American egret|head cabbage|mushroom|sulphur-crested cockatoo,True
+168,flowers102_3820,-1,30,vase,vase|hip|ant|stinkhorn|coral fungus,False
+169,flowers102_807,-1,30,head cabbage,head cabbage|cauliflower|coral fungus|artichoke|cardoon,True
+170,flowers102_2247,-1,29,daisy,daisy|agaric|gyromitra|hen-of-the-woods|earthstar,True
+171,flowers102_4411,-1,30,bee,bee|daisy|picket fence|fly|pot,True
+172,flowers102_695,-1,19,vase,vase|daisy|pot|bee|hip,True
+173,flowers102_3079,-1,19,sulphur butterfly,sulphur butterfly|rapeseed|walking stick|ant|long-horned beetle,True
+174,flowers102_4040,-1,19,head cabbage,head cabbage|sulphur butterfly|cabbage butterfly|snail|bee,True
+175,flowers102_90,-1,30,chainlink fence,chainlink fence|picket fence|ant|pot|bee,False
+176,flowers102_13,-1,30,bee,bee|mantis|vase|pot|ant,False
+177,flowers102_4640,-1,30,pot,pot|vase|artichoke|ant|bee,True
+178,flowers102_1860,-1,19,pot,pot|daisy|bee|sulphur butterfly|coral fungus,True
+179,flowers102_3367,-1,26,gyromitra,gyromitra|earthstar|mushroom|frilled lizard|cardoon,True
+180,flowers102_290,-1,30,bee,bee|ant|cabbage butterfly|fly|fig,True
+181,flowers102_224,-1,10,banana,banana|macaw|tree frog|ear|yellow lady's slipper,True
+182,flowers102_2797,-1,18,pinwheel,pinwheel|hummingbird|swing|bee|maypole,False
+183,flowers102_249,-1,19,macaw,macaw|walking stick|toucan|ear|quill,False
+184,flowers102_6138,-1,26,earthstar,earthstar|pinwheel|custard apple|mushroom|gyromitra,True
+185,flowers102_2174,-1,19,bee,bee|sulphur butterfly|daisy|fly|cabbage butterfly,True
+186,flowers102_3278,-1,19,ant,ant|sulphur butterfly|harvestman|rapeseed|bee,True
+187,flowers102_2728,-1,29,pinwheel,pinwheel|hip|picket fence|daisy|chainlink fence,True
+188,flowers102_4975,-1,30,pot,pot|chainlink fence|daisy|ant|goblet,True
+189,flowers102_4508,-1,19,pot,pot|pinwheel|French horn|bell pepper|tricycle,True
+190,flowers102_731,-1,19,cabbage butterfly,cabbage butterfly|lycaenid|sulphur butterfly|bee|head cabbage,True
+191,flowers102_3782,-1,19,pot,pot|greenhouse|picket fence|vase|chainlink fence,False
+192,flowers102_3425,-1,30,daisy,daisy|bee|head cabbage|sulphur butterfly|lemon,True
+193,flowers102_2709,-1,19,bee,bee|sulphur butterfly|picket fence|daisy|ant,True
+194,flowers102_876,-1,19,black stork,black stork|European gallinule|limpkin|redshank|chime,True
+195,flowers102_2535,-1,30,daisy,daisy|pot|rapeseed|yellow lady's slipper|picket fence,True
+196,flowers102_3717,-1,30,acorn squash,acorn squash|pot|head cabbage|artichoke|leaf beetle,True
+197,flowers102_621,-1,30,daisy,daisy|bee|cabbage butterfly|fly|ladybug,True
+198,flowers102_4128,-1,30,bee,bee|pinwheel|coil|daisy|banana,True
+199,flowers102_5506,-1,30,handkerchief,handkerchief|vase|hair slide|picket fence|thimble,False
+200,flowers102_3680,-1,30,pot,pot|tree frog|daisy|zucchini|fig,True
+201,flowers102_4671,-1,30,rapeseed,rapeseed|daisy|vase|bee|pot,True
+202,flowers102_3294,-1,11,daisy,daisy|ant|bee|picket fence|pot,True
+203,flowers102_2790,-1,29,hummingbird,hummingbird|hip|goldfish|macaw|daisy,True
+204,flowers102_265,-1,7,fire screen,fire screen|quill|bow|pinwheel|macaw,False
+205,flowers102_5926,-1,29,sulphur butterfly,sulphur butterfly|pot|bee|hip|lycaenid,False
+206,flowers102_4897,-1,30,hip,hip|zucchini|harvestman|daisy|garden spider,True
+207,flowers102_93,-1,19,picket fence,picket fence|greenhouse|pinwheel|worm fence|daisy,True
+208,flowers102_4537,-1,19,acorn squash,acorn squash|daisy|leafhopper|butternut squash|spaghetti squash,True
+209,flowers102_1303,-1,30,pot,pot|hair slide|ant|bee|bow tie,False
+210,flowers102_1,-1,30,daisy,daisy|ant|cabbage butterfly|bee|pot,True
+211,flowers102_4126,-1,30,bee,bee|pinwheel|daisy|coil|fly,True
+212,flowers102_5381,-1,19,hair slide,hair slide|acorn squash|vase|bell pepper|picket fence,True
+213,flowers102_5563,-1,26,pot,pot|cardoon|daisy|pineapple|vase,True
+214,flowers102_2166,-1,19,bee,bee|daisy|fly|cricket|grasshopper,True
+215,flowers102_5412,-1,19,stinkhorn,stinkhorn|agaric|mushroom|coral fungus|hip,True
+216,flowers102_2555,-1,19,zucchini,zucchini|cauliflower|pot|acorn squash|cucumber,True
+217,flowers102_955,-1,19,bee,bee|pot|cucumber|zucchini|sulphur butterfly,True
+218,flowers102_1737,-1,30,vase,vase|pinwheel|pot|cock|candle,False
+219,flowers102_3226,-1,19,daisy,daisy|sulphur butterfly|rapeseed|bee|cabbage butterfly,True
+220,flowers102_929,-1,30,balloon,balloon|toilet seat|punching bag|pinwheel|jack-o'-lantern,False
+221,flowers102_247,-1,29,sea slug,sea slug|goldfish|coral fungus|matchstick|flamingo,False
+222,flowers102_251,-1,19,bow,bow|macaw|American egret|walking stick|toucan,False
+223,flowers102_1728,-1,19,pot,pot|daisy|picket fence|bee|yellow lady's slipper,True
+224,flowers102_3478,-1,30,daisy,daisy|pot|bee|picket fence|greenhouse,True
+225,flowers102_3573,-1,30,daisy,daisy|ant|pot|picket fence|greenhouse,True
+226,flowers102_4315,-1,30,daisy,daisy|bee|artichoke|coil|banana,True
+227,flowers102_634,-1,19,monarch,monarch|sulphur butterfly|bee|daisy|cabbage butterfly,True
+228,flowers102_5699,-1,26,picket fence,picket fence|bee|snail|cauliflower|chime,True
+229,flowers102_4909,-1,19,ant,ant|cricket|bee|leaf beetle|fly,True
+230,flowers102_3186,-1,19,sulphur butterfly,sulphur butterfly|lab coat|daisy|bonnet|cabbage butterfly,True
+231,flowers102_3477,-1,19,daisy,daisy|pinwheel|bee|grasshopper|pot,True
+232,flowers102_5974,-1,30,pot,pot|cabbage butterfly|zucchini|cardoon|ringlet,True
+233,flowers102_1412,-1,26,bee,bee|cardoon|artichoke|coral fungus|cabbage butterfly,True
+234,flowers102_416,-1,26,daisy,daisy|cabbage butterfly|buckeye|coral fungus|earthstar,True
+235,flowers102_5218,-1,26,daisy,daisy|picket fence|pot|worm fence|ant,True
+236,flowers102_3155,-1,19,daisy,daisy|bee|ant|rapeseed|fly,True
+237,flowers102_2829,-1,26,pinwheel,pinwheel|ant|hummingbird|hip|daisy,True
+238,flowers102_2026,-1,19,bee,bee|rapeseed|sulphur butterfly|ant|grasshopper,True
+239,flowers102_2796,-1,19,daisy,daisy|pinwheel|hummingbird|bee|spoonbill,True
+240,flowers102_1087,-1,26,bee,bee|picket fence|hummingbird|pot|feather boa,False
+241,flowers102_2703,-1,19,daisy,daisy|picket fence|hip|pot|bee,True
+242,flowers102_4823,-1,26,cardoon,cardoon|bee|daisy|earthstar|mushroom,True
+243,flowers102_2077,-1,19,coral fungus,coral fungus|stinkhorn|spaghetti squash|cauliflower|honeycomb,True
+244,flowers102_2885,-1,19,pot,pot|coral fungus|picket fence|sulphur butterfly|hen-of-the-woods,False
+245,flowers102_5255,-1,30,pot,pot|zucchini|spaghetti squash|sulphur butterfly|butternut squash,True
+246,flowers102_6147,-1,26,yellow lady's slipper,yellow lady's slipper|mantis|grasshopper|tree frog|pineapple,True
+247,flowers102_3135,-1,19,daisy,daisy|bee|ant|rapeseed|snail,True
+248,flowers102_2047,-1,19,coral fungus,coral fungus|cauliflower|broccoli|stinkhorn|spaghetti squash,True
+249,flowers102_2652,-1,19,ant,ant|bee|sulphur butterfly|bubble|harvestman,False
+250,flowers102_5009,-1,19,chainlink fence,chainlink fence|snail|slug|hip|daisy,True
+251,flowers102_3974,-1,30,head cabbage,head cabbage|cauliflower|vase|pot|lemon,True
+252,flowers102_4881,-1,30,picket fence,picket fence|pot|sulphur butterfly|chainlink fence|daisy,True
+253,flowers102_5918,-1,26,strawberry,strawberry|stinkhorn|bell pepper|pot|leaf beetle,True
+254,flowers102_4243,-1,30,sea urchin,sea urchin|daisy|cardoon|pineapple|pinwheel,True
+255,flowers102_4810,-1,29,daisy,daisy|sulphur butterfly|bee|greenhouse|hummingbird,True
+256,flowers102_5610,-1,30,bee,bee|pinwheel|ant|sulphur butterfly|sarong,False
+257,flowers102_4843,-1,30,hip,hip|strawberry|buckeye|pot|orange,True
+258,flowers102_1258,-1,29,skunk,skunk|cardoon|pineapple|pot|quill,True
+259,flowers102_2420,-1,30,picket fence,picket fence|pot|daisy|sulphur butterfly|greenhouse,True
+260,flowers102_1493,-1,19,pot,pot|buckeye|acorn|cauliflower|head cabbage,True
+261,flowers102_4648,-1,29,ant,ant|vase|bee|daisy|picket fence,True
+262,flowers102_4382,-1,19,daisy,daisy|yellow lady's slipper|snail|lycaenid|pinwheel,True
+263,flowers102_4136,-1,29,bee,bee|cardoon|ringlet|acorn|ladybug,True
+264,flowers102_4784,-1,26,pot,pot|picket fence|vase|daisy|worm fence,True
+265,flowers102_4529,-1,19,bell pepper,bell pepper|sulphur butterfly|mushroom|stinkhorn|agaric,True
+266,flowers102_5465,-1,30,strawberry,strawberry|daisy|vase|pinwheel|tray,True
+267,flowers102_1222,-1,19,daisy,daisy|bee|ant|sulphur butterfly|cabbage butterfly,True
+268,flowers102_3262,-1,19,daisy,daisy|goblet|coral fungus|sulphur butterfly|pot,True
+269,flowers102_2645,-1,30,daisy,daisy|earthstar|picket fence|zucchini|pot,True
+270,flowers102_4556,-1,30,daisy,daisy|bee|ant|pot|picket fence,True
+271,flowers102_2014,-1,19,ant,ant|bee|pomegranate|sulphur butterfly|hip,False
+272,flowers102_1731,-1,26,pinwheel,pinwheel|goldfish|pot|coral reef|vase,False
+273,flowers102_3988,-1,30,head cabbage,head cabbage|hen-of-the-woods|cauliflower|broccoli|bonnet,True
+274,flowers102_1879,-1,19,yellow lady's slipper,yellow lady's slipper|bee|sulphur butterfly|ant|hen-of-the-woods,False
+275,flowers102_4731,-1,30,picket fence,picket fence|pot|ant|chainlink fence|worm fence,False
+276,flowers102_2758,-1,19,bee,bee|daisy|sulphur butterfly|fly|monarch,True
+277,flowers102_4358,-1,30,pot,pot|daisy|bee|cricket|grasshopper,True
+278,flowers102_4720,-1,30,pot,pot|picket fence|daisy|vase|greenhouse,True
+279,flowers102_1449,-1,30,artichoke,artichoke|pot|mantis|vase|goblet,True
+280,flowers102_1261,-1,23,cardoon,cardoon|quill|pineapple|pot|spider web,True
+281,flowers102_3353,-1,30,pot,pot|daisy|earthstar|hair slide|hen-of-the-woods,True
+282,flowers102_3912,-1,19,bee,bee|hip|goldfish|snail|bell pepper,True
+283,flowers102_3228,-1,19,daisy,daisy|sulphur butterfly|bee|rapeseed|hummingbird,True
+284,flowers102_5446,-1,19,sulphur butterfly,sulphur butterfly|bee|ant|cucumber|cricket,True
+285,flowers102_2114,-1,19,rapeseed,rapeseed|sulphur butterfly|yellow lady's slipper|ant|daisy,True
+286,flowers102_1069,-1,26,artichoke,artichoke|cardoon|pot|bee|daisy,True
+287,flowers102_1407,-1,26,daisy,daisy|cabbage butterfly|ringlet|bee|lycaenid,True
+288,flowers102_5830,-1,19,ant,ant|pot|pinwheel|chainlink fence|daisy,True
+289,flowers102_2078,-1,26,cauliflower,cauliflower|broccoli|strawberry|jackfruit|head cabbage,True
+290,flowers102_3982,-1,30,head cabbage,head cabbage|picket fence|pot|cauliflower|greenhouse,True
+291,flowers102_3890,-1,19,piggy bank,piggy bank|snail|hip|earthstar|conch,False
+292,flowers102_1574,-1,30,daisy,daisy|ant|bee|snail|cricket,True
+293,flowers102_2699,-1,19,sulphur butterfly,sulphur butterfly|cabbage butterfly|ant|ringlet|cardoon,True
+294,flowers102_3652,-1,30,vase,vase|bee|piggy bank|pitcher|necklace,False
+295,flowers102_5102,-1,30,daisy,daisy|coral fungus|cabbage butterfly|picket fence|quill,True
+296,flowers102_5997,-1,26,pot,pot|daisy|picket fence|cabbage butterfly|bee,True
+297,flowers102_1794,-1,30,ant,ant|bee|daisy|pot|harvestman,True
+298,flowers102_1030,-1,26,cardoon,cardoon|artichoke|bee|pot|earthstar,True
+299,flowers102_5223,-1,30,pinwheel,pinwheel|bee|picket fence|daisy|ant,True
+300,flowers102_3660,-1,30,daisy,daisy|pot|ant|bee|cabbage butterfly,True
+301,flowers102_4428,-1,30,daisy,daisy|ant|pot|cricket|bee,True
+302,flowers102_4491,-1,19,daisy,daisy|sulphur butterfly|bee|yellow lady's slipper|pot,True
+303,flowers102_1502,-1,30,artichoke,artichoke|pot|sulphur butterfly|hen-of-the-woods|custard apple,True
+304,flowers102_4307,-1,19,daisy,daisy|vase|pot|picket fence|greenhouse,True
+305,flowers102_3715,-1,30,candle,candle|conch|sea slug|pitcher|tray,False
+306,flowers102_2458,-1,30,daisy,daisy|pot|sulphur butterfly|ant|picket fence,True
+307,flowers102_3795,-1,19,bell pepper,bell pepper|hip|picket fence|ladybug|leaf beetle,True
+308,flowers102_1323,-1,26,daisy,daisy|earthstar|coral fungus|pot|sea urchin,True
+309,flowers102_4079,-1,30,umbrella,umbrella|pinwheel|greenhouse|parachute|solar dish,False
+310,flowers102_3406,-1,30,earthstar,earthstar|pot|daisy|stinkhorn|yellow lady's slipper,True
+311,flowers102_699,-1,19,vase,vase|pot|bell pepper|lorikeet|sulphur butterfly,True
+312,flowers102_1719,-1,30,earthstar,earthstar|slug|snail|eft|gyromitra,False
+313,flowers102_1587,-1,26,daisy,daisy|cardoon|picket fence|pot|sea anemone,True
+314,flowers102_2856,-1,19,coral fungus,coral fungus|gyromitra|pot|mushroom|bee,True
+315,flowers102_1027,-1,34,artichoke,artichoke|cardoon|ostrich|coral fungus|hen-of-the-woods,True
+316,flowers102_3282,-1,26,daisy,daisy|bee|ant|cardoon|admiral,True
+317,flowers102_4038,-1,30,plastic bag,plastic bag|bee|cabbage butterfly|bonnet|handkerchief,True
+318,flowers102_3298,-1,11,daisy,daisy|ant|bee|picket fence|pot,True
+319,flowers102_2133,-1,19,yellow lady's slipper,yellow lady's slipper|rapeseed|acorn squash|daisy|zucchini,True
+320,flowers102_2916,-1,19,bee,bee|hip|pot|ant|daisy,True
+321,flowers102_2814,-1,26,hip,hip|bee|cabbage butterfly|hummingbird|spider web,True
+322,flowers102_513,-1,19,yellow lady's slipper,yellow lady's slipper|zucchini|banana|jackfruit|bittern,True
+323,flowers102_4565,-1,30,pinwheel,pinwheel|pot|picket fence|vase|daisy,True
+324,flowers102_6086,-1,19,mantis,mantis|stinkhorn|dragonfly|bee|earthstar,False
+325,flowers102_200,-1,30,paper towel,paper towel|diaper|bonnet|toilet tissue|bow tie,False
+326,flowers102_5351,-1,19,sulphur butterfly,sulphur butterfly|daisy|pot|ringlet|strawberry,True
+327,flowers102_1349,-1,30,bee,bee|coral fungus|pot|daisy|earthstar,True
+328,flowers102_6066,-1,26,daisy,daisy|sulphur butterfly|bee|ant|picket fence,True
+329,flowers102_1227,-1,30,daisy,daisy|picket fence|cabbage butterfly|pot|sulphur butterfly,True
+330,flowers102_808,-1,19,bee,bee|fly|cardoon|cabbage butterfly|leaf beetle,True
+331,flowers102_5867,-1,29,picket fence,picket fence|hip|greenhouse|chainlink fence|bell pepper,True
+332,flowers102_4998,-1,30,pot,pot|vase|greenhouse|picket fence|ant,False
+333,flowers102_75,-1,19,picket fence,picket fence|chainlink fence|bee|honeycomb|ant,False
+334,flowers102_3713,-1,30,daisy,daisy|lycaenid|sulphur butterfly|long-horned beetle|cricket,True
+335,flowers102_5370,-1,19,spaghetti squash,spaghetti squash|pot|ant|daisy|zucchini,True
+336,flowers102_4705,-1,30,harvestman,harvestman|ant|cricket|garden spider|cabbage butterfly,True
+337,flowers102_2095,-1,30,rapeseed,rapeseed|bee|ant|fly|yellow lady's slipper,True
+338,flowers102_4167,-1,30,bee,bee|daisy|artichoke|cardoon|snail,True
+339,flowers102_2657,-1,30,plastic bag,plastic bag|cabbage butterfly|umbrella|bee|sulphur butterfly,True
+340,flowers102_383,-1,19,ice lolly,ice lolly|grasshopper|picket fence|ant|hip,True
+341,flowers102_2880,-1,19,pot,pot|hip|coral fungus|picket fence|earthstar,False
+342,flowers102_5113,-1,26,bee,bee|picket fence|daisy|ant|pinwheel,True
+343,flowers102_5813,-1,19,picket fence,picket fence|pinwheel|chainlink fence|ant|pot,False
+344,flowers102_1062,-1,11,artichoke,artichoke|cardoon|pot|ant|coral fungus,True
+345,flowers102_651,-1,28,rapeseed,rapeseed|daisy|ant|bee|ladybug,True
+346,flowers102_980,-1,29,pinwheel,pinwheel|diaper|head cabbage|plastic bag|handkerchief,True
+347,flowers102_3520,-1,30,ant,ant|picket fence|bee|pot|vase,False
+348,flowers102_1378,-1,29,hummingbird,hummingbird|pot|vase|hair slide|chainlink fence,False
+349,flowers102_1173,-1,19,pot,pot|daisy|picket fence|hip|admiral,True
+350,flowers102_5134,-1,19,bee,bee|ant|sulphur butterfly|daisy|pot,True
+351,flowers102_4712,-1,19,cabbage butterfly,cabbage butterfly|bee|sulphur butterfly|daisy|fly,True
+352,flowers102_5409,-1,19,zucchini,zucchini|orange|cauliflower|pot|greenhouse,True
+353,flowers102_4527,-1,19,bell pepper,bell pepper|fig|strawberry|hip|coil,True
+354,flowers102_3829,-1,29,hen-of-the-woods,hen-of-the-woods|mushroom|coral fungus|honeycomb|candle,True
+355,flowers102_6106,-1,30,pot,pot|pomegranate|chainlink fence|hummingbird|greenhouse,False
+356,flowers102_5336,-1,30,vase,vase|picket fence|pot|greenhouse|sulphur butterfly,False
+357,flowers102_4869,-1,30,pinwheel,pinwheel|vase|hair slide|strawberry|daisy,True
+358,flowers102_4734,-1,26,ringlet,ringlet|picket fence|sulphur butterfly|ant|lycaenid,False
+359,flowers102_4039,-1,30,umbrella,umbrella|ant|daisy|bee|pot,True
+360,flowers102_2660,-1,30,ladybug,ladybug|leaf beetle|hip|ant|bee,True
+361,flowers102_3977,-1,19,handkerchief,handkerchief|plastic bag|bonnet|apiary|American egret,False
+362,flowers102_5708,-1,19,ant,ant|bee|sulphur butterfly|picket fence|ladybug,False
+363,flowers102_2403,-1,19,sulphur butterfly,sulphur butterfly|hip|pot|cabbage butterfly|picket fence,True
+364,flowers102_3184,-1,19,daisy,daisy|cabbage butterfly|sulphur butterfly|plastic bag|bee,True
+365,flowers102_719,-1,30,head cabbage,head cabbage|cauliflower|cabbage butterfly|sulphur butterfly|pot,True
+366,flowers102_3236,-1,19,daisy,daisy|rapeseed|sulphur butterfly|bee|cabbage butterfly,True
+367,flowers102_1366,-1,30,hair slide,hair slide|pot|pinwheel|hummingbird|vase,False
+368,flowers102_6073,-1,26,daisy,daisy|bee|sulphur butterfly|monarch|picket fence,True
+369,flowers102_2534,-1,19,picket fence,picket fence|pot|bee|ant|daisy,True
+370,flowers102_2190,-1,29,daisy,daisy|ant|grasshopper|bee|zucchini,True
+371,flowers102_5275,-1,19,pot,pot|zucchini|sulphur butterfly|bee|daisy,True
+372,flowers102_4665,-1,30,daisy,daisy|pinwheel|bee|pot|ant,True
+373,flowers102_3979,-1,30,pot,pot|plastic bag|greenhouse|cauliflower|cabbage butterfly,True
+374,flowers102_390,-1,26,daisy,daisy|bee|alligator lizard|cabbage butterfly|slug,True
+375,flowers102_706,-1,19,bee,bee|ant|daisy|cricket|pot,True
+376,flowers102_308,-1,26,cardoon,cardoon|daisy|cabbage butterfly|lycaenid|ringlet,True
+377,flowers102_4276,-1,30,daisy,daisy|bee|ant|snail|strawberry,True
+378,flowers102_2027,-1,19,daisy,daisy|pot|sulphur butterfly|picket fence|earthstar,True
+379,flowers102_4293,-1,30,bee,bee|daisy|acorn|strawberry|pot,True
+380,flowers102_1115,-1,30,ant,ant|bee|hummingbird|pot|greenhouse,False
+381,flowers102_1103,-1,26,pot,pot|picket fence|bee|ant|daisy,True
+382,flowers102_1001,-1,19,little blue heron,little blue heron|European gallinule|indigo bunting|macaw|bittern,True
+383,flowers102_5477,-1,30,pot,pot|daisy|zucchini|picket fence|vase,True
+384,flowers102_4430,-1,30,daisy,daisy|fly|ant|bee|leaf beetle,True
+385,flowers102_1307,-1,30,vase,vase|pot|hair slide|pitcher|ant,False
+386,flowers102_3151,-1,19,daisy,daisy|bee|ant|fly|rapeseed,True
+387,flowers102_59,-1,30,spaghetti squash,spaghetti squash|lemon|fig|custard apple|lycaenid,True
+388,flowers102_4753,-1,30,ant,ant|harvestman|fly|cricket|bee,False
+389,flowers102_5463,-1,30,vase,vase|daisy|pineapple|pinwheel|pot,True
+390,flowers102_2157,-1,30,daisy,daisy|bee|harvestman|picket fence|ant,True
+391,flowers102_3305,-1,11,daisy,daisy|ant|bee|picket fence|pot,True
+392,flowers102_322,-1,19,yellow lady's slipper,yellow lady's slipper|lemon|bell pepper|Granny Smith|pot,True
+393,flowers102_5826,-1,30,ant,ant|bee|pot|picket fence|ladybug,False
+394,flowers102_1200,-1,30,daisy,daisy|cardoon|cabbage butterfly|bee|ant,True
+395,flowers102_5957,-1,30,hip,hip|ant|ladybug|zucchini|cabbage butterfly,True
+396,flowers102_255,-1,30,banana,banana|coral fungus|quill|orange|sea slug,True
+397,flowers102_4475,-1,19,strawberry,strawberry|pot|hip|sulphur butterfly|fig,True
+398,flowers102_1192,-1,26,pot,pot|picket fence|rain barrel|greenhouse|pinwheel,False
+399,flowers102_2948,-1,19,daisy,daisy|pot|hummingbird|hip|bee,True
+400,flowers102_5981,-1,30,pot,pot|ant|picket fence|bee|leaf beetle,True
+401,flowers102_488,-1,29,cardoon,cardoon|artichoke|pineapple|earthstar|cabbage butterfly,True
+402,flowers102_3885,-1,30,spoonbill,spoonbill|conch|slug|snail|hip,False
+403,flowers102_5075,-1,30,daisy,daisy|pot|greenhouse|ear|picket fence,True
+404,flowers102_2689,-1,29,cabbage butterfly,cabbage butterfly|sulphur butterfly|cardoon|bee|daisy,True
+405,flowers102_5266,-1,19,daisy,daisy|pot|hip|picket fence|bee,True
+406,flowers102_2532,-1,30,sulphur butterfly,sulphur butterfly|cabbage butterfly|lycaenid|ringlet|yellow lady's slipper,True
+407,flowers102_671,-1,30,bee,bee|daisy|cabbage butterfly|garden spider|pot,True
+408,flowers102_1997,-1,19,bee,bee|pinwheel|picket fence|pot|ant,False
+409,flowers102_3858,-1,30,snail,snail|ant|slug|bee|candle,False
+410,flowers102_3570,-1,30,pot,pot|bee|picket fence|vase|greenhouse,False
+411,flowers102_2651,-1,30,daisy,daisy|vase|long-horned beetle|pot|bee,True
+412,flowers102_3654,-1,30,daisy,daisy|vase|sulphur butterfly|pot|picket fence,True
+413,flowers102_2556,-1,8,pot,pot|zucchini|cucumber|ladybug|ant,True
+414,flowers102_3140,-1,29,daisy,daisy|bee|fly|ant|rapeseed,True
+415,flowers102_3984,-1,30,bonnet,bonnet|diaper|shower cap|mask|handkerchief,False
+416,flowers102_3579,-1,19,daisy,daisy|ant|bee|harvestman|cabbage butterfly,True
+417,flowers102_1007,-1,19,pinwheel,pinwheel|bee|cabbage butterfly|coral fungus|sulphur butterfly,True
+418,flowers102_1292,-1,30,pot,pot|vase|picket fence|feather boa|ant,False
+419,flowers102_1117,-1,30,pot,pot|picket fence|vase|bee|daisy,True
+420,flowers102_5702,-1,8,cabbage butterfly,cabbage butterfly|ringlet|mushroom|pinwheel|shower cap,True
+421,flowers102_471,-1,26,artichoke,artichoke|cardoon|daisy|corn|ear,True
+422,flowers102_5234,-1,19,bee,bee|leaf beetle|daisy|ant|ladybug,True
+423,flowers102_3256,-1,19,daisy,daisy|rapeseed|picket fence|bee|ant,True
+424,flowers102_5367,-1,19,pot,pot|vase|tray|picket fence|hair slide,False
+425,flowers102_4144,-1,30,daisy,daisy|pinwheel|coil|bee|banana,True
+426,flowers102_1350,-1,30,bee,bee|pot|harvestman|pinwheel|ant,False
+427,flowers102_194,-1,30,bee,bee|paper towel|toilet tissue|ladybug|ant,False
+428,flowers102_5961,-1,30,pot,pot|leaf beetle|ladybug|ant|bee,True
+429,flowers102_5448,-1,30,earthstar,earthstar|gyromitra|hen-of-the-woods|stinkhorn|yellow lady's slipper,False
+430,flowers102_1272,-1,30,pot,pot|daisy|picket fence|vase|greenhouse,True
+431,flowers102_1989,-1,19,daisy,daisy|pinwheel|bee|hen-of-the-woods|orange,True
+432,flowers102_5638,-1,30,rapeseed,rapeseed|hip|hummingbird|pomegranate|sulphur butterfly,True
+433,flowers102_4713,-1,30,pot,pot|daisy|picket fence|bee|vase,True
+434,flowers102_2707,-1,29,bee,bee|sulphur butterfly|hip|picket fence|monarch,False
+435,flowers102_103,-1,26,picket fence,picket fence|daisy|bee|pot|cabbage butterfly,True
+436,flowers102_1557,-1,30,daisy,daisy|pot|bee|greenhouse|picket fence,True
+437,flowers102_2629,-1,19,daisy,daisy|bee|long-horned beetle|ant|ladybug,True
+438,flowers102_3757,-1,30,strawberry,strawberry|bell pepper|pot|snail|bee,True
+439,flowers102_53,-1,26,pot,pot|yellow lady's slipper|fig|vase|lemon,True
+440,flowers102_1741,-1,19,bee,bee|coral fungus|mask|plastic bag|bonnet,False
+441,flowers102_101,-1,30,pinwheel,pinwheel|picket fence|pot|vase|ant,False
+442,flowers102_1163,-1,30,ant,ant|bee|vase|pot|long-horned beetle,True
+443,flowers102_2108,-1,28,yellow lady's slipper,yellow lady's slipper|rapeseed|zucchini|sulphur butterfly|bee,True
+444,flowers102_250,-1,19,mantis,mantis|ear|walking stick|grasshopper|cricket,True
+445,flowers102_1427,-1,26,bee,bee|cabbage butterfly|admiral|monarch|daisy,True
+446,flowers102_3564,-1,26,pot,pot|vase|picket fence|daisy|walking stick,True
+447,flowers102_1572,-1,19,daisy,daisy|bee|vase|mantis|cricket,True
+448,flowers102_5626,-1,19,bee,bee|rapeseed|ant|hair slide|cardoon,True
+449,flowers102_3401,-1,30,fly,fly|daisy|cabbage butterfly|bee|ant,True
+450,flowers102_1461,-1,30,grasshopper,grasshopper|cricket|ant|bee|leaf beetle,True
+451,flowers102_2716,-1,29,picket fence,picket fence|daisy|chainlink fence|hip|pinwheel,True
+452,flowers102_3565,-1,30,picket fence,picket fence|pot|vase|greenhouse|cabbage butterfly,True
+453,flowers102_1182,-1,19,bee,bee|ant|cabbage butterfly|pomegranate|pot,True
+454,flowers102_313,-1,23,cardoon,cardoon|daisy|buckeye|bee|artichoke,True
+455,flowers102_5274,-1,19,chainlink fence,chainlink fence|picket fence|worm fence|hummingbird|pot,False
+456,flowers102_4519,-1,19,bell pepper,bell pepper|strawberry|mushroom|sulphur butterfly|tree frog,True
+457,flowers102_5460,-1,30,parachute,parachute|sulphur butterfly|plastic bag|vase|tray,False
+458,flowers102_2874,-1,19,pot,pot|picket fence|coral fungus|ant|daisy,True
+459,flowers102_2684,-1,29,sulphur butterfly,sulphur butterfly|bee|ant|cabbage butterfly|pot,True
+460,flowers102_4981,-1,19,pot,pot|picket fence|hip|chainlink fence|long-horned beetle,True
+461,flowers102_5301,-1,19,pot,pot|vase|sulphur butterfly|pinwheel|picket fence,False
+462,flowers102_4904,-1,30,pinwheel,pinwheel|snail|bee|hummingbird|ant,False
+463,flowers102_2949,-1,19,daisy,daisy|bee|hip|ladybug|ant,True
+464,flowers102_460,-1,26,buckeye,buckeye|artichoke|sea urchin|cardoon|coral fungus,True
+465,flowers102_5176,-1,30,daisy,daisy|picket fence|pot|bee|goblet,True
+466,flowers102_1229,-1,26,daisy,daisy|bee|picket fence|greenhouse|sulphur butterfly,True
+467,flowers102_3193,-1,29,daisy,daisy|bee|sulphur butterfly|cicada|cabbage butterfly,True
+468,flowers102_3938,-1,30,acorn,acorn|sulphur-crested cockatoo|Samoyed|buckeye|broccoli,True
+469,flowers102_5194,-1,30,pot,pot|daisy|bee|vase|earthstar,True
+470,flowers102_1944,-1,19,cicada,cicada|bee|yellow lady's slipper|ant|pot,False
+471,flowers102_2436,-1,30,pot,pot|hip|ant|picket fence|bee,False
+472,flowers102_4232,-1,30,coil,coil|bee|daisy|jay|pinwheel,True
+473,flowers102_4607,-1,30,daisy,daisy|picket fence|pinwheel|lemon|pot,True
+474,flowers102_1951,-1,19,yellow lady's slipper,yellow lady's slipper|hen-of-the-woods|coral fungus|earthstar|daisy,True
+475,flowers102_2506,-1,30,daisy,daisy|cabbage butterfly|bee|ant|sulphur butterfly,True
+476,flowers102_2551,-1,19,zucchini,zucchini|bee|ant|rapeseed|pot,True
+477,flowers102_3960,-1,19,bonnet,bonnet|handkerchief|bee|apiary|pot,False
+478,flowers102_2763,-1,19,daisy,daisy|greenhouse|bee|hip|pot,True
+479,flowers102_1969,-1,19,daisy,daisy|sulphur butterfly|bee|pot|grasshopper,True
+480,flowers102_1870,-1,19,pot,pot|bee|chainlink fence|hip|vase,False
+481,flowers102_5733,-1,19,sulphur butterfly,sulphur butterfly|pinwheel|lemon|butternut squash|acorn,True
+482,flowers102_3505,-1,19,daisy,daisy|bee|ant|pot|earthstar,True
+483,flowers102_599,-1,30,bee,bee|daisy|sulphur butterfly|fly|cardoon,True
+484,flowers102_1347,-1,19,sea anemone,sea anemone|bee|sea slug|hummingbird|coral fungus,False
+485,flowers102_2046,-1,19,coral fungus,coral fungus|daisy|monarch|bee|sulphur butterfly,True
+486,flowers102_4827,-1,29,pot,pot|picket fence|daisy|greenhouse|rain barrel,True
+487,flowers102_852,-1,19,mushroom,mushroom|strawberry|Indian cobra|agaric|bonnet,True
+488,flowers102_2223,-1,19,daisy,daisy|buckeye|cardoon|sulphur butterfly|coral fungus,True
+489,flowers102_4230,-1,30,bee,bee|daisy|banana|ant|pot,True
+490,flowers102_1325,-1,19,bee,bee|daisy|mantis|pot|coral fungus,True
+491,flowers102_3248,-1,19,rapeseed,rapeseed|daisy|sulphur butterfly|bee|pinwheel,True
+492,flowers102_3727,-1,30,daisy,daisy|bee|cabbage butterfly|cardoon|fly,True
+493,flowers102_217,-1,19,zucchini,zucchini|pineapple|ear|corn|pot,True
+494,flowers102_2560,-1,19,sulphur butterfly,sulphur butterfly|pot|bee|chainlink fence|ant,False
+495,flowers102_5952,-1,30,cabbage butterfly,cabbage butterfly|sulphur butterfly|American chameleon|green lizard|bee,True
+496,flowers102_4322,-1,30,bee,bee|daisy|fly|cabbage butterfly|pot,True
+497,flowers102_3699,-1,30,bee,bee|daisy|ant|sea slug|snail,True
+498,flowers102_1994,-1,19,rapeseed,rapeseed|bee|sulphur butterfly|fly|yellow lady's slipper,True
+499,flowers102_1357,-1,26,pot,pot|daisy|vase|hummingbird|ant,True
+500,flowers102_5527,-1,19,daisy,daisy|hummingbird|bee|sulphur butterfly|cabbage butterfly,True
+501,flowers102_4387,-1,30,daisy,daisy|pot|bee|ant|picket fence,True
+502,flowers102_3559,-1,30,pot,pot|picket fence|vase|chainlink fence|greenhouse,False
+503,flowers102_476,-1,26,sea urchin,sea urchin|cardoon|daisy|artichoke|earthstar,True
+504,flowers102_2472,-1,30,bee,bee|ant|cabbage butterfly|picket fence|cardoon,True
+505,flowers102_2568,-1,19,hip,hip|pot|greenhouse|picket fence|earthstar,False
+506,flowers102_165,-1,19,mushroom,mushroom|common newt|carousel|barn spider|strainer,True
+507,flowers102_21,-1,26,chambered nautilus,chambered nautilus|balloon|vase|hair slide|wool,False
+508,flowers102_3208,-1,19,daisy,daisy|ant|rapeseed|picket fence|bee,True
+509,flowers102_6043,-1,19,zucchini,zucchini|bell pepper|cucumber|pinwheel|yellow lady's slipper,True
+510,flowers102_1539,-1,30,daisy,daisy|bee|pot|strawberry|ant,True
+511,flowers102_1124,-1,26,picket fence,picket fence|vase|pot|daisy|hair slide,True
+512,flowers102_1983,-1,19,rapeseed,rapeseed|bee|hip|ant|yellow lady's slipper,True
+513,flowers102_126,-1,19,daisy,daisy|pot|zucchini|bee|grasshopper,True
+514,flowers102_134,-1,30,daisy,daisy|bee|pot|ant|picket fence,True
+515,flowers102_1644,-1,19,daisy,daisy|pot|picket fence|rapeseed|vase,True
+516,flowers102_4595,-1,30,picket fence,picket fence|pinwheel|bee|pot|vase,False
+517,flowers102_2221,-1,23,daisy,daisy|sulphur butterfly|ringlet|buckeye|coral fungus,True
+518,flowers102_123,-1,23,daisy,daisy|sea anemone|ant|head cabbage|bee,True
+519,flowers102_1095,-1,26,bee,bee|vase|pot|cardoon|ant,False
+520,flowers102_3038,-1,30,zucchini,zucchini|cucumber|cauliflower|leaf beetle|sulphur butterfly,True
+521,flowers102_3577,-1,26,ringlet,ringlet|sulphur butterfly|bee|earthstar|pot,False
+522,flowers102_3612,-1,30,vase,vase|candle|orange|conch|daisy,True
+523,flowers102_1209,-1,26,daisy,daisy|pot|cabbage butterfly|buckeye|cardoon,True
+524,flowers102_2982,-1,30,daisy,daisy|pot|hip|bee|hen-of-the-woods,True
+525,flowers102_3288,-1,30,daisy,daisy|ant|bee|pinwheel|ladybug,True
+526,flowers102_2325,-1,30,leaf beetle,leaf beetle|bee|ant|hip|ladybug,True
+527,flowers102_1705,-1,30,pinwheel,pinwheel|picket fence|vase|hair slide|daisy,True
+528,flowers102_2272,-1,30,daisy,daisy|bee|pot|rapeseed|acorn,True
+529,flowers102_2454,-1,30,daisy,daisy|pot|ant|bee|fly,True
+530,flowers102_5501,-1,30,vase,vase|pot|pitcher|goblet|strawberry,True
+531,flowers102_4338,-1,30,vase,vase|ant|daisy|bee|ladybug,True
+532,flowers102_4729,-1,30,daisy,daisy|cabbage butterfly|pot|bee|sulphur butterfly,True
+533,flowers102_5265,-1,19,bee,bee|daisy|sulphur butterfly|pot|yellow lady's slipper,True
+534,flowers102_3264,-1,19,sulphur butterfly,sulphur butterfly|American egret|sulphur-crested cockatoo|cabbage butterfly|daisy,True
+535,flowers102_4691,-1,30,daisy,daisy|pinwheel|ant|yellow lady's slipper|lampshade,True
+536,flowers102_5992,-1,19,picket fence,picket fence|pot|cabbage butterfly|bee|chainlink fence,True
+537,flowers102_234,-1,10,macaw,macaw|toucan|walking stick|American chameleon|vine snake,True
+538,flowers102_4895,-1,30,daisy,daisy|pot|hip|picket fence|greenhouse,True
+539,flowers102_4284,-1,30,bee,bee|banana|daisy|ant|snail,True
+540,flowers102_4099,-1,19,pinwheel,pinwheel|umbrella|chainlink fence|ant|cardoon,False
+541,flowers102_3366,-1,30,earthstar,earthstar|hen-of-the-woods|gyromitra|bonnet|pot,False
+542,flowers102_5675,-1,26,ringlet,ringlet|acorn|teddy|bee|strawberry,True
+543,flowers102_4886,-1,26,pot,pot|picket fence|daisy|hip|greenhouse,True
+544,flowers102_4622,-1,30,thimble,thimble|quill|conch|pinwheel|electric ray,False
+545,flowers102_3000,-1,30,pot,pot|daisy|vase|ant|zucchini,True
+546,flowers102_2626,-1,30,daisy,daisy|ant|bee|vase|earthstar,True
+547,flowers102_6022,-1,19,daisy,daisy|pinwheel|pot|sulphur butterfly|vase,True
+548,flowers102_2036,-1,19,coral fungus,coral fungus|buckeye|bee|rapeseed|stinkhorn,True
+549,flowers102_3180,-1,29,cabbage butterfly,cabbage butterfly|sulphur butterfly|plastic bag|daisy|lycaenid,True
+550,flowers102_3676,-1,30,daisy,daisy|cabbage butterfly|sulphur butterfly|zucchini|bee,True
+551,flowers102_4431,-1,30,lycaenid,lycaenid|candle|yellow lady's slipper|daisy|ant,True
+552,flowers102_5359,-1,19,pot,pot|daisy|picket fence|sulphur butterfly|ant,True
+553,flowers102_708,-1,19,bee,bee|ant|lycaenid|sulphur butterfly|rapeseed,True
+554,flowers102_1569,-1,30,daisy,daisy|bee|ant|pot|snail,True
+555,flowers102_2257,-1,30,pot,pot|picket fence|daisy|ant|bee,True
+556,flowers102_1355,-1,26,pinwheel,pinwheel|pot|bee|hair slide|daisy,True
+557,flowers102_4819,-1,19,daisy,daisy|bee|sulphur butterfly|ant|cabbage butterfly,True
+558,flowers102_4318,-1,26,pot,pot|daisy|vase|pinwheel|bee,True
+559,flowers102_5727,-1,19,picket fence,picket fence|vase|pot|ant|bee,False
+560,flowers102_2539,-1,19,zucchini,zucchini|ant|pot|daisy|cucumber,True
+561,flowers102_4609,-1,30,daisy,daisy|ant|fly|snail|picket fence,True
+562,flowers102_5502,-1,26,window shade,window shade|knot|pinwheel|picket fence|vase,False
+563,flowers102_361,-1,30,bee,bee|ant|sulphur butterfly|ladybug|daisy,True
+564,flowers102_3906,-1,30,hip,hip|ant|bee|snail|walking stick,False
+565,flowers102_3901,-1,19,bee,bee|ant|picket fence|greenhouse|hip,False
+566,flowers102_2485,-1,19,ant,ant|fly|cabbage butterfly|sulphur butterfly|bee,True
+567,flowers102_4505,-1,19,strawberry,strawberry|orange|sulphur butterfly|bell pepper|mushroom,True
+568,flowers102_4378,-1,30,pinwheel,pinwheel|daisy|sulphur butterfly|fly|bee,True
+569,flowers102_3318,-1,30,daisy,daisy|bee|ant|picket fence|fly,True
+570,flowers102_3588,-1,30,picket fence,picket fence|pot|vase|greenhouse|pitcher,False
+571,flowers102_1166,-1,26,daisy,daisy|pomegranate|sulphur butterfly|bee|strawberry,True
+572,flowers102_5118,-1,30,ant,ant|pinwheel|picket fence|daisy|chainlink fence,True
+573,flowers102_5785,-1,19,butternut squash,butternut squash|bee|sulphur butterfly|acorn squash|ant,True
+574,flowers102_5782,-1,30,picket fence,picket fence|pot|greenhouse|sulphur butterfly|chainlink fence,False
+575,flowers102_2279,-1,30,daisy,daisy|ant|bee|fly|rapeseed,True
+576,flowers102_1754,-1,30,hair slide,hair slide|pillow|pot|window screen|mantis,False
+577,flowers102_1618,-1,30,vase,vase|pot|hair slide|daisy|pitcher,True
+578,flowers102_4956,-1,29,pot,pot|ant|bee|daisy|cabbage butterfly,True
+579,flowers102_3567,-1,30,pot,pot|daisy|ant|bee|greenhouse,True
+580,flowers102_1783,-1,24,pinwheel,pinwheel|umbrella|pot|sulphur butterfly|teddy,False
+581,flowers102_3595,-1,30,leaf beetle,leaf beetle|ant|bee|ladybug|fly,True
+582,flowers102_2360,-1,30,bee,bee|daisy|pot|broccoli|slug,True
+583,flowers102_227,-1,19,toucan,toucan|ear|lorikeet|pot|hornbill,False
+584,flowers102_2007,-1,19,bee,bee|coral fungus|ant|sulphur butterfly|yellow lady's slipper,False
+585,flowers102_3805,-1,30,ant,ant|hip|ladybug|bell pepper|chainlink fence,True
+586,flowers102_3058,-1,30,daisy,daisy|pot|ant|harvestman|monarch,True
+587,flowers102_5116,-1,30,daisy,daisy|coral fungus|American egret|mushroom|pot,True
+588,flowers102_2565,-1,19,pot,pot|daisy|picket fence|ant|vase,True
+589,flowers102_3231,-1,19,daisy,daisy|bee|rapeseed|sulphur butterfly|ant,True
+590,flowers102_4488,-1,19,bell pepper,bell pepper|hip|strawberry|cucumber|candle,True
+591,flowers102_1950,-1,29,sulphur butterfly,sulphur butterfly|bee|ant|cicada|hip,False
+592,flowers102_3985,-1,19,plastic bag,plastic bag|handkerchief|pinwheel|cabbage butterfly|bee,True
+593,flowers102_3523,-1,19,bee,bee|daisy|fly|ant|rapeseed,True
+594,flowers102_1306,-1,30,vase,vase|ant|daisy|bee|pot,True
+595,flowers102_3659,-1,26,pot,pot|daisy|vase|sulphur butterfly|mantis,True
+596,flowers102_4281,-1,26,pot,pot|vase|bee|banana|daisy,True
+597,flowers102_2370,-1,30,head cabbage,head cabbage|daisy|cauliflower|pot|rapeseed,True
+598,flowers102_2101,-1,30,sulphur butterfly,sulphur butterfly|spaghetti squash|rapeseed|lemon|lycaenid,True
+599,flowers102_5815,-1,19,pinwheel,pinwheel|pillow|pot|umbrella|birdhouse,False
+600,flowers102_1409,-1,30,daisy,daisy|cabbage butterfly|fly|ant|harvestman,True
+601,flowers102_4184,-1,26,bee,bee|daisy|ant|fly|picket fence,True
+602,flowers102_162,-1,26,agaric,agaric|hip|custard apple|mushroom|strawberry,True
+603,flowers102_2250,-1,30,pot,pot|greenhouse|vase|ant|picket fence,False
+604,flowers102_646,-1,19,bee,bee|daisy|cardoon|artichoke|monarch,True
+605,flowers102_327,-1,19,rapeseed,rapeseed|bee|cabbage butterfly|ant|sulphur butterfly,True
+606,flowers102_3790,-1,30,head cabbage,head cabbage|candle|hip|pot|snail,True
+607,flowers102_1013,-1,30,coral reef,coral reef|pinwheel|brain coral|sea anemone|flatworm,False
+608,flowers102_523,-1,19,picket fence,picket fence|daisy|vase|zucchini|sulphur butterfly,True
+609,flowers102_940,-1,19,ant,ant|stinkhorn|hen-of-the-woods|agaric|hip,False
+610,flowers102_2980,-1,30,daisy,daisy|pot|ant|hip|bee,True
+611,flowers102_970,-1,30,hair slide,hair slide|pinwheel|bee|pot|orange,True
+612,flowers102_127,-1,19,daisy,daisy|bee|pot|zucchini|ant,True
+613,flowers102_4903,-1,30,pot,pot|sulphur butterfly|grasshopper|daisy|hip,True
+614,flowers102_2954,-1,29,daisy,daisy|lycaenid|monarch|bee|hip,True
+615,flowers102_4935,-1,19,ant,ant|pinwheel|bee|pot|ladybug,False
+616,flowers102_467,-1,26,cardoon,cardoon|sea urchin|daisy|buckeye|artichoke,True
+617,flowers102_4187,-1,30,bee,bee|daisy|fly|artichoke|pot,True
+618,flowers102_1974,-1,19,picket fence,picket fence|hip|bee|pot|sulphur butterfly,False
+619,flowers102_391,-1,26,daisy,daisy|bee|ant|fly|coral fungus,True
+620,flowers102_3422,-1,30,daisy,daisy|bee|vase|pot|candle,True
+621,flowers102_450,-1,30,daisy,daisy|ant|bee|sulphur butterfly|grasshopper,True
+622,flowers102_820,-1,29,cardoon,cardoon|lorikeet|ringlet|lacewing|snail,False
+623,flowers102_4644,-1,30,daisy,daisy|earthstar|bee|pinwheel|picket fence,True
+624,flowers102_3512,-1,29,daisy,daisy|bee|ant|coral fungus|ladybug,True
+625,flowers102_88,-1,19,ant,ant|bee|cabbage butterfly|sulphur butterfly|pot,True
+626,flowers102_2464,-1,30,picket fence,picket fence|bee|pot|daisy|ant,True
+627,flowers102_145,-1,19,daisy,daisy|bee|umbrella|head cabbage|picket fence,True
+628,flowers102_4086,-1,19,cardoon,cardoon|artichoke|bee|head cabbage|cabbage butterfly,True
+629,flowers102_4743,-1,30,picket fence,picket fence|pot|vase|ant|greenhouse,False
+630,flowers102_312,-1,23,cardoon,cardoon|artichoke|buckeye|bee|sea urchin,True
+631,flowers102_5986,-1,30,cabbage butterfly,cabbage butterfly|sulphur butterfly|pot|bee|ringlet,True
+632,flowers102_159,-1,19,bee,bee|daisy|ant|grasshopper|pot,True
+633,flowers102_1768,-1,30,pinwheel,pinwheel|umbrella|parachute|hair slide|velvet,False
+634,flowers102_6036,-1,30,banana,banana|pineapple|pot|daisy|earthstar,True
+635,flowers102_2226,-1,26,buckeye,buckeye|daisy|ant|centipede|coral fungus,True
+636,flowers102_5259,-1,30,zucchini,zucchini|sulphur butterfly|pot|spaghetti squash|acorn squash,True
+637,flowers102_76,-1,19,bell pepper,bell pepper|cabbage butterfly|zucchini|ant|bee,True
+638,flowers102_4224,-1,30,daisy,daisy|coil|bee|pot|artichoke,True
+639,flowers102_1936,-1,19,bee,bee|cicada|daisy|ant|grasshopper,True
+640,flowers102_5714,-1,30,artichoke,artichoke|rapeseed|hen-of-the-woods|mushroom|cardoon,True
+641,flowers102_6089,-1,19,sulphur butterfly,sulphur butterfly|goldfish|strawberry|tray|bell pepper,True
+642,flowers102_5870,-1,19,bee,bee|hip|ant|pomegranate|pot,False
+643,flowers102_2602,-1,30,acorn squash,acorn squash|cucumber|ant|zucchini|spaghetti squash,True
+644,flowers102_4248,-1,19,bee,bee|lacewing|acorn|daisy|cardoon,True
+645,flowers102_4449,-1,30,daisy,daisy|bee|pinwheel|monarch|cabbage butterfly,True
+646,flowers102_4524,-1,19,mushroom,mushroom|stinkhorn|agaric|bell pepper|hip,True
+647,flowers102_5410,-1,26,macaw,macaw|pot|guacamole|pencil sharpener|American lobster,False
+648,flowers102_3867,-1,19,hip,hip|bell pepper|ant|mantis|walking stick,True
+649,flowers102_1854,-1,19,bee,bee|ladybug|leaf beetle|daisy|ant,True
+650,flowers102_5322,-1,19,sulphur butterfly,sulphur butterfly|ant|zucchini|acorn squash|bee,True
+651,flowers102_5589,-1,19,bee,bee|ant|pot|grasshopper|picket fence,True
+652,flowers102_2003,-1,19,sulphur butterfly,sulphur butterfly|cabbage butterfly|coral fungus|bee|monarch,True
+653,flowers102_5873,-1,26,bee,bee|ant|hip|picket fence|pot,False
+654,flowers102_1147,-1,30,daisy,daisy|vase|pot|bee|cabbage butterfly,True
+655,flowers102_4299,-1,19,monarch,monarch|bee|artichoke|cardoon|daisy,True
+656,flowers102_5177,-1,30,bee,bee|coral fungus|daisy|ant|pot,True
+657,flowers102_2051,-1,19,cauliflower,cauliflower|sulphur butterfly|rapeseed|acorn squash|lemon,True
+658,flowers102_4651,-1,19,fig,fig|yellow lady's slipper|daisy|ant|corn,True
+659,flowers102_4159,-1,30,daisy,daisy|bee|artichoke|picket fence|pinwheel,True
+660,flowers102_1576,-1,30,daisy,daisy|bee|strawberry|hip|pot,True
+661,flowers102_3733,-1,26,hummingbird,hummingbird|vase|pot|goblet|lampshade,False
+662,flowers102_1450,-1,30,pot,pot|ant|daisy|bee|picket fence,True
+663,flowers102_4442,-1,30,head cabbage,head cabbage|shower cap|piggy bank|vase|diaper,True
+664,flowers102_2873,-1,19,picket fence,picket fence|pot|greenhouse|daisy|worm fence,True
+665,flowers102_4156,-1,30,daisy,daisy|pot|vase|bee|strawberry,True
+666,flowers102_264,-1,19,coral fungus,coral fungus|quill|pineapple|ear|sulphur butterfly,True
+667,flowers102_3636,-1,30,daisy,daisy|pot|bee|acorn squash|snail,True
+668,flowers102_6010,-1,30,pot,pot|ant|leaf beetle|bee|ladybug,True
+669,flowers102_5806,-1,30,pinwheel,pinwheel|bee|pot|sulphur butterfly|picket fence,False
+670,flowers102_6056,-1,26,daisy,daisy|bee|cardoon|picket fence|sulphur butterfly,True
+671,flowers102_2540,-1,19,ant,ant|rapeseed|pot|bee|picket fence,True
+672,flowers102_2529,-1,29,pot,pot|daisy|cabbage butterfly|sulphur butterfly|Pomeranian,True
+673,flowers102_412,-1,26,daisy,daisy|sea urchin|sea anemone|coral fungus|bee,True
+674,flowers102_3005,-1,30,zucchini,zucchini|pineapple|artichoke|daisy|cauliflower,True
+675,flowers102_1055,-1,26,cardoon,cardoon|artichoke|bee|sea anemone|porcupine,True
+676,flowers102_3426,-1,26,daisy,daisy|vase|bee|fly|picket fence,True
+677,flowers102_2106,-1,19,rapeseed,rapeseed|daisy|bee|sulphur butterfly|yellow lady's slipper,True
+678,flowers102_5429,-1,30,rapeseed,rapeseed|vase|ant|daisy|bee,True
+679,flowers102_1697,-1,19,snail,snail|ant|bee|ladybug|pot,False
+680,flowers102_6130,-1,26,sulphur butterfly,sulphur butterfly|grasshopper|strawberry|dragonfly|bee,True
+681,flowers102_4072,-1,19,pot,pot|pinwheel|cabbage butterfly|daisy|bee,True
+682,flowers102_3449,-1,30,ladybug,ladybug|mushroom|ringlet|daisy|orange,True
+683,flowers102_5816,-1,19,pinwheel,pinwheel|bee|cricket|grasshopper|sulphur butterfly,True
+684,flowers102_6057,-1,26,daisy,daisy|bee|pot|cardoon|vase,True
+685,flowers102_3708,-1,30,daisy,daisy|goldfish|conch|fly|orange,True
+686,flowers102_2719,-1,29,daisy,daisy|hip|ant|picket fence|bee,True
+687,flowers102_2967,-1,30,daisy,daisy|pot|hip|ant|head cabbage,True
+688,flowers102_2005,-1,19,bee,bee|ant|rapeseed|sulphur butterfly|fly,True
+689,flowers102_4325,-1,26,pot,pot|daisy|sea anemone|vase|greenhouse,True
+690,flowers102_4783,-1,30,bee,bee|pot|ant|ladybug|harvestman,False
+691,flowers102_3296,-1,30,daisy,daisy|ant|bee|picket fence|sulphur butterfly,True
+692,flowers102_5342,-1,19,sulphur butterfly,sulphur butterfly|ant|hip|lycaenid|ladybug,False
+693,flowers102_1673,-1,30,feather boa,feather boa|worm fence|crate|vase|pinwheel,False
+694,flowers102_1034,-1,26,artichoke,artichoke|cardoon|broccoli|coral fungus|head cabbage,True
+695,flowers102_32,-1,30,fig,fig|hair slide|necklace|strawberry|chambered nautilus,True
+696,flowers102_4125,-1,30,pot,pot|daisy|buckeye|yellow lady's slipper|head cabbage,True
+697,flowers102_2789,-1,29,daisy,daisy|picket fence|sulphur butterfly|bee|pot,True
+698,flowers102_4291,-1,30,snail,snail|bee|sea anemone|artichoke|vase,True
+699,flowers102_5082,-1,30,daisy,daisy|vase|artichoke|goblet|pot,True
+700,flowers102_2434,-1,19,hummingbird,hummingbird|sulphur butterfly|cabbage butterfly|pot|bee,True
+701,flowers102_5544,-1,19,daisy,daisy|pot|ant|cabbage butterfly|bee,True
+702,flowers102_1193,-1,30,pot,pot|daisy|admiral|picket fence|greenhouse,True
+703,flowers102_5972,-1,26,cabbage butterfly,cabbage butterfly|daisy|zucchini|ringlet|pot,True
+704,flowers102_4567,-1,30,daisy,daisy|bee|corn|bell pepper|ant,True
+705,flowers102_1367,-1,30,bee,bee|pot|mantis|ant|hummingbird,False
+706,flowers102_5146,-1,30,greenhouse,greenhouse|picket fence|pot|pinwheel|vase,False
+707,flowers102_169,-1,26,agaric,agaric|mushroom|custard apple|greenhouse|macaw,True
+708,flowers102_690,-1,26,daisy,daisy|bee|pot|sulphur butterfly|cabbage butterfly,True
+709,flowers102_766,-1,19,American egret,American egret|ear|crane bird|albatross|corn,True
+710,flowers102_3707,-1,30,orange,orange|lemon|vase|fig|candle,True
+711,flowers102_1710,-1,29,vase,vase|hair slide|pinwheel|picket fence|pitcher,False
+712,flowers102_4989,-1,30,pot,pot|picket fence|bee|vase|admiral,False
+713,flowers102_748,-1,19,yellow lady's slipper,yellow lady's slipper|butternut squash|lemon|ladybug|orange,True
+714,flowers102_5895,-1,30,pot,pot|picket fence|greenhouse|bee|garden spider,False
+715,flowers102_3860,-1,19,orange,orange|acorn squash|lemon|spaghetti squash|coral fungus,True
+716,flowers102_4146,-1,26,daisy,daisy|skunk|bee|buckeye|picket fence,True
+717,flowers102_6115,-1,19,hip,hip|pot|ant|bee|ladybug,False
+718,flowers102_6112,-1,19,slug,slug|pot|hummingbird|ant|chainlink fence,False
+719,flowers102_258,-1,19,macaw,macaw|toucan|dragonfly|quill|pinwheel,False
+720,flowers102_3389,-1,30,daisy,daisy|ant|fly|bee|cabbage butterfly,True
+721,flowers102_1785,-1,29,pinwheel,pinwheel|Christmas stocking|poncho|hen-of-the-woods|bonnet,False
+722,flowers102_136,-1,30,daisy,daisy|picket fence|zucchini|pot|bee,True
+723,flowers102_5056,-1,30,earthstar,earthstar|daisy|pinwheel|sulphur-crested cockatoo|mushroom,True
+724,flowers102_2664,-1,30,sulphur butterfly,sulphur butterfly|bee|cabbage butterfly|ant|hip,True
+725,flowers102_5332,-1,19,sulphur butterfly,sulphur butterfly|pot|strawberry|bell pepper|bee,True
+726,flowers102_2503,-1,26,daisy,daisy|picket fence|bee|pot|sulphur butterfly,True
+727,flowers102_2825,-1,26,daisy,daisy|pinwheel|hip|earthstar|bee,True
+728,flowers102_1900,-1,19,bee,bee|sulphur butterfly|fly|yellow lady's slipper|rapeseed,True
+729,flowers102_2441,-1,19,daisy,daisy|picket fence|chainlink fence|bee|feather boa,True
+730,flowers102_5060,-1,26,coral fungus,coral fungus|daisy|earthstar|pot|artichoke,True
+731,flowers102_1515,-1,30,daisy,daisy|pot|slug|stinkhorn|hip,True
+732,flowers102_882,-1,26,stinkhorn,stinkhorn|tailed frog|earthstar|bolete|gyromitra,False
+733,flowers102_2781,-1,29,sulphur butterfly,sulphur butterfly|daisy|hip|pinwheel|bee,True
+734,flowers102_2173,-1,23,daisy,daisy|ant|bee|earthstar|cardoon,True
+735,flowers102_5362,-1,19,daisy,daisy|pot|bee|sulphur butterfly|grasshopper,True
+736,flowers102_5178,-1,30,daisy,daisy|picket fence|balloon|bow tie|pinwheel,True
+737,flowers102_5068,-1,30,acorn,acorn|earthstar|yellow lady's slipper|mushroom|daisy,True
+738,flowers102_4178,-1,26,sea anemone,sea anemone|electric fan|sundial|bee|wall clock,False
+739,flowers102_4031,-1,19,umbrella,umbrella|sulphur butterfly|cabbage butterfly|bonnet|pinwheel,True
+740,flowers102_5882,-1,19,ant,ant|bee|leaf beetle|picket fence|cricket,True
+741,flowers102_5970,-1,30,vase,vase|swab|feather boa|head cabbage|cauliflower,True
+742,flowers102_5458,-1,30,pinwheel,pinwheel|hair slide|knot|picket fence|tray,False
+743,flowers102_1293,-1,30,pot,pot|vase|daisy|hair slide|ladybug,True
+744,flowers102_5906,-1,29,plastic bag,plastic bag|bubble|yellow lady's slipper|sulphur butterfly|tree frog,True
+745,flowers102_4454,-1,26,lycaenid,lycaenid|ringlet|cabbage butterfly|bee|monarch,True
+746,flowers102_5799,-1,19,ant,ant|bee|ladybug|cricket|leaf beetle,True
+747,flowers102_667,-1,26,pot,pot|daisy|picket fence|monarch|bee,True
+748,flowers102_2931,-1,19,pot,pot|picket fence|bee|ant|sulphur butterfly,False
+749,flowers102_4373,-1,30,daisy,daisy|bee|pinwheel|ant|pot,True
+750,flowers102_3252,-1,19,sulphur butterfly,sulphur butterfly|daisy|rapeseed|yellow lady's slipper|bee,True
+751,flowers102_549,-1,19,rapeseed,rapeseed|lemon|yellow lady's slipper|tennis ball|balloon,True
+752,flowers102_82,-1,30,pot,pot|ant|picket fence|cabbage butterfly|bee,True
+753,flowers102_5164,-1,30,bell pepper,bell pepper|pinwheel|piggy bank|vase|goblet,True
+754,flowers102_522,-1,19,yellow lady's slipper,yellow lady's slipper|sulphur butterfly|dragonfly|lacewing|earthstar,False
+755,flowers102_3971,-1,19,American egret,American egret|pot|cabbage butterfly|sulphur-crested cockatoo|daisy,True
+756,flowers102_2678,-1,30,sulphur butterfly,sulphur butterfly|lacewing|cabbage butterfly|bee|ant,True
+757,flowers102_681,-1,30,pot,pot|artichoke|hair slide|chambered nautilus|vase,True
+758,flowers102_3702,-1,30,leaf beetle,leaf beetle|snail|pot|acorn squash|daisy,True
+759,flowers102_856,-1,19,golf ball,golf ball|custard apple|strawberry|acorn|pineapple,True
+760,flowers102_5984,-1,30,daisy,daisy|pot|bee|hip|lacewing,True
+761,flowers102_3522,-1,30,daisy,daisy|ant|pot|bee|cricket,True
+762,flowers102_2670,-1,29,sulphur butterfly,sulphur butterfly|cabbage butterfly|bee|daisy|lycaenid,True
+763,flowers102_1871,-1,19,hip,hip|bell pepper|stinkhorn|strawberry|leaf beetle,True
+764,flowers102_2083,-1,19,rapeseed,rapeseed|bee|ant|fly|yellow lady's slipper,True
+765,flowers102_6002,-1,30,bee,bee|cabbage butterfly|pot|buckeye|green lizard,True
+766,flowers102_5491,-1,30,daisy,daisy|pot|cucumber|vase|toilet tissue,True
+767,flowers102_3978,-1,30,shower cap,shower cap|head cabbage|custard apple|bonnet|diaper,True
+768,flowers102_1899,-1,19,sulphur butterfly,sulphur butterfly|rapeseed|bee|yellow lady's slipper|cabbage butterfly,True
+769,flowers102_853,-1,30,cardoon,cardoon|bolete|stinkhorn|croquet ball|pineapple,True
+770,flowers102_5003,-1,30,chainlink fence,chainlink fence|ant|pot|cricket|grasshopper,True
+771,flowers102_5874,-1,19,ant,ant|bee|fly|leaf beetle|ladybug,True
+772,flowers102_4104,-1,30,pineapple,pineapple|bee|cardoon|pot|artichoke,True
+773,flowers102_1162,-1,30,hair slide,hair slide|daisy|snail|vase|bolo tie,True
+774,flowers102_3537,-1,26,ant,ant|bee|vase|picket fence|cabbage butterfly,True
+775,flowers102_5391,-1,19,sulphur butterfly,sulphur butterfly|pot|picket fence|daisy|hip,True
+776,flowers102_4912,-1,19,yellow lady's slipper,yellow lady's slipper|bee|cabbage butterfly|pinwheel|fly,True
+777,flowers102_4354,-1,19,ant,ant|leaf beetle|ladybug|bee|fly,True
+778,flowers102_1926,-1,19,sulphur butterfly,sulphur butterfly|bee|pot|daisy|vase,True
+779,flowers102_3382,-1,29,daisy,daisy|cabbage butterfly|lycaenid|yellow lady's slipper|fly,True
+780,flowers102_2321,-1,19,ant,ant|daisy|sulphur butterfly|chainlink fence|bee,True
+781,flowers102_4063,-1,30,ant,ant|pot|bee|ladybug|daisy,True
+782,flowers102_3622,-1,30,daisy,daisy|pot|bee|ant|cabbage butterfly,True
+783,flowers102_5960,-1,26,pot,pot|daisy|hip|head cabbage|picket fence,True
+784,flowers102_3482,-1,19,daisy,daisy|bee|hip|pot|ladybug,True
+785,flowers102_739,-1,19,American egret,American egret|toucan|butternut squash|flamingo|crane bird,True
+786,flowers102_6053,-1,19,ant,ant|pot|grasshopper|cricket|harvestman,True
+787,flowers102_2177,-1,30,bee,bee|ant|long-horned beetle|fly|cardoon,True
+788,flowers102_3068,-1,19,bee,bee|daisy|ant|coral fungus|long-horned beetle,True
+789,flowers102_5898,-1,19,golf ball,golf ball|corn|ear|trifle|burrito,True
+790,flowers102_684,-1,19,sulphur butterfly,sulphur butterfly|daisy|vase|bee|monarch,True
+791,flowers102_2275,-1,30,daisy,daisy|bee|fly|leaf beetle|ladybug,True
+792,flowers102_1020,-1,26,cardoon,cardoon|artichoke|sulphur butterfly|bee|monarch,True
+793,flowers102_707,-1,30,daisy,daisy|bee|cabbage butterfly|vase|fly,True
+794,flowers102_6077,-1,26,daisy,daisy|cardoon|bee|sulphur butterfly|picket fence,True
+795,flowers102_859,-1,19,custard apple,custard apple|yellow lady's slipper|ringlet|fig|snail,True
+796,flowers102_3998,-1,30,mushroom,mushroom|hen-of-the-woods|agaric|earthstar|stinkhorn,True
+797,flowers102_4219,-1,29,daisy,daisy|sea anemone|head cabbage|broccoli|cardoon,True
+798,flowers102_2192,-1,19,bee,bee|daisy|sulphur butterfly|ringlet|ant,True
+799,flowers102_1920,-1,19,bee,bee|grasshopper|long-horned beetle|cricket|ant,True
+800,flowers102_5632,-1,19,ringlet,ringlet|bee|cabbage butterfly|sulphur butterfly|monarch,True
+801,flowers102_2807,-1,29,bee,bee|daisy|hummingbird|ant|sulphur butterfly,True
+802,flowers102_3876,-1,19,fig,fig|picket fence|conch|head cabbage|vase,True
+803,flowers102_3253,-1,19,pinwheel,pinwheel|daisy|yellow lady's slipper|rapeseed|mushroom,True
+804,flowers102_2043,-1,19,coral fungus,coral fungus|daisy|buckeye|bee|cauliflower,True
+805,flowers102_6137,-1,19,pinwheel,pinwheel|lycaenid|sulphur butterfly|ringlet|yellow lady's slipper,False
+806,flowers102_3866,-1,19,conch,conch|snail|head cabbage|fig|hermit crab,True
+807,flowers102_1582,-1,26,daisy,daisy|pot|picket fence|bee|greenhouse,True
+808,flowers102_5856,-1,30,corn,corn|ear|cauliflower|vase|sulphur butterfly,True
+809,flowers102_810,-1,30,bee,bee|daisy|long-horned beetle|cabbage butterfly|fly,True
+810,flowers102_694,-1,19,bee,bee|pot|picket fence|sulphur butterfly|cabbage butterfly,True
+811,flowers102_1249,-1,23,cardoon,cardoon|artichoke|daisy|bee|ladybug,True
+812,flowers102_1883,-1,19,sulphur butterfly,sulphur butterfly|ant|bee|yellow lady's slipper|rapeseed,True
+813,flowers102_3761,-1,30,daisy,daisy|vase|pot|picket fence|cricket,True
+814,flowers102_6099,-1,19,hip,hip|stinkhorn|pomegranate|pot|flamingo,False
+815,flowers102_650,-1,19,daisy,daisy|sulphur butterfly|yellow lady's slipper|cabbage butterfly|zucchini,True
+816,flowers102_4075,-1,30,head cabbage,head cabbage|pot|fig|cauliflower|cardoon,True
+817,flowers102_5315,-1,19,pot,pot|zucchini|vase|monarch|greenhouse,True
+818,flowers102_1414,-1,26,bee,bee|admiral|cardoon|cabbage butterfly|ringlet,True
+819,flowers102_4032,-1,30,pot,pot|daisy|vase|picket fence|cabbage butterfly,True
+820,flowers102_2953,-1,19,daisy,daisy|zucchini|pot|hip|acorn squash,True
+821,flowers102_5765,-1,19,ant,ant|chainlink fence|pot|sulphur butterfly|greenhouse,False
+822,flowers102_6102,-1,19,vase,vase|picket fence|sulphur butterfly|goldfish|bee,False
+823,flowers102_2688,-1,29,bee,bee|ant|leaf beetle|ladybug|sulphur butterfly,True
+824,flowers102_1328,-1,30,bee,bee|daisy|cabbage butterfly|ant|cardoon,True
+825,flowers102_1396,-1,19,bee,bee|hummingbird|sulphur butterfly|daisy|leafhopper,True
+826,flowers102_4600,-1,30,daisy,daisy|ant|mushroom|pinwheel|fly,True
+827,flowers102_4355,-1,19,balloon,balloon|umbrella|piggy bank|jack-o'-lantern|pinwheel,False
+828,flowers102_3724,-1,30,daisy,daisy|coral fungus|pot|bee|sea slug,True
+829,flowers102_4863,-1,19,daisy,daisy|pot|hip|vase|strawberry,True
+830,flowers102_5866,-1,19,picket fence,picket fence|chainlink fence|pomegranate|hip|greenhouse,False
+831,flowers102_5316,-1,19,zucchini,zucchini|sulphur butterfly|pot|yellow lady's slipper|grasshopper,True
+832,flowers102_4259,-1,30,daisy,daisy|bee|banana|pot|strawberry,True
+833,flowers102_1554,-1,26,daisy,daisy|pinwheel|hummingbird|pot|picket fence,True
+834,flowers102_5697,-1,19,pot,pot|bee|monarch|ringlet|cabbage butterfly,True
+835,flowers102_5196,-1,30,pinwheel,pinwheel|picket fence|greenhouse|vase|hip,False
+836,flowers102_1630,-1,29,yellow lady's slipper,yellow lady's slipper|coral fungus|pot|stinkhorn|hen-of-the-woods,False
+837,flowers102_5291,-1,19,pot,pot|picket fence|sulphur butterfly|head cabbage|vase,True
+838,flowers102_3104,-1,8,daisy,daisy|bee|ant|picket fence|rapeseed,True
+839,flowers102_3501,-1,35,daisy,daisy|bee|monarch|vase|picket fence,True
+840,flowers102_5267,-1,19,zucchini,zucchini|daisy|pot|sulphur butterfly|picket fence,True
+841,flowers102_5562,-1,26,pot,pot|daisy|vase|grasshopper|mantis,True
+842,flowers102_1444,-1,30,artichoke,artichoke|hip|tree frog|bee|tailed frog,True
+843,flowers102_4279,-1,19,bee,bee|artichoke|garden spider|black and gold garden spider|colobus,True
+844,flowers102_4352,-1,19,daisy,daisy|cricket|ant|bee|harvestman,True
+845,flowers102_5842,-1,19,hip,hip|stinkhorn|agaric|strawberry|ant,True
+846,flowers102_3518,-1,30,pot,pot|ant|hip|daisy|picket fence,True
+847,flowers102_6018,-1,29,pot,pot|greenhouse|cabbage butterfly|rain barrel|park bench,True
+848,flowers102_1631,-1,19,rapeseed,rapeseed|daisy|yellow lady's slipper|pot|zucchini,True
+849,flowers102_4419,-1,19,balloon,balloon|goblet|ant|piggy bank|bell pepper,True
+850,flowers102_1174,-1,30,pot,pot|picket fence|ant|bee|vase,False
+851,flowers102_242,-1,19,macaw,macaw|lorikeet|zucchini|cucumber|monarch,True
+852,flowers102_4647,-1,30,ant,ant|bee|fly|hip|yellow lady's slipper,False
+853,flowers102_5995,-1,30,pot,pot|picket fence|greenhouse|vase|chainlink fence,False
+854,flowers102_3922,-1,30,hen-of-the-woods,hen-of-the-woods|bee|cicada|mushroom|ant,True
+855,flowers102_1599,-1,30,daisy,daisy|pot|picket fence|vase|bee,True
+856,flowers102_6026,-1,30,pot,pot|vase|picket fence|shower curtain|greenhouse,False
+857,flowers102_3528,-1,30,bee,bee|pinwheel|ant|picket fence|admiral,False
+858,flowers102_577,-1,19,sulphur butterfly,sulphur butterfly|coral fungus|bee|monarch|daisy,True
+859,flowers102_4624,-1,30,vase,vase|bee|ant|daisy|ear,True
+860,flowers102_5320,-1,19,sulphur butterfly,sulphur butterfly|pot|ant|bee|zucchini,True
+861,flowers102_3289,-1,30,daisy,daisy|bee|pinwheel|ant|chainlink fence,True
+862,flowers102_4367,-1,30,bee,bee|ant|fly|daisy|cricket,True
+863,flowers102_291,-1,19,damselfly,damselfly|lycaenid|cabbage butterfly|cardoon|ringlet,True
+864,flowers102_129,-1,19,daisy,daisy|ant|bee|garden spider|pot,True
+865,flowers102_1852,-1,19,ladybug,ladybug|bee|leaf beetle|pot|ant,True
+866,flowers102_2773,-1,19,bee,bee|daisy|ant|cricket|fly,True
+867,flowers102_2145,-1,30,daisy,daisy|fly|ladybug|ant|bee,True
+868,flowers102_230,-1,19,rocking chair,rocking chair|macaw|shovel|window screen|umbrella,False
+869,flowers102_3886,-1,19,ant,ant|hip|bee|snail|pot,False
+870,flowers102_1661,-1,19,pot,pot|vase|zucchini|coral fungus|tree frog,True
+871,flowers102_2328,-1,30,pot,pot|daisy|spaghetti squash|zucchini|acorn,True
+872,flowers102_2610,-1,30,pot,pot|head cabbage|zucchini|cucumber|daisy,True
+873,flowers102_4584,-1,30,ant,ant|yellow lady's slipper|hip|daisy|mantis,True
+874,flowers102_3433,-1,19,daisy,daisy|orange|sulphur butterfly|bee|lemon,True
+875,flowers102_5311,-1,19,sulphur butterfly,sulphur butterfly|pot|bee|daisy|ant,True
+876,flowers102_3156,-1,30,daisy,daisy|ant|picket fence|rapeseed|bee,True
+877,flowers102_4580,-1,30,earthstar,earthstar|daisy|sea slug|cucumber|pinwheel,True
+878,flowers102_2323,-1,19,pot,pot|picket fence|ant|bee|pinwheel,False
+879,flowers102_5150,-1,30,vase,vase|picket fence|pot|daisy|pitcher,True
+880,flowers102_5934,-1,30,zucchini,zucchini|fig|head cabbage|butternut squash|cauliflower,True
+881,flowers102_3521,-1,19,pot,pot|picket fence|greenhouse|chainlink fence|hip,False
+882,flowers102_1324,-1,30,hummingbird,hummingbird|ant|pot|bee|daisy,True
+883,flowers102_2238,-1,30,daisy,daisy|ant|earthstar|slug|cabbage butterfly,True
+884,flowers102_5966,-1,19,bee,bee|cabbage butterfly|sulphur butterfly|ringlet|ant,True
+885,flowers102_1560,-1,30,daisy,daisy|bee|ant|grasshopper|cricket,True
+886,flowers102_1961,-1,19,picket fence,picket fence|sulphur butterfly|bee|pot|pinwheel,False
+887,flowers102_3544,-1,26,picket fence,picket fence|ant|bee|vase|sulphur butterfly,False
+888,flowers102_2627,-1,30,daisy,daisy|fly|weevil|bee|vase,True
+889,flowers102_5554,-1,26,cardoon,cardoon|pineapple|bee|daisy|ant,True
+890,flowers102_4464,-1,26,sarong,sarong|necklace|brassiere|maillot|pot,False
+891,flowers102_1838,-1,30,walking stick,walking stick|pot|harvestman|sulphur butterfly|hip,False
+892,flowers102_5058,-1,30,daisy,daisy|bee|pot|ant|ear,True
+893,flowers102_1086,-1,26,bee,bee|picket fence|ant|vase|pot,False
+894,flowers102_1322,-1,26,daisy,daisy|greenhouse|pot|bee|chainlink fence,True
+895,flowers102_5684,-1,26,pot,pot|pinwheel|earthstar|hen-of-the-woods|broccoli,True
+896,flowers102_1518,-1,30,daisy,daisy|bee|picket fence|pot|greenhouse,True
+897,flowers102_960,-1,26,stinkhorn,stinkhorn|feather boa|coral fungus|pot|strawberry,True
+898,flowers102_1492,-1,19,ant,ant|bee|cabbage butterfly|fly|sulphur butterfly,True
+899,flowers102_2086,-1,19,rapeseed,rapeseed|yellow lady's slipper|bee|ant|sulphur butterfly,True
+900,flowers102_2214,-1,6,daisy,daisy|bee|cardoon|buckeye|ant,True
+901,flowers102_3072,-1,19,yellow lady's slipper,yellow lady's slipper|ant|bee|sulphur butterfly|mantis,False
+902,flowers102_4930,-1,30,picket fence,picket fence|pot|daisy|ant|bee,True
+903,flowers102_4759,-1,30,daisy,daisy|cabbage butterfly|harvestman|garden spider|wolf spider,True
+904,flowers102_2575,-1,30,pot,pot|vase|hair slide|pitcher|daisy,True
+905,flowers102_3731,-1,30,leaf beetle,leaf beetle|ladybug|ant|fly|bee,True
+906,flowers102_4118,-1,30,bee,bee|fly|leaf beetle|cabbage butterfly|daisy,True
+907,flowers102_1747,-1,19,zucchini,zucchini|yellow lady's slipper|pot|rapeseed|bee,True
+908,flowers102_946,-1,19,daisy,daisy|ant|pinwheel|greenhouse|earthstar,True
+909,flowers102_4832,-1,30,hip,hip|strawberry|earthstar|ladybug|ant,True
+910,flowers102_3176,-1,19,sulphur butterfly,sulphur butterfly|cabbage butterfly|umbrella|daisy|plastic bag,True
+911,flowers102_4993,-1,30,hip,hip|ant|pot|bee|mantis,False
+912,flowers102_2554,-1,30,zucchini,zucchini|pot|hen-of-the-woods|acorn squash|hip,True
+913,flowers102_675,-1,30,pot,pot|vase|bee|snail|grasshopper,True
+914,flowers102_19,-1,26,earthstar,earthstar|hen-of-the-woods|cardoon|daisy|gyromitra,True
+915,flowers102_971,-1,19,pinwheel,pinwheel|bee|jigsaw puzzle|indigo bunting|handkerchief,False
+916,flowers102_3120,-1,26,bee,bee|ant|daisy|leaf beetle|fly,True
+917,flowers102_5358,-1,30,pot,pot|rapeseed|daisy|vase|picket fence,True
+918,flowers102_4546,-1,19,agaric,agaric|bell pepper|head cabbage|strawberry|mushroom,True
+919,flowers102_1819,-1,19,pot,pot|cabbage butterfly|sulphur butterfly|vase|hummingbird,True
+920,flowers102_917,-1,30,bee,bee|long-horned beetle|admiral|cabbage butterfly|ant,True
+921,flowers102_421,-1,26,daisy,daisy|bee|sulphur butterfly|cabbage butterfly|fly,True
+922,flowers102_2255,-1,30,acorn,acorn|cabbage butterfly|daisy|broccoli|buckeye,True
+923,flowers102_2815,-1,26,daisy,daisy|bee|hummingbird|sulphur butterfly|ant,True
+924,flowers102_2710,-1,19,daisy,daisy|picket fence|sulphur butterfly|chainlink fence|bee,True
+925,flowers102_4361,-1,30,fly,fly|daisy|bee|ant|leaf beetle,True
+926,flowers102_3041,-1,30,hip,hip|strawberry|daisy|zucchini|acorn,True
+927,flowers102_3836,-1,19,hip,hip|snail|bee|mantis|pot,False
+928,flowers102_2300,-1,30,cabbage butterfly,cabbage butterfly|sulphur butterfly|cauliflower|zucchini|head cabbage,True
+929,flowers102_4025,-1,26,pot,pot|shower cap|jellyfish|cabbage butterfly|umbrella,True
+930,flowers102_779,-1,30,daisy,daisy|pot|bee|cabbage butterfly|coral fungus,True
+931,flowers102_4591,-1,30,bee,bee|ant|daisy|pot|vase,True
+932,flowers102_768,-1,19,stinkhorn,stinkhorn|mushroom|conch|paper towel|plastic bag,True
+933,flowers102_2616,-1,30,daisy,daisy|ant|bee|long-horned beetle|weevil,True
+934,flowers102_4212,-1,30,bee,bee|daisy|cabbage butterfly|ant|vase,True
+935,flowers102_5158,-1,30,pot,pot|coral fungus|daisy|pinwheel|bee,True
+936,flowers102_414,-1,30,coral fungus,coral fungus|daisy|bee|paintbrush|fly,True
+937,flowers102_1014,-1,29,coral fungus,coral fungus|little blue heron|indigo bunting|bee eater|eel,False
+938,flowers102_1632,-1,19,pinwheel,pinwheel|daisy|rapeseed|bee|pot,True
+939,flowers102_790,-1,26,bee,bee|daisy|cabbage butterfly|ant|long-horned beetle,True
+940,flowers102_1874,-1,19,rapeseed,rapeseed|bee|grasshopper|cricket|fly,True
+941,flowers102_1704,-1,19,bee,bee|sulphur butterfly|sarong|mortarboard|daisy,True
+942,flowers102_5643,-1,26,ringlet,ringlet|hair slide|stinkhorn|banded gecko|mushroom,True
+943,flowers102_4384,-1,30,fly,fly|daisy|bee|ant|leaf beetle,True
+944,flowers102_901,-1,29,pot,pot|vase|candle|goblet|daisy,True
+945,flowers102_6024,-1,30,pot,pot|vase|pinwheel|cabbage butterfly|feather boa,True
+946,flowers102_3485,-1,26,daisy,daisy|earthstar|banana|pot|monarch,True
+947,flowers102_3197,-1,30,daisy,daisy|picket fence|ant|umbrella|vase,True
+948,flowers102_3698,-1,30,daisy,daisy|bee|ant|snail|vase,True
+949,flowers102_1437,-1,26,cardoon,cardoon|artichoke|bee|pot|cabbage butterfly,True
+950,flowers102_2923,-1,19,bee,bee|ant|picket fence|sulphur butterfly|pot,False
+951,flowers102_4097,-1,30,picket fence,picket fence|sulphur butterfly|pot|cabbage butterfly|vase,True
+952,flowers102_2573,-1,30,cricket,cricket|ant|bee|daisy|slug,True
+953,flowers102_1118,-1,26,daisy,daisy|picket fence|handkerchief|pot|greenhouse,True
+954,flowers102_1156,-1,19,cabbage butterfly,cabbage butterfly|hummingbird|daisy|slug|vase,True
+955,flowers102_2409,-1,30,daisy,daisy|acorn|rapeseed|pot|bee,True
+956,flowers102_4635,-1,30,daisy,daisy|corn|bee|pill bottle|earthstar,True
+957,flowers102_3051,-1,26,daisy,daisy|pot|hip|bee|hen-of-the-woods,True
+958,flowers102_5889,-1,19,ice cream,ice cream|cucumber|trifle|teapot|acorn squash,True
+959,flowers102_2008,-1,19,rapeseed,rapeseed|bee|ant|sulphur butterfly|ladybug,True
+960,flowers102_4051,-1,19,umbrella,umbrella|head cabbage|plastic bag|handkerchief|daisy,True
+961,flowers102_87,-1,30,bee,bee|ant|pot|daisy|fly,True
+962,flowers102_3822,-1,19,picket fence,picket fence|ant|greenhouse|bee|vase,False
+963,flowers102_3581,-1,30,pot,pot|picket fence|vase|bee|hip,False
+964,flowers102_1578,-1,30,daisy,daisy|pot|bee|custard apple|acorn squash,True
+965,flowers102_1901,-1,19,bee,bee|grasshopper|hip|cricket|picket fence,True
+966,flowers102_1735,-1,30,vase,vase|picket fence|pot|feather boa|sarong,False
+967,flowers102_2992,-1,30,daisy,daisy|pot|ant|vase|picket fence,True
+968,flowers102_5112,-1,29,Italian greyhound,Italian greyhound|pinwheel|backpack|pot|teddy,False
+969,flowers102_928,-1,19,hip,hip|bee|screw|ant|pomegranate,False
+970,flowers102_2439,-1,30,daisy,daisy|leaf beetle|ladybug|ant|cricket,True
+971,flowers102_1338,-1,19,pot,pot|yellow lady's slipper|vine snake|green lizard|mantis,True
+972,flowers102_2746,-1,19,bee,bee|garden spider|hip|ant|harvestman,False
+973,flowers102_6090,-1,19,sulphur butterfly,sulphur butterfly|hip|goldfish|ant|eft,False
+974,flowers102_2658,-1,19,head cabbage,head cabbage|hip|cabbage butterfly|tree frog|acorn,True
+975,flowers102_4541,-1,19,sulphur butterfly,sulphur butterfly|hip|daisy|bee|strawberry,True
+976,flowers102_3726,-1,30,pot,pot|goblet|vase|daisy|candle,True
+977,flowers102_860,-1,26,strawberry,strawberry|croquet ball|grocery store|artichoke|bolete,True
+978,flowers102_5124,-1,30,daisy,daisy|picket fence|pot|vase|greenhouse,True
+979,flowers102_2480,-1,30,daisy,daisy|bee|pot|picket fence|ant,True
+980,flowers102_4562,-1,30,yellow lady's slipper,yellow lady's slipper|hen-of-the-woods|earthstar|mushroom|slug,True
+981,flowers102_657,-1,29,bee,bee|cabbage butterfly|daisy|grasshopper|sulphur butterfly,True
+982,flowers102_3966,-1,30,head cabbage,head cabbage|plastic bag|cabbage butterfly|sulphur butterfly|cauliflower,True
+983,flowers102_2934,-1,19,daisy,daisy|zucchini|sulphur butterfly|hip|pot,True
+984,flowers102_751,-1,19,maraca,maraca|quill|plunger|wooden spoon|spatula,False
+985,flowers102_4663,-1,8,pot,pot|daisy|bee|ant|lemon,True
+986,flowers102_4320,-1,12,acorn,acorn|bee|buckeye|fig|artichoke,True
+987,flowers102_4172,-1,30,bee,bee|ant|leaf beetle|ladybug|fly,True
+988,flowers102_2498,-1,30,daisy,daisy|cabbage butterfly|pot|sulphur butterfly|ant,True
+989,flowers102_5795,-1,30,picket fence,picket fence|pot|greenhouse|bucket|pinwheel,False
+990,flowers102_4544,-1,19,goblet,goblet|pot|pinwheel|vase|bonnet,False
+991,flowers102_3934,-1,30,mushroom,mushroom|earthstar|head cabbage|stinkhorn|acorn squash,True
+992,flowers102_547,-1,19,sulphur butterfly,sulphur butterfly|yellow lady's slipper|lemon|cabbage butterfly|rapeseed,True
+993,flowers102_715,-1,30,quill,quill|plastic bag|pot|cock|conch,False
+994,flowers102_4018,-1,30,umbrella,umbrella|bubble|parachute|sulphur butterfly|bonnet,False
+995,flowers102_4163,-1,30,buckeye,buckeye|spider web|lacewing|jackfruit|ant,True
+996,flowers102_6067,-1,26,daisy,daisy|cardoon|sulphur butterfly|bee|monarch,True
+997,flowers102_4732,-1,30,daisy,daisy|harvestman|cabbage butterfly|ant|sulphur butterfly,True
+998,flowers102_5773,-1,19,ladybug,ladybug|pill bottle|leaf beetle|bee|bell pepper,True
+999,flowers102_5248,-1,30,zucchini,zucchini|sulphur butterfly|pot|picket fence|cucumber,True
+1000,flowers102_3170,-1,18,plastic bag,plastic bag|harvestman|sulphur butterfly|bonnet|ant,False
+1001,flowers102_2544,-1,30,bee,bee|pot|rapeseed|ant|daisy,True
+1002,flowers102_4324,-1,30,bee,bee|artichoke|fly|cardoon|fig,True
+1003,flowers102_3658,-1,30,daisy,daisy|pot|ant|bee|sulphur butterfly,True
+1004,flowers102_5786,-1,19,ant,ant|bee|pot|sulphur butterfly|daisy,True
+1005,flowers102_1316,-1,30,daisy,daisy|hair slide|pot|hip|earthstar,True
+1006,flowers102_5094,-1,30,greenhouse,greenhouse|daisy|pot|bee|picket fence,True
+1007,flowers102_4447,-1,19,ear,ear|daisy|artichoke|cabbage butterfly|pot,True
+1008,flowers102_4067,-1,19,chainlink fence,chainlink fence|sulphur butterfly|hip|cabbage butterfly|harvestman,True
+1009,flowers102_1377,-1,30,bee,bee|pot|hummingbird|daisy|cabbage butterfly,True
+1010,flowers102_314,-1,23,cardoon,cardoon|artichoke|broccoli|bee|daisy,True
+1011,flowers102_576,-1,19,bell pepper,bell pepper|head cabbage|acorn squash|zucchini|hip,True
+1012,flowers102_118,-1,19,daisy,daisy|hen-of-the-woods|pot|bee|picket fence,True
+1013,flowers102_2959,-1,30,daisy,daisy|pot|harvestman|bee|garden spider,True
+1014,flowers102_2147,-1,30,daisy,daisy|fly|bee|sulphur butterfly|ant,True
+1015,flowers102_2418,-1,30,conch,conch|pot|hen-of-the-woods|earthstar|mushroom,True
+1016,flowers102_3572,-1,30,picket fence,picket fence|pot|earthstar|hip|daisy,True
+1017,flowers102_4401,-1,30,daisy,daisy|bee|fly|ant|leaf beetle,True
+1018,flowers102_2784,-1,19,bee,bee|hip|sulphur butterfly|daisy|fly,True
+1019,flowers102_3962,-1,30,sulphur-crested cockatoo,sulphur-crested cockatoo|mushroom|American egret|earthstar|bonnet,True
+1020,flowers102_3589,-1,30,daisy,daisy|vase|ant|bee|pot,True
+1021,flowers102_4088,-1,26,mushroom,mushroom|cabbage butterfly|agaric|plastic bag|shower cap,True
+1022,flowers102_4365,-1,30,ant,ant|daisy|bee|snail|sulphur butterfly,True
+1023,flowers102_2039,-1,19,coral fungus,coral fungus|stinkhorn|cauliflower|buckeye|jackfruit,True
+1024,flowers102_5061,-1,26,ant,ant|pinwheel|bee|fly|daisy,True
+1025,flowers102_2148,-1,26,daisy,daisy|bee|fly|ant|cricket,True
+1026,flowers102_816,-1,19,bell pepper,bell pepper|pot|vase|yellow lady's slipper|Granny Smith,True
+1027,flowers102_5190,-1,30,daisy,daisy|earthstar|coral fungus|broccoli|mushroom,True
+1028,flowers102_1434,-1,26,bee,bee|ringlet|long-horned beetle|cabbage butterfly|daisy,True
+1029,flowers102_2962,-1,19,daisy,daisy|hip|cabbage butterfly|sulphur butterfly|monarch,True
+1030,flowers102_355,-1,30,rapeseed,rapeseed|pot|bee|ant|picket fence,True
+1031,flowers102_5748,-1,19,sulphur butterfly,sulphur butterfly|cabbage butterfly|bee|ant|picket fence,True
+1032,flowers102_603,-1,30,daisy,daisy|bee|hummingbird|fly|monarch,True
+1033,flowers102_3127,-1,30,ant,ant|bee|ladybug|leaf beetle|snail,True
+1034,flowers102_3431,-1,29,daisy,daisy|slug|earthstar|bee|pot,True
+1035,flowers102_2785,-1,19,ant,ant|bee|hip|daisy|harvestman,True
+1036,flowers102_120,-1,30,daisy,daisy|pot|cricket|picket fence|bee,True
+1037,flowers102_1912,-1,19,hip,hip|pinwheel|hummingbird|ant|leaf beetle,True
+1038,flowers102_4581,-1,30,daisy,daisy|corn|bee|pot|pill bottle,True
+1039,flowers102_788,-1,30,daisy,daisy|cardoon|mushroom|sea urchin|sea anemone,True
+1040,flowers102_3779,-1,30,daisy,daisy|snail|ant|hip|bee,True
+1041,flowers102_1394,-1,26,knot,knot|sea slug|pretzel|hummingbird|pot,False
+1042,flowers102_5268,-1,19,zucchini,zucchini|head cabbage|pot|acorn squash|yellow lady's slipper,True
+1043,flowers102_5663,-1,19,earthstar,earthstar|pot|bonnet|hair slide|ringlet,False
+1044,flowers102_5270,-1,19,yellow lady's slipper,yellow lady's slipper|zucchini|sulphur butterfly|spaghetti squash|butternut squash,True
+1045,flowers102_3552,-1,30,pot,pot|picket fence|bee|vase|ant,False
+1046,flowers102_451,-1,30,daisy,daisy|ant|bee|picket fence|sulphur butterfly,True
+1047,flowers102_4683,-1,19,pot,pot|hip|earthstar|fig|pinwheel,True
+1048,flowers102_3347,-1,30,slug,slug|cock|gyromitra|hen|mushroom,True
+1049,flowers102_6098,-1,30,hip,hip|pot|picket fence|bee|daisy,True
+1050,flowers102_744,-1,19,yellow lady's slipper,yellow lady's slipper|vase|American egret|ear|goblet,False
+1051,flowers102_5115,-1,26,bee,bee|ant|daisy|pinwheel|picket fence,True
+1052,flowers102_983,-1,30,cabbage butterfly,cabbage butterfly|pinwheel|European gallinule|jay|indigo bunting,True
+1053,flowers102_1084,-1,0,bee,bee|picket fence|daisy|hen-of-the-woods|hummingbird,True
+1054,flowers102_3419,-1,26,daisy,daisy|ringlet|lycaenid|cabbage butterfly|orange,True
+1055,flowers102_4020,-1,30,pot,pot|daisy|cabbage butterfly|bee|greenhouse,True
+1056,flowers102_403,-1,30,bee,bee|daisy|ant|fly|coral fungus,True
+1057,flowers102_2294,-1,30,zucchini,zucchini|head cabbage|cauliflower|daisy|cucumber,True
+1058,flowers102_2914,-1,30,pot,pot|picket fence|sulphur butterfly|vase|greenhouse,False
+1059,flowers102_729,-1,19,daisy,daisy|ant|cabbage butterfly|pot|ladybug,True
+1060,flowers102_4804,-1,19,yellow lady's slipper,yellow lady's slipper|pot|sulphur butterfly|zucchini|cabbage butterfly,True
+1061,flowers102_1025,-1,26,cardoon,cardoon|artichoke|sea urchin|bee|buckeye,True
+1062,flowers102_5565,-1,7,ear,ear|pineapple|cardoon|corn|green lizard,True
+1063,flowers102_3258,-1,19,daisy,daisy|rapeseed|ant|bee|pot,True
+1064,flowers102_2013,-1,19,sulphur butterfly,sulphur butterfly|bee|rapeseed|yellow lady's slipper|hip,True
+1065,flowers102_146,-1,19,daisy,daisy|bee|ant|pot|picket fence,True
+1066,flowers102_1244,-1,19,cardoon,cardoon|artichoke|sea urchin|buckeye|sea anemone,True
+1067,flowers102_3924,-1,30,head cabbage,head cabbage|cauliflower|broccoli|acorn|pot,True
+1068,flowers102_241,-1,19,hornbill,hornbill|titi|zucchini|squirrel monkey|macaw,True
+1069,flowers102_5763,-1,19,ant,ant|dragonfly|ladybug|fly|hip,False
+1070,flowers102_3762,-1,30,pot,pot|daisy|earthstar|bee|slug,True
+1071,flowers102_2981,-1,30,daisy,daisy|pot|ant|bee|hip,True
+1072,flowers102_3229,-1,19,ant,ant|rapeseed|daisy|bee|fly,True
+1073,flowers102_3812,-1,30,hen-of-the-woods,hen-of-the-woods|coral fungus|head cabbage|cauliflower|acorn squash,True
+1074,flowers102_6031,-1,19,pinwheel,pinwheel|vase|bell pepper|ant|mantis,True
+1075,flowers102_1724,-1,19,vase,vase|pot|picket fence|earthstar|ant,False
+1076,flowers102_1981,-1,19,rapeseed,rapeseed|bee|sulphur butterfly|ant|daisy,True
+1077,flowers102_836,-1,26,mushroom,mushroom|bolete|stinkhorn|bittern|harvestman,True
+1078,flowers102_3507,-1,19,daisy,daisy|banana|vase|picket fence|monarch,True
+1079,flowers102_1712,-1,30,vase,vase|gown|bee|groom|perfume,False
+1080,flowers102_844,-1,19,sulphur butterfly,sulphur butterfly|ringlet|daisy|cabbage butterfly|ant,True
+1081,flowers102_2830,-1,26,daisy,daisy|bee|pot|cabbage butterfly|pinwheel,True
+1082,flowers102_4476,-1,19,bell pepper,bell pepper|knot|zucchini|strawberry|picket fence,True
+1083,flowers102_1170,-1,30,pot,pot|daisy|picket fence|hen-of-the-woods|earthstar,True
+1084,flowers102_225,-1,30,macaw,macaw|American chameleon|zucchini|lorikeet|vine snake,True
+1085,flowers102_2129,-1,19,rapeseed,rapeseed|sulphur butterfly|yellow lady's slipper|goldfinch|ant,True
+1086,flowers102_3800,-1,19,yellow lady's slipper,yellow lady's slipper|bell pepper|hip|jack-o'-lantern|bottlecap,True
+1087,flowers102_3783,-1,19,conch,conch|hen-of-the-woods|snail|hip|earthstar,False
+1088,flowers102_5438,-1,19,bee,bee|fly|coral fungus|sulphur butterfly|cucumber,True
+1089,flowers102_4704,-1,30,ant,ant|bee|cricket|cabbage butterfly|fly,True
+1090,flowers102_96,-1,30,bonnet,bonnet|pinwheel|shower cap|brassiere|quill,False
+1091,flowers102_4568,-1,30,bee,bee|cricket|ant|rapeseed|corn,True
+1092,flowers102_18,-1,26,daisy,daisy|mushroom|agaric|hen-of-the-woods|earthstar,True
+1093,flowers102_5034,-1,26,pot,pot|daisy|picket fence|bee|greenhouse,True
+1094,flowers102_4828,-1,19,daisy,daisy|bee|pot|vase|strawberry,True
+1095,flowers102_223,-1,19,pineapple,pineapple|pot|ear|hornbill|zucchini,True
+1096,flowers102_3083,-1,19,yellow lady's slipper,yellow lady's slipper|sulphur butterfly|ant|daisy|bee,True
+1097,flowers102_3620,-1,30,daisy,daisy|pot|picket fence|bee|sulphur butterfly,True
+1098,flowers102_2149,-1,30,daisy,daisy|fly|bee|ant|leaf beetle,True
+1099,flowers102_1726,-1,26,shoe shop,shoe shop|vase|brassiere|motor scooter|wine bottle,False
+1100,flowers102_5852,-1,29,bee,bee|sulphur butterfly|snail|vase|ringlet,False
+1101,flowers102_5238,-1,19,sulphur butterfly,sulphur butterfly|pot|bee|dragonfly|hip,False
+1102,flowers102_2974,-1,19,daisy,daisy|hip|zucchini|pot|spaghetti squash,True
+1103,flowers102_4598,-1,30,earthstar,earthstar|ping-pong ball|daisy|pinwheel|corn,True
+1104,flowers102_2928,-1,19,pot,pot|sulphur butterfly|greenhouse|bee|hip,False
+1105,flowers102_4535,-1,30,spoonbill,spoonbill|fig|sulphur butterfly|ringlet|banana,True
+1106,flowers102_125,-1,19,daisy,daisy|bee|pot|ant|picket fence,True
+1107,flowers102_4534,-1,19,mushroom,mushroom|shower cap|custard apple|drumstick|hair slide,True
+1108,flowers102_1580,-1,30,daisy,daisy|sea anemone|stinkhorn|earthstar|pot,True
+1109,flowers102_4400,-1,30,daisy,daisy|bee|ant|snail|leaf beetle,True
+1110,flowers102_2085,-1,19,rapeseed,rapeseed|ant|yellow lady's slipper|bee|fly,True
+1111,flowers102_40,-1,8,candle,candle|chambered nautilus|yellow lady's slipper|golf ball|vase,False
+1112,flowers102_1538,-1,26,daisy,daisy|bee|picket fence|ant|sea anemone,True
+1113,flowers102_5706,-1,19,bee,bee|bonnet|overskirt|snail|ringlet,False
+1114,flowers102_5878,-1,1,picket fence,picket fence|hip|pomegranate|daisy|chainlink fence,True
+1115,flowers102_5030,-1,26,daisy,daisy|umbrella|picket fence|greenhouse|ant,True
+1116,flowers102_4948,-1,30,bee,bee|ringlet|mantis|cricket|walking stick,False
+1117,flowers102_1823,-1,30,sulphur butterfly,sulphur butterfly|ant|cabbage butterfly|pot|daisy,True
+1118,flowers102_4983,-1,19,hip,hip|vase|chainlink fence|pot|greenhouse,False
+1119,flowers102_5028,-1,26,daisy,daisy|ant|pot|picket fence|bee,True
+1120,flowers102_5010,-1,30,ant,ant|chainlink fence|pot|daisy|snail,True
+1121,flowers102_2933,-1,19,daisy,daisy|bee|fly|sulphur butterfly|cabbage butterfly,True
+1122,flowers102_4867,-1,30,strawberry,strawberry|daisy|head cabbage|vase|gown,True
+1123,flowers102_4911,-1,30,bee,bee|daisy|picket fence|ant|pinwheel,True
+1124,flowers102_272,-1,19,indigo bunting,indigo bunting|cabbage butterfly|ringlet|bee|lacewing,True
+1125,flowers102_2167,-1,29,bee,bee|daisy|harvestman|ladybug|cardoon,True
+1126,flowers102_2714,-1,19,bee,bee|hip|picket fence|garden spider|sulphur butterfly,False
+1127,flowers102_5305,-1,19,grasshopper,grasshopper|pot|ant|sulphur butterfly|zucchini,True
+1128,flowers102_745,-1,19,pot,pot|fig|acorn|butternut squash|spaghetti squash,True
+1129,flowers102_1119,-1,26,sulphur butterfly,sulphur butterfly|bee|pot|admiral|hummingbird,False
+1130,flowers102_3746,-1,30,daisy,daisy|pot|pinwheel|cucumber|coral fungus,True
+1131,flowers102_3214,-1,19,yellow lady's slipper,yellow lady's slipper|sulphur butterfly|bee|ant|cabbage butterfly,True
+1132,flowers102_2371,-1,30,daisy,daisy|cabbage butterfly|sulphur butterfly|bee|lemon,True
+1133,flowers102_4240,-1,19,daisy,daisy|bee|pot|cabbage butterfly|ant,True
+1134,flowers102_4914,-1,29,cabbage butterfly,cabbage butterfly|sulphur butterfly|mantis|American chameleon|goldfinch,True
+1135,flowers102_2862,-1,19,pot,pot|ant|picket fence|bee|daisy,True
+1136,flowers102_4336,-1,30,daisy,daisy|bee|ant|picket fence|snail,True
+1137,flowers102_1390,-1,26,hummingbird,hummingbird|pinwheel|sulphur butterfly|mantis|bee,False
+1138,flowers102_5114,-1,19,pinwheel,pinwheel|pot|matchstick|ice lolly|goblet,False
+1139,flowers102_5154,-1,19,vase,vase|pinwheel|picket fence|pot|bee,False
+1140,flowers102_1321,-1,30,daisy,daisy|knot|starfish|vine snake|hair slide,True
+1141,flowers102_1501,-1,30,bee,bee|pot|ant|fly|hip,False
+1142,flowers102_2518,-1,19,daisy,daisy|ant|rapeseed|bee|pot,True
+1143,flowers102_1802,-1,30,pot,pot|vase|hair slide|paper towel|cabbage butterfly,True
+1144,flowers102_2152,-1,30,daisy,daisy|bee|fly|ant|pot,True
+1145,flowers102_3245,-1,19,daisy,daisy|rapeseed|pinwheel|mushroom|coral fungus,True
+1146,flowers102_3509,-1,19,daisy,daisy|bee|picket fence|sulphur butterfly|greenhouse,True
+1147,flowers102_5404,-1,19,bee,bee|ant|cricket|slug|strawberry,True
+1148,flowers102_913,-1,26,cabbage butterfly,cabbage butterfly|bee|hair slide|broccoli|ant,True
+1149,flowers102_4842,-1,19,picket fence,picket fence|bee|pot|ant|grasshopper,True
+1150,flowers102_4841,-1,30,daisy,daisy|bee|ladybug|pot|leaf beetle,True
+1151,flowers102_2944,-1,19,daisy,daisy|sulphur butterfly|cabbage butterfly|monarch|bee,True
+1152,flowers102_1406,-1,30,pot,pot|hummingbird|ant|hair slide|coral fungus,False
+1153,flowers102_4766,-1,30,picket fence,picket fence|pot|vase|rain barrel|daisy,True
+1154,flowers102_2066,-1,19,coral fungus,coral fungus|cauliflower|stinkhorn|hen-of-the-woods|honeycomb,True
+1155,flowers102_3855,-1,30,picket fence,picket fence|pot|bee|ant|slug,False
+1156,flowers102_728,-1,30,broccoli,broccoli|head cabbage|cauliflower|bee|daisy,True
+1157,flowers102_5032,-1,30,daisy,daisy|pot|vase|hip|ant,True
+1158,flowers102_438,-1,30,daisy,daisy|cabbage butterfly|sulphur butterfly|ant|bee,True
+1159,flowers102_4748,-1,30,picket fence,picket fence|daisy|pot|greenhouse|ant,True
+1160,flowers102_365,-1,19,broccoli,broccoli|rapeseed|yellow lady's slipper|bell pepper|cauliflower,True
+1161,flowers102_4481,-1,19,ice lolly,ice lolly|fig|yellow lady's slipper|bell pepper|pinwheel,True
+1162,flowers102_5036,-1,30,daisy,daisy|pot|earthstar|ant|bee,True
+1163,flowers102_1696,-1,30,sea slug,sea slug|conch|vase|candle|hummingbird,False
+1164,flowers102_4659,-1,30,daisy,daisy|corn|banana|cucumber|ear,True
+1165,flowers102_4164,-1,30,sea anemone,sea anemone|sea urchin|electric fan|tray|coil,False
+1166,flowers102_2697,-1,30,bee,bee|ant|sulphur butterfly|cabbage butterfly|leaf beetle,True
+1167,flowers102_1895,-1,19,sulphur butterfly,sulphur butterfly|pot|pinwheel|hip|yellow lady's slipper,False
+1168,flowers102_231,-1,19,quill,quill|leafhopper|macaw|daisy|sea slug,True
+1169,flowers102_384,-1,30,pot,pot|bee|ant|vase|daisy,True
+1170,flowers102_422,-1,30,daisy,daisy|bee|coral fungus|sulphur butterfly|ant,True
+1171,flowers102_3633,-1,30,daisy,daisy|pot|sulphur butterfly|picket fence|vase,True
+1172,flowers102_5157,-1,30,cricket,cricket|ant|grasshopper|daisy|pot,True
+1173,flowers102_3443,-1,26,daisy,daisy|hen-of-the-woods|earthstar|pot|vase,True
+1174,flowers102_2883,-1,19,pot,pot|picket fence|hip|bee|vase,False
+1175,flowers102_4721,-1,30,pot,pot|picket fence|cabbage butterfly|hair slide|vase,True
+1176,flowers102_4790,-1,30,daisy,daisy|pot|picket fence|vase|cabbage butterfly,True
+1177,flowers102_1233,-1,26,daisy,daisy|bee|sulphur butterfly|cardoon|cabbage butterfly,True
+1178,flowers102_5654,-1,26,sandal,sandal|mushroom|pinwheel|clog|hen-of-the-woods,True
+1179,flowers102_3011,-1,30,pot,pot|daisy|zucchini|hip|strawberry,True
+1180,flowers102_6079,-1,26,bee,bee|daisy|sulphur butterfly|pinwheel|grasshopper,True
+1181,flowers102_5299,-1,30,hen-of-the-woods,hen-of-the-woods|sulphur butterfly|pot|daisy|gyromitra,True
+1182,flowers102_967,-1,32,cauliflower,cauliflower|coral fungus|pot|zucchini|head cabbage,True
+1183,flowers102_5694,-1,19,cucumber,cucumber|zucchini|tray|head cabbage|pinwheel,True
+1184,flowers102_3624,-1,30,daisy,daisy|pot|bee|greenhouse|ant,True
+1185,flowers102_323,-1,30,bee,bee|pot|ant|hummingbird|picket fence,False
+1186,flowers102_2189,-1,30,daisy,daisy|bee|ant|cardoon|ladybug,True
+1187,flowers102_138,-1,19,daisy,daisy|bee|pot|snail|grasshopper,True
+1188,flowers102_4559,-1,26,yellow lady's slipper,yellow lady's slipper|daisy|earthstar|pot|hip,True
+1189,flowers102_5499,-1,30,thimble,thimble|hair slide|strawberry|pot|vase,True
+1190,flowers102_3036,-1,30,daisy,daisy|zucchini|pot|strawberry|cucumber,True
+1191,flowers102_114,-1,19,pinwheel,pinwheel|pot|picket fence|hip|greenhouse,False
+1192,flowers102_2065,-1,19,coral fungus,coral fungus|stinkhorn|cauliflower|hen-of-the-woods|sulphur butterfly,True
+1193,flowers102_4511,-1,19,sulphur butterfly,sulphur butterfly|head cabbage|bee|cabbage butterfly|strawberry,True
+1194,flowers102_907,-1,26,pineapple,pineapple|ear|centipede|ant|stinkhorn,True
+1195,flowers102_957,-1,19,pot,pot|strawberry|cauliflower|hip|feather boa,True
+1196,flowers102_5398,-1,19,sulphur butterfly,sulphur butterfly|bee|strawberry|grasshopper|monarch,True
+1197,flowers102_2910,-1,19,hip,hip|pot|ant|bee|bell pepper,True
+1198,flowers102_4283,-1,30,daisy,daisy|bee|cardoon|fly|artichoke,True
+1199,flowers102_2482,-1,30,daisy,daisy|leaf beetle|harvestman|ant|fly,True
+1200,flowers102_1463,-1,30,pot,pot|ant|bee|chainlink fence|vase,False
+1201,flowers102_4081,-1,30,pot,pot|daisy|pinwheel|coil|bubble,True
+1202,flowers102_5327,-1,19,pot,pot|sulphur butterfly|zucchini|pinwheel|chainlink fence,True
+1203,flowers102_3625,-1,30,daisy,daisy|ant|bee|pot|grasshopper,True
+1204,flowers102_3896,-1,19,yellow lady's slipper,yellow lady's slipper|ant|bell pepper|cucumber|bee,True
+1205,flowers102_4831,-1,30,pot,pot|daisy|zucchini|head cabbage|yellow lady's slipper,True
+1206,flowers102_512,-1,23,cardoon,cardoon|artichoke|earthstar|sea urchin|bee,True
+1207,flowers102_4206,-1,29,daisy,daisy|acorn|yellow lady's slipper|walking stick|garden spider,True
+1208,flowers102_3107,-1,30,hip,hip|pot|ant|picket fence|chainlink fence,False
+1209,flowers102_2054,-1,25,cauliflower,cauliflower|broccoli|head cabbage|coral fungus|spaghetti squash,True
+1210,flowers102_4941,-1,30,ant,ant|pot|earthstar|ladybug|bee,False
+1211,flowers102_72,-1,30,ladybug,ladybug|bee|ant|fly|leaf beetle,True
+1212,flowers102_3635,-1,30,daisy,daisy|vase|ear|corn|pineapple,True
+1213,flowers102_3235,-1,19,rapeseed,rapeseed|sulphur butterfly|daisy|bee|cabbage butterfly,True
+1214,flowers102_4763,-1,30,bee,bee|pot|cricket|daisy|ant,True
+1215,flowers102_2319,-1,26,hen,hen|ant|pot|picket fence|hen-of-the-woods,False
+1216,flowers102_5279,-1,19,daisy,daisy|pot|ant|picket fence|zucchini,True
+1217,flowers102_2662,-1,26,little blue heron,little blue heron|sulphur-crested cockatoo|cabbage butterfly|spoonbill|sulphur butterfly,True
+1218,flowers102_4055,-1,30,pinwheel,pinwheel|pot|umbrella|sulphur butterfly|picket fence,False
+1219,flowers102_6023,-1,30,pinwheel,pinwheel|starfish|earthstar|stinkhorn|wolf spider,False
+1220,flowers102_2632,-1,19,daisy,daisy|bee|monarch|vase|pot,True
+1221,flowers102_3716,-1,30,daisy,daisy|bee|pot|leaf beetle|ant,True
+1222,flowers102_2334,-1,30,daisy,daisy|pot|ant|bee|slug,True
+1223,flowers102_2435,-1,30,pot,pot|daisy|greenhouse|picket fence|vase,True
+1224,flowers102_3379,-1,30,lacewing,lacewing|fly|bee|daisy|ant,True
+1225,flowers102_5159,-1,30,vase,vase|goblet|pot|hook|quill,False
+1226,flowers102_1386,-1,30,pot,pot|pinwheel|vase|cup|harvestman,False
+1227,flowers102_2819,-1,26,daisy,daisy|cabbage butterfly|garden spider|pinwheel|bee,True
+1228,flowers102_556,-1,19,yellow lady's slipper,yellow lady's slipper|lemon|goldfinch|rapeseed|sulphur butterfly,True
+1229,flowers102_3122,-1,30,picket fence,picket fence|daisy|bee|ant|hip,True
+1230,flowers102_5580,-1,26,quill,quill|tree frog|axolotl|bee|sea slug,True
+1231,flowers102_3311,-1,30,daisy,daisy|bee|cardoon|ant|ladybug,True
+1232,flowers102_1658,-1,30,vase,vase|pot|daisy|sulphur butterfly|cricket,True
+1233,flowers102_1640,-1,19,rapeseed,rapeseed|pinwheel|sulphur butterfly|cabbage butterfly|lycaenid,True
+1234,flowers102_1980,-1,19,sulphur butterfly,sulphur butterfly|rapeseed|bee|ant|pot,True
+1235,flowers102_2930,-1,19,pot,pot|hip|sulphur butterfly|picket fence|earthstar,False
+1236,flowers102_645,-1,26,daisy,daisy|bee|cardoon|cabbage butterfly|fly,True
+1237,flowers102_1208,-1,19,daisy,daisy|cardoon|bee|pineapple|pot,True
+1238,flowers102_2938,-1,19,daisy,daisy|pot|ant|cabbage butterfly|bee,True
+1239,flowers102_1769,-1,30,pinwheel,pinwheel|umbrella|velvet|stole|wool,False
+1240,flowers102_4372,-1,30,daisy,daisy|pot|bee|artichoke|ant,True
+1241,flowers102_28,-1,30,chambered nautilus,chambered nautilus|yellow lady's slipper|fig|balloon|lemon,True
+1242,flowers102_1339,-1,23,pot,pot|pinwheel|daisy|vase|hummingbird,True
+1243,flowers102_5294,-1,19,daisy,daisy|pot|zucchini|sulphur butterfly|head cabbage,True
+1244,flowers102_4292,-1,26,bee,bee|cardoon|pot|daisy|artichoke,True
+1245,flowers102_1072,-1,11,artichoke,artichoke|cardoon|daisy|bee|buckeye,True
+1246,flowers102_6133,-1,26,grasshopper,grasshopper|mantis|acorn|hip|lacewing,True
+1247,flowers102_4603,-1,30,daisy,daisy|ant|pinwheel|fly|banana,True
+1248,flowers102_4453,-1,26,starfish,starfish|earthstar|acorn|knot|night snake,True
+1249,flowers102_2308,-1,30,pot,pot|ant|daisy|picket fence|hip,True
+1250,flowers102_382,-1,30,bee,bee|pot|daisy|picket fence|vase,True
+1251,flowers102_1837,-1,30,umbrella,umbrella|pinwheel|pot|sulphur butterfly|picket fence,False
+1252,flowers102_4225,-1,26,cardoon,cardoon|artichoke|bee|spider web|lacewing,True
+1253,flowers102_3078,-1,19,walking stick,walking stick|ear|grasshopper|buckeye|garden spider,True
+1254,flowers102_3888,-1,19,gyromitra,gyromitra|coral fungus|hen-of-the-woods|mushroom|stinkhorn,True
+1255,flowers102_1241,-1,29,pineapple,pineapple|cardoon|custard apple|buckeye|artichoke,True
+1256,flowers102_3043,-1,30,daisy,daisy|bee|vase|pot|hen-of-the-woods,True
+1257,flowers102_1524,-1,29,daisy,daisy|pot|greenhouse|monarch|slug,True
+1258,flowers102_4818,-1,30,daisy,daisy|bee|ant|hip|earthstar,True
+1259,flowers102_3292,-1,30,daisy,daisy|bee|ant|monarch|cardoon,True
+1260,flowers102_2650,-1,26,daisy,daisy|buckeye|vase|bee|ant,True
+1261,flowers102_4594,-1,30,daisy,daisy|bee|pot|ant|earthstar,True
+1262,flowers102_4664,-1,30,ant,ant|bell pepper|fig|daisy|banana,True
+1263,flowers102_2176,-1,30,daisy,daisy|ant|bee|mantis|grasshopper,True
+1264,flowers102_5800,-1,30,pot,pot|ant|picket fence|vase|pinwheel,False
+1265,flowers102_163,-1,19,coral fungus,coral fungus|triceratops|lionfish|carousel|starfish,True
+1266,flowers102_60,-1,19,pot,pot|bee|vase|bubble|head cabbage,True
+1267,flowers102_1862,-1,19,rapeseed,rapeseed|bee|ant|cricket|sulphur butterfly,True
+1268,flowers102_2844,-1,19,pot,pot|hip|bee|ant|vase,False
+1269,flowers102_3313,-1,11,daisy,daisy|bee|ant|admiral|ladybug,True
+1270,flowers102_1814,-1,11,pot,pot|picket fence|vase|daisy|pinwheel,True
+1271,flowers102_3671,-1,29,ice cream,ice cream|corn|cauliflower|sea slug|burrito,True
+1272,flowers102_3529,-1,30,cauliflower,cauliflower|artichoke|hen-of-the-woods|head cabbage|coral fungus,True
+1273,flowers102_341,-1,19,pot,pot|picket fence|ant|bee|vase,False
+1274,flowers102_977,-1,19,coral fungus,coral fungus|pinwheel|earthstar|hair slide|ground beetle,True
+1275,flowers102_5532,-1,26,daisy,daisy|pot|cardoon|bee|ant,True
+1276,flowers102_4564,-1,26,daisy,daisy|pinwheel|corn|candle|vase,True
+1277,flowers102_2850,-1,19,pot,pot|hip|daisy|sulphur butterfly|bee,True
+1278,flowers102_5011,-1,30,pot,pot|ant|admiral|bee|vase,False
+1279,flowers102_4403,-1,30,artichoke,artichoke|cauliflower|balloon|pot|head cabbage,True
+1280,flowers102_5144,-1,30,missile,missile|projectile|pinwheel|daisy|warplane,True
+1281,flowers102_2112,-1,19,sulphur butterfly,sulphur butterfly|yellow lady's slipper|rapeseed|bee|fly,True
+1282,flowers102_1158,-1,30,vase,vase|pot|hummingbird|hair slide|daisy,True
+1283,flowers102_5444,-1,19,monarch,monarch|sulphur butterfly|hip|daisy|cock,True
+1284,flowers102_5805,-1,19,ringlet,ringlet|sulphur butterfly|lycaenid|tree frog|bee,True
+1285,flowers102_583,-1,29,daisy,daisy|bee|cock|ladybug|cardoon,True
+1286,flowers102_4608,-1,29,yellow lady's slipper,yellow lady's slipper|daisy|pinwheel|lemon|orange,True
+1287,flowers102_3843,-1,19,hip,hip|orange|lemon|sulphur butterfly|yellow lady's slipper,True
+1288,flowers102_2141,-1,26,daisy,daisy|bee|earthstar|ant|pot,True
+1289,flowers102_5557,-1,19,quill,quill|walking stick|cardoon|umbrella|vine snake,True
+1290,flowers102_4351,-1,19,mushroom,mushroom|artichoke|bee|cardoon|goblet,True
+1291,flowers102_1619,-1,30,pinwheel,pinwheel|daisy|pot|rapeseed|bee,True
+1292,flowers102_4992,-1,19,hip,hip|pot|bell pepper|hummingbird|daisy,True
+1293,flowers102_873,-1,30,ringlet,ringlet|lycaenid|cabbage butterfly|mushroom|bolete,True
+1294,flowers102_5618,-1,26,vase,vase|pot|chime|picket fence|hummingbird,False
+1295,flowers102_1090,-1,26,daisy,daisy|artichoke|cardoon|pot|picket fence,True
+1296,flowers102_832,-1,19,mushroom,mushroom|bolete|bonnet|harvestman|agaric,True
+1297,flowers102_300,-1,23,cardoon,cardoon|artichoke|bee|monarch|sea urchin,True
+1298,flowers102_3539,-1,30,hip,hip|pot|ant|sulphur butterfly|daisy,True
+1299,flowers102_122,-1,19,daisy,daisy|pot|sulphur butterfly|bee|rapeseed,True
+1300,flowers102_1002,-1,29,indigo bunting,indigo bunting|coral fungus|little blue heron|agama|coral reef,False
+1301,flowers102_3773,-1,19,stinkhorn,stinkhorn|coral fungus|mushroom|hen-of-the-woods|earthstar,True
+1302,flowers102_2481,-1,30,yellow lady's slipper,yellow lady's slipper|cabbage butterfly|ant|pot|bee,True
+1303,flowers102_5211,-1,30,pinwheel,pinwheel|chainlink fence|pot|daisy|picket fence,True
+1304,flowers102_4923,-1,30,pinwheel,pinwheel|vase|pot|pitcher|knot,False
+1305,flowers102_3562,-1,30,daisy,daisy|sulphur butterfly|pot|bee|ant,True
+1306,flowers102_5846,-1,19,bee,bee|pot|picket fence|hip|ant,False
+1307,flowers102_1045,-1,26,artichoke,artichoke|cardoon|coral fungus|hen-of-the-woods|pot,True
+1308,flowers102_55,-1,26,pot,pot|vase|yellow lady's slipper|sombrero|fig,True
+1309,flowers102_4593,-1,30,mushroom,mushroom|earthstar|daisy|agaric|yellow lady's slipper,True
+1310,flowers102_1624,-1,19,pot,pot|daisy|picket fence|ant|bee,True
+1311,flowers102_2282,-1,30,cabbage butterfly,cabbage butterfly|acorn|bee|rapeseed|sulphur butterfly,True
+1312,flowers102_3861,-1,19,bee,bee|coral fungus|ant|picket fence|hair slide,False
+1313,flowers102_5090,-1,30,daisy,daisy|coral fungus|yellow lady's slipper|ant|broccoli,True
+1314,flowers102_2281,-1,30,cauliflower,cauliflower|daisy|snail|leaf beetle|bee,True
+1315,flowers102_3303,-1,29,daisy,daisy|ant|bee|picket fence|cabbage butterfly,True
+1316,flowers102_2986,-1,30,daisy,daisy|hip|pot|coral fungus|bee,True
+1317,flowers102_3878,-1,29,snail,snail|coral fungus|bee|ant|picket fence,False
+1318,flowers102_189,-1,30,ladybug,ladybug|ant|leaf beetle|snail|bee,True
+1319,flowers102_3157,-1,19,daisy,daisy|bee|sulphur butterfly|ant|rapeseed,True
+1320,flowers102_3481,-1,26,daisy,daisy|banana|bee|pot|monarch,True
+1321,flowers102_586,-1,26,daisy,daisy|bee|fly|ladybug|cardoon,True
+1322,flowers102_5667,-1,26,ringlet,ringlet|bee|ear|cardoon|lycaenid,False
+1323,flowers102_243,-1,19,mantis,mantis|ear|walking stick|macaw|zucchini,True
+1324,flowers102_1146,-1,26,coral fungus,coral fungus|sea anemone|daisy|feather boa|quill,True
+1325,flowers102_2706,-1,19,bee,bee|daisy|ant|hip|picket fence,True
+1326,flowers102_6080,-1,26,daisy,daisy|bee|sulphur butterfly|monarch|grasshopper,True
+1327,flowers102_2329,-1,30,daisy,daisy|pot|slug|conch|ant,True
+1328,flowers102_1971,-1,19,bee,bee|sulphur butterfly|rapeseed|hip|daisy,True
+1329,flowers102_4117,-1,30,cardoon,cardoon|sulphur butterfly|daisy|strawberry|bee,True
+1330,flowers102_2339,-1,30,cock,cock|hen|pot|daisy|vase,True
+1331,flowers102_262,-1,19,walking stick,walking stick|mantis|quill|grasshopper|coral fungus,True
+1332,flowers102_1423,-1,26,bee,bee|ringlet|cabbage butterfly|daisy|ant,True
+1333,flowers102_4474,-1,19,shovel,shovel|barrow|hip|vine snake|snail,True
+1334,flowers102_3972,-1,30,bonnet,bonnet|butternut squash|broccoli|bee|paper towel,True
+1335,flowers102_4874,-1,19,daisy,daisy|pot|bee|picket fence|greenhouse,True
+1336,flowers102_809,-1,26,daisy,daisy|cabbage butterfly|picket fence|pot|cardoon,True
+1337,flowers102_340,-1,19,ant,ant|bee|wool|snail|picket fence,False
+1338,flowers102_1471,-1,19,ant,ant|bee|hip|ladybug|cricket,False
+1339,flowers102_128,-1,19,daisy,daisy|bee|picket fence|pot|grasshopper,True
+1340,flowers102_573,-1,30,sulphur butterfly,sulphur butterfly|hip|hummingbird|lorikeet|cabbage butterfly,True
+1341,flowers102_1315,-1,30,ant,ant|bee|picket fence|pot|cricket,False
+1342,flowers102_6016,-1,30,pinwheel,pinwheel|pot|vase|daisy|chainlink fence,True
+1343,flowers102_5476,-1,30,vase,vase|pot|plastic bag|goblet|daisy,True
+1344,flowers102_2392,-1,27,pot,pot|hip|strawberry|zucchini|greenhouse,True
+1345,flowers102_3739,-1,19,bee,bee|ant|pot|daisy|cardoon,True
+1346,flowers102_2751,-1,29,bee,bee|garden spider|fly|ant|leaf beetle,True
+1347,flowers102_3813,-1,30,vase,vase|sulphur butterfly|hummingbird|bee|earthstar,False
+1348,flowers102_2185,-1,6,daisy,daisy|ant|buckeye|bee|earthstar,True
+1349,flowers102_1730,-1,30,hair slide,hair slide|tray|broom|rule|accordion,False
+1350,flowers102_4518,-1,19,yellow lady's slipper,yellow lady's slipper|hen-of-the-woods|bonnet|cowboy hat|spindle,False
+1351,flowers102_2988,-1,19,artichoke,artichoke|garden spider|bee|pot|hip,True
+1352,flowers102_4700,-1,30,corn,corn|daisy|ping-pong ball|cup|candle,True
+1353,flowers102_713,-1,30,pot,pot|picket fence|ant|daisy|bee,True
+1354,flowers102_5953,-1,30,cabbage butterfly,cabbage butterfly|pot|vase|bee|monarch,True
+1355,flowers102_24,-1,26,chambered nautilus,chambered nautilus|shower cap|table lamp|earthstar|chime,False
+1356,flowers102_3077,-1,19,yellow lady's slipper,yellow lady's slipper|grasshopper|cicada|garden spider|mantis,True
+1357,flowers102_2463,-1,19,pinwheel,pinwheel|umbrella|cardoon|bee|flagpole,False
+1358,flowers102_5749,-1,19,ant,ant|bee|ladybug|sulphur butterfly|pencil sharpener,False
+1359,flowers102_44,-1,30,chambered nautilus,chambered nautilus|sea slug|earthstar|lycaenid|fig,True
+1360,flowers102_3358,-1,30,pot,pot|ant|daisy|slug|bee,True
+1361,flowers102_3202,-1,19,ant,ant|sulphur butterfly|daisy|yellow lady's slipper|bee,True
+1362,flowers102_4778,-1,26,ant,ant|bee|daisy|picket fence|garden spider,True
+1363,flowers102_3496,-1,19,daisy,daisy|monarch|bee|hip|earthstar,True
+1364,flowers102_2649,-1,26,daisy,daisy|vase|snail|bee|sulphur butterfly,True
+1365,flowers102_2000,-1,19,daisy,daisy|bee|sulphur butterfly|hip|picket fence,True
+1366,flowers102_2915,-1,19,pot,pot|bee|coral fungus|sulphur butterfly|cabbage butterfly,True
+1367,flowers102_5052,-1,19,broccoli,broccoli|daisy|pineapple|ant|pot,True
+1368,flowers102_2669,-1,19,sulphur butterfly,sulphur butterfly|ringlet|plastic bag|cabbage butterfly|bee,True
+1369,flowers102_4371,-1,19,bee,bee|daisy|ant|fly|vase,True
+1370,flowers102_5756,-1,30,ant,ant|bee|grasshopper|green lizard|leaf beetle,True
+1371,flowers102_3200,-1,19,rapeseed,rapeseed|bee|ant|daisy|fly,True
+1372,flowers102_902,-1,30,vase,vase|pot|hummingbird|strawberry|cock,True
+1373,flowers102_4652,-1,19,daisy,daisy|ant|bee|yellow lady's slipper|ear,True
+1374,flowers102_181,-1,19,yellow lady's slipper,yellow lady's slipper|sulphur butterfly|bee|pinwheel|lycaenid,False
+1375,flowers102_1063,-1,26,artichoke,artichoke|cardoon|bolete|mushroom|coral fungus,True
+1376,flowers102_3153,-1,30,daisy,daisy|bee|ant|pinwheel|rapeseed,True
+1377,flowers102_2184,-1,30,daisy,daisy|buckeye|ant|coral fungus|cardoon,True
+1378,flowers102_115,-1,19,vase,vase|pot|hummingbird|worm fence|picket fence,False
+1379,flowers102_2253,-1,26,picket fence,picket fence|daisy|pot|ant|bee,True
+1380,flowers102_4034,-1,19,bell pepper,bell pepper|cucumber|howler monkey|spaghetti squash|zucchini,True
+1381,flowers102_1250,-1,30,cardoon,cardoon|artichoke|sea urchin|spider web|pineapple,True
+1382,flowers102_4891,-1,19,head cabbage,head cabbage|greenhouse|pot|daisy|picket fence,True
+1383,flowers102_3138,-1,30,daisy,daisy|bee|rapeseed|ant|cricket,True
+1384,flowers102_3684,-1,30,daisy,daisy|pot|bell pepper|bee|vase,True
+1385,flowers102_2496,-1,30,daisy,daisy|ant|bee|sulphur butterfly|fly,True
+1386,flowers102_4083,-1,30,pot,pot|head cabbage|pinwheel|daisy|mushroom,True
+1387,flowers102_4465,-1,30,earthstar,earthstar|pinwheel|lycaenid|acorn|starfish,True
+1388,flowers102_887,-1,30,macaw,macaw|lorikeet|sarong|feather boa|vase,False
+1389,flowers102_3044,-1,30,daisy,daisy|ant|bee|pot|fly,True
+1390,flowers102_50,-1,26,earthstar,earthstar|lycaenid|thimble|vase|pot,False
+1391,flowers102_4171,-1,30,bee,bee|cabbage butterfly|ant|pot|vase,True
+1392,flowers102_994,-1,19,bee,bee|daisy|pot|indigo bunting|hen-of-the-woods,True
+1393,flowers102_1691,-1,19,pinwheel,pinwheel|daisy|pot|chainlink fence|picket fence,True
+1394,flowers102_3295,-1,30,daisy,daisy|bee|ant|cricket|ladybug,True
+1395,flowers102_2641,-1,30,daisy,daisy|bee|zucchini|ant|fly,True
+1396,flowers102_2448,-1,19,pot,pot|sulphur butterfly|bee|hip|ant,False
+1397,flowers102_410,-1,19,coral fungus,coral fungus|bolete|mushroom|artichoke|agaric,True
+1398,flowers102_1984,-1,19,bee,bee|sulphur butterfly|hip|rapeseed|pot,True
+1399,flowers102_995,-1,30,pot,pot|indigo bunting|cabbage butterfly|green lizard|pinwheel,True
+1400,flowers102_5993,-1,30,daisy,daisy|pot|zucchini|ringlet|cabbage butterfly,True
+1401,flowers102_2388,-1,30,pot,pot|bee|daisy|cabbage butterfly|ant,True
+1402,flowers102_1419,-1,26,daisy,daisy|cardoon|cabbage butterfly|bee|ant,True
+1403,flowers102_5214,-1,26,picket fence,picket fence|pot|daisy|chainlink fence|American chameleon,True
+1404,flowers102_2726,-1,29,daisy,daisy|hip|sulphur butterfly|hummingbird|monarch,True
+1405,flowers102_3457,-1,29,daisy,daisy|bee|ant|monarch|fly,True
+1406,flowers102_2929,-1,19,picket fence,picket fence|pot|hip|coral fungus|earthstar,False
+1407,flowers102_137,-1,19,daisy,daisy|bee|ant|picket fence|rapeseed,True
+1408,flowers102_1993,-1,19,sulphur butterfly,sulphur butterfly|yellow lady's slipper|chainlink fence|rapeseed|bee,True
+1409,flowers102_4437,-1,30,daisy,daisy|ant|pot|harvestman|bee,True
+1410,flowers102_4991,-1,19,hip,hip|bell pepper|cucumber|zucchini|pomegranate,True
+1411,flowers102_878,-1,30,strawberry,strawberry|custard apple|pineapple|limpkin|stinkhorn,True
+1412,flowers102_2736,-1,29,sulphur butterfly,sulphur butterfly|daisy|picket fence|chainlink fence|bee,True
+1413,flowers102_1097,-1,26,bee,bee|ant|pot|picket fence|cabbage butterfly,True
+1414,flowers102_4614,-1,30,sea slug,sea slug|daisy|anemone fish|sea anemone|earthstar,True
+1415,flowers102_4218,-1,30,vase,vase|bee|daisy|pot|pinwheel,True
+1416,flowers102_3930,-1,30,mushroom,mushroom|head cabbage|paper towel|sea anemone|plastic bag,True
+1417,flowers102_1779,-1,19,daisy,daisy|ant|harvestman|garden spider|cricket,True
+1418,flowers102_3502,-1,30,daisy,daisy|pot|picket fence|bee|greenhouse,True
+1419,flowers102_3091,-1,19,ear,ear|yellow lady's slipper|ant|pot|walking stick,False
+1420,flowers102_205,-1,30,vase,vase|picket fence|pot|fly|screen,False
+1421,flowers102_2890,-1,19,pot,pot|picket fence|vase|chime|greenhouse,False
+1422,flowers102_5607,-1,19,bee,bee|ear|cabbage butterfly|daisy|pinwheel,True
+1423,flowers102_2813,-1,19,daisy,daisy|hummingbird|cabbage butterfly|bee|ant,True
+1424,flowers102_1453,-1,30,hair slide,hair slide|pot|perfume|picket fence|vase,False
+1425,flowers102_5298,-1,19,goblet,goblet|daisy|torch|vase|pinwheel,True
+1426,flowers102_2909,-1,19,hip,hip|picket fence|daisy|pot|terrapin,True
+1427,flowers102_4493,-1,19,bell pepper,bell pepper|strawberry|vine snake|fig|cucumber,True
+1428,flowers102_5642,-1,19,strawberry,strawberry|hip|agaric|bell pepper|bee,True
+1429,flowers102_4461,-1,26,lycaenid,lycaenid|acorn|ringlet|earthstar|daisy,True
+1430,flowers102_5240,-1,19,pot,pot|picket fence|bee|sulphur butterfly|ant,False
+1431,flowers102_1035,-1,26,cardoon,cardoon|artichoke|hen-of-the-woods|mushroom|coral fungus,True
+1432,flowers102_5341,-1,19,sulphur butterfly,sulphur butterfly|pot|goldfish|zucchini|ant,True
+1433,flowers102_5521,-1,19,bee,bee|fly|ladybug|leaf beetle|ant,True
+1434,flowers102_431,-1,26,daisy,daisy|ant|bee|earthstar|cabbage butterfly,True
+1435,flowers102_485,-1,23,cardoon,cardoon|artichoke|bee|sea urchin|daisy,True
+1436,flowers102_154,-1,26,daisy,daisy|sulphur butterfly|pot|zucchini|greenhouse,True
+1437,flowers102_939,-1,19,agaric,agaric|stinkhorn|ladybug|mushroom|strawberry,True
+1438,flowers102_4477,-1,19,strawberry,strawberry|bell pepper|candle|agaric|mushroom,True
+1439,flowers102_3696,-1,30,picket fence,picket fence|bee|vase|pot|snail,False
+1440,flowers102_5252,-1,19,pot,pot|daisy|picket fence|greenhouse|zucchini,True
+1441,flowers102_1527,-1,26,daisy,daisy|picket fence|bee|snail|pot,True
+1442,flowers102_4148,-1,30,daisy,daisy|cabbage butterfly|bee|sulphur butterfly|artichoke,True
+1443,flowers102_3167,-1,29,daisy,daisy|bee|monarch|ringlet|sulphur butterfly,True
+1444,flowers102_2312,-1,30,daisy,daisy|pot|bee|ant|rapeseed,True
+1445,flowers102_5672,-1,30,picket fence,picket fence|pot|birdhouse|vase|yellow lady's slipper,False
+1446,flowers102_1797,-1,30,ant,ant|long-horned beetle|harvestman|leaf beetle|walking stick,True
+1447,flowers102_1847,-1,19,bee,bee|pot|ant|pinwheel|daisy,True
+1448,flowers102_2153,-1,30,daisy,daisy|bee|ringlet|picket fence|fly,True
+1449,flowers102_5263,-1,19,pot,pot|zucchini|daisy|mantis|yellow lady's slipper,True
+1450,flowers102_2590,-1,19,pot,pot|sulphur butterfly|bee|admiral|ant,False
+1451,flowers102_4376,-1,19,daisy,daisy|bee|ringlet|lycaenid|leaf beetle,True
+1452,flowers102_3991,-1,30,sulphur-crested cockatoo,sulphur-crested cockatoo|American egret|cauliflower|mushroom|head cabbage,True
+1453,flowers102_884,-1,19,harvestman,harvestman|custard apple|strawberry|hook|acorn,True
+1454,flowers102_1039,-1,30,artichoke,artichoke|cardoon|coral fungus|hen-of-the-woods|sea anemone,True
+1455,flowers102_4116,-1,30,daisy,daisy|pot|bee|vase|fig,True
+1456,flowers102_6107,-1,19,ant,ant|bee|hip|grasshopper|stinkhorn,True
+1457,flowers102_3020,-1,19,daisy,daisy|zucchini|pot|hip|strawberry,True
+1458,flowers102_397,-1,26,daisy,daisy|bee|sulphur butterfly|cabbage butterfly|grasshopper,True
+1459,flowers102_3350,-1,26,frilled lizard,frilled lizard|cardoon|earthstar|daisy|stinkhorn,True
+1460,flowers102_5162,-1,19,daisy,daisy|pot|vase|hummingbird|bee,True
+1461,flowers102_172,-1,19,pinwheel,pinwheel|monarch|electric ray|agaric|sulphur butterfly,False
+1462,flowers102_1130,-1,26,daisy,daisy|pot|picket fence|greenhouse|cabbage butterfly,True
+1463,flowers102_4774,-1,30,head cabbage,head cabbage|cauliflower|pot|cabbage butterfly|lemon,True
+1464,flowers102_3417,-1,19,daisy,daisy|hip|agaric|mushroom|earthstar,True
+1465,flowers102_47,-1,30,chambered nautilus,chambered nautilus|fig|snail|sea slug|puffer,True
+1466,flowers102_1177,-1,11,pot,pot|vase|picket fence|bee|admiral,False
+1467,flowers102_3173,-1,30,sulphur butterfly,sulphur butterfly|daisy|cabbage butterfly|lycaenid|harvestman,True
+1468,flowers102_1429,-1,26,cardoon,cardoon|bee|daisy|admiral|cabbage butterfly,True
+1469,flowers102_1194,-1,11,picket fence,picket fence|pot|ant|sulphur butterfly|daisy,True
+1470,flowers102_588,-1,26,daisy,daisy|bee|cardoon|pot|monarch,True
+1471,flowers102_1010,-1,30,coral reef,coral reef|flatworm|rock beauty|sea slug|sea anemone,False
+1472,flowers102_1654,-1,19,yellow lady's slipper,yellow lady's slipper|daisy|bee|zucchini|ear,True
+1473,flowers102_1267,-1,30,vase,vase|pot|ant|bee|ladybug,False
+1474,flowers102_4100,-1,30,sulphur butterfly,sulphur butterfly|bee|parachute|cabbage butterfly|pinwheel,True
+1475,flowers102_5466,-1,30,daisy,daisy|vase|pot|ant|goblet,True
+1476,flowers102_2635,-1,30,daisy,daisy|picket fence|sea anemone|balloon|umbrella,True
+1477,flowers102_1800,-1,19,bee,bee|daisy|pot|sulphur butterfly|cricket,True
+1478,flowers102_3356,-1,30,pot,pot|picket fence|daisy|vase|cardoon,True
+1479,flowers102_5237,-1,19,sulphur butterfly,sulphur butterfly|pot|ant|zucchini|bee,True
+1480,flowers102_900,-1,30,ear,ear|bell pepper|pineapple|zucchini|strawberry,True
+1481,flowers102_934,-1,19,flamingo,flamingo|hip|stinkhorn|ski mask|mushroom,True
+1482,flowers102_851,-1,26,stinkhorn,stinkhorn|ice lolly|bolete|mushroom|custard apple,True
+1483,flowers102_5054,-1,30,ant,ant|daisy|spoonbill|bee|flamingo,True
+1484,flowers102_920,-1,19,cabbage butterfly,cabbage butterfly|sulphur butterfly|monarch|ear|ringlet,True
+1485,flowers102_2782,-1,30,hip,hip|pinwheel|ant|hummingbird|daisy,True
+1486,flowers102_4396,-1,30,pinwheel,pinwheel|parachute|balloon|umbrella|cup,False
+1487,flowers102_2659,-1,26,cabbage butterfly,cabbage butterfly|sulphur butterfly|umbrella|bonnet|quill,True
+1488,flowers102_2847,-1,19,bee,bee|sulphur butterfly|pot|picket fence|ant,False
+1489,flowers102_2408,-1,19,sulphur butterfly,sulphur butterfly|picket fence|pot|greenhouse|daisy,True
+1490,flowers102_3503,-1,29,daisy,daisy|greenhouse|pot|picket fence|bee,True
+1491,flowers102_3690,-1,30,vase,vase|pitcher|pot|piggy bank|goblet,False
+1492,flowers102_629,-1,26,daisy,daisy|cardoon|monarch|hummingbird|pot,True
+1493,flowers102_1825,-1,30,harvestman,harvestman|wolf spider|long-horned beetle|walking stick|garden spider,True
+1494,flowers102_959,-1,19,pot,pot|strawberry|vase|picket fence|cauliflower,True
+1495,flowers102_1715,-1,19,daisy,daisy|goldfish|pot|hen-of-the-woods|bell pepper,True
+1496,flowers102_1148,-1,30,shower cap,shower cap|bonnet|mask|head cabbage|cauliflower,True
+1497,flowers102_5937,-1,19,sulphur butterfly,sulphur butterfly|cabbage butterfly|fig|pot|plastic bag,True
+1498,flowers102_3,-1,8,daisy,daisy|bee|ant|picket fence|sulphur butterfly,True
+1499,flowers102_5262,-1,19,zucchini,zucchini|cucumber|pot|acorn squash|picket fence,True
+1500,flowers102_6,-1,26,daisy,daisy|head cabbage|cabbage butterfly|lycaenid|bee,True
+1501,flowers102_3719,-1,30,daisy,daisy|pot|vase|bee|slug,True
+1502,flowers102_4236,-1,30,bee,bee|centipede|leaf beetle|grasshopper|cricket,True
+1503,flowers102_1788,-1,30,pot,pot|ant|picket fence|greenhouse|bee,False
+1504,flowers102_2739,-1,19,daisy,daisy|bee|grasshopper|cricket|garden spider,True
+1505,flowers102_572,-1,19,hair slide,hair slide|vase|matchstick|earthstar|quill,False
+1506,flowers102_1364,-1,19,bee,bee|pinwheel|chainlink fence|ant|acorn,True
+1507,flowers102_3944,-1,30,broccoli,broccoli|pinwheel|breastplate|cauliflower|conch,True
+1508,flowers102_4306,-1,30,fly,fly|cicada|lycaenid|cabbage butterfly|daisy,True
+1509,flowers102_2052,-1,19,cauliflower,cauliflower|coral fungus|orange|stinkhorn|honeycomb,True
+1510,flowers102_2901,-1,19,pot,pot|picket fence|bee|ant|sulphur butterfly,False
+1511,flowers102_5644,-1,8,bee,bee|pot|picket fence|daisy|cauliflower,True
+1512,flowers102_4986,-1,30,pot,pot|hip|vase|picket fence|hair slide,False
+1513,flowers102_456,-1,30,daisy,daisy|snail|artichoke|hummingbird|cardoon,True
+1514,flowers102_1108,-1,26,daisy,daisy|picket fence|pot|vase|bee,True
+1515,flowers102_668,-1,26,cabbage butterfly,cabbage butterfly|bee|sulphur butterfly|daisy|cardoon,True
+1516,flowers102_3607,-1,30,acorn,acorn|yellow lady's slipper|bell pepper|daisy|lemon,True
+1517,flowers102_968,-1,26,strawberry,strawberry|pot|hip|buckeye|sulphur butterfly,True
+1518,flowers102_2812,-1,30,bee,bee|daisy|hummingbird|ant|admiral,True
+1519,flowers102_2009,-1,19,pot,pot|sulphur butterfly|bee|rapeseed|picket fence,True
+1520,flowers102_6048,-1,19,ladybug,ladybug|leaf beetle|daisy|bee|weevil,True
+1521,flowers102_1850,-1,19,bee,bee|cardoon|ladybug|ant|daisy,True
+1522,flowers102_4688,-1,30,pot,pot|yellow lady's slipper|fig|vase|cucumber,True
+1523,flowers102_178,-1,19,stinkhorn,stinkhorn|starfish|hermit crab|mushroom|coral reef,True
+1524,flowers102_1470,-1,26,ant,ant|hen-of-the-woods|pot|bee|earthstar,False
+1525,flowers102_5704,-1,30,bee,bee|cabbage butterfly|pot|ant|ladybug,True
+1526,flowers102_4500,-1,19,mushroom,mushroom|agaric|velvet|slug|mask,True
+1527,flowers102_2644,-1,30,daisy,daisy|sulphur butterfly|bee|weevil|cabbage butterfly,True
+1528,flowers102_880,-1,26,stinkhorn,stinkhorn|hermit crab|crayfish|ear|snail,False
+1529,flowers102_1591,-1,30,daisy,daisy|bee|pot|snail|harvestman,True
+1530,flowers102_4334,-1,19,pinwheel,pinwheel|daisy|pot|cricket|bee,True
+1531,flowers102_4043,-1,30,umbrella,umbrella|pinwheel|daisy|sulphur butterfly|bee,True
+1532,flowers102_5695,-1,26,bee,bee|picket fence|pinwheel|vase|kimono,False
+1533,flowers102_4048,-1,19,head cabbage,head cabbage|bell pepper|cabbage butterfly|cardoon|ladybug,True
+1534,flowers102_1611,-1,30,daisy,daisy|vase|pot|bee|pinwheel,True
+1535,flowers102_3531,-1,30,pot,pot|bee|snail|ant|hip,False
+1536,flowers102_4114,-1,29,cabbage butterfly,cabbage butterfly|lycaenid|bubble|spider web|broccoli,True
+1537,flowers102_5587,-1,19,bee,bee|ant|picket fence|cabbage butterfly|hair slide,True
+1538,flowers102_3769,-1,30,hip,hip|pot|ant|daisy|bee,True
+1539,flowers102_5592,-1,29,bee,bee|picket fence|cabbage butterfly|hip|ant,True
+1540,flowers102_5847,-1,19,bee,bee|daisy|snail|hip|cauliflower,True
+1541,flowers102_1056,-1,26,cardoon,cardoon|artichoke|porcupine|sea urchin|sea anemone,True
+1542,flowers102_4059,-1,30,shower cap,shower cap|hair slide|pinwheel|balloon|candle,False
+1543,flowers102_5230,-1,19,sulphur butterfly,sulphur butterfly|pot|zucchini|daisy|cabbage butterfly,True
+1544,flowers102_346,-1,30,coral reef,coral reef|coral fungus|bee|sea anemone|hen-of-the-woods,False
+1545,flowers102_5912,-1,30,sulphur butterfly,sulphur butterfly|ant|cabbage butterfly|ladybug|bee,True
+1546,flowers102_2859,-1,19,pot,pot|sulphur butterfly|picket fence|hip|bee,False
+1547,flowers102_1375,-1,19,bee,bee|daisy|mantis|pot|hummingbird,True
+1548,flowers102_2860,-1,19,pot,pot|daisy|picket fence|hip|bee,True
+1549,flowers102_5985,-1,30,ant,ant|leaf beetle|pot|cauliflower|bee,True
+1550,flowers102_2621,-1,19,daisy,daisy|bee|strawberry|broccoli|orange,True
+1551,flowers102_5928,-1,19,picket fence,picket fence|pot|daisy|earthstar|hen-of-the-woods,True
+1552,flowers102_514,-1,19,yellow lady's slipper,yellow lady's slipper|sulphur butterfly|zucchini|cabbage butterfly|cucumber,True
+1553,flowers102_5550,-1,30,cabbage butterfly,cabbage butterfly|cardoon|bee|sulphur butterfly|monarch,True
+1554,flowers102_4308,-1,30,daisy,daisy|acorn|bee|snail|coil,True
+1555,flowers102_3304,-1,30,daisy,daisy|bee|ant|long-horned beetle|pot,True
+1556,flowers102_5923,-1,19,strawberry,strawberry|pot|hip|sulphur butterfly|vase,True
+1557,flowers102_4362,-1,19,bee,bee|artichoke|picket fence|daisy|pot,True
+1558,flowers102_1804,-1,29,picket fence,picket fence|pot|pinwheel|umbrella|greenhouse,False
+1559,flowers102_1228,-1,26,daisy,daisy|bee|pot|ant|sulphur butterfly,True
+1560,flowers102_5111,-1,19,wooden spoon,wooden spoon|coral fungus|pinwheel|chainlink fence|flamingo,False
+1561,flowers102_5904,-1,19,hip,hip|mushroom|plastic bag|agaric|umbrella,True
+1562,flowers102_2428,-1,19,daisy,daisy|sulphur butterfly|pot|greenhouse|bee,True
+1563,flowers102_102,-1,30,bee,bee|pot|ant|daisy|snail,True
+1564,flowers102_5570,-1,29,pot,pot|hair slide|monarch|pineapple|vase,True
+1565,flowers102_4526,-1,35,hair slide,hair slide|pick|knot|hook|screwdriver,False
+1566,flowers102_636,-1,26,daisy,daisy|bee|pot|monarch|strawberry,True
+1567,flowers102_480,-1,26,sea anemone,sea anemone|conch|sea slug|chambered nautilus|snail,False
+1568,flowers102_3215,-1,19,sulphur butterfly,sulphur butterfly|cabbage butterfly|bee|ant|daisy,True
+1569,flowers102_5951,-1,29,pot,pot|cabbage butterfly|head cabbage|bee|cauliflower,True
+1570,flowers102_1389,-1,26,bubble,bubble|pinwheel|brassiere|hair slide|vase,False
+1571,flowers102_2636,-1,30,daisy,daisy|sea anemone|ant|sea urchin|bee,True
+1572,flowers102_3189,-1,19,daisy,daisy|bee|ant|hip|pot,True
+1573,flowers102_1065,-1,29,cardoon,cardoon|artichoke|bee|buckeye|coral fungus,True
+1574,flowers102_3686,-1,30,pot,pot|bee|daisy|vase|greenhouse,True
+1575,flowers102_2028,-1,19,rapeseed,rapeseed|bee|sulphur butterfly|daisy|yellow lady's slipper,True
+1576,flowers102_5583,-1,30,sulphur butterfly,sulphur butterfly|cabbage butterfly|pot|ant|bee,True
+1577,flowers102_3722,-1,30,vase,vase|cucumber|pot|pitcher|picket fence,True
+1578,flowers102_5064,-1,26,pomegranate,pomegranate|vase|spoonbill|sulphur butterfly|conch,False
+1579,flowers102_4657,-1,19,sea slug,sea slug|knot|banana|coil|cup,True
+1580,flowers102_1733,-1,19,broccoli,broccoli|gyromitra|handkerchief|sulphur-crested cockatoo|mushroom,True
+1581,flowers102_1431,-1,26,bee,bee|cardoon|cabbage butterfly|daisy|ant,True
+1582,flowers102_1015,-1,29,artichoke,artichoke|cardoon|coral fungus|bee|porcupine,True
+1583,flowers102_2193,-1,23,daisy,daisy|buckeye|bee|earthstar|coral fungus,True
+1584,flowers102_2315,-1,19,sulphur butterfly,sulphur butterfly|cabbage butterfly|bee|ringlet|pot,True
+1585,flowers102_34,-1,30,spaghetti squash,spaghetti squash|tennis ball|lemon|acorn squash|butternut squash,True
+1586,flowers102_4660,-1,26,pot,pot|vase|mantis|yellow lady's slipper|ant,False
+1587,flowers102_310,-1,26,cardoon,cardoon|artichoke|sea urchin|buckeye|daisy,True
+1588,flowers102_4470,-1,19,strawberry,strawberry|mushroom|pomegranate|hip|agaric,True
+1589,flowers102_2749,-1,19,bee,bee|sulphur butterfly|hummingbird|ant|chainlink fence,False
+1590,flowers102_3260,-1,19,sulphur butterfly,sulphur butterfly|cabbage butterfly|harvestman|ant|garden spider,True
+1591,flowers102_560,-1,19,yellow lady's slipper,yellow lady's slipper|mushroom|agaric|coral fungus|hen-of-the-woods,True
+1592,flowers102_4109,-1,30,artichoke,artichoke|head cabbage|zucchini|cardoon|sea anemone,True
+1593,flowers102_937,-1,19,agaric,agaric|pomegranate|hip|mushroom|ant,True
+1594,flowers102_396,-1,26,mantis,mantis|sulphur butterfly|grasshopper|daisy|cabbage butterfly,True
+1595,flowers102_989,-1,6,daisy,daisy|cabbage butterfly|Pomeranian|pinwheel|pot,True
+1596,flowers102_2314,-1,30,sulphur butterfly,sulphur butterfly|ant|leaf beetle|bee|pot,True
+1597,flowers102_1411,-1,26,cabbage butterfly,cabbage butterfly|picket fence|daisy|ringlet|pinwheel,True
+1598,flowers102_2958,-1,29,daisy,daisy|sulphur butterfly|monarch|acorn squash|pot,True
+1599,flowers102_4132,-1,30,cardoon,cardoon|artichoke|daisy|buckeye|bee,True
+1600,flowers102_86,-1,30,hair slide,hair slide|hook|pinwheel|spindle|quill,False
+1601,flowers102_4573,-1,30,daisy,daisy|bee|ant|earthstar|picket fence,True
+1602,flowers102_956,-1,19,hummingbird,hummingbird|pot|sulphur butterfly|hip|strawberry,True
+1603,flowers102_3865,-1,19,piggy bank,piggy bank|greenhouse|hair slide|bonnet|picket fence,False
+1604,flowers102_801,-1,26,cardoon,cardoon|coral fungus|daisy|hen-of-the-woods|buckeye,True
+1605,flowers102_2032,-1,19,hip,hip|pot|picket fence|hummingbird|pinwheel,False
+1606,flowers102_267,-1,19,daisy,daisy|macaw|mantis|hummingbird|sulphur butterfly,True
+1607,flowers102_3497,-1,26,daisy,daisy|bee|knot|coral reef|sea urchin,True
+1608,flowers102_228,-1,19,mantis,mantis|ear|flagpole|bow|corn,True
+1609,flowers102_3734,-1,30,pot,pot|daisy|bee|ant|bell pepper,True
+1610,flowers102_1210,-1,26,daisy,daisy|cardoon|cabbage butterfly|bee|pot,True
+1611,flowers102_1815,-1,19,umbrella,umbrella|picket fence|parachute|daisy|hair slide,True
+1612,flowers102_2585,-1,19,zucchini,zucchini|pot|hen-of-the-woods|earthstar|greenhouse,True
+1613,flowers102_4007,-1,19,sulphur-crested cockatoo,sulphur-crested cockatoo|albatross|American egret|bonnet|plastic bag,False
+1614,flowers102_1085,-1,30,vase,vase|pot|picket fence|cabbage butterfly|pinwheel,True
+1615,flowers102_4957,-1,30,pot,pot|bee|daisy|ant|vase,True
+1616,flowers102_1633,-1,19,daisy,daisy|bee|rapeseed|ant|pot,True
+1617,flowers102_3194,-1,19,daisy,daisy|sulphur butterfly|cabbage butterfly|lycaenid|plastic bag,True
+1618,flowers102_4899,-1,26,daisy,daisy|pot|sulphur butterfly|cabbage butterfly|ant,True
+1619,flowers102_660,-1,26,bee,bee|monarch|grasshopper|sulphur butterfly|daisy,True
+1620,flowers102_2001,-1,19,hip,hip|bee|pomegranate|ant|picket fence,False
+1621,flowers102_3050,-1,30,daisy,daisy|hip|pot|strawberry|bee,True
+1622,flowers102_1181,-1,19,daisy,daisy|pot|picket fence|greenhouse|birdhouse,True
+1623,flowers102_1695,-1,19,vase,vase|greenhouse|pot|window shade|birdhouse,False
+1624,flowers102_996,-1,30,bee,bee|pinwheel|mushroom|agaric|coral fungus,True
+1625,flowers102_3441,-1,30,daisy,daisy|ringlet|sulphur butterfly|cabbage butterfly|lemon,True
+1626,flowers102_4174,-1,30,daisy,daisy|bee|cabbage butterfly|ant|buckeye,True
+1627,flowers102_4204,-1,30,bee,bee|hummingbird|cabbage butterfly|green lizard|daisy,True
+1628,flowers102_3935,-1,29,bonnet,bonnet|mushroom|sulphur-crested cockatoo|hen-of-the-woods|gyromitra,True
+1629,flowers102_4673,-1,30,daisy,daisy|ant|corn|ear|fig,True
+1630,flowers102_1458,-1,30,artichoke,artichoke|cardoon|ant|bee|snail,True
+1631,flowers102_1318,-1,30,pot,pot|ant|vase|bee|hair slide,False
+1632,flowers102_780,-1,30,daisy,daisy|cabbage butterfly|head cabbage|cardoon|bee,True
+1633,flowers102_740,-1,29,American egret,American egret|paper towel|sulphur-crested cockatoo|mushroom|guillotine,True
+1634,flowers102_3234,-1,19,rapeseed,rapeseed|daisy|bee|ant|sulphur butterfly,True
+1635,flowers102_5119,-1,30,pinwheel,pinwheel|pot|daisy|greenhouse|coral fungus,True
+1636,flowers102_3617,-1,30,daisy,daisy|pot|zucchini|sulphur butterfly|vase,True
+1637,flowers102_3919,-1,30,plastic bag,plastic bag|head cabbage|pinwheel|cauliflower|candle,True
+1638,flowers102_4821,-1,26,hip,hip|daisy|pot|bee|greenhouse,True
+1639,flowers102_1514,-1,30,daisy,daisy|strawberry|bee|snail|ant,True
+1640,flowers102_2119,-1,30,yellow lady's slipper,yellow lady's slipper|daisy|rapeseed|pot|zucchini,True
+1641,flowers102_5766,-1,19,ant,ant|bee|yellow lady's slipper|pot|leaf beetle,True
+1642,flowers102_130,-1,19,daisy,daisy|sulphur butterfly|mushroom|agaric|bee,True
+1643,flowers102_3777,-1,19,hip,hip|earthstar|bee|coral fungus|daisy,True
+1644,flowers102_2244,-1,30,ant,ant|pot|daisy|bee|ladybug,True
+1645,flowers102_5573,-1,26,cardoon,cardoon|artichoke|daisy|pineapple|quill,True
+1646,flowers102_822,-1,19,strawberry,strawberry|leaf beetle|sulphur butterfly|ringlet|lacewing,True
+1647,flowers102_2759,-1,29,daisy,daisy|bee|hip|garden spider|pot,True
+1648,flowers102_2120,-1,19,orange,orange|lemon|acorn squash|bee|spaghetti squash,True
+1649,flowers102_3028,-1,30,daisy,daisy|bee|ant|pot|hip,True
+1650,flowers102_5408,-1,30,coral fungus,coral fungus|coral reef|sea slug|sea anemone|starfish,False
+1651,flowers102_4678,-1,30,pineapple,pineapple|lemon|orange|earthstar|pot,True
+1652,flowers102_2386,-1,30,pot,pot|daisy|picket fence|head cabbage|cauliflower,True
+1653,flowers102_2444,-1,30,picket fence,picket fence|ant|pot|bee|hip,False
+1654,flowers102_4922,-1,30,daisy,daisy|pot|picket fence|pinwheel|umbrella,True
+1655,flowers102_4241,-1,30,daisy,daisy|bee|pot|pineapple|ant,True
+1656,flowers102_5457,-1,30,pot,pot|picket fence|vase|chainlink fence|greenhouse,False
+1657,flowers102_3002,-1,30,daisy,daisy|pot|bee|ant|hip,True
+1658,flowers102_3048,-1,30,daisy,daisy|hip|leaf beetle|bee|harvestman,True
+1659,flowers102_4980,-1,30,pot,pot|vase|hip|daisy|ant,True
+1660,flowers102_2507,-1,30,daisy,daisy|bee|picket fence|cabbage butterfly|pot,True
+1661,flowers102_2092,-1,19,sulphur butterfly,sulphur butterfly|yellow lady's slipper|cabbage butterfly|ant|bee,True
+1662,flowers102_3951,-1,30,plastic bag,plastic bag|paper towel|handkerchief|head cabbage|toilet tissue,True
+1663,flowers102_5007,-1,30,hair slide,hair slide|vase|pot|hip|bakery,False
+1664,flowers102_2217,-1,23,daisy,daisy|sulphur butterfly|ant|bee|cabbage butterfly,True
+1665,flowers102_4328,-1,29,bee,bee|vase|cardoon|daisy|pot,True
+1666,flowers102_481,-1,26,daisy,daisy|cardoon|artichoke|picket fence|buckeye,True
+1667,flowers102_5804,-1,19,bee,bee|ant|leaf beetle|ladybug|rapeseed,True
+1668,flowers102_2946,-1,19,zucchini,zucchini|cucumber|daisy|pot|sulphur butterfly,True
+1669,flowers102_4987,-1,30,pot,pot|greenhouse|daisy|picket fence|brass,True
+1670,flowers102_5314,-1,19,bee,bee|ant|rapeseed|sulphur butterfly|daisy,True
+1671,flowers102_442,-1,23,daisy,daisy|sulphur butterfly|cabbage butterfly|bee|ant,True
+1672,flowers102_4669,-1,30,daisy,daisy|ant|vase|yellow lady's slipper|bee,True
+1673,flowers102_6111,-1,30,hummingbird,hummingbird|pot|pomegranate|greenhouse|ant,False
+1674,flowers102_5414,-1,19,ant,ant|pot|hen-of-the-woods|zucchini|coral fungus,True
+1675,flowers102_5608,-1,26,ant,ant|hip|fig|bee|earthstar,True
+1676,flowers102_655,-1,30,daisy,daisy|bee|pot|ant|sulphur butterfly,True
+1677,flowers102_2671,-1,30,sulphur butterfly,sulphur butterfly|ant|bee|ladybug|leaf beetle,True
+1678,flowers102_1625,-1,30,pot,pot|vase|daisy|goblet|hair slide,True
+1679,flowers102_1742,-1,19,pinwheel,pinwheel|bonnet|sweatshirt|bell pepper|vase,True
+1680,flowers102_5965,-1,30,bee,bee|pot|ant|picket fence|daisy,True
+1681,flowers102_6110,-1,19,pot,pot|picket fence|pinwheel|vase|birdhouse,False
+1682,flowers102_5394,-1,30,mushroom,mushroom|hen-of-the-woods|daisy|pot|pinwheel,True
+1683,flowers102_4303,-1,30,bee,bee|fly|daisy|dragonfly|lacewing,True
+1684,flowers102_4368,-1,30,bee,bee|ant|leaf beetle|fly|ladybug,True
+1685,flowers102_1175,-1,30,picket fence,picket fence|pot|worm fence|greenhouse|chainlink fence,False
+1686,flowers102_4925,-1,30,daisy,daisy|ant|yellow lady's slipper|pot|pinwheel,True
+1687,flowers102_2592,-1,30,pot,pot|ant|zucchini|slug|daisy,True
+1688,flowers102_5488,-1,30,daisy,daisy|pot|picket fence|pinwheel|greenhouse,True
+1689,flowers102_5029,-1,30,daisy,daisy|umbrella|picket fence|greenhouse|hair slide,True
+1690,flowers102_893,-1,19,sulphur butterfly,sulphur butterfly|pot|vase|daisy|hummingbird,True
+1691,flowers102_449,-1,26,daisy,daisy|coral fungus|bee|sea urchin|sulphur butterfly,True
+1692,flowers102_5420,-1,19,pot,pot|greenhouse|zucchini|picket fence|monarch,True
+1693,flowers102_2023,-1,19,rapeseed,rapeseed|hip|bee|pinwheel|yellow lady's slipper,True
+1694,flowers102_2267,-1,30,broccoli,broccoli|daisy|pot|head cabbage|bee,True
+1695,flowers102_5909,-1,19,hip,hip|bell pepper|bee|sulphur butterfly|pomegranate,True
+1696,flowers102_1341,-1,30,earthstar,earthstar|pot|starfish|slug|coral fungus,False
+1697,flowers102_5860,-1,18,ant,ant|picket fence|bee|pot|chainlink fence,False
+1698,flowers102_3818,-1,30,snail,snail|ant|ladybug|hip|hair slide,False
+1699,flowers102_2960,-1,19,daisy,daisy|zucchini|bee|acorn squash|pot,True
+1700,flowers102_535,-1,19,yellow lady's slipper,yellow lady's slipper|zucchini|ear|butternut squash|bell pepper,True
+1701,flowers102_4728,-1,30,pot,pot|cabbage butterfly|picket fence|daisy|sulphur butterfly,True
+1702,flowers102_4602,-1,30,pinwheel,pinwheel|corn|ear|earthstar|pot,True
+1703,flowers102_462,-1,26,lorikeet,lorikeet|pineapple|macaw|quail|common iguana,True
+1704,flowers102_4797,-1,19,sulphur butterfly,sulphur butterfly|zucchini|bee|leaf beetle|daisy,True
+1705,flowers102_1311,-1,30,pot,pot|vase|picket fence|ant|hair slide,False
+1706,flowers102_2605,-1,30,pot,pot|vase|rapeseed|pitcher|mixing bowl,True
+1707,flowers102_4165,-1,30,bee,bee|daisy|snail|cabbage butterfly|pot,True
+1708,flowers102_4585,-1,30,daisy,daisy|bee|vase|pot|mantis,True
+1709,flowers102_478,-1,12,daisy,daisy|cardoon|artichoke|baseball|sea anemone,True
+1710,flowers102_2607,-1,11,pot,pot|picket fence|sulphur butterfly|daisy|greenhouse,True
+1711,flowers102_3558,-1,30,pot,pot|daisy|picket fence|greenhouse|cabbage butterfly,True
+1712,flowers102_4143,-1,26,daisy,daisy|pot|bee|banana|orange,True
+1713,flowers102_477,-1,26,cardoon,cardoon|artichoke|pot|sea urchin|banana,True
+1714,flowers102_1864,-1,19,rapeseed,rapeseed|sulphur butterfly|daisy|bee|pot,True
+1715,flowers102_1038,-1,26,artichoke,artichoke|cardoon|buckeye|sea urchin|ant,True
+1716,flowers102_3398,-1,28,lycaenid,lycaenid|cabbage butterfly|ringlet|cardoon|daisy,True
+1717,flowers102_295,-1,19,pot,pot|Granny Smith|rapeseed|bee|tennis ball,True
+1718,flowers102_1782,-1,26,bee,bee|cricket|garden spider|harvestman|long-horned beetle,True
+1719,flowers102_687,-1,30,bee,bee|ant|snail|fly|artichoke,True
+1720,flowers102_5871,-1,19,bubble,bubble|ant|hip|sulphur butterfly|bee,False
+1721,flowers102_2845,-1,19,pot,pot|sulphur butterfly|picket fence|bee|gyromitra,False
+1722,flowers102_5758,-1,19,sulphur butterfly,sulphur butterfly|pinwheel|yellow lady's slipper|ant|cabbage butterfly,True
+1723,flowers102_1948,-1,19,bee,bee|sulphur butterfly|daisy|pot|rapeseed,True
+1724,flowers102_2450,-1,30,daisy,daisy|cabbage butterfly|bee|zucchini|acorn,True
+1725,flowers102_73,-1,19,bee,bee|cabbage butterfly|cardoon|ant|sulphur butterfly,True
+1726,flowers102_3315,-1,26,daisy,daisy|bee|ant|fly|cardoon,True
+1727,flowers102_4092,-1,26,greenhouse,greenhouse|picket fence|pot|pinwheel|daisy,True
+1728,flowers102_1688,-1,11,hummingbird,hummingbird|ant|bee|vase|sulphur butterfly,False
+1729,flowers102_5827,-1,19,pinwheel,pinwheel|bee|ant|chainlink fence|picket fence,False
+1730,flowers102_4208,-1,26,sea anemone,sea anemone|coil|daisy|greenhouse|artichoke,True
+1731,flowers102_3618,-1,30,daisy,daisy|pot|zucchini|acorn squash|vase,True
+1732,flowers102_196,-1,30,picket fence,picket fence|pot|greenhouse|daisy|bee,True
+1733,flowers102_518,-1,19,sulphur butterfly,sulphur butterfly|rapeseed|yellow lady's slipper|lemon|pot,True
+1734,flowers102_838,-1,26,strawberry,strawberry|mantis|hip|mushroom|vine snake,True
+1735,flowers102_3857,-1,30,vase,vase|hip|sulphur butterfly|coral fungus|ice lolly,False
+1736,flowers102_4435,-1,30,daisy,daisy|ant|pot|bee|sulphur butterfly,True
+1737,flowers102_5344,-1,19,zucchini,zucchini|spaghetti squash|acorn squash|sulphur butterfly|pot,True
+1738,flowers102_5303,-1,19,chainlink fence,chainlink fence|rapeseed|bee|pot|ant,True
+1739,flowers102_401,-1,23,daisy,daisy|cabbage butterfly|ringlet|sulphur butterfly|bee,True
+1740,flowers102_4836,-1,30,hip,hip|ladybug|daisy|leaf beetle|ant,True
+1741,flowers102_1021,-1,26,artichoke,artichoke|cardoon|lorikeet|coral fungus|head cabbage,True
+1742,flowers102_5245,-1,19,daisy,daisy|zucchini|pot|rapeseed|ant,True
+1743,flowers102_57,-1,26,pinwheel,pinwheel|golf ball|earthstar|lycaenid|chime,False
+1744,flowers102_2295,-1,30,feather boa,feather boa|hen-of-the-woods|head cabbage|daisy|pinwheel,True
+1745,flowers102_1702,-1,19,pot,pot|yellow lady's slipper|bee|daisy|sulphur butterfly,True
+1746,flowers102_5575,-1,26,daisy,daisy|pot|sea anemone|mushroom|head cabbage,True
+1747,flowers102_237,-1,19,macaw,macaw|European gallinule|canoe|paddle|quill,True
+1748,flowers102_3106,-1,29,ant,ant|bee|rapeseed|daisy|picket fence,True
+1749,flowers102_4563,-1,19,daisy,daisy|ant|bee|pinwheel|vase,True
+1750,flowers102_4288,-1,26,pinwheel,pinwheel|pot|sea urchin|paintbrush|daisy,True
+1751,flowers102_164,-1,19,sulphur butterfly,sulphur butterfly|daisy|monarch|cabbage butterfly|pinwheel,True
+1752,flowers102_4484,-1,19,bell pepper,bell pepper|pomegranate|custard apple|hip|tree frog,True
+1753,flowers102_182,-1,19,agaric,agaric|mushroom|strawberry|hip|stinkhorn,True
+1754,flowers102_3112,-1,19,daisy,daisy|ant|leaf beetle|pot|sulphur butterfly,True
+1755,flowers102_2869,-1,19,ant,ant|bee|coral fungus|daisy|sulphur butterfly,True
+1756,flowers102_2937,-1,19,daisy,daisy|bee|hip|sulphur butterfly|cabbage butterfly,True
+1757,flowers102_5180,-1,30,pot,pot|hip|bee|greenhouse|earthstar,False
+1758,flowers102_677,-1,30,daisy,daisy|bee|lycaenid|cabbage butterfly|fly,True
+1759,flowers102_3130,-1,19,ant,ant|leaf beetle|ladybug|daisy|bee,True
+1760,flowers102_1135,-1,26,pot,pot|daisy|bee|ant|ladybug,True
+1761,flowers102_99,-1,30,cabbage butterfly,cabbage butterfly|sulphur butterfly|bee|cauliflower|pot,True
+1762,flowers102_1694,-1,23,vase,vase|pot|picket fence|worm fence|brass,False
+1763,flowers102_3198,-1,19,daisy,daisy|bee|ant|cabbage butterfly|sulphur butterfly,True
+1764,flowers102_423,-1,26,daisy,daisy|bee|cardoon|buckeye|cabbage butterfly,True
+1765,flowers102_5066,-1,30,daisy,daisy|pot|picket fence|walking stick|apiary,True
+1766,flowers102_5198,-1,30,ant,ant|daisy|picket fence|bee|pot,True
+1767,flowers102_2211,-1,23,daisy,daisy|bee|cardoon|ant|sulphur butterfly,True
+1768,flowers102_1287,-1,30,ant,ant|earthstar|hip|bee|pot,False
+1769,flowers102_5495,-1,19,mushroom,mushroom|pinwheel|picket fence|hen-of-the-woods|daisy,True
+1770,flowers102_943,-1,19,hip,hip|agaric|shower cap|mushroom|head cabbage,True
+1771,flowers102_1707,-1,30,zucchini,zucchini|cabbage butterfly|pot|bee|sulphur butterfly,True
+1772,flowers102_254,-1,19,umbrella,umbrella|pinwheel|paddle|pineapple|goldfish,True
+1773,flowers102_4252,-1,26,daisy,daisy|vase|tray|pot|coil,True
+1774,flowers102_3475,-1,26,daisy,daisy|pot|picket fence|earthstar|greenhouse,True
+1775,flowers102_1302,-1,30,pot,pot|ant|daisy|vase|bee,True
+1776,flowers102_378,-1,19,pot,pot|hip|picket fence|earthstar|bee,False
+1777,flowers102_69,-1,30,pot,pot|vase|cardoon|picket fence|bee,False
+1778,flowers102_2642,-1,30,daisy,daisy|bee|pinwheel|ant|ladybug,True
+1779,flowers102_483,-1,26,artichoke,artichoke|sea anemone|cardoon|pot|daisy,True
+1780,flowers102_2053,-1,19,cauliflower,cauliflower|coral fungus|daisy|broccoli|fly,True
+1781,flowers102_5346,-1,19,pot,pot|hip|greenhouse|picket fence|daisy,True
+1782,flowers102_2720,-1,19,sulphur butterfly,sulphur butterfly|hip|picket fence|daisy|pinwheel,True
+1783,flowers102_3462,-1,19,daisy,daisy|banana|pot|vase|strawberry,True
+1784,flowers102_6068,-1,6,daisy,daisy|bee|pot|earthstar|agaric,True
+1785,flowers102_1116,-1,26,pot,pot|picket fence|bee|vase|cabbage butterfly,True
+1786,flowers102_215,-1,29,pineapple,pineapple|quill|walking stick|maypole|mantis,True
+1787,flowers102_2384,-1,30,daisy,daisy|bee|ant|pot|leaf beetle,True
+1788,flowers102_4389,-1,30,ant,ant|daisy|fly|cricket|bee,True
+1789,flowers102_5086,-1,30,pinwheel,pinwheel|plastic bag|buckeye|pot|earthstar,False
+1790,flowers102_4655,-1,30,daisy,daisy|pot|vase|bee|ant,True
+1791,flowers102_3615,-1,30,bee,bee|leaf beetle|daisy|ant|monarch,True
+1792,flowers102_2021,-1,19,hip,hip|picket fence|pot|sulphur butterfly|earthstar,False
+1793,flowers102_3677,-1,30,daisy,daisy|pineapple|pot|sea slug|bee,True
+1794,flowers102_2229,-1,30,daisy,daisy|bee|sulphur butterfly|cabbage butterfly|buckeye,True
+1795,flowers102_3854,-1,19,coral fungus,coral fungus|jack-o'-lantern|bell pepper|hip|slug,True
+1796,flowers102_4134,-1,26,daisy,daisy|strawberry|bee|pot|artichoke,True
+1797,flowers102_4418,-1,19,daisy,daisy|bee|ant|vase|fly,True
+1798,flowers102_927,-1,19,bee,bee|honeycomb|hen-of-the-woods|matchstick|ladybug,False
+1799,flowers102_2298,-1,26,picket fence,picket fence|ant|pot|hip|bee,False
+1800,flowers102_4718,-1,30,daisy,daisy|pot|bee|vase|fly,True
+1801,flowers102_2501,-1,30,ant,ant|ladybug|daisy|bee|leaf beetle,True
+1802,flowers102_5077,-1,26,artichoke,artichoke|bell pepper|pot|chainlink fence|coral fungus,True
+1803,flowers102_1905,-1,19,bee,bee|sulphur butterfly|fly|rapeseed|leaf beetle,True
+1804,flowers102_2242,-1,30,pot,pot|slug|daisy|hen-of-the-woods|mantis,True
+1805,flowers102_5517,-1,30,harvestman,harvestman|barn spider|garden spider|daisy|wolf spider,True
+1806,flowers102_656,-1,26,daisy,daisy|bee|pot|picket fence|vase,True
+1807,flowers102_752,-1,30,albatross,albatross|American egret|pelican|sulphur-crested cockatoo|crane bird,False
+1808,flowers102_4894,-1,26,vase,vase|pot|greenhouse|daisy|picket fence,True
+1809,flowers102_4264,-1,30,daisy,daisy|hair slide|pot|vase|tray,True
+1810,flowers102_3931,-1,30,conch,conch|sulphur-crested cockatoo|cauliflower|head cabbage|vase,True
+1811,flowers102_4532,-1,30,daisy,daisy|pot|acorn squash|sulphur butterfly|cabbage butterfly,True
+1812,flowers102_3089,-1,19,walking stick,walking stick|dragonfly|yellow lady's slipper|grasshopper|ear,True
+1813,flowers102_5436,-1,19,zucchini,zucchini|pot|greenhouse|spaghetti squash|cucumber,True
+1814,flowers102_4837,-1,29,pot,pot|hip|daisy|earthstar|greenhouse,True
+1815,flowers102_1131,-1,26,daisy,daisy|pot|greenhouse|picket fence|handkerchief,True
+1816,flowers102_1985,-1,19,bee,bee|daisy|sulphur butterfly|pot|hip,True
+1817,flowers102_5378,-1,30,strawberry,strawberry|hip|fig|cauliflower|pot,True
+1818,flowers102_952,-1,26,stinkhorn,stinkhorn|pot|strawberry|lorikeet|green lizard,True
+1819,flowers102_5233,-1,30,daisy,daisy|zucchini|pot|head cabbage|slug,True
+1820,flowers102_4323,-1,26,cabbage butterfly,cabbage butterfly|cardoon|bee|harvestman|ringlet,True
+1821,flowers102_1023,-1,26,cardoon,cardoon|artichoke|sea urchin|buckeye|porcupine,True
+1822,flowers102_1299,-1,30,fig,fig|ant|banana|daisy|conch,True
+1823,flowers102_1776,-1,30,pot,pot|greenhouse|umbrella|daisy|picket fence,True
+1824,flowers102_904,-1,30,pineapple,pineapple|daisy|pot|zucchini|ear,True
+1825,flowers102_524,-1,19,yellow lady's slipper,yellow lady's slipper|bee|daisy|rapeseed|pot,True
+1826,flowers102_3146,-1,19,daisy,daisy|bee|rapeseed|ant|snail,True
+1827,flowers102_2338,-1,30,daisy,daisy|pot|buckeye|sulphur-crested cockatoo|earthstar,True
+1828,flowers102_1387,-1,23,pinwheel,pinwheel|bee|daisy|ant|hummingbird,True
+1829,flowers102_6049,-1,30,pot,pot|sea anemone|pineapple|bell pepper|ear,True
+1830,flowers102_409,-1,29,daisy,daisy|coral fungus|cardoon|earthstar|bee,True
+1831,flowers102_1199,-1,30,cardoon,cardoon|bee|ant|cabbage butterfly|sulphur butterfly,True
+1832,flowers102_3385,-1,30,daisy,daisy|cabbage butterfly|fly|lycaenid|ringlet,True
+1833,flowers102_5769,-1,30,ant,ant|bee|fly|leaf beetle|walking stick,True
+1834,flowers102_4945,-1,30,pinwheel,pinwheel|yellow lady's slipper|daisy|ant|pot,True
+1835,flowers102_3887,-1,30,bee,bee|pot|ant|snail|hair slide,False
+1836,flowers102_5922,-1,30,yellow lady's slipper,yellow lady's slipper|strawberry|pot|sulphur butterfly|bee,True
+1837,flowers102_4690,-1,30,daisy,daisy|bee|ant|fly|ear,True
+1838,flowers102_1490,-1,30,bee,bee|ant|artichoke|pot|pomegranate,True
+1839,flowers102_4542,-1,30,head cabbage,head cabbage|fig|cauliflower|pot|cucumber,True
+1840,flowers102_3869,-1,30,snail,snail|hip|ant|daisy|bee,True
+1841,flowers102_493,-1,19,cardoon,cardoon|artichoke|daisy|bee|monarch,True
+1842,flowers102_297,-1,8,cardoon,cardoon|artichoke|bee|daisy|ant,True
+1843,flowers102_5593,-1,30,ant,ant|snail|picket fence|bee|vase,False
+1844,flowers102_1869,-1,19,pot,pot|vase|bee|hip|sulphur butterfly,False
+1845,flowers102_1348,-1,26,daisy,daisy|bee|cabbage butterfly|pot|hummingbird,True
+1846,flowers102_3590,-1,30,pot,pot|daisy|sulphur butterfly|bee|vase,True
+1847,flowers102_1958,-1,30,sulphur butterfly,sulphur butterfly|bee|pot|picket fence|hummingbird,False
+1848,flowers102_5967,-1,30,hair slide,hair slide|pot|picket fence|vase|sulphur butterfly,False
+1849,flowers102_273,-1,19,artichoke,artichoke|bee|cardoon|cabbage butterfly|picket fence,True
+1850,flowers102_3651,-1,30,daisy,daisy|bee|sulphur butterfly|pot|cabbage butterfly,True
+1851,flowers102_2136,-1,30,daisy,daisy|bee|ringlet|admiral|cabbage butterfly,True
+1852,flowers102_3105,-1,8,daisy,daisy|ant|rapeseed|picket fence|bee,True
+1853,flowers102_664,-1,26,bee,bee|daisy|cabbage butterfly|fly|vase,True
+1854,flowers102_4037,-1,19,chainlink fence,chainlink fence|pinwheel|mushroom|umbrella|bucket,True
+1855,flowers102_1074,-1,26,bee,bee|cardoon|cabbage butterfly|daisy|buckeye,True
+1856,flowers102_5982,-1,30,pot,pot|cabbage butterfly|head cabbage|daisy|sulphur butterfly,True
+1857,flowers102_3117,-1,30,ant,ant|bee|cabbage butterfly|daisy|ladybug,True
+1858,flowers102_3474,-1,26,daisy,daisy|monarch|banana|vase|bee,True
+1859,flowers102_5503,-1,26,picket fence,picket fence|pot|greenhouse|worm fence|chainlink fence,False
+1860,flowers102_3640,-1,30,ant,ant|pot|picket fence|vase|bee,False
+1861,flowers102_2270,-1,30,daisy,daisy|head cabbage|bee|pot|ant,True
+1862,flowers102_1416,-1,19,cardoon,cardoon|bee|cabbage butterfly|daisy|ringlet,True
+1863,flowers102_5097,-1,26,picket fence,picket fence|daisy|bee|ant|sulphur butterfly,True
+1864,flowers102_3936,-1,30,pot,pot|zucchini|apiary|daisy|greenhouse,True
+1865,flowers102_3798,-1,19,hip,hip|yellow lady's slipper|bell pepper|pomegranate|fig,True
+1866,flowers102_1150,-1,30,vase,vase|hen-of-the-woods|head cabbage|hair slide|shower cap,True
+1867,flowers102_2396,-1,26,pot,pot|vase|daisy|picket fence|chainlink fence,True
+1868,flowers102_3811,-1,30,hip,hip|pot|daisy|ant|bee,True
+1869,flowers102_5797,-1,19,pot,pot|picket fence|vase|ant|bee,False
+1870,flowers102_5857,-1,19,daisy,daisy|ant|leaf beetle|bee|fly,True
+1871,flowers102_712,-1,30,little blue heron,little blue heron|earthstar|cabbage butterfly|ringlet|cardoon,True
+1872,flowers102_454,-1,26,daisy,daisy|earthstar|coral fungus|slug|buckeye,True
+1873,flowers102_3301,-1,26,daisy,daisy|bee|ant|ladybug|admiral,True
+1874,flowers102_387,-1,19,picket fence,picket fence|pot|greenhouse|hip|bell pepper,True
+1875,flowers102_799,-1,26,cardoon,cardoon|artichoke|bee|sulphur butterfly|daisy,True
+1876,flowers102_6144,-1,26,strawberry,strawberry|acorn|pinwheel|custard apple|yellow lady's slipper,True
+1877,flowers102_4578,-1,30,pinwheel,pinwheel|bee|corn|ear|acorn,True
+1878,flowers102_3560,-1,30,ant,ant|bee|daisy|cabbage butterfly|sulphur butterfly,True
+1879,flowers102_2936,-1,19,daisy,daisy|sulphur butterfly|monarch|bee|fly,True
+1880,flowers102_1911,-1,19,bee,bee|rapeseed|ant|sulphur butterfly|cricket,True
+1881,flowers102_4483,-1,19,ear,ear|corn|knot|green lizard|grasshopper,True
+1882,flowers102_5375,-1,19,zucchini,zucchini|pot|cucumber|spaghetti squash|daisy,True
+1883,flowers102_5136,-1,30,pinwheel,pinwheel|hip|hummingbird|brassiere|picket fence,False
+1884,flowers102_3844,-1,19,coral fungus,coral fungus|hen-of-the-woods|chainlink fence|plastic bag|mushroom,True
+1885,flowers102_5634,-1,26,sock,sock|bee|coral fungus|stinkhorn|ant,False
+1886,flowers102_2002,-1,19,ant,ant|hip|yellow lady's slipper|bee|rapeseed,True
+1887,flowers102_5848,-1,19,picket fence,picket fence|chainlink fence|pot|vase|ant,False
+1888,flowers102_1191,-1,26,bee,bee|cabbage butterfly|coral fungus|sulphur butterfly|pot,True
+1889,flowers102_1280,-1,30,pot,pot|vase|hummingbird|fig|yellow lady's slipper,True
+1890,flowers102_6001,-1,30,cabbage butterfly,cabbage butterfly|pot|damselfly|cucumber|cauliflower,True
+1891,flowers102_933,-1,30,hip,hip|lorikeet|flamingo|mushroom|cardoon,True
+1892,flowers102_4523,-1,19,velvet,velvet|sulphur butterfly|bell pepper|maypole|head cabbage,True
+1893,flowers102_5379,-1,19,rapeseed,rapeseed|zucchini|sulphur butterfly|cabbage butterfly|daisy,True
+1894,flowers102_5105,-1,30,hair slide,hair slide|picket fence|paper towel|earthstar|hip,False
+1895,flowers102_6033,-1,30,pot,pot|pineapple|paddlewheel|pinwheel|daisy,True
+1896,flowers102_2700,-1,30,sulphur butterfly,sulphur butterfly|ant|bee|fly|cabbage butterfly,True
+1897,flowers102_2743,-1,29,bee,bee|cabbage butterfly|sulphur butterfly|picket fence|daisy,True
+1898,flowers102_5167,-1,19,pinwheel,pinwheel|wine bottle|bell pepper|vase|pot,True
+1899,flowers102_536,-1,19,yellow lady's slipper,yellow lady's slipper|sulphur butterfly|rapeseed|picket fence|ringlet,True
+1900,flowers102_2140,-1,26,daisy,daisy|bee|fly|ant|leaf beetle,True
+1901,flowers102_2121,-1,10,rapeseed,rapeseed|sulphur butterfly|yellow lady's slipper|ant|lemon,True
+1902,flowers102_4605,-1,19,pinwheel,pinwheel|daisy|sulphur butterfly|bee|balloon,True
+1903,flowers102_4226,-1,26,daisy,daisy|ant|pot|bee|buckeye,True
+1904,flowers102_259,-1,19,toucan,toucan|pot|hornbill|zucchini|macaw,True
+1905,flowers102_3476,-1,26,daisy,daisy|banana|bee|monarch|coral fungus,True
+1906,flowers102_2687,-1,19,ant,ant|bee|sulphur butterfly|ladybug|hip,False
+1907,flowers102_5349,-1,26,pot,pot|daisy|vase|fig|hair slide,True
+1908,flowers102_4193,-1,30,bee,bee|daisy|pinwheel|cardoon|fly,True
+1909,flowers102_5920,-1,19,zucchini,zucchini|pot|acorn squash|spaghetti squash|vase,True
+1910,flowers102_180,-1,26,pot,pot|vase|greenhouse|patio|banana,True
+1911,flowers102_1510,-1,19,bell pepper,bell pepper|yellow lady's slipper|acorn|fig|pot,True
+1912,flowers102_5227,-1,19,pot,pot|pinwheel|vase|bonnet|paper towel,False
+1913,flowers102_4849,-1,29,daisy,daisy|pot|cabbage butterfly|bee|sulphur butterfly,True
+1914,flowers102_4662,-1,30,bee,bee|ant|vase|fly|daisy,True
+1915,flowers102_640,-1,26,daisy,daisy|bee|fly|cardoon|sulphur butterfly,True
+1916,flowers102_3526,-1,19,bee,bee|daisy|pot|sulphur butterfly|cabbage butterfly,True
+1917,flowers102_3542,-1,30,pot,pot|daisy|bee|ant|slug,True
+1918,flowers102_3390,-1,30,daisy,daisy|cabbage butterfly|fly|lycaenid|sulphur butterfly,True
+1919,flowers102_3737,-1,30,daisy,daisy|sulphur butterfly|cabbage butterfly|admiral|sulphur-crested cockatoo,True
+1920,flowers102_3586,-1,26,pot,pot|daisy|greenhouse|hip|picket fence,True
+1921,flowers102_1716,-1,30,conch,conch|snorkel|dugong|plastic bag|coral reef,False
+1922,flowers102_3780,-1,19,coral fungus,coral fungus|hen-of-the-woods|earthstar|bee|snail,False
+1923,flowers102_5204,-1,30,daisy,daisy|knot|conch|matchstick|hair slide,True
+1924,flowers102_2690,-1,26,sulphur butterfly,sulphur butterfly|cabbage butterfly|ant|bee|pot,True
+1925,flowers102_4999,-1,30,pinwheel,pinwheel|pot|daisy|hummingbird|greenhouse,True
+1926,flowers102_5545,-1,30,daisy,daisy|hummingbird|cabbage butterfly|bee|sulphur butterfly,True
+1927,flowers102_1346,-1,26,bee,bee|coral fungus|pot|ant|cardoon,False
+1928,flowers102_5547,-1,30,daisy,daisy|pot|pineapple|picket fence|pinwheel,True
+1929,flowers102_5911,-1,19,sulphur butterfly,sulphur butterfly|yellow lady's slipper|gyromitra|jack-o'-lantern|bell pepper,True
+1930,flowers102_2237,-1,30,pot,pot|daisy|slug|acorn|head cabbage,True
+1931,flowers102_4680,-1,26,hip,hip|fig|yellow lady's slipper|pinwheel|daisy,True
+1932,flowers102_4110,-1,30,daisy,daisy|bee|ant|cabbage butterfly|banana,True
+1933,flowers102_6044,-1,30,pot,pot|daisy|pinwheel|fig|American chameleon,True
+1934,flowers102_1628,-1,19,vase,vase|picket fence|pinwheel|goblet|parallel bars,False
+1935,flowers102_4803,-1,30,daisy,daisy|pot|bee|cabbage butterfly|lycaenid,True
+1936,flowers102_3720,-1,29,daisy,daisy|pot|bee|sea slug|artichoke,True
+1937,flowers102_2905,-1,19,bee,bee|gyromitra|pot|ant|picket fence,False
+1938,flowers102_5942,-1,30,sulphur butterfly,sulphur butterfly|bee|pot|head cabbage|ringlet,True
+1939,flowers102_3954,-1,30,acorn squash,acorn squash|broccoli|cauliflower|spaghetti squash|head cabbage,True
+1940,flowers102_4261,-1,30,vase,vase|bee|pot|cabbage butterfly|daisy,True
+1941,flowers102_6088,-1,19,goldfish,goldfish|ant|strawberry|sulphur butterfly|coral fungus,True
+1942,flowers102_2161,-1,30,daisy,daisy|bee|lycaenid|vase|cabbage butterfly,True
+1943,flowers102_1866,-1,19,rapeseed,rapeseed|bee|ant|fly|pot,True
+1944,flowers102_623,-1,26,daisy,daisy|pot|bee|strawberry|vase,True
+1945,flowers102_2202,-1,26,daisy,daisy|buckeye|cabbage butterfly|earthstar|sulphur butterfly,True
+1946,flowers102_3472,-1,29,daisy,daisy|banana|coral fungus|earthstar|bee,True
+1947,flowers102_2265,-1,30,daisy,daisy|cabbage butterfly|pot|zucchini|head cabbage,True
+1948,flowers102_1680,-1,30,vase,vase|pot|picket fence|bee|feather boa,False
+1949,flowers102_5819,-1,30,pinwheel,pinwheel|hair slide|pencil sharpener|spindle|ant,False
+1950,flowers102_4337,-1,19,sulphur butterfly,sulphur butterfly|pinwheel|cabbage butterfly|daisy|picket fence,True
+1951,flowers102_3870,-1,19,pug,pug|hair slide|coil|velvet|picket fence,False
+1952,flowers102_1121,-1,26,daisy,daisy|stinkhorn|earthstar|hummingbird|hen-of-the-woods,True
+1953,flowers102_608,-1,26,daisy,daisy|bee|sulphur butterfly|cabbage butterfly|pot,True
+1954,flowers102_3244,-1,19,rapeseed,rapeseed|daisy|bee|sulphur butterfly|ant,True
+1955,flowers102_5712,-1,26,picket fence,picket fence|hair slide|ant|bee|hen-of-the-woods,False
+1956,flowers102_5199,-1,19,greenhouse,greenhouse|chainlink fence|daisy|bee|ant,True
+1957,flowers102_4726,-1,19,garden spider,garden spider|harvestman|ant|leaf beetle|ladybug,True
+1958,flowers102_4168,-1,30,bee,bee|admiral|cardoon|artichoke|monarch,True
+1959,flowers102_1932,-1,19,yellow lady's slipper,yellow lady's slipper|hen-of-the-woods|pot|daisy|earthstar,True
+1960,flowers102_3508,-1,19,daisy,daisy|banana|bee|pot|greenhouse,True
+1961,flowers102_5574,-1,6,sea anemone,sea anemone|anemone fish|pot|lorikeet|head cabbage,True
+1962,flowers102_1422,-1,30,bee,bee|cabbage butterfly|ringlet|sulphur butterfly|daisy,True
+1963,flowers102_4339,-1,30,daisy,daisy|ant|picket fence|bee|pinwheel,True
+1964,flowers102_3555,-1,29,pot,pot|bee|ant|picket fence|slug,False
+1965,flowers102_1353,-1,26,pot,pot|hair slide|necklace|picket fence|vase,False
+1966,flowers102_1685,-1,19,pinwheel,pinwheel|quill|sulphur butterfly|hen|cabbage butterfly,True
+1967,flowers102_1478,-1,19,pomegranate,pomegranate|ladybug|bee|ant|bell pepper,True
+1968,flowers102_112,-1,26,daisy,daisy|hummingbird|ant|cardoon|sulphur butterfly,True
+1969,flowers102_1698,-1,30,pot,pot|ant|bee|vase|hip,False
+1970,flowers102_1835,-1,30,sulphur butterfly,sulphur butterfly|harvestman|ant|pot|cabbage butterfly,True
+1971,flowers102_3141,-1,19,daisy,daisy|bee|ant|rapeseed|sulphur butterfly,True
+1972,flowers102_861,-1,30,ringlet,ringlet|lycaenid|mushroom|pineapple|stinkhorn,True
+1973,flowers102_2110,-1,19,bee,bee|rapeseed|zucchini|sulphur butterfly|fly,True
+1974,flowers102_490,-1,23,cardoon,cardoon|sea anemone|sea urchin|artichoke|buckeye,True
+1975,flowers102_3402,-1,30,lycaenid,lycaenid|daisy|cabbage butterfly|fly|stinkhorn,True
+1976,flowers102_3019,-1,30,daisy,daisy|pot|zucchini|hip|strawberry,True
+1977,flowers102_1042,-1,26,artichoke,artichoke|cardoon|daisy|bee|buckeye,True
+1978,flowers102_3725,-1,30,daisy,daisy|ant|cardoon|bee|artichoke,True
+1979,flowers102_1052,-1,26,cardoon,cardoon|artichoke|sea urchin|coral fungus|sea anemone,True
+1980,flowers102_1894,-1,19,picket fence,picket fence|daisy|bee|sulphur butterfly|chainlink fence,True
+1981,flowers102_4566,-1,30,daisy,daisy|yellow lady's slipper|pot|corn|ear,True
+1982,flowers102_2266,-1,30,daisy,daisy|ladybug|leaf beetle|ant|fly,True
+1983,flowers102_5784,-1,30,walking stick,walking stick|sulphur butterfly|green lizard|American chameleon|cricket,False
+1984,flowers102_4021,-1,30,pot,pot|cabbage butterfly|bee|zucchini|strawberry,True
+1985,flowers102_2127,-1,15,yellow lady's slipper,yellow lady's slipper|lemon|bell pepper|zucchini|pineapple,True
+1986,flowers102_2983,-1,30,hip,hip|daisy|hen-of-the-woods|pot|artichoke,True
+1987,flowers102_1828,-1,30,pot,pot|ant|harvestman|garden spider|walking stick,False
+1988,flowers102_783,-1,26,daisy,daisy|bee|cabbage butterfly|ant|fly,True
+1989,flowers102_5955,-1,19,cabbage butterfly,cabbage butterfly|sulphur butterfly|lycaenid|ringlet|long-horned beetle,True
+1990,flowers102_5388,-1,19,pot,pot|zucchini|head cabbage|picket fence|daisy,True
+1991,flowers102_3269,-1,19,sulphur butterfly,sulphur butterfly|yellow lady's slipper|bell pepper|bee|spaghetti squash,True
+1992,flowers102_3498,-1,19,daisy,daisy|bee|sulphur butterfly|fly|weevil,True
+1993,flowers102_701,-1,19,ant,ant|bee|pot|leaf beetle|daisy,True
+1994,flowers102_6012,-1,19,pinwheel,pinwheel|pot|bee|daisy|grasshopper,True
+1995,flowers102_4977,-1,19,hip,hip|ant|chainlink fence|pot|bee,False
+1996,flowers102_1048,-1,30,artichoke,artichoke|cardoon|head cabbage|broccoli|cauliflower,True
+1997,flowers102_2932,-1,19,pot,pot|coral fungus|coral reef|hen-of-the-woods|cauliflower,True
+1998,flowers102_377,-1,30,bee,bee|ant|rapeseed|picket fence|pot,True
+1999,flowers102_357,-1,30,pot,pot|earthstar|hen-of-the-woods|coral fungus|slug,False

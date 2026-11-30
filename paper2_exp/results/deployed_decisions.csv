@@ -1,0 +1,1101 @@
+set,idx,disease,confidence,is_ood,energy_score,detected_object,view_used
+id_eval,3217,Soybean___healthy,100.0,False,4.69,head cabbage,Standard
+id_eval,7448,Grape___Black_rot,100.0,False,6.8,pot,Standard
+id_eval,2816,Not A Specialized Plant (Safety Fallback: bath towel),100.0,True,0.23,bath towel,Standard
+id_eval,6984,Tomato___Tomato_Yellow_Leaf_Curl_Virus,100.0,False,8.45,head cabbage,Standard
+id_eval,3710,Squash___Powdery_mildew,100.0,False,11.29,broccoli,Standard
+id_eval,8493,Apple___Black_rot,100.0,False,10.77,hair slide,Standard
+id_eval,868,Tomato___Tomato_Yellow_Leaf_Curl_Virus,100.0,False,3.56,pick,Standard
+id_eval,4099,Tomato___Bacterial_spot,100.0,False,8.77,head cabbage,Standard
+id_eval,4080,Orange___Haunglongbing_(Citrus_greening),100.0,False,1.55,sulphur butterfly,Standard
+id_eval,1322,Not A Specialized Plant (Safety Fallback: bath towel),100.0,True,6.82,bath towel,Standard
+id_eval,6942,Orange___Haunglongbing_(Citrus_greening),100.0,False,1.81,head cabbage,Standard
+id_eval,8514,Not A Specialized Plant (Safety Fallback: stole),100.0,True,13.36,stole,Standard
+id_eval,1034,Not A Specialized Plant (Safety Fallback: knot),100.0,True,6.69,knot,Standard
+id_eval,5125,Tomato___healthy,100.0,False,4.6,quill,Center-Zoom
+id_eval,1127,Tomato___Tomato_Yellow_Leaf_Curl_Virus,100.0,False,7.29,head cabbage,Standard
+id_eval,2984,Tomato___Target_Spot,100.0,False,11.18,broccoli,Standard
+id_eval,4103,Corn_(maize)___Common_rust_,100.0,False,10.85,flatworm,Standard
+id_eval,7508,Orange___Haunglongbing_(Citrus_greening),100.0,False,1.68,head cabbage,Standard
+id_eval,4560,Tomato___Tomato_Yellow_Leaf_Curl_Virus,100.0,False,5.8,tennis ball,Standard
+id_eval,453,Tomato___Tomato_Yellow_Leaf_Curl_Virus,100.0,False,4.3,coil,Standard
+id_eval,6209,Peach___Bacterial_spot,100.0,False,6.54,broccoli,Standard
+id_eval,7200,Tomato___Septoria_leaf_spot,100.0,False,8.49,broccoli,Standard
+id_eval,1244,Tomato___Target_Spot,100.0,False,18.82,broccoli,Standard
+id_eval,7463,Not A Specialized Plant (Safety Fallback: bonnet),100.0,True,8.39,bonnet,Standard
+id_eval,2638,Tomato___Target_Spot,100.0,False,13.01,head cabbage,Standard
+id_eval,2388,Not A Specialized Plant (Safety Fallback: bonnet),100.0,True,2.81,bonnet,Standard
+id_eval,1373,Orange___Haunglongbing_(Citrus_greening),100.0,False,3.47,cucumber,Standard
+id_eval,14,Grape___Black_rot,100.0,False,10.4,buckeye,Standard
+id_eval,4714,Blueberry___healthy,100.0,False,4.21,head cabbage,Standard
+id_eval,221,Not A Specialized Plant (Safety Fallback: bath towel),100.0,True,3.04,bath towel,Standard
+id_eval,2932,Tomato___Tomato_Yellow_Leaf_Curl_Virus,100.0,False,5.34,head cabbage,Standard
+id_eval,3833,"Pepper,_bell___healthy",100.0,False,2.45,sleeping bag,Standard
+id_eval,3909,Strawberry___healthy,100.0,False,9.22,cucumber,Standard
+id_eval,3777,Tomato___Late_blight,100.0,False,9.61,leafhopper,Standard
+id_eval,3961,Corn_(maize)___Northern_Leaf_Blight,100.0,False,1.27,African chameleon,Center-Zoom
+id_eval,4520,Tomato___Tomato_Yellow_Leaf_Curl_Virus,100.0,False,6.76,quill,Standard
+id_eval,7479,Apple___healthy,100.0,False,10.84,broccoli,Standard
+id_eval,6597,Not A Specialized Plant (Safety Fallback: poncho),100.0,True,6.01,poncho,Standard
+id_eval,3181,Tomato___Septoria_leaf_spot,100.0,False,9.8,African chameleon,Standard
+id_eval,2124,Tomato___Bacterial_spot,100.0,False,8.23,bonnet,Standard
+id_eval,866,Not A Specialized Plant (Safety Fallback: bath towel),100.0,True,20.92,bath towel,Standard
+id_eval,2201,Peach___Bacterial_spot,100.0,False,3.98,jigsaw puzzle,Standard
+id_eval,5507,Tomato___Target_Spot,100.0,False,11.61,frilled lizard,Standard
+id_eval,3892,Blueberry___healthy,100.0,False,4.71,head cabbage,Standard
+id_eval,8582,Soybean___healthy,100.0,False,5.08,bonnet,Standard
+id_eval,4085,Orange___Haunglongbing_(Citrus_greening),100.0,False,4.23,bell pepper,Standard
+id_eval,1746,Not A Specialized Plant (Safety Fallback: sulphur butterfly),100.0,True,3.06,sulphur butterfly,Standard
+id_eval,4617,Tomato___healthy,100.0,False,2.48,head cabbage,Standard
+id_eval,8671,"Pepper,_bell___healthy",100.0,False,3.28,head cabbage,Standard
+id_eval,5680,Tomato___Spider_mites Two-spotted_spider_mite,99.83,False,3.02,quill,Center-Zoom
+id_eval,6758,Tomato___Bacterial_spot,100.0,False,8.44,mitten,Standard
+id_eval,7429,Blueberry___healthy,100.0,False,4.33,head cabbage,Standard
+id_eval,594,Orange___Haunglongbing_(Citrus_greening),100.0,False,3.78,acorn squash,Standard
+id_eval,6583,Tomato___Tomato_Yellow_Leaf_Curl_Virus,100.0,False,8.45,head cabbage,Standard
+id_eval,1915,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,99.79,False,3.82,zucchini,Standard
+id_eval,4864,Corn_(maize)___healthy,100.0,False,7.11,yellow lady's slipper,Standard
+id_eval,4704,Orange___Haunglongbing_(Citrus_greening),100.0,False,3.08,head cabbage,Standard
+id_eval,1022,Orange___Haunglongbing_(Citrus_greening),100.0,False,3.5,acorn squash,Standard
+id_eval,4860,Orange___Haunglongbing_(Citrus_greening),100.0,False,3.3,bonnet,Standard
+id_eval,2029,Potato___healthy,100.0,False,4.44,head cabbage,Standard
+id_eval,1747,"Pepper,_bell___healthy",100.0,False,2.86,sleeping bag,Standard
+id_eval,5983,Tomato___Spider_mites Two-spotted_spider_mite,100.0,False,5.73,head cabbage,Standard
+id_eval,3165,Orange___Haunglongbing_(Citrus_greening),100.0,False,1.44,head cabbage,Standard
+id_eval,3279,Not A Specialized Plant (Safety Fallback: nematode),100.0,True,12.3,nematode,Standard
+id_eval,1721,Soybean___healthy,100.0,False,5.69,sundial,Standard
+id_eval,7249,Tomato___Tomato_Yellow_Leaf_Curl_Virus,100.0,False,5.67,head cabbage,Standard
+id_eval,4284,Grape___healthy,100.0,False,19.22,buckeye,Standard
+id_eval,1027,Strawberry___Leaf_scorch,100.0,False,4.69,chiton,Standard
+id_eval,1672,Corn_(maize)___Common_rust_,100.0,False,7.7,chiton,Standard
+id_eval,811,Not A Specialized Plant (Safety Fallback: wool),100.0,True,6.02,wool,Standard
+id_eval,5398,Not A Specialized Plant (Safety Fallback: bath towel),100.0,True,9.53,bath towel,Standard
+id_eval,8015,Tomato___Bacterial_spot,100.0,False,8.37,cauliflower,Standard
+id_eval,6745,Cherry_(including_sour)___healthy,100.0,False,6.64,head cabbage,Standard
+id_eval,7478,Tomato___Tomato_Yellow_Leaf_Curl_Virus,100.0,False,7.34,trilobite,Standard
+id_eval,304,Tomato___healthy,100.0,False,1.8,broccoli,Standard
+id_eval,2676,Raspberry___healthy,100.0,False,3.17,head cabbage,Standard
+id_eval,6564,Tomato___Late_blight,100.0,False,8.68,custard apple,Standard
+id_eval,5020,Soybean___healthy,100.0,False,4.67,bonnet,Standard
+id_eval,5623,Apple___healthy,100.0,False,9.06,quill,Standard
+id_eval,3761,Not A Specialized Plant (Safety Fallback: custard apple),100.0,True,29.96,custard apple,Standard
+id_eval,1536,Orange___Haunglongbing_(Citrus_greening),100.0,False,1.83,tennis ball,Standard
+id_eval,2697,Tomato___Tomato_Yellow_Leaf_Curl_Virus,100.0,False,6.51,head cabbage,Standard
+id_eval,6333,Tomato___Bacterial_spot,100.0,False,4.17,lacewing,Standard
+id_eval,5060,Orange___Haunglongbing_(Citrus_greening),100.0,False,2.6,bonnet,Standard
+id_eval,222,Not A Specialized Plant (Safety Fallback: pick),100.0,True,2.98,pick,Standard
+id_eval,2221,Apple___Cedar_apple_rust,100.0,False,2.86,umbrella,Standard
+id_eval,353,Strawberry___Leaf_scorch,100.0,False,4.54,head cabbage,Standard
+id_eval,3781,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,100.0,False,3.24,zucchini,Center-Zoom
+id_eval,2164,Tomato___Target_Spot,100.0,False,14.58,bonnet,Center-Zoom
+id_eval,2249,Tomato___Tomato_Yellow_Leaf_Curl_Virus,100.0,False,4.92,cucumber,Standard
+id_eval,4631,Tomato___Target_Spot,100.0,False,14.37,head cabbage,Standard
+id_eval,3916,Grape___Esca_(Black_Measles),100.0,False,8.73,conch,Standard
+id_eval,7656,"Pepper,_bell___Bacterial_spot",100.0,False,13.93,custard apple,Standard
+id_eval,5810,Squash___Powdery_mildew,100.0,False,12.15,leafhopper,Standard
+id_eval,8648,Tomato___healthy,100.0,False,2.86,leafhopper,Standard
+id_eval,7733,Potato___Late_blight,100.0,False,13.84,head cabbage,Standard
+id_eval,3269,Corn_(maize)___healthy,100.0,False,1.35,tree frog,Standard
+id_eval,5377,Blueberry___healthy,100.0,False,2.78,leafhopper,Standard
+id_eval,2373,Cherry_(including_sour)___Powdery_mildew,100.0,False,17.32,bonnet,Standard
+id_eval,7801,Tomato___Early_blight,100.0,False,8.66,sock,Center-Zoom
+id_eval,5141,Not A Specialized Plant (Safety Fallback: bath towel),100.0,True,7.43,bath towel,Standard
+id_eval,2570,Orange___Haunglongbing_(Citrus_greening),100.0,False,1.4,pick,Standard
+id_eval,3026,Not A Specialized Plant (Safety Fallback: wool),100.0,True,6.54,wool,Center-Zoom
+id_eval,212,Grape___Black_rot,100.0,False,8.88,strawberry,Standard
+id_eval,6975,Grape___Black_rot,100.0,False,10.65,pot,Standard
+id_eval,3767,Tomato___Tomato_Yellow_Leaf_Curl_Virus,100.0,False,5.54,head cabbage,Standard
+id_eval,1046,Tomato___Bacterial_spot,100.0,False,5.85,mitten,Standard
+id_eval,5499,Raspberry___healthy,100.0,False,3.7,broccoli,Standard
+id_eval,4412,Not A Specialized Plant (Safety Fallback: umbrella),100.0,True,4.65,umbrella,Standard
+id_eval,5074,Blueberry___healthy,100.0,False,6.25,head cabbage,Standard
+id_eval,5266,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),100.0,False,12.55,custard apple,Standard
+id_eval,6057,"Pepper,_bell___Bacterial_spot",100.0,False,12.18,custard apple,Standard
+id_eval,1421,Corn_(maize)___Northern_Leaf_Blight,100.0,False,1.51,pitcher,Center-Zoom
+id_eval,5520,Strawberry___healthy,100.0,False,8.71,bonnet,Center-Zoom
+id_eval,8136,Blueberry___healthy,100.0,False,2.83,head cabbage,Standard
+id_eval,2549,Strawberry___Leaf_scorch,100.0,False,3.81,custard apple,Standard
+id_eval,856,Not A Specialized Plant (Safety Fallback: mitten),100.0,True,10.99,mitten,Standard
+id_eval,5362,Not A Specialized Plant (Safety Fallback: bath towel),100.0,True,7.0,bath towel,Standard
+id_eval,4905,Tomato___Target_Spot,100.0,False,18.36,sleeping bag,Standard
+id_eval,8549,Not A Specialized Plant (Safety Fallback: wig),100.0,True,2.04,wig,Standard
+id_eval,3742,Corn_(maize)___healthy,100.0,False,1.81,racket,Standard
+id_eval,6529,Not A Specialized Plant (Safety Fallback: quill),100.0,True,4.03,quill,Standard
+id_eval,5606,Squash___Powdery_mildew,100.0,False,10.07,poncho,Standard
+id_eval,5549,Tomato___Leaf_Mold,100.0,False,11.29,African chameleon,Standard
+id_eval,4161,Soybean___healthy,100.0,False,8.03,bonnet,Standard
+id_eval,2404,Tomato___Leaf_Mold,100.0,False,10.38,African chameleon,Standard
+id_eval,4507,Apple___Cedar_apple_rust,100.0,False,6.98,African chameleon,Standard
+id_eval,4392,Apple___Apple_scab,100.0,False,20.9,head cabbage,Standard
+id_eval,3520,Cherry_(including_sour)___healthy,100.0,False,5.71,quill,Standard
+id_eval,5890,Tomato___Leaf_Mold,100.0,False,9.73,leafhopper,Standard
+id_eval,6023,Potato___Early_blight,100.0,False,2.3,custard apple,Standard
+id_eval,3055,"Pepper,_bell___Bacterial_spot",100.0,False,13.0,poncho,Standard
+id_eval,346,Grape___Black_rot,100.0,False,7.87,head cabbage,Standard
+id_eval,7075,Tomato___Tomato_Yellow_Leaf_Curl_Virus,100.0,False,3.86,bonnet,Standard
+id_eval,3301,Not A Specialized Plant (Safety Fallback: sulphur butterfly),100.0,True,6.25,sulphur butterfly,Standard
+id_eval,908,Not A Specialized Plant (Safety Fallback: African chameleon),100.0,True,18.94,African chameleon,Standard
+id_eval,7361,Orange___Haunglongbing_(Citrus_greening),100.0,False,3.78,head cabbage,Standard
+id_eval,2864,Tomato___Tomato_Yellow_Leaf_Curl_Virus,100.0,False,3.43,head cabbage,Standard
+id_eval,2473,Tomato___Tomato_Yellow_Leaf_Curl_Virus,100.0,False,6.96,knot,Standard
+id_eval,4877,Potato___Late_blight,99.72,False,9.52,vase,Standard
+id_eval,1794,Not A Specialized Plant (Safety Fallback: bonnet),100.0,True,25.24,bonnet,Standard
+id_eval,7065,Not A Specialized Plant (Safety Fallback: quill),100.0,True,3.58,quill,Standard
+id_eval,3535,Not A Specialized Plant (Safety Fallback: electric ray),100.0,True,10.91,electric ray,Standard
+id_eval,2251,Tomato___Tomato_Yellow_Leaf_Curl_Virus,100.0,False,5.09,bonnet,Standard
+id_eval,7612,Soybean___healthy,100.0,False,3.62,bath towel,Standard
+id_eval,6390,Tomato___Tomato_Yellow_Leaf_Curl_Virus,100.0,False,9.28,coil,Standard
+id_eval,4267,Soybean___healthy,100.0,False,3.47,head cabbage,Standard
+id_eval,3298,Not A Specialized Plant (Safety Fallback: parachute),100.0,True,1.44,parachute,Standard
+id_eval,4868,Tomato___healthy,100.0,False,2.1,head cabbage,Standard
+id_eval,23,Not A Specialized Plant (Safety Fallback: sulphur butterfly),100.0,True,9.27,sulphur butterfly,Standard
+id_eval,3889,Peach___Bacterial_spot,100.0,False,4.43,sulphur butterfly,Standard
+id_eval,318,Tomato___healthy,100.0,False,4.43,sulphur butterfly,Standard
+id_eval,1623,Orange___Haunglongbing_(Citrus_greening),100.0,False,3.35,acorn squash,Standard
+id_eval,5504,Tomato___Leaf_Mold,100.0,False,9.32,handkerchief,Standard
+id_eval,2318,Soybean___healthy,100.0,False,7.03,sleeping bag,Standard
+id_eval,2554,Soybean___healthy,100.0,False,4.81,bonnet,Standard
+id_eval,4215,Not A Specialized Plant (Safety Fallback: quill),100.0,True,0.33,quill,Standard
+id_eval,6075,Tomato___Spider_mites Two-spotted_spider_mite,100.0,False,6.21,cucumber,Center-Zoom
+id_eval,5873,Potato___Early_blight,100.0,False,4.19,bonnet,Standard
+id_eval,7764,Tomato___Late_blight,100.0,False,15.09,artichoke,Standard
+id_eval,93,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,100.0,False,8.4,cucumber,Standard
+id_eval,4205,Tomato___Tomato_Yellow_Leaf_Curl_Virus,100.0,False,5.22,head cabbage,Standard
+id_eval,1472,Tomato___Tomato_Yellow_Leaf_Curl_Virus,100.0,False,7.31,cucumber,Standard
+id_eval,3457,Soybean___healthy,100.0,False,4.64,sundial,Standard
+id_eval,6818,Peach___Bacterial_spot,100.0,False,5.21,sea cucumber,Standard
+id_eval,748,Potato___Early_blight,100.0,False,6.22,broccoli,Standard
+id_eval,3378,Squash___Powdery_mildew,100.0,False,16.26,broccoli,Standard
+id_eval,6993,Not A Specialized Plant (Safety Fallback: quill),100.0,True,9.13,quill,Standard
+id_eval,6623,Tomato___Tomato_Yellow_Leaf_Curl_Virus,100.0,False,3.86,head cabbage,Standard
+id_eval,6062,Tomato___Septoria_leaf_spot,100.0,False,13.32,tailed frog,Standard
+id_eval,3012,Tomato___Bacterial_spot,100.0,False,5.37,buckeye,Standard
+id_eval,5220,Not A Specialized Plant (Safety Fallback: Christmas stocking),100.0,True,18.77,Christmas stocking,Standard
+id_eval,6140,Tomato___Bacterial_spot,100.0,False,7.39,African chameleon,Standard
+id_eval,2874,Orange___Haunglongbing_(Citrus_greening),100.0,False,2.58,acorn squash,Standard
+id_eval,33,Tomato___Septoria_leaf_spot,100.0,False,8.72,strawberry,Standard
+id_eval,4339,Soybean___healthy,100.0,False,4.7,bonnet,Standard
+id_eval,5550,Orange___Haunglongbing_(Citrus_greening),100.0,False,1.83,sulphur butterfly,Standard
+id_eval,5226,Tomato___Spider_mites Two-spotted_spider_mite,100.0,False,5.28,head cabbage,Standard
+id_eval,6194,Tomato___Late_blight,100.0,False,13.77,cauliflower,Standard
+id_eval,2177,Not A Specialized Plant (Safety Fallback: handkerchief),100.0,True,16.78,handkerchief,Standard
+id_eval,6792,Tomato___Late_blight,100.0,False,9.71,African chameleon,Standard
+id_eval,828,Tomato___Tomato_Yellow_Leaf_Curl_Virus,100.0,False,6.55,head cabbage,Standard
+id_eval,4638,Tomato___Early_blight,100.0,False,8.25,pot,Center-Zoom
+id_eval,6751,Tomato___Bacterial_spot,100.0,False,5.79,head cabbage,Standard
+id_eval,88,Not A Specialized Plant (Safety Fallback: bonnet),100.0,True,2.84,bonnet,Standard
+id_eval,5743,Orange___Haunglongbing_(Citrus_greening),100.0,False,3.21,cucumber,Standard
+id_eval,1543,Tomato___Spider_mites Two-spotted_spider_mite,100.0,False,4.71,tree frog,Standard
+id_eval,8229,Blueberry___healthy,100.0,False,3.86,head cabbage,Standard
+id_eval,4418,Strawberry___healthy,100.0,False,14.46,head cabbage,Standard
+id_eval,6825,Potato___Early_blight,100.0,False,2.51,lacewing,Standard
+id_eval,3014,Not A Specialized Plant (Safety Fallback: bath towel),100.0,True,6.32,bath towel,Standard
+id_eval,5663,Potato___Early_blight,100.0,False,2.31,custard apple,Standard
+id_eval,1545,Tomato___Tomato_Yellow_Leaf_Curl_Virus,100.0,False,4.93,head cabbage,Standard
+id_eval,3362,Tomato___Tomato_Yellow_Leaf_Curl_Virus,100.0,False,7.25,head cabbage,Standard
+id_eval,487,Soybean___healthy,100.0,False,9.71,bath towel,Standard
+id_eval,2641,Not A Specialized Plant (Safety Fallback: handkerchief),100.0,True,9.82,handkerchief,Standard
+id_eval,4779,Tomato___Tomato_Yellow_Leaf_Curl_Virus,100.0,False,7.86,knot,Standard
+id_eval,1383,Cherry_(including_sour)___healthy,100.0,False,6.24,broccoli,Standard
+id_eval,6701,Squash___Powdery_mildew,100.0,False,9.21,broccoli,Standard
+id_eval,8181,Tomato___Tomato_Yellow_Leaf_Curl_Virus,100.0,False,6.19,handkerchief,Standard
+id_eval,2439,Tomato___Septoria_leaf_spot,100.0,False,9.34,African chameleon,Standard
+id_eval,5261,Tomato___healthy,100.0,False,2.32,broccoli,Standard
+id_eval,4309,Soybean___healthy,100.0,False,6.59,acorn squash,Standard
+id_eval,8017,Tomato___Tomato_Yellow_Leaf_Curl_Virus,100.0,False,6.45,head cabbage,Standard
+id_eval,7395,Apple___Apple_scab,100.0,False,18.39,grasshopper,Standard
+id_eval,601,Soybean___healthy,100.0,False,4.24,bath towel,Standard
+id_eval,7046,Tomato___Tomato_Yellow_Leaf_Curl_Virus,100.0,False,3.54,head cabbage,Standard
+id_eval,2751,Not A Specialized Plant (Safety Fallback: quill),100.0,True,8.5,quill,Standard
+id_eval,6291,Orange___Haunglongbing_(Citrus_greening),100.0,False,2.09,head cabbage,Standard
+id_eval,4907,Not A Specialized Plant (Safety Fallback: bath towel),100.0,True,8.28,bath towel,Standard
+id_eval,4140,Not A Specialized Plant (Safety Fallback: bonnet),99.92,True,4.26,bonnet,Standard
+id_eval,2692,Tomato___Tomato_Yellow_Leaf_Curl_Virus,100.0,False,4.97,head cabbage,Standard
+id_eval,8415,Potato___Early_blight,100.0,False,2.91,artichoke,Standard
+id_eval,1870,Tomato___Tomato_mosaic_virus,100.0,False,3.84,African chameleon,Standard
+id_eval,4995,Not A Specialized Plant (Safety Fallback: conch),100.0,True,10.19,conch,Standard
+id_eval,3346,Tomato___Spider_mites Two-spotted_spider_mite,100.0,False,5.29,head cabbage,Standard
+id_eval,6719,Not A Specialized Plant (Safety Fallback: Scotch terrier),100.0,True,6.3,Scotch terrier,Standard
+id_eval,3625,Orange___Haunglongbing_(Citrus_greening),100.0,False,2.48,cucumber,Standard
+id_eval,1568,Soybean___healthy,100.0,False,6.67,bonnet,Standard
+id_eval,7072,Not A Specialized Plant (Safety Fallback: handkerchief),100.0,True,8.39,handkerchief,Standard
+id_eval,1626,Orange___Haunglongbing_(Citrus_greening),100.0,False,3.41,acorn squash,Standard
+id_eval,4122,Tomato___Early_blight,100.0,False,12.11,head cabbage,Standard
+id_eval,2374,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,100.0,False,3.95,handkerchief,Standard
+id_eval,742,Apple___Apple_scab,100.0,False,17.28,head cabbage,Center-Zoom
+id_eval,5103,Potato___Late_blight,100.0,False,17.74,shower cap,Standard
+id_eval,239,Strawberry___healthy,100.0,False,9.69,head cabbage,Standard
+id_eval,17,Orange___Haunglongbing_(Citrus_greening),100.0,False,1.86,pick,Standard
+id_eval,1139,Tomato___Tomato_Yellow_Leaf_Curl_Virus,100.0,False,7.52,head cabbage,Standard
+id_eval,511,Not A Specialized Plant (Safety Fallback: poncho),100.0,True,6.52,poncho,Standard
+id_eval,8202,Tomato___Leaf_Mold,100.0,False,6.22,lacewing,Center-Zoom
+id_eval,6868,Peach___Bacterial_spot,100.0,False,4.39,lacewing,Standard
+id_eval,6270,Raspberry___healthy,100.0,False,3.69,sea urchin,Standard
+id_eval,1176,Tomato___Tomato_Yellow_Leaf_Curl_Virus,100.0,False,6.4,African chameleon,Standard
+id_eval,8426,Not A Specialized Plant (Safety Fallback: handkerchief),100.0,True,3.28,handkerchief,Standard
+id_eval,8067,Tomato___Septoria_leaf_spot,100.0,False,9.88,African chameleon,Standard
+id_eval,6653,Tomato___Tomato_Yellow_Leaf_Curl_Virus,100.0,False,6.38,head cabbage,Standard
+id_eval,1068,Orange___Haunglongbing_(Citrus_greening),100.0,False,3.5,quill,Standard
+id_eval,3296,Tomato___Spider_mites Two-spotted_spider_mite,100.0,False,9.81,head cabbage,Standard
+id_eval,5632,Tomato___Late_blight,100.0,False,12.91,tree frog,Standard
+id_eval,5500,Tomato___Leaf_Mold,100.0,False,9.95,bonnet,Standard
+id_eval,2321,Tomato___Tomato_Yellow_Leaf_Curl_Virus,100.0,False,3.83,head cabbage,Standard
+id_eval,2706,Tomato___Target_Spot,99.01,False,7.46,broccoli,Center-Zoom
+id_eval,1282,Potato___Late_blight,100.0,False,17.86,bath towel,Standard
+id_eval,3105,Tomato___Tomato_Yellow_Leaf_Curl_Virus,100.0,False,5.23,head cabbage,Standard
+id_eval,8108,Orange___Haunglongbing_(Citrus_greening),100.0,False,2.39,cucumber,Standard
+id_eval,8586,Grape___Black_rot,100.0,False,14.59,head cabbage,Standard
+id_eval,7615,Squash___Powdery_mildew,100.0,False,13.97,broccoli,Standard
+id_eval,1817,Tomato___healthy,100.0,False,3.71,apron,Standard
+id_eval,5770,Apple___Apple_scab,100.0,False,15.73,pot,Standard
+id_eval,5502,Tomato___Spider_mites Two-spotted_spider_mite,100.0,False,4.33,bonnet,Center-Zoom
+id_eval,5303,Not A Specialized Plant (Safety Fallback: stingray),100.0,True,4.52,stingray,Standard
+id_eval,1732,Tomato___healthy,100.0,False,2.61,head cabbage,Center-Zoom
+id_eval,1783,Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot,99.98,False,0.78,sock,Center-Zoom
+id_eval,8009,"Pepper,_bell___Bacterial_spot",100.0,False,9.9,bell pepper,Standard
+id_eval,509,Tomato___Tomato_Yellow_Leaf_Curl_Virus,100.0,False,5.46,African chameleon,Standard
+id_eval,5831,Not A Specialized Plant (Safety Fallback: bath towel),100.0,True,6.38,bath towel,Standard
+id_eval,4870,Cherry_(including_sour)___Powdery_mildew,100.0,False,20.32,hook,Standard
+id_eval,2485,Grape___Esca_(Black_Measles),100.0,False,10.0,head cabbage,Standard
+id_eval,6310,Not A Specialized Plant (Safety Fallback: parachute),100.0,True,6.79,parachute,Standard
+id_eval,7191,Soybean___healthy,100.0,False,7.73,bath towel,Standard
+id_eval,8122,Squash___Powdery_mildew,100.0,False,9.55,broccoli,Standard
+id_eval,6045,Not A Specialized Plant (Safety Fallback: apron),100.0,True,3.88,apron,Standard
+id_eval,2825,Tomato___Spider_mites Two-spotted_spider_mite,100.0,False,5.16,head cabbage,Standard
+id_eval,736,Tomato___Late_blight,100.0,False,7.03,head cabbage,Center-Zoom
+id_eval,1233,Tomato___Septoria_leaf_spot,100.0,False,8.37,African chameleon,Center-Zoom
+id_eval,2465,Squash___Powdery_mildew,100.0,False,9.51,broccoli,Standard
+id_eval,2456,Tomato___healthy,100.0,False,3.36,head cabbage,Standard
+id_eval,766,Tomato___Tomato_mosaic_virus,100.0,False,1.64,African chameleon,Standard
+id_eval,604,Tomato___Target_Spot,100.0,False,9.7,head cabbage,Standard
+id_eval,1078,Not A Specialized Plant (Safety Fallback: bonnet),100.0,True,4.5,bonnet,Standard
+id_eval,7370,Soybean___healthy,100.0,False,3.05,sleeping bag,Standard
+id_eval,1877,Tomato___Tomato_Yellow_Leaf_Curl_Virus,100.0,False,5.9,head cabbage,Standard
+id_eval,3149,Apple___healthy,100.0,False,6.84,broccoli,Standard
+id_eval,1867,Apple___healthy,100.0,False,12.35,broccoli,Standard
+id_eval,5412,Orange___Haunglongbing_(Citrus_greening),100.0,False,2.15,cucumber,Standard
+id_eval,675,Squash___Powdery_mildew,100.0,False,9.4,broccoli,Standard
+id_eval,8117,Not A Specialized Plant (Safety Fallback: bath towel),100.0,True,11.37,bath towel,Standard
+id_eval,2173,Not A Specialized Plant (Safety Fallback: bonnet),100.0,True,3.01,bonnet,Standard
+id_eval,3992,Tomato___Septoria_leaf_spot,100.0,False,8.53,conch,Standard
+id_eval,1197,Tomato___Late_blight,100.0,False,10.72,necklace,Standard
+id_eval,4640,Tomato___Tomato_Yellow_Leaf_Curl_Virus,100.0,False,6.32,head cabbage,Standard
+id_eval,7212,Blueberry___healthy,100.0,False,3.0,head cabbage,Standard
+id_eval,7542,Potato___Late_blight,100.0,False,19.65,head cabbage,Standard
+id_eval,5930,Not A Specialized Plant (Safety Fallback: bath towel),100.0,True,4.8,bath towel,Standard
+id_eval,3023,Squash___Powdery_mildew,100.0,False,12.4,broccoli,Standard
+id_eval,3844,Peach___Bacterial_spot,100.0,False,5.76,American chameleon,Standard
+id_eval,185,Tomato___Bacterial_spot,100.0,False,5.5,head cabbage,Standard
+id_eval,6046,Not A Specialized Plant (Safety Fallback: quill),100.0,True,6.88,quill,Standard
+id_eval,7273,Grape___Black_rot,100.0,False,3.64,head cabbage,Standard
+id_eval,4091,Not A Specialized Plant (Safety Fallback: hair slide),100.0,True,4.14,hair slide,Standard
+id_eval,8023,Soybean___healthy,100.0,False,4.74,bath towel,Standard
+id_eval,5818,Tomato___Leaf_Mold,100.0,False,5.45,cucumber,Center-Zoom
+id_eval,7522,Tomato___Septoria_leaf_spot,100.0,False,8.83,African chameleon,Standard
+id_eval,1981,Not A Specialized Plant (Safety Fallback: velvet),100.0,True,1.48,velvet,Standard
+id_eval,7383,Strawberry___Leaf_scorch,100.0,False,4.85,buckeye,Standard
+id_eval,5769,Apple___Black_rot,100.0,False,10.08,broccoli,Standard
+id_eval,2859,Tomato___Septoria_leaf_spot,100.0,False,9.54,custard apple,Standard
+id_eval,3969,Potato___Late_blight,100.0,False,16.21,head cabbage,Center-Zoom
+id_eval,8001,Strawberry___Leaf_scorch,100.0,False,7.29,jigsaw puzzle,Standard
+id_eval,7481,Tomato___healthy,100.0,False,1.71,broccoli,Standard
+id_eval,315,Strawberry___Leaf_scorch,100.0,False,4.51,chiton,Standard
+id_eval,3656,Potato___Late_blight,100.0,False,22.36,head cabbage,Standard
+id_eval,6634,Not A Specialized Plant (Safety Fallback: banded gecko),100.0,True,12.45,banded gecko,Standard
+id_eval,3803,Tomato___Spider_mites Two-spotted_spider_mite,100.0,False,4.72,bonnet,Standard
+id_eval,1328,Tomato___Early_blight,100.0,False,10.42,bath towel,Center-Zoom
+id_eval,2611,Corn_(maize)___Common_rust_,100.0,False,12.28,conch,Standard
+id_eval,8253,Apple___Black_rot,100.0,False,11.81,walking stick,Standard
+id_eval,2987,Not A Specialized Plant (Safety Fallback: sleeping bag),100.0,True,7.92,sleeping bag,Standard
+id_eval,1740,Tomato___Early_blight,100.0,False,11.81,African chameleon,Standard
+id_eval,1730,Apple___healthy,100.0,False,9.65,mitten,Standard
+id_eval,8488,Tomato___Bacterial_spot,100.0,False,6.64,sleeping bag,Standard
+id_eval,245,"Pepper,_bell___Bacterial_spot",100.0,False,10.15,bell pepper,Standard
+id_eval,5944,Peach___Bacterial_spot,100.0,False,4.69,tree frog,Standard
+id_eval,6126,Tomato___Bacterial_spot,100.0,False,5.72,African chameleon,Standard
+id_eval,4956,Orange___Haunglongbing_(Citrus_greening),100.0,False,1.99,acorn squash,Standard
+id_eval,567,Grape___Black_rot,100.0,False,4.26,pot,Standard
+id_eval,360,Not A Specialized Plant (Safety Fallback: bath towel),100.0,True,1.62,bath towel,Standard
+id_eval,4626,Tomato___Late_blight,100.0,False,7.8,pot,Standard
+id_eval,8231,Tomato___Septoria_leaf_spot,100.0,False,11.08,African chameleon,Standard
+id_eval,1452,Tomato___Early_blight,100.0,False,12.13,cucumber,Standard
+id_eval,5763,Corn_(maize)___Common_rust_,100.0,False,8.58,custard apple,Standard
+id_eval,3399,Orange___Haunglongbing_(Citrus_greening),100.0,False,3.0,acorn squash,Standard
+id_eval,4782,Tomato___Tomato_Yellow_Leaf_Curl_Virus,100.0,False,4.61,knot,Standard
+id_eval,6492,Not A Specialized Plant (Safety Fallback: walking stick),99.86,True,2.89,walking stick,Standard
+id_eval,6192,Strawberry___Leaf_scorch,100.0,False,6.75,head cabbage,Standard
+id_eval,733,Not A Specialized Plant (Safety Fallback: bonnet),100.0,True,3.8,bonnet,Standard
+id_eval,7080,Not A Specialized Plant (Safety Fallback: quill),100.0,True,13.0,quill,Standard
+id_eval,668,Soybean___healthy,100.0,False,4.64,bath towel,Standard
+id_eval,5931,Orange___Haunglongbing_(Citrus_greening),100.0,False,3.2,acorn squash,Standard
+id_eval,1055,Not A Specialized Plant (Safety Fallback: African chameleon),100.0,True,8.62,African chameleon,Standard
+id_eval,2945,Not A Specialized Plant (Safety Fallback: crutch),100.0,True,-0.11,crutch,Standard
+id_eval,6460,Strawberry___Leaf_scorch,100.0,False,4.61,African chameleon,Standard
+id_eval,2865,Potato___healthy,97.36,False,8.53,broccoli,Standard
+id_eval,6631,Orange___Haunglongbing_(Citrus_greening),100.0,False,1.5,sulphur butterfly,Standard
+id_eval,5340,Not A Specialized Plant (Safety Fallback: lacewing),100.0,True,3.07,lacewing,Standard
+id_eval,233,Apple___healthy,100.0,False,9.0,quill,Standard
+id_eval,940,Corn_(maize)___healthy,100.0,False,4.3,zucchini,Standard
+id_eval,2605,Tomato___Target_Spot,100.0,False,7.81,broccoli,Center-Zoom
+id_eval,1429,Not A Specialized Plant (Safety Fallback: African chameleon),100.0,True,12.45,African chameleon,Standard
+id_eval,1741,Strawberry___Leaf_scorch,100.0,False,6.94,pot,Standard
+id_eval,5532,Not A Specialized Plant (Safety Fallback: bath towel),100.0,True,0.94,bath towel,Standard
+id_eval,429,Corn_(maize)___healthy,100.0,False,7.16,tree frog,Standard
+id_eval,4054,Grape___Esca_(Black_Measles),100.0,False,10.85,buckeye,Standard
+id_eval,4726,"Pepper,_bell___Bacterial_spot",100.0,False,14.34,head cabbage,Standard
+id_eval,7786,Orange___Haunglongbing_(Citrus_greening),100.0,False,0.86,sulphur butterfly,Standard
+id_eval,1017,Strawberry___healthy,100.0,False,11.32,head cabbage,Standard
+id_eval,1142,Blueberry___healthy,100.0,False,3.54,bath towel,Standard
+id_eval,7439,Orange___Haunglongbing_(Citrus_greening),100.0,False,4.53,cucumber,Standard
+id_eval,5840,Not A Specialized Plant (Safety Fallback: bath towel),100.0,True,6.27,bath towel,Standard
+id_eval,1195,Tomato___Tomato_Yellow_Leaf_Curl_Virus,100.0,False,6.38,mitten,Standard
+id_eval,19,Tomato___Septoria_leaf_spot,100.0,False,10.08,broccoli,Standard
+id_eval,1056,Tomato___Tomato_Yellow_Leaf_Curl_Virus,100.0,False,6.88,head cabbage,Standard
+id_eval,3125,Tomato___Septoria_leaf_spot,100.0,False,8.3,tailed frog,Standard
+id_eval,2227,Blueberry___healthy,100.0,False,2.35,head cabbage,Standard
+id_eval,319,Orange___Haunglongbing_(Citrus_greening),100.0,False,2.5,Granny Smith,Standard
+id_eval,3934,Strawberry___healthy,100.0,False,6.22,head cabbage,Standard
+id_eval,4567,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),100.0,False,10.5,guacamole,Standard
+id_eval,4010,Tomato___Late_blight,100.0,False,10.36,vine snake,Standard
+id_eval,8160,Grape___Esca_(Black_Measles),100.0,False,11.15,pot,Standard
+id_eval,6060,Apple___Cedar_apple_rust,100.0,False,9.0,head cabbage,Standard
+id_eval,5652,Tomato___Bacterial_spot,100.0,False,4.88,African chameleon,Standard
+id_eval,5674,Apple___Black_rot,100.0,False,8.57,African chameleon,Standard
+id_eval,1346,Squash___Powdery_mildew,100.0,False,10.56,broccoli,Standard
+id_eval,5577,"Pepper,_bell___healthy",100.0,False,2.54,walking stick,Standard
+id_eval,6536,Soybean___healthy,100.0,False,5.6,bonnet,Standard
+id_eval,664,Squash___Powdery_mildew,100.0,False,8.49,broccoli,Standard
+id_eval,4034,Grape___healthy,100.0,False,12.7,broccoli,Standard
+id_eval,8641,Tomato___Bacterial_spot,100.0,False,7.04,head cabbage,Standard
+id_eval,169,Blueberry___healthy,100.0,False,3.92,lacewing,Standard
+id_eval,4398,Not A Specialized Plant (Safety Fallback: African chameleon),100.0,True,6.11,African chameleon,Center-Zoom
+id_eval,6549,Peach___Bacterial_spot,100.0,False,7.32,sulphur butterfly,Standard
+id_eval,4842,Tomato___Tomato_Yellow_Leaf_Curl_Virus,100.0,False,6.66,head cabbage,Standard
+id_eval,7435,Corn_(maize)___Northern_Leaf_Blight,99.99,False,2.34,zucchini,Center-Zoom
+id_eval,1765,Peach___Bacterial_spot,100.0,False,5.61,leafhopper,Standard
+id_eval,1087,Peach___Bacterial_spot,100.0,False,5.77,diaper,Standard
+id_eval,8,Tomato___Leaf_Mold,100.0,False,6.78,conch,Standard
+id_eval,7092,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),100.0,False,12.7,buckeye,Standard
+id_eval,8230,Tomato___Tomato_Yellow_Leaf_Curl_Virus,100.0,False,6.42,head cabbage,Standard
+id_eval,5740,Tomato___Tomato_Yellow_Leaf_Curl_Virus,100.0,False,6.84,coil,Standard
+id_eval,7705,Not A Specialized Plant (Safety Fallback: sleeping bag),100.0,True,5.9,sleeping bag,Standard
+id_eval,5613,Soybean___healthy,100.0,False,4.42,lacewing,Standard
+id_eval,7799,Tomato___Tomato_Yellow_Leaf_Curl_Virus,100.0,False,6.16,head cabbage,Standard
+id_eval,5057,Orange___Haunglongbing_(Citrus_greening),100.0,False,3.4,acorn squash,Standard
+id_eval,2644,"Pepper,_bell___healthy",100.0,False,2.62,bath towel,Standard
+id_eval,6790,Not A Specialized Plant (Safety Fallback: poncho),100.0,True,7.62,poncho,Standard
+id_eval,7954,"Pepper,_bell___healthy",100.0,False,2.7,leafhopper,Standard
+id_eval,8158,Tomato___Spider_mites Two-spotted_spider_mite,100.0,False,5.11,head cabbage,Center-Zoom
+id_eval,3437,Orange___Haunglongbing_(Citrus_greening),100.0,False,2.4,head cabbage,Standard
+id_eval,8379,Not A Specialized Plant (Safety Fallback: ant),100.0,True,9.87,ant,Standard
+id_eval,789,Potato___Late_blight,100.0,False,14.5,broccoli,Standard
+id_eval,3121,Not A Specialized Plant (Safety Fallback: sock),99.99,True,1.03,sock,Center-Zoom
+id_eval,5441,Grape___Esca_(Black_Measles),100.0,False,7.43,pot,Standard
+id_eval,5396,Grape___Esca_(Black_Measles),100.0,False,14.6,head cabbage,Standard
+id_eval,4290,Tomato___Septoria_leaf_spot,100.0,False,8.17,head cabbage,Standard
+id_eval,3194,Orange___Haunglongbing_(Citrus_greening),100.0,False,2.09,head cabbage,Standard
+id_eval,5324,Not A Specialized Plant (Safety Fallback: sweatshirt),100.0,True,6.2,sweatshirt,Standard
+id_eval,1123,Not A Specialized Plant (Safety Fallback: stole),100.0,True,5.51,stole,Center-Zoom
+id_eval,8647,"Pepper,_bell___Bacterial_spot",100.0,False,10.23,head cabbage,Standard
+id_eval,7520,Not A Specialized Plant (Safety Fallback: knot),100.0,True,5.49,knot,Standard
+id_eval,3059,Tomato___Tomato_Yellow_Leaf_Curl_Virus,100.0,False,7.96,knot,Standard
+id_eval,1595,Tomato___Bacterial_spot,100.0,False,5.65,broccoli,Standard
+id_eval,6980,Apple___healthy,100.0,False,9.94,head cabbage,Standard
+id_eval,5553,Apple___healthy,100.0,False,9.48,head cabbage,Standard
+id_eval,1965,Strawberry___Leaf_scorch,100.0,False,5.4,custard apple,Standard
+id_eval,1090,Tomato___Tomato_Yellow_Leaf_Curl_Virus,100.0,False,7.4,tennis ball,Standard
+id_eval,7290,Orange___Haunglongbing_(Citrus_greening),100.0,False,2.47,bonnet,Standard
+id_eval,1193,Apple___Black_rot,100.0,False,8.07,African chameleon,Standard
+id_eval,8306,Apple___healthy,100.0,False,10.31,broccoli,Standard
+id_eval,4538,Not A Specialized Plant (Safety Fallback: bonnet),100.0,True,3.52,bonnet,Standard
+id_eval,2771,Tomato___Bacterial_spot,100.0,False,6.43,African chameleon,Standard
+id_eval,3413,Apple___healthy,100.0,False,15.26,quill,Standard
+id_eval,6163,Tomato___Target_Spot,100.0,False,11.96,broccoli,Standard
+id_eval,8615,Not A Specialized Plant (Safety Fallback: bath towel),100.0,True,6.11,bath towel,Standard
+id_eval,2664,Apple___healthy,100.0,False,12.45,quill,Standard
+id_eval,8128,Peach___Bacterial_spot,100.0,False,5.76,bath towel,Standard
+id_eval,4323,Tomato___Tomato_mosaic_virus,100.0,False,1.5,head cabbage,Standard
+id_eval,2943,Tomato___Early_blight,99.99,False,12.71,broccoli,Center-Zoom
+id_eval,4901,Not A Specialized Plant (Safety Fallback: bath towel),100.0,True,1.63,bath towel,Standard
+id_eval,7352,Orange___Haunglongbing_(Citrus_greening),100.0,False,4.81,bonnet,Standard
+id_eval,8673,Cherry_(including_sour)___healthy,100.0,False,5.48,leafhopper,Standard
+id_eval,758,Blueberry___healthy,100.0,False,3.6,lacewing,Standard
+id_eval,4048,"Pepper,_bell___Bacterial_spot",100.0,False,11.94,bonnet,Standard
+id_eval,7372,Orange___Haunglongbing_(Citrus_greening),100.0,False,4.14,cucumber,Standard
+id_eval,6671,Grape___Black_rot,100.0,False,8.71,buckeye,Standard
+id_eval,461,Corn_(maize)___healthy,100.0,False,5.13,tree frog,Standard
+id_eval,1608,Tomato___Early_blight,100.0,False,13.69,broccoli,Standard
+id_eval,4705,Not A Specialized Plant (Safety Fallback: quill),100.0,True,9.78,quill,Standard
+id_eval,4731,Peach___Bacterial_spot,100.0,False,6.46,bonnet,Center-Zoom
+id_eval,1219,Tomato___Tomato_Yellow_Leaf_Curl_Virus,100.0,False,5.13,head cabbage,Standard
+id_eval,4562,Not A Specialized Plant (Safety Fallback: sulphur butterfly),100.0,True,3.88,sulphur butterfly,Standard
+id_eval,6125,Orange___Haunglongbing_(Citrus_greening),100.0,False,1.75,parachute,Standard
+id_eval,99,Tomato___Bacterial_spot,100.0,False,7.65,head cabbage,Standard
+id_eval,3785,Not A Specialized Plant (Safety Fallback: stole),100.0,True,12.02,stole,Standard
+id_eval,2883,Orange___Haunglongbing_(Citrus_greening),100.0,False,1.33,bath towel,Standard
+id_eval,7394,Tomato___Target_Spot,100.0,False,15.83,broccoli,Standard
+id_eval,6974,Tomato___Tomato_Yellow_Leaf_Curl_Virus,100.0,False,3.12,head cabbage,Standard
+id_eval,4031,Tomato___Bacterial_spot,100.0,False,9.16,head cabbage,Standard
+id_eval,1149,Apple___healthy,100.0,False,9.14,bath towel,Standard
+id_eval,8631,Soybean___healthy,100.0,False,5.76,broccoli,Standard
+id_eval,5058,Tomato___Early_blight,100.0,False,8.94,broccoli,Standard
+id_eval,291,Not A Specialized Plant (Safety Fallback: goblet),100.0,True,3.76,goblet,Standard
+id_eval,5464,Not A Specialized Plant (Safety Fallback: knot),100.0,True,7.51,knot,Standard
+id_eval,1671,Tomato___Spider_mites Two-spotted_spider_mite,100.0,False,4.15,head cabbage,Standard
+id_eval,7873,Tomato___Spider_mites Two-spotted_spider_mite,100.0,False,5.87,head cabbage,Standard
+id_eval,7309,Not A Specialized Plant (Safety Fallback: sleeping bag),100.0,True,7.58,sleeping bag,Standard
+id_eval,496,Corn_(maize)___healthy,100.0,False,2.25,velvet,Standard
+id_eval,1295,Orange___Haunglongbing_(Citrus_greening),100.0,False,2.01,head cabbage,Standard
+id_eval,3646,Potato___Late_blight,100.0,False,19.5,head cabbage,Standard
+id_eval,7639,Not A Specialized Plant (Safety Fallback: sulphur butterfly),100.0,True,3.71,sulphur butterfly,Standard
+id_eval,8400,Tomato___Tomato_Yellow_Leaf_Curl_Virus,100.0,False,5.8,head cabbage,Standard
+id_eval,3127,Tomato___Bacterial_spot,100.0,False,7.47,conch,Standard
+id_eval,7893,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),100.0,False,11.83,artichoke,Standard
+id_eval,6137,Tomato___Bacterial_spot,100.0,False,5.93,tailed frog,Standard
+id_eval,7093,Tomato___Septoria_leaf_spot,100.0,False,9.5,African chameleon,Standard
+id_eval,2189,Not A Specialized Plant (Safety Fallback: mitten),100.0,True,7.42,mitten,Standard
+id_eval,2302,Apple___Black_rot,100.0,False,8.53,broccoli,Standard
+id_eval,538,Not A Specialized Plant (Safety Fallback: lacewing),100.0,True,28.18,lacewing,Standard
+id_eval,2022,Blueberry___healthy,100.0,False,3.38,pick,Standard
+id_eval,3773,Grape___Black_rot,100.0,False,6.84,strawberry,Standard
+id_eval,1075,Soybean___healthy,100.0,False,3.1,bath towel,Standard
+id_eval,7217,Soybean___healthy,100.0,False,3.32,bath towel,Standard
+id_eval,4664,Potato___Early_blight,100.0,False,2.03,tree frog,Standard
+id_eval,4848,Not A Specialized Plant (Safety Fallback: swab),100.0,True,4.55,swab,Standard
+id_eval,3891,"Pepper,_bell___Bacterial_spot",100.0,False,15.5,custard apple,Standard
+id_eval,2288,Strawberry___Leaf_scorch,100.0,False,7.15,tree frog,Standard
+id_eval,3704,Orange___Haunglongbing_(Citrus_greening),100.0,False,3.67,cucumber,Standard
+id_eval,7703,Blueberry___healthy,100.0,False,4.83,bath towel,Standard
+id_eval,3322,Tomato___Target_Spot,100.0,False,12.18,broccoli,Standard
+id_eval,8086,"Pepper,_bell___Bacterial_spot",100.0,False,14.85,bell pepper,Standard
+id_eval,7809,Not A Specialized Plant (Safety Fallback: bonnet),100.0,True,11.71,bonnet,Standard
+id_eval,3706,Tomato___Septoria_leaf_spot,100.0,False,14.4,African chameleon,Standard
+id_eval,7848,Not A Specialized Plant (Safety Fallback: pick),100.0,True,0.65,pick,Standard
+id_eval,2133,"Pepper,_bell___healthy",100.0,False,4.94,velvet,Standard
+id_eval,7732,Potato___Late_blight,100.0,False,19.93,bonnet,Standard
+id_eval,3404,Tomato___Tomato_Yellow_Leaf_Curl_Virus,100.0,False,5.48,trilobite,Standard
+id_eval,3805,Soybean___healthy,100.0,False,8.07,bath towel,Standard
+id_eval,7600,Squash___Powdery_mildew,100.0,False,13.2,broccoli,Standard
+id_eval,7313,Not A Specialized Plant (Safety Fallback: stole),100.0,True,3.66,stole,Standard
+id_eval,1803,Not A Specialized Plant (Safety Fallback: sleeping bag),100.0,True,6.02,sleeping bag,Standard
+id_eval,1691,Tomato___Target_Spot,100.0,False,15.5,broccoli,Standard
+id_eval,5687,Orange___Haunglongbing_(Citrus_greening),100.0,False,4.64,acorn squash,Standard
+id_eval,1323,Tomato___Septoria_leaf_spot,100.0,False,9.43,head cabbage,Center-Zoom
+id_eval,2829,Tomato___Spider_mites Two-spotted_spider_mite,100.0,False,5.92,head cabbage,Standard
+id_eval,8412,Tomato___Tomato_Yellow_Leaf_Curl_Virus,100.0,False,8.03,coil,Standard
+id_eval,2847,Soybean___healthy,100.0,False,4.69,bath towel,Standard
+id_eval,8249,Not A Specialized Plant (Safety Fallback: bonnet),100.0,True,7.13,bonnet,Standard
+id_eval,5076,Squash___Powdery_mildew,100.0,False,13.61,broccoli,Standard
+id_eval,3396,Not A Specialized Plant (Safety Fallback: lacewing),100.0,True,23.61,lacewing,Standard
+id_eval,1491,Not A Specialized Plant (Safety Fallback: quill),100.0,True,-1.15,quill,Standard
+id_eval,4240,Not A Specialized Plant (Safety Fallback: quill),100.0,True,5.46,quill,Standard
+id_eval,8621,Tomato___Late_blight,100.0,False,15.29,frilled lizard,Standard
+id_eval,5780,Tomato___healthy,100.0,False,2.99,head cabbage,Standard
+id_eval,3018,Tomato___Late_blight,100.0,False,13.45,leatherback turtle,Standard
+id_eval,3070,Soybean___healthy,100.0,False,6.22,bath towel,Standard
+id_eval,8167,Tomato___Target_Spot,100.0,False,14.74,broccoli,Standard
+id_eval,1330,Soybean___healthy,100.0,False,6.72,bath towel,Standard
+id_eval,7011,Tomato___Leaf_Mold,100.0,False,7.74,African chameleon,Standard
+id_eval,3745,Corn_(maize)___healthy,100.0,False,4.07,velvet,Standard
+id_eval,5650,Blueberry___healthy,100.0,False,6.82,head cabbage,Standard
+id_eval,6513,Not A Specialized Plant (Safety Fallback: bath towel),100.0,True,4.8,bath towel,Standard
+cifar100,1395,Not A Specialized Plant (Safety Fallback: fox squirrel),80.08,True,8.16,fox squirrel,Center-Zoom
+cifar100,382,Not A Specialized Plant (Safety Fallback: grey whale),40.7,True,6.85,grey whale,Center-Zoom
+cifar100,621,Not A Specialized Plant (Safety Fallback: milk can),59.21,True,5.04,milk can,Standard
+cifar100,107,Not A Specialized Plant (Safety Fallback: lotion),35.51,True,2.97,lotion,Standard
+cifar100,1226,Not A Specialized Plant (Safety Fallback: whiskey jug),16.51,True,3.3,whiskey jug,Center-Zoom
+cifar100,94,Not A Specialized Plant (Safety Fallback: worm fence),47.19,True,7.76,worm fence,Standard
+cifar100,4,Not A Specialized Plant (Safety Fallback: moving van),40.24,True,3.87,moving van,Standard
+cifar100,960,Not A Specialized Plant (Safety Fallback: langur),99.16,True,5.84,langur,Center-Zoom
+cifar100,870,Not A Specialized Plant (Safety Fallback: Windsor tie),45.51,True,5.42,Windsor tie,Center-Zoom
+cifar100,1471,Not A Specialized Plant (Safety Fallback: otterhound),85.81,True,6.56,otterhound,Center-Zoom
+cifar100,1887,Not A Specialized Plant (Safety Fallback: fox squirrel),84.74,True,8.05,fox squirrel,Center-Zoom
+cifar100,1380,Not A Specialized Plant (Safety Fallback: triceratops),31.73,True,6.42,triceratops,Center-Zoom
+cifar100,1507,Not A Specialized Plant (Safety Fallback: magnetic compass),30.81,True,4.81,magnetic compass,Center-Zoom
+cifar100,1577,Not A Specialized Plant (Safety Fallback: black grouse),22.25,True,5.63,black grouse,Center-Zoom
+cifar100,962,Not A Specialized Plant (Safety Fallback: Persian cat),91.16,True,5.3,Persian cat,Standard
+cifar100,1813,Not A Specialized Plant (Safety Fallback: entertainment center),16.58,True,2.13,entertainment center,Standard
+cifar100,189,Not A Specialized Plant (Safety Fallback: nipple),78.93,True,4.87,nipple,Standard
+cifar100,514,Not A Specialized Plant (Safety Fallback: komondor),17.55,True,6.44,komondor,Center-Zoom
+cifar100,484,Not A Specialized Plant (Safety Fallback: dugong),42.18,True,6.67,dugong,Center-Zoom
+cifar100,1525,Not A Specialized Plant (Safety Fallback: fox squirrel),77.29,True,10.6,fox squirrel,Center-Zoom
+cifar100,644,Not A Specialized Plant (Safety Fallback: plate rack),44.44,True,2.63,plate rack,Standard
+cifar100,760,Not A Specialized Plant (Safety Fallback: spatula),28.23,True,3.18,spatula,Standard
+cifar100,1081,Not A Specialized Plant (Safety Fallback: lion),98.06,True,5.8,lion,Standard
+cifar100,1268,Not A Specialized Plant (Safety Fallback: barometer),52.13,True,5.99,barometer,Center-Zoom
+cifar100,1615,Not A Specialized Plant (Safety Fallback: fox squirrel),39.84,True,4.79,fox squirrel,Center-Zoom
+cifar100,1567,Not A Specialized Plant (Safety Fallback: lion),62.21,True,7.47,lion,Standard
+cifar100,33,Not A Specialized Plant (Safety Fallback: polecat),98.79,True,6.12,polecat,Standard
+cifar100,373,Not A Specialized Plant (Safety Fallback: pedestal),31.88,True,3.81,pedestal,Center-Zoom
+cifar100,610,"Pepper,_bell___healthy",92.67,False,10.13,rock beauty,Center-Zoom
+cifar100,369,Not A Specialized Plant (Safety Fallback: thresher),86.84,True,6.1,thresher,Center-Zoom
+cifar100,793,Not A Specialized Plant (Safety Fallback: revolver),22.87,True,5.09,revolver,Standard
+cifar100,251,Not A Specialized Plant (Safety Fallback: platypus),94.98,True,6.19,platypus,Center-Zoom
+cifar100,1303,Not A Specialized Plant (Safety Fallback: indri),65.42,True,6.52,indri,Center-Zoom
+cifar100,96,Not A Specialized Plant (Safety Fallback: jinrikisha),94.37,True,5.59,jinrikisha,Standard
+cifar100,548,Not A Specialized Plant (Safety Fallback: whistle),73.72,True,4.92,whistle,Standard
+cifar100,726,Not A Specialized Plant (Safety Fallback: bearskin),20.99,True,4.47,bearskin,Center-Zoom
+cifar100,1571,Tomato___Late_blight,76.3,False,9.59,velvet,Standard
+cifar100,17,Not A Specialized Plant (Safety Fallback: moving van),99.01,True,5.01,moving van,Standard
+cifar100,1955,Tomato___Late_blight,93.26,False,13.92,rock beauty,Center-Zoom
+cifar100,1892,Not A Specialized Plant (Safety Fallback: grey whale),77.52,True,6.25,grey whale,Standard
+cifar100,335,Tomato___Early_blight,88.52,False,7.49,pinwheel,Center-Zoom
+cifar100,1578,Not A Specialized Plant (Safety Fallback: thresher),39.24,True,4.47,thresher,Center-Zoom
+cifar100,493,Not A Specialized Plant (Safety Fallback: fire screen),68.55,True,3.27,fire screen,Standard
+cifar100,532,Not A Specialized Plant (Safety Fallback: milk can),43.44,True,4.93,milk can,Center-Zoom
+cifar100,97,Not A Specialized Plant (Safety Fallback: rock beauty),51.54,True,8.32,rock beauty,Center-Zoom
+cifar100,1772,Not A Specialized Plant (Safety Fallback: hen-of-the-woods),39.82,True,6.49,hen-of-the-woods,Standard
+cifar100,340,Not A Specialized Plant (Safety Fallback: orangutan),35.03,True,5.92,orangutan,Standard
+cifar100,1352,Not A Specialized Plant (Safety Fallback: siamang),55.3,True,5.62,siamang,Center-Zoom
+cifar100,833,Not A Specialized Plant (Safety Fallback: chimpanzee),79.54,True,5.37,chimpanzee,Standard
+cifar100,744,Not A Specialized Plant (Safety Fallback: affenpinscher),51.3,True,5.55,affenpinscher,Standard
+cifar100,615,Not A Specialized Plant (Safety Fallback: rock python),94.12,True,6.19,rock python,Center-Zoom
+cifar100,1654,"Pepper,_bell___healthy",89.09,False,3.94,rock beauty,Center-Zoom
+cifar100,662,Not A Specialized Plant (Safety Fallback: eggnog),60.4,True,6.45,eggnog,Center-Zoom
+cifar100,863,Not A Specialized Plant (Safety Fallback: fox squirrel),82.3,True,5.25,fox squirrel,Center-Zoom
+cifar100,982,Not A Specialized Plant (Safety Fallback: EntleBucher),45.1,True,4.31,EntleBucher,Standard
+cifar100,422,Not A Specialized Plant (Safety Fallback: patas),51.66,True,6.43,patas,Center-Zoom
+cifar100,1466,Not A Specialized Plant (Safety Fallback: revolver),18.25,True,3.16,revolver,Standard
+cifar100,411,Not A Specialized Plant (Safety Fallback: eggnog),30.88,True,3.5,eggnog,Center-Zoom
+cifar100,862,Not A Specialized Plant (Safety Fallback: fox squirrel),62.95,True,4.97,fox squirrel,Center-Zoom
+cifar100,564,Not A Specialized Plant (Safety Fallback: hen-of-the-woods),81.25,True,7.09,hen-of-the-woods,Center-Zoom
+cifar100,211,Not A Specialized Plant (Safety Fallback: ice bear),65.24,True,4.38,ice bear,Standard
+cifar100,1456,Not A Specialized Plant (Safety Fallback: chiffonier),38.51,True,2.95,chiffonier,Standard
+cifar100,1446,Not A Specialized Plant (Safety Fallback: Windsor tie),25.66,True,4.15,Windsor tie,Center-Zoom
+cifar100,1652,Not A Specialized Plant (Safety Fallback: orangutan),63.54,True,4.99,orangutan,Center-Zoom
+cifar100,39,Tomato___Late_blight,98.92,False,5.74,wire-haired fox terrier,Center-Zoom
+cifar100,619,Not A Specialized Plant (Safety Fallback: fire screen),96.38,True,5.11,fire screen,Standard
+cifar100,1714,Not A Specialized Plant (Safety Fallback: magnetic compass),36.82,True,5.32,magnetic compass,Center-Zoom
+cifar100,490,Not A Specialized Plant (Safety Fallback: revolver),43.9,True,4.34,revolver,Standard
+cifar100,1583,Not A Specialized Plant (Safety Fallback: pirate),65.93,True,3.9,pirate,Standard
+cifar100,1644,Not A Specialized Plant (Safety Fallback: fox squirrel),91.14,True,5.46,fox squirrel,Standard
+cifar100,1111,Not A Specialized Plant (Safety Fallback: jacamar),43.98,True,4.28,jacamar,Standard
+cifar100,1198,Not A Specialized Plant (Safety Fallback: fox squirrel),36.45,True,5.88,fox squirrel,Standard
+cifar100,497,Not A Specialized Plant (Safety Fallback: face powder),95.97,True,6.01,face powder,Center-Zoom
+cifar100,1851,Not A Specialized Plant (Safety Fallback: tusker),89.11,True,7.81,tusker,Center-Zoom
+cifar100,1865,Not A Specialized Plant (Safety Fallback: Arabian camel),84.96,True,4.22,Arabian camel,Standard
+cifar100,1419,Not A Specialized Plant (Safety Fallback: grey fox),33.46,True,3.35,grey fox,Standard
+cifar100,1324,Not A Specialized Plant (Safety Fallback: red-breasted merganser),93.29,True,6.04,red-breasted merganser,Center-Zoom
+cifar100,723,Not A Specialized Plant (Safety Fallback: otterhound),75.78,True,8.77,otterhound,Standard
+cifar100,1286,Not A Specialized Plant (Safety Fallback: siamang),51.59,True,6.62,siamang,Center-Zoom
+cifar100,911,Not A Specialized Plant (Safety Fallback: whiskey jug),44.95,True,5.41,whiskey jug,Center-Zoom
+cifar100,262,Not A Specialized Plant (Safety Fallback: Windsor tie),36.25,True,2.52,Windsor tie,Center-Zoom
+cifar100,196,Not A Specialized Plant (Safety Fallback: fire screen),50.8,True,5.21,fire screen,Standard
+cifar100,1267,Not A Specialized Plant (Safety Fallback: dugong),33.16,True,6.11,dugong,Center-Zoom
+cifar100,685,Not A Specialized Plant (Safety Fallback: fox squirrel),13.08,True,4.9,fox squirrel,Center-Zoom
+cifar100,255,Not A Specialized Plant (Safety Fallback: Sealyham terrier),99.99,True,8.81,Sealyham terrier,Center-Zoom
+cifar100,1972,Not A Specialized Plant (Safety Fallback: moving van),90.36,True,3.24,moving van,Standard
+cifar100,311,Not A Specialized Plant (Safety Fallback: sidewinder),61.99,True,7.36,sidewinder,Standard
+cifar100,1859,Not A Specialized Plant (Safety Fallback: fox squirrel),52.73,True,8.79,fox squirrel,Center-Zoom
+cifar100,973,Not A Specialized Plant (Safety Fallback: whiskey jug),41.09,True,4.18,whiskey jug,Center-Zoom
+cifar100,1573,Not A Specialized Plant (Safety Fallback: dugong),25.58,True,4.87,dugong,Standard
+cifar100,1040,Not A Specialized Plant (Safety Fallback: komondor),80.25,True,5.97,komondor,Standard
+cifar100,1875,Not A Specialized Plant (Safety Fallback: fox squirrel),31.72,True,6.62,fox squirrel,Standard
+cifar100,1006,Not A Specialized Plant (Safety Fallback: rock beauty),51.21,True,5.67,rock beauty,Center-Zoom
+cifar100,1706,Not A Specialized Plant (Safety Fallback: EntleBucher),99.97,True,6.68,EntleBucher,Standard
+cifar100,811,Not A Specialized Plant (Safety Fallback: steel arch bridge),19.99,True,3.76,steel arch bridge,Center-Zoom
+cifar100,791,Not A Specialized Plant (Safety Fallback: worm fence),87.34,True,6.77,worm fence,Standard
+cifar100,1769,Not A Specialized Plant (Safety Fallback: yawl),73.67,True,5.03,yawl,Center-Zoom
+cifar100,883,Not A Specialized Plant (Safety Fallback: komondor),87.97,True,5.13,komondor,Standard
+cifar100,930,Not A Specialized Plant (Safety Fallback: thresher),55.24,True,7.19,thresher,Center-Zoom
+cifar100,116,Not A Specialized Plant (Safety Fallback: reel),20.76,True,2.19,reel,Center-Zoom
+cifar100,867,"Pepper,_bell___healthy",93.1,False,4.67,rock beauty,Standard
+cifar100,6,Not A Specialized Plant (Safety Fallback: fox squirrel),48.05,True,7.1,fox squirrel,Center-Zoom
+cifar100,677,Not A Specialized Plant (Safety Fallback: pedestal),24.48,True,3.31,pedestal,Center-Zoom
+cifar100,120,Not A Specialized Plant (Safety Fallback: fox squirrel),53.99,True,5.98,fox squirrel,Standard
+cifar100,1612,Not A Specialized Plant (Safety Fallback: velvet),49.54,True,6.36,velvet,Center-Zoom
+cifar100,1903,Not A Specialized Plant (Safety Fallback: polecat),74.22,True,4.99,polecat,Standard
+cifar100,460,Not A Specialized Plant (Safety Fallback: cardoon),22.21,True,6.85,cardoon,Standard
+cifar100,450,Not A Specialized Plant (Safety Fallback: clog),66.62,True,4.59,clog,Standard
+cifar100,1855,Not A Specialized Plant (Safety Fallback: fox squirrel),29.32,True,4.01,fox squirrel,Standard
+cifar100,1840,Not A Specialized Plant (Safety Fallback: dugong),86.92,True,8.02,dugong,Center-Zoom
+cifar100,1421,Tomato___Late_blight,90.54,False,5.37,fox squirrel,Center-Zoom
+cifar100,1317,Not A Specialized Plant (Safety Fallback: thresher),48.29,True,5.69,thresher,Center-Zoom
+cifar100,1836,Not A Specialized Plant (Safety Fallback: dugong),98.8,True,5.75,dugong,Standard
+cifar100,721,Not A Specialized Plant (Safety Fallback: red wolf),48.89,True,6.18,red wolf,Standard
+cifar100,1882,Not A Specialized Plant (Safety Fallback: lakeside),68.94,True,7.37,lakeside,Center-Zoom
+cifar100,1630,Tomato___Late_blight,77.15,False,6.85,rock python,Standard
+cifar100,315,Not A Specialized Plant (Safety Fallback: promontory),55.34,True,4.72,promontory,Standard
+cifar100,894,Not A Specialized Plant (Safety Fallback: platypus),92.94,True,5.0,platypus,Standard
+cifar100,1053,Not A Specialized Plant (Safety Fallback: amphibian),65.84,True,5.11,amphibian,Standard
+cifar100,173,Not A Specialized Plant (Safety Fallback: fox squirrel),85.25,True,6.41,fox squirrel,Center-Zoom
+cifar100,303,Not A Specialized Plant (Safety Fallback: pick),80.12,True,4.64,pick,Standard
+cifar100,1804,Not A Specialized Plant (Safety Fallback: red-breasted merganser),35.22,True,4.8,red-breasted merganser,Standard
+cifar100,1121,Not A Specialized Plant (Safety Fallback: nipple),24.32,True,5.06,nipple,Center-Zoom
+cifar100,1658,Strawberry___Leaf_scorch,94.52,False,8.66,daisy,Standard
+cifar100,1026,Not A Specialized Plant (Safety Fallback: affenpinscher),21.58,True,6.31,affenpinscher,Center-Zoom
+cifar100,590,Not A Specialized Plant (Safety Fallback: maraca),20.5,True,1.54,maraca,Standard
+cifar100,150,Not A Specialized Plant (Safety Fallback: planetarium),59.22,True,6.38,planetarium,Standard
+cifar100,357,Not A Specialized Plant (Safety Fallback: velvet),73.98,True,7.0,velvet,Center-Zoom
+cifar100,759,Not A Specialized Plant (Safety Fallback: ant),41.94,True,6.16,ant,Center-Zoom
+cifar100,571,Tomato___Late_blight,52.93,False,4.68,nipple,Center-Zoom
+cifar100,796,Not A Specialized Plant (Safety Fallback: milk can),39.1,True,5.54,milk can,Center-Zoom
+cifar100,479,Not A Specialized Plant (Safety Fallback: can opener),56.0,True,8.29,can opener,Standard
+cifar100,853,Tomato___Late_blight,54.45,False,9.8,lemon,Standard
+cifar100,952,Not A Specialized Plant (Safety Fallback: moving van),13.96,True,2.92,moving van,Standard
+cifar100,139,"Pepper,_bell___healthy",56.24,False,4.82,strawberry,Standard
+cifar100,1473,Not A Specialized Plant (Safety Fallback: timber wolf),19.52,True,4.61,timber wolf,Center-Zoom
+cifar100,487,Not A Specialized Plant (Safety Fallback: monastery),95.81,True,4.82,monastery,Standard
+cifar100,1752,Not A Specialized Plant (Safety Fallback: croquet ball),87.22,True,5.72,croquet ball,Center-Zoom
+cifar100,1551,Not A Specialized Plant (Safety Fallback: milk can),40.29,True,5.42,milk can,Standard
+cifar100,79,Not A Specialized Plant (Safety Fallback: Windsor tie),43.18,True,3.84,Windsor tie,Center-Zoom
+cifar100,1037,Not A Specialized Plant (Safety Fallback: African elephant),93.18,True,5.26,African elephant,Center-Zoom
+cifar100,439,Not A Specialized Plant (Safety Fallback: Indian elephant),48.69,True,5.51,Indian elephant,Standard
+cifar100,1741,"Pepper,_bell___healthy",99.49,False,5.16,rock beauty,Standard
+cifar100,1678,Not A Specialized Plant (Safety Fallback: killer whale),65.09,True,6.04,killer whale,Center-Zoom
+cifar100,170,Not A Specialized Plant (Safety Fallback: milk can),78.0,True,4.56,milk can,Center-Zoom
+cifar100,1201,Not A Specialized Plant (Safety Fallback: pedestal),71.36,True,2.83,pedestal,Standard
+cifar100,1581,Not A Specialized Plant (Safety Fallback: lotion),99.95,True,3.64,lotion,Center-Zoom
+cifar100,1725,Not A Specialized Plant (Safety Fallback: Windsor tie),26.59,True,3.8,Windsor tie,Center-Zoom
+cifar100,1930,Not A Specialized Plant (Safety Fallback: grey whale),90.3,True,6.35,grey whale,Center-Zoom
+cifar100,1218,Tomato___Late_blight,98.74,False,5.96,triceratops,Center-Zoom
+cifar100,423,Not A Specialized Plant (Safety Fallback: fox squirrel),96.19,True,6.86,fox squirrel,Standard
+cifar100,937,Not A Specialized Plant (Safety Fallback: dugong),83.07,True,9.53,dugong,Standard
+cifar100,1969,Not A Specialized Plant (Safety Fallback: fox squirrel),65.11,True,6.03,fox squirrel,Standard
+cifar100,562,Not A Specialized Plant (Safety Fallback: sandbar),72.1,True,6.02,sandbar,Center-Zoom
+cifar100,247,Not A Specialized Plant (Safety Fallback: patas),27.78,True,4.81,patas,Standard
+cifar100,184,Not A Specialized Plant (Safety Fallback: whiskey jug),17.59,True,3.25,whiskey jug,Standard
+cifar100,1918,Not A Specialized Plant (Safety Fallback: Petri dish),41.93,True,6.58,Petri dish,Center-Zoom
+cifar100,1413,Not A Specialized Plant (Safety Fallback: milk can),85.68,True,6.01,milk can,Center-Zoom
+cifar100,1481,Not A Specialized Plant (Safety Fallback: croquet ball),75.94,True,4.44,croquet ball,Center-Zoom
+cifar100,1314,Not A Specialized Plant (Safety Fallback: ocarina),55.91,True,3.87,ocarina,Standard
+cifar100,1702,Not A Specialized Plant (Safety Fallback: worm fence),35.12,True,6.89,worm fence,Center-Zoom
+cifar100,1012,Not A Specialized Plant (Safety Fallback: patas),31.38,True,3.39,patas,Center-Zoom
+cifar100,1753,Not A Specialized Plant (Safety Fallback: yawl),33.69,True,3.24,yawl,Center-Zoom
+cifar100,1143,Not A Specialized Plant (Safety Fallback: Mexican hairless),27.55,True,6.03,Mexican hairless,Center-Zoom
+cifar100,1522,Not A Specialized Plant (Safety Fallback: screen),99.7,True,5.8,screen,Center-Zoom
+cifar100,1190,Not A Specialized Plant (Safety Fallback: shoji),57.75,True,5.23,shoji,Standard
+cifar100,1107,Not A Specialized Plant (Safety Fallback: Petri dish),72.2,True,6.3,Petri dish,Standard
+cifar100,451,Not A Specialized Plant (Safety Fallback: coyote),30.2,True,5.73,coyote,Center-Zoom
+cifar100,525,Not A Specialized Plant (Safety Fallback: sidewinder),56.68,True,5.91,sidewinder,Standard
+cifar100,1950,Not A Specialized Plant (Safety Fallback: loupe),44.68,True,4.78,loupe,Center-Zoom
+cifar100,405,Not A Specialized Plant (Safety Fallback: Irish water spaniel),80.35,True,6.02,Irish water spaniel,Standard
+cifar100,219,Not A Specialized Plant (Safety Fallback: macaque),49.89,True,3.64,macaque,Center-Zoom
+cifar100,1797,Not A Specialized Plant (Safety Fallback: nipple),96.03,True,8.09,nipple,Center-Zoom
+cifar100,126,Not A Specialized Plant (Safety Fallback: bolo tie),93.49,True,4.02,bolo tie,Standard
+cifar100,426,Not A Specialized Plant (Safety Fallback: pirate),64.43,True,5.4,pirate,Standard
+cifar100,1730,Not A Specialized Plant (Safety Fallback: tick),39.19,True,2.65,tick,Center-Zoom
+cifar100,1360,Not A Specialized Plant (Safety Fallback: fox squirrel),56.89,True,7.33,fox squirrel,Standard
+cifar100,814,Not A Specialized Plant (Safety Fallback: leopard),63.06,True,7.33,leopard,Center-Zoom
+cifar100,1874,Not A Specialized Plant (Safety Fallback: whiskey jug),57.46,True,5.46,whiskey jug,Center-Zoom
+cifar100,1113,Not A Specialized Plant (Safety Fallback: Windsor tie),14.24,True,2.73,Windsor tie,Center-Zoom
+cifar100,885,Not A Specialized Plant (Safety Fallback: affenpinscher),95.89,True,4.86,affenpinscher,Center-Zoom
+cifar100,1988,Not A Specialized Plant (Safety Fallback: Japanese spaniel),40.17,True,5.55,Japanese spaniel,Standard
+cifar100,1378,Not A Specialized Plant (Safety Fallback: cockroach),39.01,True,4.61,cockroach,Standard
+cifar100,428,Not A Specialized Plant (Safety Fallback: safety pin),55.42,True,6.21,safety pin,Center-Zoom
+cifar100,606,Not A Specialized Plant (Safety Fallback: Dandie Dinmont),37.06,True,5.37,Dandie Dinmont,Center-Zoom
+cifar100,492,Not A Specialized Plant (Safety Fallback: spatula),21.99,True,3.3,spatula,Center-Zoom
+cifar100,434,Not A Specialized Plant (Safety Fallback: hartebeest),85.51,True,4.4,hartebeest,Center-Zoom
+cifar100,472,Not A Specialized Plant (Safety Fallback: nematode),47.28,True,4.47,nematode,Standard
+cifar100,739,Not A Specialized Plant (Safety Fallback: moving van),77.31,True,5.54,moving van,Standard
+cifar100,169,Not A Specialized Plant (Safety Fallback: fox squirrel),93.92,True,5.51,fox squirrel,Standard
+cifar100,1515,Not A Specialized Plant (Safety Fallback: thresher),87.99,True,5.9,thresher,Center-Zoom
+cifar100,31,Not A Specialized Plant (Safety Fallback: fox squirrel),85.71,True,6.06,fox squirrel,Standard
+cifar100,35,"Pepper,_bell___healthy",93.9,False,5.99,daisy,Center-Zoom
+cifar100,250,Not A Specialized Plant (Safety Fallback: face powder),65.96,True,2.87,face powder,Standard
+cifar100,68,Not A Specialized Plant (Safety Fallback: Japanese spaniel),92.92,True,6.34,Japanese spaniel,Center-Zoom
+cifar100,916,Not A Specialized Plant (Safety Fallback: Sussex spaniel),94.47,True,5.74,Sussex spaniel,Center-Zoom
+cifar100,1893,Not A Specialized Plant (Safety Fallback: fox squirrel),24.87,True,4.21,fox squirrel,Center-Zoom
+cifar100,675,Not A Specialized Plant (Safety Fallback: moving van),27.6,True,4.07,moving van,Standard
+cifar100,1502,Not A Specialized Plant (Safety Fallback: polecat),38.66,True,4.85,polecat,Standard
+cifar100,1076,Tomato___Late_blight,100.0,False,7.12,triceratops,Center-Zoom
+dtd,1204,Not A Specialized Plant (Safety Fallback: knot),64.8,True,6.0,knot,Standard
+dtd,452,Not A Specialized Plant (Safety Fallback: window screen),60.68,True,6.34,window screen,Center-Zoom
+dtd,123,Not A Specialized Plant (Safety Fallback: flatworm),63.31,True,6.16,flatworm,Center-Zoom
+dtd,401,Tomato___Late_blight,67.39,False,18.1,custard apple,Standard
+dtd,1268,Not A Specialized Plant (Safety Fallback: pencil box),41.53,True,6.13,pencil box,Standard
+dtd,327,"Pepper,_bell___healthy",83.69,False,7.61,coral fungus,Center-Zoom
+dtd,295,"Pepper,_bell___healthy",69.01,False,5.91,tench,Standard
+dtd,15,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),98.29,False,13.64,rapeseed,Standard
+dtd,1002,Not A Specialized Plant (Safety Fallback: chainlink fence),22.85,True,6.68,chainlink fence,Center-Zoom
+dtd,919,Not A Specialized Plant (Safety Fallback: mask),87.85,True,5.06,mask,Center-Zoom
+dtd,109,Not A Specialized Plant (Safety Fallback: Gila monster),43.77,True,10.29,Gila monster,Standard
+dtd,841,Not A Specialized Plant (Safety Fallback: French loaf),98.71,True,10.23,French loaf,Standard
+dtd,1222,Not A Specialized Plant (Safety Fallback: web site),99.21,True,5.35,web site,Center-Zoom
+dtd,816,Not A Specialized Plant (Safety Fallback: velvet),91.12,True,11.66,velvet,Center-Zoom
+dtd,1401,Not A Specialized Plant (Safety Fallback: stone wall),21.34,True,7.13,stone wall,Center-Zoom
+dtd,1802,Not A Specialized Plant (Safety Fallback: affenpinscher),34.91,True,4.61,affenpinscher,Standard
+dtd,213,Not A Specialized Plant (Safety Fallback: dishrag),50.13,True,8.25,dishrag,Standard
+dtd,102,Tomato___healthy,94.69,False,7.1,sandbar,Center-Zoom
+dtd,328,Not A Specialized Plant (Safety Fallback: window screen),28.33,True,6.01,window screen,Standard
+dtd,1820,"Pepper,_bell___healthy",63.82,False,4.18,digital clock,Standard
+dtd,368,Not A Specialized Plant (Safety Fallback: doormat),77.94,True,6.76,doormat,Center-Zoom
+dtd,182,Not A Specialized Plant (Safety Fallback: umbrella),55.64,True,8.93,umbrella,Standard
+dtd,1428,Not A Specialized Plant (Safety Fallback: doormat),31.83,True,6.14,doormat,Center-Zoom
+dtd,260,Not A Specialized Plant (Safety Fallback: shower curtain),84.81,True,5.34,shower curtain,Standard
+dtd,785,"Pepper,_bell___healthy",53.83,False,5.65,chain mail,Center-Zoom
+dtd,999,Not A Specialized Plant (Safety Fallback: bow),85.6,True,6.88,bow,Standard
+dtd,78,Not A Specialized Plant (Safety Fallback: dishrag),57.65,True,3.12,dishrag,Center-Zoom
+dtd,1570,Not A Specialized Plant (Safety Fallback: dishrag),19.24,True,6.34,dishrag,Center-Zoom
+dtd,435,"Pepper,_bell___healthy",62.75,False,7.93,cauliflower,Standard
+dtd,116,Not A Specialized Plant (Safety Fallback: chainlink fence),88.96,True,11.53,chainlink fence,Center-Zoom
+dtd,1659,Not A Specialized Plant (Safety Fallback: shower curtain),51.53,True,4.75,shower curtain,Standard
+dtd,717,Not A Specialized Plant (Safety Fallback: folding chair),46.11,True,4.6,folding chair,Standard
+dtd,1492,Not A Specialized Plant (Safety Fallback: peacock),31.57,True,4.75,peacock,Center-Zoom
+dtd,337,Not A Specialized Plant (Safety Fallback: window screen),57.76,True,4.94,window screen,Standard
+dtd,1462,Not A Specialized Plant (Safety Fallback: coffee mug),62.4,True,6.91,coffee mug,Standard
+dtd,1265,Not A Specialized Plant (Safety Fallback: spider web),67.35,True,7.76,spider web,Standard
+dtd,842,Not A Specialized Plant (Safety Fallback: bee eater),28.87,True,6.5,bee eater,Standard
+dtd,1810,Not A Specialized Plant (Safety Fallback: spider web),58.25,True,8.32,spider web,Standard
+dtd,1741,Not A Specialized Plant (Safety Fallback: honeycomb),92.26,True,5.49,honeycomb,Center-Zoom
+dtd,1632,Not A Specialized Plant (Safety Fallback: dishrag),46.65,True,6.38,dishrag,Standard
+dtd,764,Not A Specialized Plant (Safety Fallback: handkerchief),80.47,True,3.38,handkerchief,Standard
+dtd,1277,Not A Specialized Plant (Safety Fallback: bib),38.11,True,5.63,bib,Center-Zoom
+dtd,200,Not A Specialized Plant (Safety Fallback: honeycomb),32.79,True,11.62,honeycomb,Standard
+dtd,1089,Not A Specialized Plant (Safety Fallback: stole),35.38,True,6.77,stole,Center-Zoom
+dtd,1743,Not A Specialized Plant (Safety Fallback: waffle iron),44.11,True,11.51,waffle iron,Standard
+dtd,657,Tomato___Late_blight,58.97,False,8.06,bittern,Standard
+dtd,70,Not A Specialized Plant (Safety Fallback: doormat),87.27,True,4.35,doormat,Center-Zoom
+dtd,125,Not A Specialized Plant (Safety Fallback: pencil box),25.52,True,8.13,pencil box,Center-Zoom
+dtd,1527,Not A Specialized Plant (Safety Fallback: Windsor tie),62.18,True,6.32,Windsor tie,Center-Zoom
+dtd,1850,Corn_(maize)___healthy,94.6,False,6.37,car mirror,Center-Zoom
+dtd,874,Soybean___healthy,58.47,False,9.71,zucchini,Center-Zoom
+dtd,1078,Not A Specialized Plant (Safety Fallback: honeycomb),92.24,True,6.77,honeycomb,Standard
+dtd,350,Not A Specialized Plant (Safety Fallback: spindle),98.04,True,10.13,spindle,Standard
+dtd,1293,Not A Specialized Plant (Safety Fallback: brain coral),74.39,True,11.49,brain coral,Standard
+dtd,1452,Squash___Powdery_mildew,80.91,False,9.34,dough,Standard
+dtd,1690,Not A Specialized Plant (Safety Fallback: acoustic guitar),90.38,True,7.25,acoustic guitar,Center-Zoom
+dtd,1863,Not A Specialized Plant (Safety Fallback: quilt),50.49,True,6.65,quilt,Center-Zoom
+dtd,1077,Not A Specialized Plant (Safety Fallback: handkerchief),52.43,True,12.12,handkerchief,Standard
+dtd,1773,Not A Specialized Plant (Safety Fallback: bib),37.01,True,5.12,bib,Center-Zoom
+dtd,905,Not A Specialized Plant (Safety Fallback: envelope),71.64,True,5.3,envelope,Center-Zoom
+dtd,1670,Not A Specialized Plant (Safety Fallback: chain mail),61.1,True,8.17,chain mail,Standard
+dtd,1524,Not A Specialized Plant (Safety Fallback: theater curtain),59.17,True,4.93,theater curtain,Center-Zoom
+dtd,926,Not A Specialized Plant (Safety Fallback: shoji),21.83,True,4.66,shoji,Center-Zoom
+dtd,1533,Not A Specialized Plant (Safety Fallback: hermit crab),92.76,True,4.63,hermit crab,Standard
+dtd,687,Not A Specialized Plant (Safety Fallback: envelope),99.4,True,4.67,envelope,Center-Zoom
+dtd,1416,Not A Specialized Plant (Safety Fallback: wool),25.67,True,6.04,wool,Standard
+dtd,628,Not A Specialized Plant (Safety Fallback: hay),33.4,True,6.34,hay,Standard
+dtd,547,Not A Specialized Plant (Safety Fallback: coil),81.21,True,5.75,coil,Standard
+dtd,373,Not A Specialized Plant (Safety Fallback: pole),29.43,True,6.21,pole,Standard
+dtd,698,Not A Specialized Plant (Safety Fallback: honeycomb),69.5,True,4.9,honeycomb,Standard
+dtd,1577,Not A Specialized Plant (Safety Fallback: butcher shop),72.72,True,6.24,butcher shop,Standard
+dtd,1260,Not A Specialized Plant (Safety Fallback: flatworm),47.07,True,6.85,flatworm,Standard
+dtd,1534,Not A Specialized Plant (Safety Fallback: honeycomb),61.56,True,4.74,honeycomb,Standard
+dtd,644,Squash___Powdery_mildew,100.0,False,15.1,broccoli,Standard
+dtd,1219,Not A Specialized Plant (Safety Fallback: jigsaw puzzle),68.62,True,7.47,jigsaw puzzle,Standard
+dtd,461,Not A Specialized Plant (Safety Fallback: wool),89.86,True,7.44,wool,Standard
+dtd,1352,Not A Specialized Plant (Safety Fallback: dam),99.85,True,3.37,dam,Center-Zoom
+dtd,49,Not A Specialized Plant (Safety Fallback: manhole cover),77.09,True,6.77,manhole cover,Standard
+dtd,1294,Tomato___Late_blight,57.71,False,6.11,chocolate sauce,Center-Zoom
+dtd,16,"Pepper,_bell___healthy",98.61,False,6.4,honeycomb,Center-Zoom
+dtd,1132,Grape___Leaf_blight_(Isariopsis_Leaf_Spot),92.57,False,10.93,stone wall,Standard
+dtd,673,Not A Specialized Plant (Safety Fallback: space heater),76.11,True,4.5,space heater,Standard
+dtd,440,Soybean___healthy,66.47,False,3.3,nail,Standard
+dtd,1451,Not A Specialized Plant (Safety Fallback: seat belt),31.22,True,5.7,seat belt,Standard
+dtd,1393,Not A Specialized Plant (Safety Fallback: honeycomb),27.6,True,7.4,honeycomb,Center-Zoom
+dtd,1725,Not A Specialized Plant (Safety Fallback: shower curtain),76.67,True,5.62,shower curtain,Standard
+dtd,19,Not A Specialized Plant (Safety Fallback: cloak),42.01,True,4.74,cloak,Standard
+dtd,151,Not A Specialized Plant (Safety Fallback: African chameleon),36.8,True,7.52,African chameleon,Standard
+dtd,858,Not A Specialized Plant (Safety Fallback: dishrag),45.81,True,6.23,dishrag,Standard
+dtd,1532,Not A Specialized Plant (Safety Fallback: chainlink fence),89.01,True,12.84,chainlink fence,Standard
+dtd,555,Not A Specialized Plant (Safety Fallback: velvet),95.82,True,12.99,velvet,Center-Zoom
+dtd,1685,Not A Specialized Plant (Safety Fallback: tile roof),35.35,True,5.72,tile roof,Standard
+dtd,724,Not A Specialized Plant (Safety Fallback: honeycomb),50.28,True,8.48,honeycomb,Center-Zoom
+dtd,839,Not A Specialized Plant (Safety Fallback: hoopskirt),89.48,True,10.12,hoopskirt,Standard
+dtd,564,Not A Specialized Plant (Safety Fallback: tile roof),51.37,True,4.33,tile roof,Standard
+dtd,826,"Pepper,_bell___healthy",67.41,False,6.04,orange,Standard
+dtd,1306,Not A Specialized Plant (Safety Fallback: shower curtain),48.4,True,5.15,shower curtain,Center-Zoom
+dtd,289,Not A Specialized Plant (Safety Fallback: prayer rug),99.9,True,8.22,prayer rug,Center-Zoom
+dtd,129,Not A Specialized Plant (Safety Fallback: pedestal),53.91,True,4.33,pedestal,Center-Zoom
+dtd,1081,Not A Specialized Plant (Safety Fallback: potpie),95.9,True,11.27,potpie,Center-Zoom
+dtd,693,Not A Specialized Plant (Safety Fallback: shovel),98.61,True,4.49,shovel,Center-Zoom
+dtd,1830,Not A Specialized Plant (Safety Fallback: pillow),63.66,True,6.06,pillow,Center-Zoom
+dtd,371,Not A Specialized Plant (Safety Fallback: window screen),52.79,True,7.14,window screen,Center-Zoom
+dtd,394,Not A Specialized Plant (Safety Fallback: shower curtain),91.69,True,14.66,shower curtain,Center-Zoom
+dtd,1332,Not A Specialized Plant (Safety Fallback: strainer),25.69,True,4.6,strainer,Center-Zoom
+dtd,1152,Corn_(maize)___Northern_Leaf_Blight,85.37,False,5.58,hay,Standard
+dtd,1324,Not A Specialized Plant (Safety Fallback: handkerchief),76.94,True,6.31,handkerchief,Standard
+dtd,45,Not A Specialized Plant (Safety Fallback: mailbag),90.38,True,3.68,mailbag,Center-Zoom
+dtd,752,Tomato___Late_blight,89.95,False,4.9,leatherback turtle,Center-Zoom
+dtd,1299,Not A Specialized Plant (Safety Fallback: dishrag),98.02,True,5.41,dishrag,Center-Zoom
+dtd,499,Not A Specialized Plant (Safety Fallback: shower cap),65.74,True,12.35,shower cap,Standard
+dtd,743,Not A Specialized Plant (Safety Fallback: apiary),19.11,True,7.44,apiary,Center-Zoom
+dtd,935,Not A Specialized Plant (Safety Fallback: brain coral),39.18,True,7.95,brain coral,Standard
+dtd,1706,Not A Specialized Plant (Safety Fallback: thatch),54.51,True,5.33,thatch,Center-Zoom
+dtd,1518,Not A Specialized Plant (Safety Fallback: water bottle),18.72,True,6.42,water bottle,Center-Zoom
+dtd,405,Not A Specialized Plant (Safety Fallback: shopping basket),90.47,True,3.56,shopping basket,Standard
+dtd,880,Not A Specialized Plant (Safety Fallback: cliff dwelling),86.8,True,7.59,cliff dwelling,Standard
+dtd,714,Not A Specialized Plant (Safety Fallback: strawberry),24.67,True,8.61,strawberry,Standard
+dtd,1015,Not A Specialized Plant (Safety Fallback: tile roof),53.58,True,7.61,tile roof,Center-Zoom
+dtd,1756,Not A Specialized Plant (Safety Fallback: window screen),85.63,True,5.9,window screen,Standard
+dtd,615,Not A Specialized Plant (Safety Fallback: pillow),24.71,True,6.26,pillow,Center-Zoom
+dtd,802,Not A Specialized Plant (Safety Fallback: spider web),63.43,True,8.29,spider web,Center-Zoom
+dtd,351,Not A Specialized Plant (Safety Fallback: maze),87.39,True,9.45,maze,Standard
+dtd,5,Not A Specialized Plant (Safety Fallback: plastic bag),100.0,True,7.88,plastic bag,Standard
+dtd,791,Not A Specialized Plant (Safety Fallback: dome),60.71,True,9.73,dome,Standard
+dtd,1766,Not A Specialized Plant (Safety Fallback: stole),23.09,True,7.63,stole,Standard
+dtd,1701,Not A Specialized Plant (Safety Fallback: tile roof),82.72,True,4.07,tile roof,Center-Zoom
+dtd,108,Not A Specialized Plant (Safety Fallback: honeycomb),34.76,True,9.39,honeycomb,Standard
+dtd,1832,Not A Specialized Plant (Safety Fallback: Windsor tie),71.63,True,5.02,Windsor tie,Center-Zoom
+dtd,314,Not A Specialized Plant (Safety Fallback: wool),100.0,True,3.07,wool,Center-Zoom
+dtd,1764,Not A Specialized Plant (Safety Fallback: thimble),25.28,True,3.72,thimble,Standard
+dtd,1304,Soybean___healthy,99.84,False,2.89,doormat,Center-Zoom
+dtd,948,Not A Specialized Plant (Safety Fallback: dishrag),79.2,True,4.83,dishrag,Standard
+dtd,77,Not A Specialized Plant (Safety Fallback: Windsor tie),45.44,True,5.1,Windsor tie,Standard
+dtd,779,Not A Specialized Plant (Safety Fallback: dishrag),59.5,True,5.32,dishrag,Standard
+dtd,1067,Not A Specialized Plant (Safety Fallback: velvet),88.81,True,3.59,velvet,Standard
+dtd,391,Not A Specialized Plant (Safety Fallback: theater curtain),67.06,True,5.4,theater curtain,Standard
+dtd,655,Not A Specialized Plant (Safety Fallback: umbrella),99.6,True,7.82,umbrella,Center-Zoom
+dtd,152,Not A Specialized Plant (Safety Fallback: cliff),56.53,True,5.22,cliff,Center-Zoom
+dtd,1325,Not A Specialized Plant (Safety Fallback: dishrag),26.18,True,4.97,dishrag,Center-Zoom
+dtd,973,Squash___Powdery_mildew,71.2,False,10.68,Granny Smith,Center-Zoom
+dtd,681,Not A Specialized Plant (Safety Fallback: coral reef),82.35,True,10.93,coral reef,Center-Zoom
+dtd,538,Not A Specialized Plant (Safety Fallback: barn spider),54.99,True,5.57,barn spider,Center-Zoom
+dtd,1398,Not A Specialized Plant (Safety Fallback: coil),60.08,True,8.94,coil,Center-Zoom
+dtd,97,Not A Specialized Plant (Safety Fallback: stole),63.4,True,5.17,stole,Center-Zoom
+dtd,1047,Not A Specialized Plant (Safety Fallback: umbrella),56.81,True,11.36,umbrella,Center-Zoom
+dtd,807,"Pepper,_bell___healthy",75.86,False,8.02,acorn squash,Center-Zoom
+dtd,1185,"Pepper,_bell___healthy",54.83,False,5.3,thatch,Standard
+dtd,534,Not A Specialized Plant (Safety Fallback: wreck),32.52,True,4.58,wreck,Standard
+dtd,360,Not A Specialized Plant (Safety Fallback: birdhouse),59.04,True,4.85,birdhouse,Center-Zoom
+dtd,1531,Not A Specialized Plant (Safety Fallback: artichoke),79.96,True,25.96,artichoke,Center-Zoom
+dtd,1181,Strawberry___Leaf_scorch,97.4,False,9.68,coral reef,Standard
+dtd,354,Not A Specialized Plant (Safety Fallback: binder),71.74,True,4.31,binder,Center-Zoom
+dtd,198,Not A Specialized Plant (Safety Fallback: waffle iron),87.26,True,9.17,waffle iron,Standard
+dtd,825,Squash___Powdery_mildew,99.22,False,8.68,honeycomb,Standard
+dtd,649,Not A Specialized Plant (Safety Fallback: velvet),96.71,True,4.88,velvet,Center-Zoom
+dtd,653,"Pepper,_bell___healthy",96.8,False,11.95,head cabbage,Standard
+dtd,1626,Squash___Powdery_mildew,84.4,False,9.32,coral fungus,Center-Zoom
+dtd,1369,"Pepper,_bell___healthy",82.88,False,9.28,orange,Center-Zoom
+dtd,1307,Strawberry___Leaf_scorch,95.82,False,8.12,butternut squash,Standard
+dtd,1848,Not A Specialized Plant (Safety Fallback: honeycomb),97.6,True,18.91,honeycomb,Center-Zoom
+dtd,522,Not A Specialized Plant (Safety Fallback: wardrobe),58.58,True,6.67,wardrobe,Center-Zoom
+dtd,987,Not A Specialized Plant (Safety Fallback: shower curtain),64.37,True,5.03,shower curtain,Standard
+dtd,728,Not A Specialized Plant (Safety Fallback: honeycomb),41.67,True,10.11,honeycomb,Center-Zoom
+dtd,388,Not A Specialized Plant (Safety Fallback: web site),70.79,True,4.14,web site,Center-Zoom
+dtd,913,Not A Specialized Plant (Safety Fallback: bath towel),66.28,True,5.33,bath towel,Standard
+dtd,1358,Not A Specialized Plant (Safety Fallback: bib),64.26,True,4.77,bib,Standard
+dtd,1342,Not A Specialized Plant (Safety Fallback: shower curtain),72.19,True,5.83,shower curtain,Center-Zoom
+dtd,1752,Tomato___Late_blight,65.03,False,6.35,leatherback turtle,Center-Zoom
+dtd,1385,"Pepper,_bell___healthy",98.48,False,7.66,bonnet,Center-Zoom
+dtd,1552,Not A Specialized Plant (Safety Fallback: dough),57.83,True,8.77,dough,Center-Zoom
+dtd,605,Not A Specialized Plant (Safety Fallback: envelope),20.84,True,5.25,envelope,Center-Zoom
+dtd,1482,Not A Specialized Plant (Safety Fallback: hay),45.79,True,5.32,hay,Standard
+dtd,1246,Not A Specialized Plant (Safety Fallback: window screen),45.68,True,6.53,window screen,Standard
+dtd,1383,Not A Specialized Plant (Safety Fallback: syringe),95.59,True,5.37,syringe,Center-Zoom
+dtd,1039,"Pepper,_bell___healthy",63.54,False,5.71,geyser,Center-Zoom
+dtd,1336,Not A Specialized Plant (Safety Fallback: dishrag),55.9,True,9.22,dishrag,Center-Zoom
+dtd,1564,Not A Specialized Plant (Safety Fallback: cardigan),39.06,True,5.91,cardigan,Center-Zoom
+dtd,229,Not A Specialized Plant (Safety Fallback: cauliflower),27.46,True,9.04,cauliflower,Center-Zoom
+dtd,1641,Not A Specialized Plant (Safety Fallback: fur coat),92.28,True,7.65,fur coat,Standard
+dtd,1650,Not A Specialized Plant (Safety Fallback: handkerchief),54.08,True,8.43,handkerchief,Standard
+dtd,1057,Not A Specialized Plant (Safety Fallback: trench coat),90.94,True,7.2,trench coat,Standard
+dtd,620,Not A Specialized Plant (Safety Fallback: cardigan),65.7,True,9.58,cardigan,Center-Zoom
+dtd,732,Not A Specialized Plant (Safety Fallback: Scottish deerhound),98.76,True,5.03,Scottish deerhound,Standard
+dtd,146,Not A Specialized Plant (Safety Fallback: tick),99.97,True,5.27,tick,Standard
+dtd,57,Not A Specialized Plant (Safety Fallback: hamper),36.72,True,4.07,hamper,Standard
+dtd,571,Not A Specialized Plant (Safety Fallback: dishrag),43.68,True,5.64,dishrag,Standard
+dtd,1840,Not A Specialized Plant (Safety Fallback: plastic bag),92.39,True,8.66,plastic bag,Standard
+dtd,1574,Tomato___Early_blight,57.41,False,6.44,loggerhead,Center-Zoom
+dtd,1086,Not A Specialized Plant (Safety Fallback: crossword puzzle),92.83,True,9.97,crossword puzzle,Center-Zoom
+dtd,937,Not A Specialized Plant (Safety Fallback: book jacket),73.44,True,6.06,book jacket,Standard
+dtd,1467,Not A Specialized Plant (Safety Fallback: wooden spoon),61.67,True,6.59,wooden spoon,Standard
+dtd,249,Not A Specialized Plant (Safety Fallback: honeycomb),79.33,True,4.71,honeycomb,Standard
+dtd,1601,Not A Specialized Plant (Safety Fallback: wool),44.09,True,5.58,wool,Standard
+dtd,1242,Not A Specialized Plant (Safety Fallback: bubble),40.58,True,7.92,bubble,Center-Zoom
+dtd,723,Not A Specialized Plant (Safety Fallback: maze),92.72,True,6.97,maze,Center-Zoom
+dtd,1839,Not A Specialized Plant (Safety Fallback: window shade),45.25,True,5.34,window shade,Center-Zoom
+dtd,652,Not A Specialized Plant (Safety Fallback: coil),86.33,True,3.28,coil,Standard
+dtd,283,Not A Specialized Plant (Safety Fallback: pretzel),85.48,True,7.16,pretzel,Center-Zoom
+dtd,149,Not A Specialized Plant (Safety Fallback: cardigan),71.46,True,8.65,cardigan,Standard
+flowers102,1427,"Pepper,_bell___healthy",74.49,False,9.0,bell pepper,Standard
+flowers102,879,Tomato___Late_blight,99.79,False,7.23,vase,Standard
+flowers102,641,"Pepper,_bell___healthy",99.68,False,8.02,sulphur butterfly,Center-Zoom
+flowers102,1853,Not A Specialized Plant (Safety Fallback: bee),50.42,True,12.97,bee,Center-Zoom
+flowers102,788,Tomato___Late_blight,81.7,False,15.56,bee,Center-Zoom
+flowers102,1205,Tomato___Late_blight,66.35,False,11.7,pot,Standard
+flowers102,1799,Not A Specialized Plant (Safety Fallback: picket fence),99.05,True,12.76,picket fence,Center-Zoom
+flowers102,314,"Pepper,_bell___healthy",97.13,False,10.3,coral fungus,Standard
+flowers102,996,Not A Specialized Plant (Safety Fallback: daisy),33.44,True,14.63,daisy,Standard
+flowers102,207,"Pepper,_bell___healthy",99.1,False,6.68,picket fence,Standard
+flowers102,301,Tomato___Late_blight,99.35,False,9.64,daisy,Standard
+flowers102,1698,Not A Specialized Plant (Safety Fallback: snail),99.46,True,9.78,snail,Standard
+flowers102,917,Tomato___Late_blight,76.03,False,11.44,pot,Standard
+flowers102,1429,Strawberry___Leaf_scorch,73.23,False,12.5,lycaenid,Standard
+flowers102,1841,"Pepper,_bell___healthy",56.14,False,14.45,cardoon,Standard
+flowers102,422,Tomato___Late_blight,90.21,False,12.27,pot,Center-Zoom
+flowers102,1134,"Pepper,_bell___healthy",54.09,False,8.48,cabbage butterfly,Center-Zoom
+flowers102,1865,"Pepper,_bell___healthy",62.19,False,8.43,hip,Center-Zoom
+flowers102,282,Not A Specialized Plant (Safety Fallback: hip),99.05,True,6.05,hip,Center-Zoom
+flowers102,1469,Tomato___Late_blight,60.49,False,10.95,ant,Center-Zoom
+flowers102,848,"Pepper,_bell___healthy",89.82,False,11.84,rapeseed,Standard
+flowers102,1696,Not A Specialized Plant (Safety Fallback: earthstar),59.19,True,13.5,earthstar,Center-Zoom
+flowers102,1089,Tomato___Late_blight,95.44,False,12.57,ant,Standard
+flowers102,338,Not A Specialized Plant (Safety Fallback: bee),44.06,True,7.81,bee,Center-Zoom
+flowers102,1700,"Pepper,_bell___healthy",99.46,False,5.4,yellow lady's slipper,Standard
+flowers102,1298,Not A Specialized Plant (Safety Fallback: hip),99.9,True,13.1,hip,Center-Zoom
+flowers102,387,Tomato___Late_blight,83.53,False,8.44,spaghetti squash,Standard
+flowers102,1935,Tomato___Late_blight,72.43,False,12.42,bee,Center-Zoom
+flowers102,1789,Not A Specialized Plant (Safety Fallback: pinwheel),86.06,True,6.21,pinwheel,Standard
+flowers102,290,Tomato___Late_blight,99.97,False,9.7,head cabbage,Standard
+flowers102,286,Strawberry___Leaf_scorch,97.22,False,6.69,artichoke,Standard
+flowers102,1368,"Pepper,_bell___healthy",95.72,False,7.26,sulphur butterfly,Center-Zoom
+flowers102,1607,Strawberry___Leaf_scorch,96.2,False,20.07,orange,Center-Zoom
+flowers102,22,Tomato___Late_blight,98.4,False,11.4,ant,Center-Zoom
+flowers102,1320,"Pepper,_bell___healthy",66.2,False,12.77,daisy,Center-Zoom
+flowers102,791,Tomato___Late_blight,100.0,False,13.02,daisy,Center-Zoom
+flowers102,128,Tomato___Early_blight,86.85,False,14.48,cardoon,Standard
+flowers102,1276,Strawberry___Leaf_scorch,90.12,False,7.83,daisy,Standard
+flowers102,1019,Tomato___Late_blight,99.93,False,7.96,mushroom,Center-Zoom
+flowers102,468,Tomato___Late_blight,99.42,False,7.0,acorn,Standard
+flowers102,699,Tomato___Late_blight,99.94,False,9.31,daisy,Standard
+flowers102,1878,Tomato___Late_blight,94.51,False,13.45,bee,Center-Zoom
+flowers102,310,Tomato___Late_blight,99.86,False,10.64,earthstar,Standard
+flowers102,1776,Not A Specialized Plant (Safety Fallback: pot),99.72,True,9.02,pot,Center-Zoom
+flowers102,1659,Tomato___Late_blight,99.82,False,13.83,pot,Center-Zoom
+flowers102,836,Tomato___Early_blight,97.18,False,8.75,yellow lady's slipper,Center-Zoom
+flowers102,886,"Pepper,_bell___healthy",97.19,False,6.87,sulphur butterfly,Center-Zoom
+flowers102,189,"Pepper,_bell___healthy",97.14,False,6.78,pot,Standard
+flowers102,1309,Tomato___Late_blight,83.7,False,6.58,mushroom,Center-Zoom
+flowers102,428,Tomato___Late_blight,94.7,False,13.27,pot,Center-Zoom
+flowers102,1464,"Pepper,_bell___healthy",76.19,False,8.29,daisy,Standard
+flowers102,84,"Pepper,_bell___healthy",81.02,False,8.85,sulphur butterfly,Standard
+flowers102,351,Tomato___Late_blight,68.43,False,10.47,bee,Center-Zoom
+flowers102,941,"Pepper,_bell___healthy",76.42,False,9.44,bee,Standard
+flowers102,1686,Tomato___Late_blight,99.94,False,9.6,daisy,Standard
+flowers102,834,"Pepper,_bell___healthy",82.13,False,10.86,pot,Standard
+flowers102,1037,"Pepper,_bell___healthy",97.06,False,9.12,hip,Standard
+flowers102,1653,Not A Specialized Plant (Safety Fallback: bee),99.97,True,10.94,bee,Center-Zoom
+flowers102,1025,Strawberry___Leaf_scorch,98.96,False,5.0,daisy,Center-Zoom
+flowers102,1053,Apple___Apple_scab,91.86,False,14.61,bee,Standard
+flowers102,311,"Pepper,_bell___healthy",98.13,False,9.43,bell pepper,Center-Zoom
+flowers102,1814,Not A Specialized Plant (Safety Fallback: pot),37.78,True,10.24,pot,Standard
+flowers102,32,Strawberry___Leaf_scorch,68.27,False,7.32,cardoon,Standard
+flowers102,1272,Not A Specialized Plant (Safety Fallback: bee),97.78,True,15.61,bee,Center-Zoom
+flowers102,566,"Pepper,_bell___healthy",95.01,False,10.61,ant,Center-Zoom
+flowers102,1859,Tomato___Late_blight,71.55,False,9.01,picket fence,Center-Zoom
+flowers102,1874,"Pepper,_bell___healthy",96.74,False,7.76,picket fence,Standard
+flowers102,353,"Pepper,_bell___healthy",99.83,False,5.7,bell pepper,Standard
+flowers102,1794,Tomato___Late_blight,64.52,False,13.6,daisy,Center-Zoom
+flowers102,1304,Tomato___Late_blight,57.83,False,8.57,pinwheel,Center-Zoom
+flowers102,169,Tomato___Late_blight,70.65,False,7.89,cardoon,Center-Zoom
+flowers102,1871,Not A Specialized Plant (Safety Fallback: pot),58.84,True,8.71,pot,Center-Zoom
+flowers102,1156,Tomato___Late_blight,97.82,False,8.05,broccoli,Standard
+flowers102,1200,Tomato___Late_blight,99.39,False,9.73,ant,Center-Zoom
+flowers102,1780,"Pepper,_bell___healthy",93.02,False,10.67,coral fungus,Center-Zoom
+flowers102,1122,Tomato___Late_blight,99.98,False,9.2,strawberry,Center-Zoom
+flowers102,191,Not A Specialized Plant (Safety Fallback: pot),99.29,True,7.58,pot,Center-Zoom
+flowers102,456,"Pepper,_bell___healthy",99.01,False,6.8,bell pepper,Standard
+flowers102,1409,Tomato___Late_blight,99.78,False,11.09,daisy,Center-Zoom
+flowers102,1118,"Pepper,_bell___healthy",99.57,False,7.41,pot,Center-Zoom
+flowers102,1860,Tomato___Late_blight,86.88,False,11.94,bee,Center-Zoom
+flowers102,1787,Tomato___Late_blight,100.0,False,11.31,daisy,Center-Zoom
+flowers102,575,Tomato___Late_blight,100.0,False,13.86,daisy,Center-Zoom
+flowers102,1726,Strawberry___Leaf_scorch,86.16,False,11.94,daisy,Standard
+flowers102,183,"Pepper,_bell___healthy",52.72,False,8.6,macaw,Center-Zoom
+flowers102,936,Not A Specialized Plant (Safety Fallback: coral fungus),30.29,True,9.54,coral fungus,Center-Zoom
+flowers102,1535,Not A Specialized Plant (Safety Fallback: bee),99.99,True,13.07,bee,Center-Zoom
+flowers102,778,"Pepper,_bell___healthy",99.85,False,6.88,sulphur butterfly,Standard
+flowers102,1270,Grape___Black_rot,55.24,False,9.16,pot,Standard
+flowers102,88,Not A Specialized Plant (Safety Fallback: daisy),49.78,True,8.31,daisy,Standard
+flowers102,1517,Strawberry___Leaf_scorch,99.9,False,10.14,strawberry,Standard
+flowers102,979,Not A Specialized Plant (Safety Fallback: daisy),37.86,True,7.43,daisy,Center-Zoom
+flowers102,168,Not A Specialized Plant (Safety Fallback: hip),97.22,True,8.58,hip,Center-Zoom
+flowers102,808,Tomato___Late_blight,93.57,False,11.17,bee,Center-Zoom
+flowers102,53,Tomato___Late_blight,94.73,False,10.42,vase,Standard
+flowers102,746,"Pepper,_bell___healthy",99.89,False,7.56,ant,Standard
+flowers102,1905,Strawberry___Leaf_scorch,89.84,False,13.5,daisy,Standard
+flowers102,291,Not A Specialized Plant (Safety Fallback: piggy bank),99.13,True,7.06,piggy bank,Standard
+flowers102,1903,Strawberry___Leaf_scorch,100.0,False,11.69,daisy,Standard
+flowers102,822,Not A Specialized Plant (Safety Fallback: sulphur butterfly),91.65,True,6.97,sulphur butterfly,Center-Zoom
+flowers102,625,Not A Specialized Plant (Safety Fallback: ant),33.32,True,6.44,ant,Center-Zoom
+flowers102,1106,"Pepper,_bell___healthy",94.0,False,10.69,daisy,Standard
+flowers102,1044,"Pepper,_bell___healthy",98.54,False,7.57,zucchini,Center-Zoom
+flowers102,1552,"Pepper,_bell___healthy",99.06,False,8.73,yellow lady's slipper,Center-Zoom
+flowers102,1697,Not A Specialized Plant (Safety Fallback: ant),86.83,True,7.2,ant,Center-Zoom
+flowers102,1753,"Pepper,_bell___healthy",99.16,False,4.03,strainer,Center-Zoom
+flowers102,1405,Not A Specialized Plant (Safety Fallback: daisy),47.95,True,14.64,daisy,Standard
+flowers102,322,"Pepper,_bell___healthy",98.96,False,5.49,yellow lady's slipper,Standard
+flowers102,515,"Pepper,_bell___healthy",91.46,False,8.46,daisy,Standard
+flowers102,610,Tomato___Late_blight,94.53,False,11.11,daisy,Center-Zoom
+flowers102,1834,Tomato___Late_blight,90.31,False,6.73,pot,Center-Zoom
+flowers102,196,Tomato___Late_blight,99.89,False,10.03,acorn squash,Standard
+flowers102,218,Not A Specialized Plant (Safety Fallback: vase),99.61,True,5.5,vase,Standard
+flowers102,635,Strawberry___Leaf_scorch,99.62,False,10.43,buckeye,Standard
+flowers102,1361,"Pepper,_bell___healthy",99.14,False,7.89,picket fence,Center-Zoom
+flowers102,1682,Tomato___Late_blight,53.99,False,9.6,mushroom,Standard
+flowers102,913,Tomato___Late_blight,61.95,False,13.61,pot,Standard
+flowers102,1369,"Pepper,_bell___healthy",91.35,False,5.94,daisy,Center-Zoom
+flowers102,438,Tomato___Late_blight,99.82,False,15.1,fig,Center-Zoom
+flowers102,1262,Tomato___Late_blight,99.81,False,14.51,fig,Center-Zoom
+flowers102,1673,Not A Specialized Plant (Safety Fallback: pomegranate),96.81,True,8.47,pomegranate,Center-Zoom
+flowers102,1764,Strawberry___Leaf_scorch,98.97,False,9.8,daisy,Standard
+flowers102,225,Tomato___Late_blight,97.7,False,14.83,ant,Center-Zoom
+flowers102,1067,Tomato___Late_blight,96.42,False,8.92,head cabbage,Standard
+flowers102,1515,Strawberry___Leaf_scorch,65.9,False,12.69,cabbage butterfly,Standard
+flowers102,1509,"Pepper,_bell___healthy",98.48,False,11.42,coral fungus,Center-Zoom
+flowers102,485,"Pepper,_bell___healthy",74.83,False,11.06,sulphur butterfly,Center-Zoom
+flowers102,1162,Tomato___Late_blight,98.6,False,8.46,daisy,Standard
+flowers102,1364,Strawberry___Leaf_scorch,86.29,False,6.37,daisy,Center-Zoom
+flowers102,882,Tomato___Late_blight,97.69,False,10.06,knot,Center-Zoom
+flowers102,1846,Tomato___Late_blight,99.18,False,9.92,daisy,Center-Zoom
+flowers102,1497,"Pepper,_bell___healthy",83.43,False,9.33,sulphur butterfly,Standard
+flowers102,560,"Pepper,_bell___healthy",57.03,False,15.37,zucchini,Standard
+flowers102,907,"Pepper,_bell___healthy",98.59,False,10.62,yellow lady's slipper,Center-Zoom
+flowers102,1773,Tomato___Late_blight,92.74,False,7.8,tray,Center-Zoom
+flowers102,684,Strawberry___Leaf_scorch,97.92,False,12.73,daisy,Standard
+flowers102,1728,Not A Specialized Plant (Safety Fallback: hummingbird),89.92,True,5.59,hummingbird,Center-Zoom
+flowers102,1852,Not A Specialized Plant (Safety Fallback: daisy),47.42,True,8.3,daisy,Center-Zoom
+flowers102,472,Tomato___Late_blight,93.57,False,10.24,coil,Center-Zoom
+flowers102,826,Tomato___Late_blight,83.84,False,10.79,daisy,Center-Zoom
+flowers102,448,"Pepper,_bell___healthy",99.82,False,5.42,bee,Standard
+flowers102,362,Not A Specialized Plant (Safety Fallback: ant),90.35,True,9.42,ant,Standard
+flowers102,1631,Tomato___Late_blight,100.0,False,9.86,ant,Center-Zoom
+flowers102,1373,"Pepper,_bell___healthy",96.03,False,8.92,daisy,Center-Zoom
+flowers102,186,Not A Specialized Plant (Safety Fallback: sulphur butterfly),98.64,True,5.85,sulphur butterfly,Center-Zoom
+flowers102,1896,Tomato___Late_blight,93.33,False,11.21,ant,Center-Zoom
+flowers102,630,Raspberry___healthy,98.67,False,5.23,cardoon,Standard
+flowers102,37,Strawberry___Leaf_scorch,99.1,False,10.23,ant,Center-Zoom
+flowers102,1153,Tomato___Late_blight,99.56,False,10.67,picket fence,Center-Zoom
+flowers102,250,"Pepper,_bell___healthy",99.59,False,5.8,pot,Center-Zoom
+flowers102,138,Tomato___Late_blight,99.92,False,10.22,pot,Center-Zoom
+flowers102,1638,Strawberry___Leaf_scorch,99.91,False,10.03,daisy,Center-Zoom
+flowers102,1840,Tomato___Late_blight,98.07,False,9.27,snail,Standard
+flowers102,967,Tomato___Late_blight,87.51,False,12.32,daisy,Center-Zoom
+flowers102,1390,Not A Specialized Plant (Safety Fallback: earthstar),99.36,True,9.71,earthstar,Standard
+flowers102,680,Not A Specialized Plant (Safety Fallback: pinwheel),51.79,True,9.8,pinwheel,Center-Zoom
+flowers102,636,Tomato___Late_blight,99.56,False,12.98,sulphur butterfly,Center-Zoom
+flowers102,963,Tomato___Late_blight,99.96,False,10.83,picket fence,Center-Zoom
+flowers102,1714,"Pepper,_bell___healthy",100.0,False,4.54,rapeseed,Center-Zoom
+flowers102,927,Not A Specialized Plant (Safety Fallback: hip),92.02,True,10.2,hip,Standard
+flowers102,640,Tomato___Late_blight,96.32,False,8.04,artichoke,Center-Zoom
+flowers102,199,Not A Specialized Plant (Safety Fallback: handkerchief),99.96,True,7.44,handkerchief,Standard
+flowers102,752,Tomato___Late_blight,89.46,False,11.14,bee,Center-Zoom
+flowers102,1194,Strawberry___Leaf_scorch,88.41,False,8.59,pineapple,Standard
+flowers102,1706,Tomato___Late_blight,91.42,False,7.45,pot,Center-Zoom
+flowers102,781,Not A Specialized Plant (Safety Fallback: pot),64.81,True,11.48,pot,Center-Zoom
+flowers102,655,"Pepper,_bell___healthy",99.2,False,8.62,monarch,Standard
+flowers102,122,"Pepper,_bell___healthy",99.5,False,4.83,sulphur butterfly,Center-Zoom
+flowers102,1256,Tomato___Late_blight,73.59,False,12.61,daisy,Center-Zoom
+flowers102,1604,Strawberry___Leaf_scorch,97.52,False,8.56,cardoon,Standard
+flowers102,363,Not A Specialized Plant (Safety Fallback: sulphur butterfly),98.36,True,11.02,sulphur butterfly,Center-Zoom
+flowers102,222,Not A Specialized Plant (Safety Fallback: bow),74.27,True,4.79,bow,Center-Zoom
+flowers102,646,"Pepper,_bell___healthy",83.49,False,8.17,mushroom,Center-Zoom
+flowers102,893,Not A Specialized Plant (Safety Fallback: bee),99.66,True,10.81,bee,Standard
+flowers102,1742,"Pepper,_bell___healthy",90.36,False,9.03,daisy,Center-Zoom
+flowers102,344,Not A Specialized Plant (Safety Fallback: artichoke),32.64,True,7.36,artichoke,Standard
+flowers102,1916,"Pepper,_bell___healthy",81.03,False,10.11,bee,Standard
+flowers102,1111,Corn_(maize)___Common_rust_,80.12,False,13.11,chambered nautilus,Center-Zoom
+flowers102,1165,Not A Specialized Plant (Safety Fallback: sea anemone),54.23,True,5.28,sea anemone,Standard
+flowers102,608,"Pepper,_bell___healthy",65.75,False,8.86,picket fence,Standard
+flowers102,670,Strawberry___Leaf_scorch,91.77,False,13.94,daisy,Standard
+flowers102,609,Not A Specialized Plant (Safety Fallback: ant),98.75,True,10.81,ant,Center-Zoom
+flowers102,1048,Not A Specialized Plant (Safety Fallback: cock),77.86,True,7.77,cock,Center-Zoom
+flowers102,675,Strawberry___Leaf_scorch,66.36,False,3.88,cardoon,Standard
+flowers102,1380,"Pepper,_bell___healthy",96.07,False,7.44,bell pepper,Standard
+flowers102,1268,"Pepper,_bell___healthy",98.83,False,11.05,ant,Center-Zoom
+flowers102,257,Tomato___Late_blight,99.99,False,10.51,hip,Standard
+flowers102,1442,Tomato___Late_blight,62.51,False,11.18,bee,Center-Zoom
+flowers102,693,Not A Specialized Plant (Safety Fallback: feather boa),94.33,True,8.78,feather boa,Standard
+flowers102,911,Not A Specialized Plant (Safety Fallback: hip),55.37,True,9.06,hip,Standard
+flowers102,224,Not A Specialized Plant (Safety Fallback: daisy),47.25,True,12.73,daisy,Center-Zoom
+flowers102,255,Tomato___Early_blight,54.57,False,9.79,daisy,Center-Zoom
+flowers102,316,Strawberry___Leaf_scorch,86.98,False,14.62,daisy,Standard
+flowers102,1627,Tomato___Late_blight,90.33,False,9.98,cabbage butterfly,Center-Zoom
+flowers102,1573,Strawberry___Leaf_scorch,72.4,False,6.87,cardoon,Center-Zoom
+flowers102,1314,Tomato___Late_blight,100.0,False,14.14,daisy,Center-Zoom
+flowers102,887,Not A Specialized Plant (Safety Fallback: picket fence),71.43,True,12.74,picket fence,Center-Zoom
+flowers102,1367,"Pepper,_bell___healthy",94.45,False,10.17,broccoli,Standard
+flowers102,144,"Pepper,_bell___healthy",85.22,False,6.67,pinwheel,Standard
+flowers102,202,Not A Specialized Plant (Safety Fallback: daisy),49.02,True,13.7,daisy,Center-Zoom

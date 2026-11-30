@@ -1,0 +1,22 @@
+execution_date: 2026-10-28 18:35:50
+python_version: 3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)]
+torch_version: 2.6.0+cu124
+torchvision_version: 0.21.0+cu124
+datasets_version: 4.8.4
+numpy_version: 2.4.4
+sklearn_version: 1.8.0
+device: cpu
+random_seed: 42
+best_model_size_bytes: 344910360
+best_model_sha256: 516c0d0881b072496eaabe096fe2545cd687314fb95edca10bf6f2bb6fc6a909
+image_counts: {
+  "id_calib": 2169,
+  "id_eval": 8680,
+  "train_subset": 3800,
+  "cifar100": 2000,
+  "dtd": 1880,
+  "flowers102": 2000,
+  "deployed_decisions": 1100
+}
+cli_limit: None
+with_deployed: True

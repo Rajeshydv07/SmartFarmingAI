@@ -40,17 +40,3 @@ jobs:
         python -c "import src.advisor; print('Advisor & RAG module ok')"
         python -c "import src.database; print('Database ORM ok')"
         python -c "import src.storage; print('Storage layer ok')"
-
-  trigger-render-deploy:
-    needs: validate-and-test
-    if: github.ref == 'refs/heads/main' && github.event_name == 'push'
-    runs-on: ubuntu-latest
-    steps:
-    - name: Trigger Render Deploy Hook (if configured)
-      run: |
-        if [ -n "${{ secrets.RENDER_DEPLOY_HOOK_URL }}" ]; then
-          echo "Triggering automated deployment on Render..."
-          curl -X POST "${{ secrets.RENDER_DEPLOY_HOOK_URL }}"
-        else
-          echo "RENDER_DEPLOY_HOOK_URL not configured. Render Git auto-deploy will handle deployment automatically via repo webhook."
-        fi

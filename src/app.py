@@ -96,30 +96,32 @@ def get_advisor():
                 print("[lazy] SmartAdvisor ready.")
     return _advisor
 
-def _self_ping_loop():
-    """Ping own /health endpoint every 14 minutes to prevent Render free-tier spin-down.
-    Only runs on Render. This keeps the container alive 24/7 at zero cost."""
-    import time, urllib.request
-    base_url = os.environ.get("BASE_URL", "https://smartfarming-ai.onrender.com")
-    ping_url = f"{base_url}/health"
-    # Wait 2 minutes after boot before starting pings
-    time.sleep(120)
-    while True:
-        try:
-            urllib.request.urlopen(ping_url, timeout=10)
-            print(f"[keepalive] Pinged {ping_url} — container stays warm.")
-        except Exception as e:
-            print(f"[keepalive] Ping failed (non-fatal): {e}")
-        time.sleep(14 * 60)  # ping every 14 minutes
+def _warmup_engines():
+    """Pre-load ViT model and RAG advisor in the background after server boot."""
+    try:
+        get_predictor()
+    except Exception as e:
+        print(f"[warmup] Predictor warmup failed (non-fatal): {e}")
+    try:
+        get_advisor()
+    except Exception as e:
+        print(f"[warmup] Advisor warmup failed (non-fatal): {e}")
 
-if os.environ.get("RENDER"):
-    threading.Thread(target=_self_ping_loop, daemon=True).start()
+@app.on_event("startup")
+async def startup_event():
+    """Start non-blocking background warmup so /health stays instant."""
+    threading.Thread(target=_warmup_engines, daemon=True).start()
 
-# ── Lightweight health check (used by Render for deploy health check) ──────────
+# ── Lightweight health check ─────────────────────────────────────────────────
 @app.get("/health")
 async def health():
-    """Ultra-fast health check — no DB or model I/O. Used by Render to confirm app is up."""
-    return {"status": "ok", "version": "v2.0-int8"}
+    """Ultra-fast health check — no DB or model I/O."""
+    return {
+        "status": "ok",
+        "version": "v2.0-int8",
+        "model_ready": _predictor is not None,
+        "advisor_ready": _advisor is not None,
+    }
 
 # Pydantic schemas for requests
 class AdviceRequest(BaseModel):

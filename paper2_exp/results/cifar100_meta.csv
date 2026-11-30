@@ -1,0 +1,2001 @@
+idx,path_or_id,true_label,pred_label,mn_top1,mn_top5,whitelist_pass
+0,cifar100_6252,-1,19,consomme,consomme|magnetic compass|hot pot|eggnog|face powder,False
+1,cifar100_4684,-1,19,dugong,dugong|rock beauty|nipple|whiskey jug|ice bear,False
+2,cifar100_1731,-1,26,fox squirrel,fox squirrel|wood rabbit|limpkin|patas|grey fox,False
+3,cifar100_4742,-1,30,cheetah,cheetah|leopard|wood rabbit|jaguar|brambling,False
+4,cifar100_4521,-1,29,moving van,moving van|mobile home|boathouse|book jacket|thatch,False
+5,cifar100_6340,-1,27,hand-held computer,hand-held computer|Windsor tie|neck brace|panpipe|nipple,False
+6,cifar100_576,-1,19,fox squirrel,fox squirrel|sidewinder|rock python|horned viper|hen-of-the-woods,False
+7,cifar100_5202,-1,19,studio couch,studio couch|pedestal|upright|folding chair|chiffonier,False
+8,cifar100_6363,-1,29,skunk,skunk|colobus|bearskin|curly-coated retriever|indri,False
+9,cifar100_439,-1,30,face powder,face powder|frying pan|eggnog|potter's wheel|spatula,False
+10,cifar100_2750,-1,19,barn spider,barn spider|long-horned beetle|lacewing|tiger beetle|dragonfly,True
+11,cifar100_7487,-1,19,punching bag,punching bag|soccer ball|bearskin|croquet ball|ballplayer,False
+12,cifar100_5272,-1,24,thresher,thresher|worm fence|trailer truck|school bus|mountain tent,False
+13,cifar100_5653,-1,30,hair spray,hair spray|muzzle|overskirt|jersey|toy terrier,False
+14,cifar100_3999,-1,30,drilling platform,drilling platform|planetarium|container ship|pirate|thresher,False
+15,cifar100_6033,-1,30,cassette player,cassette player|knee pad|loupe|neck brace|stopwatch,False
+16,cifar100_582,-1,19,daisy,daisy|yellow lady's slipper|spaghetti squash|rock beauty|zucchini,True
+17,cifar100_9930,-1,29,amphibian,amphibian|moving van|passenger car|minibus|ambulance,False
+18,cifar100_7051,-1,19,espresso maker,espresso maker|cassette player|sunscreen|moving van|safe,False
+19,cifar100_8158,-1,30,maraca,maraca|can opener|cocktail shaker|face powder|plunger,False
+20,cifar100_9896,-1,19,killer whale,killer whale|red-breasted merganser|grey whale|dowitcher|black stork,False
+21,cifar100_2249,-1,30,fox squirrel,fox squirrel|frilled lizard|orangutan|redbone|rock python,False
+22,cifar100_4640,-1,4,croquet ball,croquet ball|pomegranate|plunger|buckeye|nipple,False
+23,cifar100_9485,-1,19,goldfish,goldfish|axolotl|ocarina|rotisserie|rock beauty,False
+24,cifar100_4947,-1,19,chiffonier,chiffonier|upright|prayer rug|pedestal|binder,False
+25,cifar100_9920,-1,19,screen,screen|daisy|traffic light|packet|puck,True
+26,cifar100_1963,-1,24,space bar,space bar|typewriter keyboard|computer keyboard|hand-held computer|waffle iron,False
+27,cifar100_8243,-1,19,rock beauty,rock beauty|bell pepper|spaghetti squash|jack-o'-lantern|lemon,True
+28,cifar100_6590,-1,19,frying pan,frying pan|loupe|face powder|potter's wheel|Petri dish,False
+29,cifar100_8847,-1,30,electric ray,electric ray|isopod|frilled lizard|hen-of-the-woods|fox squirrel,False
+30,cifar100_321,-1,19,thresher,thresher|tusker|moving van|baboon|African elephant,False
+31,cifar100_2678,-1,30,sidewinder,sidewinder|rock python|nematode|fox squirrel|lion,False
+32,cifar100_4625,-1,30,patas,patas|grey fox|mink|triceratops|Bedlington terrier,True
+33,cifar100_4949,-1,29,fox squirrel,fox squirrel|polecat|badger|mink|black-footed ferret,False
+34,cifar100_8328,-1,30,proboscis monkey,proboscis monkey|orangutan|patas|macaque|marmoset,False
+35,cifar100_3337,-1,19,croquet ball,croquet ball|hip|strawberry|daisy|yellow lady's slipper,True
+36,cifar100_5589,-1,29,vine snake,vine snake|platypus|green mamba|fox squirrel|titi,True
+37,cifar100_251,-1,19,whiskey jug,whiskey jug|cocktail shaker|plunger|sunscreen|punching bag,False
+38,cifar100_3973,-1,19,dugong,dugong|Petri dish|nipple|Persian cat|loupe,False
+39,cifar100_6630,-1,30,hamster,hamster|wire-haired fox terrier|polecat|fox squirrel|black-footed ferret,False
+40,cifar100_5547,-1,19,yawl,yawl|space shuttle|plane|tobacco shop|pedestal,False
+41,cifar100_35,-1,30,kit fox,kit fox|Arctic fox|hare|grey fox|fox squirrel,False
+42,cifar100_8362,-1,19,milk can,milk can|moving van|thresher|komondor|black-and-tan coonhound,False
+43,cifar100_1513,-1,19,Japanese spaniel,Japanese spaniel|bearskin|red-breasted merganser|knee pad|milk can,False
+44,cifar100_9317,-1,30,velvet,velvet|lion|fox squirrel|hen-of-the-woods|isopod,False
+45,cifar100_39,-1,19,tobacco shop,tobacco shop|boathouse|moving van|amphibian|mobile home,False
+46,cifar100_4819,-1,19,neck brace,neck brace|Windsor tie|bulletproof vest|sweatshirt|abaya,False
+47,cifar100_3465,-1,19,lakeside,lakeside|cardoon|monastery|seashore|barn spider,False
+48,cifar100_1760,-1,29,earthstar,earthstar|wood rabbit|stinkhorn|fox squirrel|goldfish,False
+49,cifar100_2304,-1,19,planetarium,planetarium|maze|croquet ball|grey whale|African elephant,False
+50,cifar100_3723,-1,35,screen,screen|switch|cassette player|analog clock|oil filter,False
+51,cifar100_8284,-1,30,moving van,moving van|thresher|container ship|amphibian|mobile home,False
+52,cifar100_4993,-1,29,vine snake,vine snake|worm fence|green mamba|steel arch bridge|studio couch,True
+53,cifar100_8127,-1,19,moving van,moving van|passenger car|steel arch bridge|thresher|container ship,False
+54,cifar100_3032,-1,7,fire screen,fire screen|komondor|otterhound|fox squirrel|patas,False
+55,cifar100_7938,-1,30,bolo tie,bolo tie|modem|whistle|harmonica|spotlight,False
+56,cifar100_3039,-1,26,wood rabbit,wood rabbit|fox squirrel|tailed frog|sidewinder|vine snake,True
+57,cifar100_9655,-1,30,hair spray,hair spray|lotion|sunscreen|punching bag|can opener,False
+58,cifar100_2545,-1,19,daisy,daisy|spaghetti squash|rock beauty|ant|magnetic compass,True
+59,cifar100_2592,-1,30,dugong,dugong|whistle|killer whale|platypus|great white shark,False
+60,cifar100_1188,-1,19,steel arch bridge,steel arch bridge|mobile home|moving van|lakeside|worm fence,False
+61,cifar100_7966,-1,30,pedestal,pedestal|plane|fox squirrel|barrel|milk can,False
+62,cifar100_6077,-1,19,whiskey jug,whiskey jug|muzzle|chain saw|black grouse|plane,False
+63,cifar100_107,-1,19,castle,castle|worm fence|lakeside|monastery|steel arch bridge,False
+64,cifar100_1315,-1,30,sweatshirt,sweatshirt|three-toed sloth|bearskin|Kerry blue terrier|Windsor tie,False
+65,cifar100_8187,-1,19,kit fox,kit fox|red fox|grey fox|dhole|dingo,False
+66,cifar100_2753,-1,19,screen,screen|solar dish|moving van|seashore|yawl,False
+67,cifar100_9753,-1,19,plate rack,plate rack|studio couch|cradle|fire screen|moving van,False
+68,cifar100_6231,-1,29,dugong,dugong|rock beauty|Japanese spaniel|killer whale|affenpinscher,False
+69,cifar100_2876,-1,34,bulletproof vest,bulletproof vest|nail|waffle iron|plate rack|bolo tie,False
+70,cifar100_5323,-1,19,hartebeest,hartebeest|tusker|sorrel|promontory|African elephant,False
+71,cifar100_799,-1,30,marmoset,marmoset|fox squirrel|fire screen|kit fox|otterhound,False
+72,cifar100_3570,-1,35,milk can,milk can|hair spray|lotion|cocktail shaker|oil filter,False
+73,cifar100_2894,-1,19,spaghetti squash,spaghetti squash|stopwatch|barometer|sunscreen|oil filter,True
+74,cifar100_2927,-1,30,muzzle,muzzle|frilled lizard|electric ray|ocarina|whistle,False
+75,cifar100_8178,-1,29,bolo tie,bolo tie|clog|Windsor tie|jersey|milk can,False
+76,cifar100_971,-1,30,platypus,platypus|limpkin|fox squirrel|three-toed sloth|macaque,False
+77,cifar100_6687,-1,30,spaghetti squash,spaghetti squash|daisy|lemon|gong|rock beauty,True
+78,cifar100_8575,-1,19,barn spider,barn spider|black and gold garden spider|cardoon|fox squirrel|tick,False
+79,cifar100_2020,-1,19,Windsor tie,Windsor tie|neck brace|torch|panpipe|nipple,False
+80,cifar100_9054,-1,29,fox squirrel,fox squirrel|wood rabbit|Japanese spaniel|Blenheim spaniel|hare,False
+81,cifar100_952,-1,29,jaguar,jaguar|leopard|cheetah|snow leopard|lynx,False
+82,cifar100_5359,-1,19,Bedlington terrier,Bedlington terrier|can opener|mink|weasel|bluetick,False
+83,cifar100_3857,-1,19,moped,moped|motor scooter|thresher|go-kart|tractor,False
+84,cifar100_5861,-1,19,gong,gong|jackfruit|lemon|daisy|chime,True
+85,cifar100_3145,-1,30,chain saw,chain saw|thresher|lawn mower|espresso maker|waffle iron,False
+86,cifar100_3305,-1,29,hen-of-the-woods,hen-of-the-woods|rock python|sidewinder|rock beauty|tailed frog,False
+87,cifar100_3006,-1,19,maraca,maraca|knee pad|panpipe|nipple|isopod,False
+88,cifar100_9001,-1,16,overskirt,overskirt|muzzle|velvet|trench coat|plunger,False
+89,cifar100_7770,-1,15,Windsor tie,Windsor tie|binder|screen|abaya|table lamp,False
+90,cifar100_7438,-1,30,affenpinscher,affenpinscher|Kerry blue terrier|barn spider|pedestal|marmoset,False
+91,cifar100_7942,-1,29,indri,indri|spider monkey|howler monkey|langur|three-toed sloth,False
+92,cifar100_9238,-1,30,cheetah,cheetah|lion|kit fox|fox squirrel|coyote,False
+93,cifar100_1056,-1,30,moving van,moving van|passenger car|thresher|mobile home|streetcar,True
+94,cifar100_3154,-1,30,lakeside,lakeside|mobile home|moving van|German short-haired pointer|planetarium,False
+95,cifar100_3787,-1,19,chiffonier,chiffonier|barrel|pedestal|face powder|binder,False
+96,cifar100_9189,-1,19,bearskin,bearskin|Sussex spaniel|curly-coated retriever|English foxhound|German short-haired pointer,False
+97,cifar100_7825,-1,19,milk can,milk can|daisy|earthstar|Kerry blue terrier|American black bear,True
+98,cifar100_7539,-1,30,tick,tick|triceratops|barn spider|bolo tie|isopod,True
+99,cifar100_7231,-1,24,Windsor tie,Windsor tie|sweatshirt|abaya|bulletproof vest|panpipe,False
+100,cifar100_764,-1,30,fox squirrel,fox squirrel|lion|patas|macaque|kit fox,False
+101,cifar100_5019,-1,30,gyromitra,gyromitra|whiskey jug|lesser panda|sorrel|chiffonier,False
+102,cifar100_4903,-1,30,black grouse,black grouse|chain saw|thresher|platypus|plane,False
+103,cifar100_8093,-1,19,spaghetti squash,spaghetti squash|eggnog|sunscreen|consomme|bottlecap,True
+104,cifar100_6843,-1,30,fox squirrel,fox squirrel|rock beauty|lemon|spaghetti squash|squirrel monkey,True
+105,cifar100_2165,-1,30,tusker,tusker|Indian elephant|African elephant|ox|sloth bear,False
+106,cifar100_1862,-1,19,bolo tie,bolo tie|Windsor tie|sunscreen|screen|espresso maker,False
+107,cifar100_7850,-1,19,nipple,nipple|lotion|eggnog|sunscreen|beer bottle,False
+108,cifar100_9123,-1,19,rock beauty,rock beauty|comic book|jersey|book jacket|tobacco shop,False
+109,cifar100_2340,-1,19,muzzle,muzzle|maraca|hatchet|tusker|Indian elephant,False
+110,cifar100_5527,-1,30,sunscreen,sunscreen|lotion|nipple|safety pin|oil filter,False
+111,cifar100_6743,-1,19,lawn mower,lawn mower|chain saw|go-kart|moving van|golfcart,False
+112,cifar100_4003,-1,19,red fox,red fox|grey fox|dhole|kit fox|coyote,False
+113,cifar100_1123,-1,30,fox squirrel,fox squirrel|milk can|orangutan|Irish water spaniel|three-toed sloth,False
+114,cifar100_8709,-1,19,table lamp,table lamp|cocktail shaker|beaker|spatula|espresso maker,False
+115,cifar100_4049,-1,19,kit fox,kit fox|red fox|grey fox|muzzle|dingo,False
+116,cifar100_7640,-1,19,thresher,thresher|reel|moped|motor scooter|pirate,False
+117,cifar100_765,-1,30,fox squirrel,fox squirrel|wood rabbit|hare|kit fox|coyote,False
+118,cifar100_2344,-1,19,black grouse,black grouse|komondor|wire-haired fox terrier|Kerry blue terrier|Madagascar cat,False
+119,cifar100_4071,-1,35,neck brace,neck brace|punching bag|dumbbell|knee pad|maillot tank suit,False
+120,cifar100_7216,-1,19,hare,hare|coyote|grey fox|dingo|Madagascar cat,False
+121,cifar100_4216,-1,26,daisy,daisy|cardoon|earthstar|Bedlington terrier|komondor,True
+122,cifar100_7952,-1,30,fox squirrel,fox squirrel|kit fox|three-toed sloth|grey fox|red wolf,False
+123,cifar100_5970,-1,18,pickelhaube,pickelhaube|Japanese spaniel|overskirt|sweatshirt|muzzle,False
+124,cifar100_3350,-1,19,whiskey jug,whiskey jug|lotion|nipple|oil filter|cocktail shaker,False
+125,cifar100_4695,-1,19,isopod,isopod|fire screen|gong|frying pan|axolotl,False
+126,cifar100_3399,-1,24,nematode,nematode|bolo tie|letter opener|whistle|muzzle,False
+127,cifar100_4081,-1,30,platypus,platypus|barn spider|hourglass|Mexican hairless|bolo tie,False
+128,cifar100_9149,-1,19,safe,safe|guillotine|chiffonier|desktop computer|Band Aid,False
+129,cifar100_1224,-1,19,sidewinder,sidewinder|lion|horned viper|isopod|cheetah,False
+130,cifar100_6292,-1,30,patas,patas|whiskey jug|platypus|milk can|magnetic compass,False
+131,cifar100_3122,-1,19,punching bag,punching bag|lotion|hair spray|sunscreen|nipple,False
+132,cifar100_510,-1,30,Sealyham terrier,Sealyham terrier|Bedlington terrier|Dandie Dinmont|komondor|wire-haired fox terrier,False
+133,cifar100_5794,-1,19,African elephant,African elephant|tusker|Indian elephant|thresher|Arabian camel,False
+134,cifar100_8181,-1,19,Arabian camel,Arabian camel|hartebeest|African elephant|gazelle|lion,False
+135,cifar100_9417,-1,19,barn spider,barn spider|tick|black widow|ant|isopod,False
+136,cifar100_96,-1,19,Windsor tie,Windsor tie|toy terrier|Sussex spaniel|English foxhound|fox squirrel,False
+137,cifar100_6681,-1,30,earthstar,earthstar|hen-of-the-woods|mushroom|bolete|langur,True
+138,cifar100_1512,-1,31,rock beauty,rock beauty|dugong|goldfish|electric ray|spaghetti squash,True
+139,cifar100_8791,-1,19,velvet,velvet|strawberry|milk can|bearskin|clog,True
+140,cifar100_119,-1,30,isopod,isopod|tick|barn spider|American lobster|axolotl,False
+141,cifar100_7791,-1,9,dugong,dugong|milk can|platypus|sea lion|weasel,False
+142,cifar100_6517,-1,30,steel arch bridge,steel arch bridge|moving van|planetarium|waffle iron|plate rack,False
+143,cifar100_33,-1,31,killer whale,killer whale|nipple|plate rack|space shuttle|badger,False
+144,cifar100_7887,-1,19,bell pepper,bell pepper|whistle|whiskey jug|hook|strawberry,True
+145,cifar100_6830,-1,29,fox squirrel,fox squirrel|hartebeest|polecat|platypus|otter,False
+146,cifar100_5421,-1,30,rock beauty,rock beauty|whistle|nipple|spotlight|maraca,False
+147,cifar100_1068,-1,30,otter,otter|seashore|worm fence|promontory|red-breasted merganser,False
+148,cifar100_1347,-1,26,sidewinder,sidewinder|tailed frog|horned viper|rock python|frilled lizard,False
+149,cifar100_4747,-1,19,African elephant,African elephant|worm fence|hartebeest|thresher|lakeside,False
+150,cifar100_6005,-1,19,thresher,thresher|mobile home|worm fence|moving van|planetarium,False
+151,cifar100_6039,-1,29,fox squirrel,fox squirrel|Kerry blue terrier|Madagascar cat|patas|jaguar,False
+152,cifar100_3817,-1,19,Eskimo dog,Eskimo dog|Siberian husky|malamute|dogsled|fox squirrel,False
+153,cifar100_8446,-1,19,goblet,goblet|pedestal|spotlight|hourglass|stopwatch,False
+154,cifar100_5269,-1,19,lotion,lotion|sunscreen|nipple|whiskey jug|oil filter,False
+155,cifar100_6897,-1,19,screen,screen|strawberry|velvet|frilled lizard|rotisserie,True
+156,cifar100_5309,-1,15,spaghetti squash,spaghetti squash|lemon|gong|croquet ball|chime,True
+157,cifar100_31,-1,19,barometer,barometer|magnetic compass|wall clock|puck|ocarina,False
+158,cifar100_5674,-1,30,sidewinder,sidewinder|milk can|patas|lion|horned viper,False
+159,cifar100_4386,-1,30,Sussex spaniel,Sussex spaniel|Indian elephant|tusker|macaque|pedestal,False
+160,cifar100_29,-1,15,plunger,plunger|maraca|panpipe|hatchet|punching bag,False
+161,cifar100_4202,-1,24,red-breasted merganser,red-breasted merganser|grey whale|black grouse|killer whale|screw,False
+162,cifar100_7507,-1,30,thresher,thresher|tractor|lawn mower|harvester|chain saw,False
+163,cifar100_735,-1,19,lynx,lynx|dhole|tiger|red wolf|tiger cat,False
+164,cifar100_2067,-1,30,barn spider,barn spider|bolo tie|black stork|gong|fox squirrel,False
+165,cifar100_106,-1,24,yawl,yawl|schooner|space shuttle|screw|projectile,False
+166,cifar100_9644,-1,19,dugong,dugong|electric ray|nipple|killer whale|ice bear,False
+167,cifar100_8894,-1,19,pedestal,pedestal|toy terrier|plate rack|basenji|table lamp,False
+168,cifar100_8020,-1,30,daisy,daisy|cardoon|yellow lady's slipper|earthstar|wire-haired fox terrier,True
+169,cifar100_2232,-1,30,fox squirrel,fox squirrel|Irish water spaniel|patas|Sussex spaniel|hen-of-the-woods,False
+170,cifar100_993,-1,19,mobile home,mobile home|worm fence|thatch|monastery|moving van,False
+171,cifar100_9412,-1,19,English foxhound,English foxhound|otterhound|Brabancon griffon|malinois|Walker hound,False
+172,cifar100_7058,-1,19,lawn mower,lawn mower|chain saw|thresher|harvester|croquet ball,False
+173,cifar100_6789,-1,30,English foxhound,English foxhound|Walker hound|EntleBucher|Saint Bernard|Sussex spaniel,False
+174,cifar100_360,-1,30,polecat,polecat|black-footed ferret|marmoset|weasel|mink,False
+175,cifar100_304,-1,19,eggnog,eggnog|plate rack|whiskey jug|waffle iron|clog,False
+176,cifar100_2627,-1,3,computer keyboard,computer keyboard|space bar|typewriter keyboard|velvet|digital clock,False
+177,cifar100_8965,-1,30,triceratops,triceratops|kit fox|hog|Mexican hairless|fire screen,True
+178,cifar100_4513,-1,30,triceratops,triceratops|frilled lizard|barn spider|chain saw|tick,True
+179,cifar100_5910,-1,29,daisy,daisy|yellow lady's slipper|earthstar|milk can|cardoon,True
+180,cifar100_8313,-1,30,Dandie Dinmont,Dandie Dinmont|EntleBucher|curly-coated retriever|Kerry blue terrier|black-and-tan coonhound,False
+181,cifar100_3100,-1,29,moving van,moving van|half track|amphibian|trailer truck|thresher,False
+182,cifar100_5703,-1,30,promontory,promontory|lakeside|affenpinscher|drilling platform|moving van,False
+183,cifar100_3898,-1,30,Granny Smith,Granny Smith|ant|tick|barn spider|rock beauty,False
+184,cifar100_5440,-1,16,nipple,nipple|whiskey jug|lotion|cocktail shaker|sunscreen,False
+185,cifar100_7930,-1,19,rotisserie,rotisserie|goldfish|chain saw|nipple|rock beauty,False
+186,cifar100_621,-1,3,fire screen,fire screen|shoji|window screen|space heater|chainlink fence,False
+187,cifar100_7235,-1,24,whiskey jug,whiskey jug|Cardigan|Siamese cat|French bulldog|toy terrier,False
+188,cifar100_2498,-1,19,neck brace,neck brace|whiskey jug|patas|milk can|guenon,False
+189,cifar100_713,-1,19,goldfish,goldfish|nipple|maraca|rock beauty|oil filter,False
+190,cifar100_8403,-1,30,beaver,beaver|mink|fox squirrel|patas|limpkin,False
+191,cifar100_2855,-1,19,mobile home,mobile home|moving van|boathouse|thresher|worm fence,False
+192,cifar100_4269,-1,26,clog,clog|EntleBucher|milk can|croquet ball|chime,False
+193,cifar100_2908,-1,24,fire screen,fire screen|space shuttle|matchstick|table lamp|spotlight,False
+194,cifar100_8080,-1,19,red fox,red fox|dhole|redbone|lesser panda|grey fox,False
+195,cifar100_4516,-1,29,grey fox,grey fox|fox squirrel|dingo|red fox|kit fox,False
+196,cifar100_1261,-1,19,fire screen,fire screen|moving van|thresher|screen|studio couch,False
+197,cifar100_3160,-1,19,overskirt,overskirt|Windsor tie|cloak|sweatshirt|neck brace,False
+198,cifar100_970,-1,30,worm fence,worm fence|golf ball|milk can|mobile home|EntleBucher,False
+199,cifar100_3912,-1,19,folding chair,folding chair|rocking chair|cradle|plate rack|muzzle,False
+200,cifar100_5198,-1,30,German short-haired pointer,German short-haired pointer|lesser panda|frilled lizard|patas|Walker hound,False
+201,cifar100_8846,-1,30,killer whale,killer whale|grey whale|yawl|trimaran|catamaran,False
+202,cifar100_259,-1,19,fox squirrel,fox squirrel|lion|cheetah|frilled lizard|milk can,False
+203,cifar100_3790,-1,19,waffle iron,waffle iron|revolver|slide rule|rotisserie|space bar,False
+204,cifar100_9202,-1,30,bluetick,bluetick|balance beam|tobacco shop|fox squirrel|axolotl,False
+205,cifar100_487,-1,19,screen,screen|sunscreen|rotisserie|nipple|combination lock,False
+206,cifar100_7907,-1,24,thresher,thresher|studio couch|throne|chain saw|pedestal,False
+207,cifar100_518,-1,19,velvet,velvet|strawberry|daisy|nematode|spaghetti squash,True
+208,cifar100_8342,-1,19,siamang,siamang|chimpanzee|gorilla|patas|fox squirrel,False
+209,cifar100_311,-1,8,vine snake,vine snake|yellow lady's slipper|common newt|barn spider|thunder snake,True
+210,cifar100_3231,-1,29,otter,otter|otterhound|platypus|Sussex spaniel|brown bear,False
+211,cifar100_7932,-1,30,ice bear,ice bear|golden retriever|kuvasz|Arctic fox|Bedlington terrier,False
+212,cifar100_7457,-1,19,magnetic compass,magnetic compass|strawberry|daisy|bell pepper|analog clock,True
+213,cifar100_9783,-1,29,fox squirrel,fox squirrel|polecat|kit fox|Arctic fox|patas,False
+214,cifar100_5183,-1,30,triceratops,triceratops|frilled lizard|patas|black-and-tan coonhound|Brabancon griffon,True
+215,cifar100_8076,-1,19,marmoset,marmoset|gibbon|fox squirrel|langur|titi,False
+216,cifar100_6501,-1,30,volcano,volcano|Windsor tie|valley|sandbar|lakeside,False
+217,cifar100_6790,-1,19,scoreboard,scoreboard|mobile home|monastery|moving van|boathouse,False
+218,cifar100_7772,-1,19,fox squirrel,fox squirrel|milk can|grey fox|tusker|fire screen,False
+219,cifar100_2737,-1,19,hamster,hamster|polecat|hog|fox squirrel|nipple,False
+220,cifar100_7841,-1,30,fox squirrel,fox squirrel|otterhound|grey fox|wood rabbit|toy terrier,False
+221,cifar100_6261,-1,19,golf ball,golf ball|rapeseed|soccer ball|hartebeest|hay,True
+222,cifar100_8205,-1,35,barn spider,barn spider|maraca|fiddler crab|thresher|tick,False
+223,cifar100_1247,-1,19,pickelhaube,pickelhaube|space shuttle|planetarium|barometer|yawl,False
+224,cifar100_9335,-1,19,dugong,dugong|isopod|hare|electric ray|kit fox,False
+225,cifar100_4194,-1,19,thresher,thresher|container ship|moving van|gondola|fire engine,False
+226,cifar100_8000,-1,30,yellow lady's slipper,yellow lady's slipper|vine snake|limpkin|three-toed sloth|custard apple,True
+227,cifar100_7377,-1,30,patas,patas|triceratops|whistle|nipple|can opener,True
+228,cifar100_3434,-1,24,bolo tie,bolo tie|barn spider|tick|isopod|letter opener,False
+229,cifar100_5381,-1,30,sorrel,sorrel|Sussex spaniel|EntleBucher|croquet ball|Irish water spaniel,False
+230,cifar100_958,-1,19,red-breasted merganser,red-breasted merganser|otter|grey whale|killer whale|sea lion,False
+231,cifar100_416,-1,30,milk can,milk can|gong|Sealyham terrier|Dandie Dinmont|chiffonier,False
+232,cifar100_5741,-1,18,whiskey jug,whiskey jug|nipple|table lamp|lotion|sunscreen,False
+233,cifar100_6727,-1,24,killer whale,killer whale|grey whale|red-breasted merganser|dugong|skunk,False
+234,cifar100_4381,-1,19,alp,alp|valley|promontory|lakeside|steel arch bridge,False
+235,cifar100_5196,-1,24,sandbar,sandbar|seashore|hartebeest|lakeside|grey whale,False
+236,cifar100_1112,-1,19,barn spider,barn spider|tick|hourglass|Band Aid|lipstick,False
+237,cifar100_2688,-1,30,face powder,face powder|chain saw|frying pan|ocarina|reel,False
+238,cifar100_6472,-1,19,plunger,plunger|projectile|oboe|hair spray|lotion,False
+239,cifar100_8819,-1,9,three-toed sloth,three-toed sloth|limpkin|patas|fox squirrel|gibbon,False
+240,cifar100_7807,-1,30,dugong,dugong|letter opener|can opener|sea snake|nematode,False
+241,cifar100_3410,-1,31,screen,screen|binder|table lamp|desktop computer|modem,False
+242,cifar100_80,-1,30,dugong,dugong|grey whale|cleaver|killer whale|promontory,False
+243,cifar100_4613,-1,30,theater curtain,theater curtain|bell pepper|velvet|pick|strawberry,True
+244,cifar100_1373,-1,15,spaghetti squash,spaghetti squash|lemon|croquet ball|Granny Smith|gong,True
+245,cifar100_1509,-1,30,lion,lion|tusker|brown bear|Sussex spaniel|fox squirrel,False
+246,cifar100_6442,-1,30,vine snake,vine snake|nematode|green mamba|common newt|hen-of-the-woods,True
+247,cifar100_3070,-1,24,vine snake,vine snake|fox squirrel|patas|frilled lizard|gyromitra,True
+248,cifar100_3015,-1,19,chiffonier,chiffonier|space heater|plate rack|shoji|safety pin,False
+249,cifar100_4822,-1,24,desktop computer,desktop computer|binder|loudspeaker|hair spray|sunscreen,True
+250,cifar100_7821,-1,19,face powder,face powder|gong|loupe|drum|barometer,False
+251,cifar100_92,-1,30,eggnog,eggnog|English foxhound|spaghetti squash|nipple|whiskey jug,True
+252,cifar100_9420,-1,18,hourglass,hourglass|barn spider|plate rack|bolo tie|chime,False
+253,cifar100_6599,-1,19,otterhound,otterhound|Indian elephant|tusker|black-and-tan coonhound|African elephant,False
+254,cifar100_4442,-1,30,ocarina,ocarina|platypus|dugong|Japanese spaniel|polecat,False
+255,cifar100_7601,-1,10,barn spider,barn spider|leaf beetle|ladybug|tick|jacamar,True
+256,cifar100_3834,-1,19,bulletproof vest,bulletproof vest|Windsor tie|trench coat|overskirt|sweatshirt,False
+257,cifar100_9701,-1,19,fox squirrel,fox squirrel|redbone|sorrel|gong|red fox,False
+258,cifar100_4321,-1,19,analog clock,analog clock|wall clock|magnetic compass|throne|fire screen,False
+259,cifar100_3393,-1,19,abaya,abaya|hair spray|Windsor tie|oboe|cloak,False
+260,cifar100_4751,-1,29,barn spider,barn spider|marmoset|rock python|sidewinder|fox squirrel,False
+261,cifar100_7228,-1,30,Angora,Angora|Japanese spaniel|nipple|Windsor tie|hand-held computer,False
+262,cifar100_9190,-1,30,Windsor tie,Windsor tie|breastplate|cuirass|muzzle|hoopskirt,False
+263,cifar100_2360,-1,30,tusker,tusker|African elephant|Indian elephant|sorrel|bison,False
+264,cifar100_1147,-1,19,red-breasted merganser,red-breasted merganser|bearskin|barracouta|punching bag|patas,False
+265,cifar100_5665,-1,30,vine snake,vine snake|ocarina|platypus|nipple|green mamba,True
+266,cifar100_8074,-1,19,magnetic compass,magnetic compass|barometer|stopwatch|analog clock|gong,False
+267,cifar100_4942,-1,30,milk can,milk can|fire screen|studio couch|fox squirrel|affenpinscher,False
+268,cifar100_3662,-1,19,electric ray,electric ray|dugong|rock beauty|platypus|coral reef,False
+269,cifar100_1562,-1,15,whiskey jug,whiskey jug|vase|soap dispenser|nipple|lotion,False
+270,cifar100_4112,-1,19,earthstar,earthstar|cardoon|daisy|lipstick|pinwheel,True
+271,cifar100_9049,-1,19,grey whale,grey whale|dugong|steel arch bridge|seashore|killer whale,False
+272,cifar100_9275,-1,30,space bar,space bar|espresso maker|whiskey jug|waffle iron|milk can,False
+273,cifar100_8537,-1,15,spaghetti squash,spaghetti squash|lemon|gong|croquet ball|Granny Smith,True
+274,cifar100_794,-1,30,can opener,can opener|espresso maker|cocktail shaker|oil filter|whistle,False
+275,cifar100_5853,-1,29,school bus,school bus|moving van|passenger car|amphibian|minibus,False
+276,cifar100_7618,-1,19,skunk,skunk|Kerry blue terrier|Japanese spaniel|colobus|indri,False
+277,cifar100_1593,-1,19,chime,chime|hourglass|pedestal|milk can|gong,False
+278,cifar100_7417,-1,19,cheetah,cheetah|lion|tusker|African hunting dog|coyote,False
+279,cifar100_5266,-1,19,moving van,moving van|screen|lotion|mobile home|trailer truck,False
+280,cifar100_7146,-1,30,ocarina,ocarina|clog|maraca|gong|whiskey jug,False
+281,cifar100_88,-1,30,Windsor tie,Windsor tie|panpipe|neck brace|vestment|overskirt,False
+282,cifar100_8694,-1,19,tusker,tusker|African elephant|Indian elephant|curly-coated retriever|German short-haired pointer,False
+283,cifar100_9731,-1,3,magnetic compass,magnetic compass|bolo tie|barometer|maraca|wall clock,False
+284,cifar100_9445,-1,32,chain saw,chain saw|mousetrap|bulletproof vest|pickelhaube|cassette player,False
+285,cifar100_6753,-1,30,Walker hound,Walker hound|English foxhound|triceratops|Bedlington terrier|isopod,True
+286,cifar100_3501,-1,30,fox squirrel,fox squirrel|coyote|Madagascar cat|grey fox|kit fox,False
+287,cifar100_2233,-1,30,affenpinscher,affenpinscher|wall clock|isopod|tripod|oboe,False
+288,cifar100_2802,-1,19,folding chair,folding chair|throne|plate rack|studio couch|pedestal,False
+289,cifar100_4423,-1,19,skunk,skunk|black-footed ferret|badger|moving van|polecat,False
+290,cifar100_5662,-1,30,rock beauty,rock beauty|yellow lady's slipper|milk can|fire screen|lycaenid,False
+291,cifar100_7169,-1,19,mobile home,mobile home|thresher|gong|milk can|moving van,False
+292,cifar100_8336,-1,30,clumber,clumber|promontory|komondor|yawl|red-breasted merganser,False
+293,cifar100_2147,-1,29,barrel,barrel|espresso maker|whiskey jug|cocktail shaker|chiffonier,False
+294,cifar100_7968,-1,18,buckeye,buckeye|abacus|corn|maraca|ping-pong ball,True
+295,cifar100_6550,-1,30,American lobster,American lobster|maraca|nipple|whistle|ping-pong ball,False
+296,cifar100_7642,-1,19,goldfish,goldfish|feather boa|bearskin|velvet|titi,False
+297,cifar100_6163,-1,19,grey fox,grey fox|kit fox|dhole|red wolf|gazelle,False
+298,cifar100_1494,-1,30,hip,hip|earthstar|gyromitra|hen-of-the-woods|croquet ball,False
+299,cifar100_7695,-1,30,fox squirrel,fox squirrel|triceratops|cardoon|platypus|spider monkey,True
+300,cifar100_7093,-1,19,cocktail shaker,cocktail shaker|English foxhound|maraca|Windsor tie|reel,False
+301,cifar100_1408,-1,29,bicycle-built-for-two,bicycle-built-for-two|mountain bike|moped|milk can|unicycle,False
+302,cifar100_6690,-1,19,red-breasted merganser,red-breasted merganser|fox squirrel|mink|otter|patas,False
+303,cifar100_3400,-1,30,punching bag,punching bag|bearskin|bobsled|jersey|sweatshirt,False
+304,cifar100_108,-1,19,croquet ball,croquet ball|maraca|nipple|whistle|spaghetti squash,True
+305,cifar100_5635,-1,19,mobile home,mobile home|moving van|worm fence|oxcart|lakeside,False
+306,cifar100_8481,-1,19,jacamar,jacamar|vine snake|custard apple|three-toed sloth|fox squirrel,True
+307,cifar100_6603,-1,30,otterhound,otterhound|beaver|black-and-tan coonhound|fox squirrel|redbone,False
+308,cifar100_1090,-1,19,triceratops,triceratops|sorrel|hartebeest|redbone|black grouse,True
+309,cifar100_5559,-1,24,isopod,isopod|ground beetle|long-horned beetle|tick|ant,True
+310,cifar100_9411,-1,30,lakeside,lakeside|worm fence|mobile home|moving van|planetarium,False
+311,cifar100_8142,-1,7,barn spider,barn spider|sidewinder|tick|rock python|horned viper,False
+312,cifar100_8663,-1,30,moving van,moving van|patas|English foxhound|hourglass|Walker hound,False
+313,cifar100_6595,-1,30,fox squirrel,fox squirrel|cardoon|wood rabbit|three-toed sloth|isopod,False
+314,cifar100_623,-1,19,hip,hip|maraca|earthstar|croquet ball|chain saw,False
+315,cifar100_6870,-1,19,golf ball,golf ball|worm fence|promontory|beacon|space shuttle,False
+316,cifar100_4813,-1,19,rotisserie,rotisserie|goldfish|rock beauty|maraca|oil filter,False
+317,cifar100_6552,-1,29,macaque,macaque|patas|gibbon|beaver|German short-haired pointer,False
+318,cifar100_7529,-1,29,polecat,polecat|mink|black-footed ferret|lesser panda|otter,False
+319,cifar100_5795,-1,30,red-breasted merganser,red-breasted merganser|otter|killer whale|grey whale|mink,False
+320,cifar100_7436,-1,15,loupe,loupe|frying pan|barometer|magnetic compass|spotlight,False
+321,cifar100_4217,-1,19,chime,chime|gong|maraca|magnetic compass|bolo tie,False
+322,cifar100_5940,-1,19,space bar,space bar|typewriter keyboard|computer keyboard|laptop|hand-held computer,False
+323,cifar100_8500,-1,30,fox squirrel,fox squirrel|badger|kit fox|bluetick|gibbon,False
+324,cifar100_6428,-1,35,face powder,face powder|Sussex spaniel|maraca|ocarina|nipple,False
+325,cifar100_6826,-1,19,table lamp,table lamp|lampshade|pedestal|nipple|espresso maker,False
+326,cifar100_4130,-1,19,hartebeest,hartebeest|sandbar|seashore|geyser|promontory,False
+327,cifar100_7801,-1,30,sidewinder,sidewinder|isopod|banded gecko|common newt|nematode,False
+328,cifar100_7753,-1,29,nipple,nipple|fox squirrel|otterhound|mousetrap|screen,False
+329,cifar100_4721,-1,35,electric ray,electric ray|barn spider|loggerhead|tick|chambered nautilus,False
+330,cifar100_1650,-1,19,maraca,maraca|lemon|croquet ball|safety pin|ping-pong ball,True
+331,cifar100_4140,-1,8,barn spider,barn spider|barometer|switch|fox squirrel|tick,False
+332,cifar100_1617,-1,19,mobile home,mobile home|milk can|planetarium|tusker|worm fence,False
+333,cifar100_2029,-1,29,thresher,thresher|chain saw|moving van|mobile home|guillotine,False
+334,cifar100_8517,-1,18,yellow lady's slipper,yellow lady's slipper|vine snake|ant|fig|green mamba,True
+335,cifar100_4575,-1,30,pinwheel,pinwheel|cardoon|barn spider|Japanese spaniel|rock beauty,False
+336,cifar100_3992,-1,8,hartebeest,hartebeest|German short-haired pointer|tusker|black stork|promontory,False
+337,cifar100_7376,-1,19,moving van,moving van|amphibian|minibus|milk can|minivan,False
+338,cifar100_6149,-1,19,steel arch bridge,steel arch bridge|milk can|planetarium|oil filter|espresso maker,False
+339,cifar100_4908,-1,30,milk can,milk can|thresher|cassette player|magnetic compass|reel,False
+340,cifar100_5026,-1,24,Windsor tie,Windsor tie|neck brace|cloak|sweatshirt|maraca,False
+341,cifar100_8260,-1,19,screen,screen|Windsor tie|nipple|book jacket|hair spray,False
+342,cifar100_4731,-1,19,thresher,thresher|moving van|chain saw|jinrikisha|barrel,False
+343,cifar100_7548,-1,31,Sealyham terrier,Sealyham terrier|Dandie Dinmont|wire-haired fox terrier|komondor|affenpinscher,False
+344,cifar100_8134,-1,19,electric ray,electric ray|spatula|loupe|magnetic compass|pick,False
+345,cifar100_1606,-1,30,rock beauty,rock beauty|nipple|milk can|Petri dish|dugong,False
+346,cifar100_4773,-1,29,shoji,shoji|moving van|chiffonier|studio couch|tobacco shop,False
+347,cifar100_8109,-1,19,kit fox,kit fox|red fox|grey fox|red wolf|coyote,False
+348,cifar100_6951,-1,29,red wolf,red wolf|German shepherd|jaguar|dhole|Norwegian elkhound,False
+349,cifar100_6004,-1,30,thresher,thresher|moving van|bearskin|planetarium|milk can,False
+350,cifar100_7728,-1,19,whiskey jug,whiskey jug|nipple|maraca|lotion|croquet ball,False
+351,cifar100_3541,-1,30,frilled lizard,frilled lizard|gong|face powder|platypus|dugong,False
+352,cifar100_388,-1,30,thresher,thresher|tank|amphibian|drilling platform|container ship,False
+353,cifar100_1794,-1,19,kit fox,kit fox|fox squirrel|dhole|polecat|lesser panda,False
+354,cifar100_8731,-1,19,kit fox,kit fox|fox squirrel|red fox|tiger|lesser panda,False
+355,cifar100_4919,-1,30,alp,alp|solar dish|monastery|promontory|valley,False
+356,cifar100_5537,-1,24,vine snake,vine snake|green mamba|custard apple|jacamar|three-toed sloth,True
+357,cifar100_3872,-1,24,Petri dish,Petri dish|velvet|honeycomb|waffle iron|isopod,False
+358,cifar100_8868,-1,19,plate rack,plate rack|wardrobe|entertainment center|chiffonier|space heater,False
+359,cifar100_2254,-1,15,dining table,dining table|parallel bars|folding chair|desk|potter's wheel,False
+360,cifar100_3412,-1,19,thresher,thresher|amphibian|drilling platform|lifeboat|trailer truck,False
+361,cifar100_5459,-1,24,hartebeest,hartebeest|cheetah|African elephant|hyena|German short-haired pointer,False
+362,cifar100_4955,-1,19,panpipe,panpipe|Windsor tie|bassoon|prison|oboe,False
+363,cifar100_7396,-1,9,fox squirrel,fox squirrel|patas|langur|meerkat|gibbon,False
+364,cifar100_5414,-1,19,barometer,barometer|analog clock|stopwatch|magnetic compass|wall clock,False
+365,cifar100_7399,-1,19,black grouse,black grouse|grey whale|red-breasted merganser|fox squirrel|wire-haired fox terrier,False
+366,cifar100_7414,-1,19,Kerry blue terrier,Kerry blue terrier|Irish water spaniel|affenpinscher|komondor|milk can,False
+367,cifar100_9100,-1,6,yellow lady's slipper,yellow lady's slipper|three-toed sloth|vine snake|indri|fox squirrel,True
+368,cifar100_4851,-1,19,gong,gong|rock beauty|magnetic compass|daisy|analog clock,True
+369,cifar100_2025,-1,30,moving van,moving van|thresher|passenger car|mobile home|trailer truck,False
+370,cifar100_2615,-1,30,wire-haired fox terrier,wire-haired fox terrier|Bedlington terrier|Persian cat|Walker hound|toy terrier,False
+371,cifar100_7388,-1,30,moving van,moving van|mobile home|thresher|planetarium|lakeside,False
+372,cifar100_2926,-1,19,barn spider,barn spider|tick|ant|isopod|long-horned beetle,True
+373,cifar100_1121,-1,19,panpipe,panpipe|plate rack|cuirass|breastplate|mousetrap,False
+374,cifar100_2910,-1,18,Sussex spaniel,Sussex spaniel|neck brace|panpipe|loupe|Windsor tie,False
+375,cifar100_8146,-1,19,lion,lion|gibbon|otterhound|Dandie Dinmont|fox squirrel,False
+376,cifar100_7383,-1,30,sunscreen,sunscreen|pedestal|lotion|soap dispenser|hourglass,False
+377,cifar100_3482,-1,19,planetarium,planetarium|thresher|worm fence|steel arch bridge|platypus,False
+378,cifar100_795,-1,19,rock beauty,rock beauty|platypus|triceratops|black grouse|nipple,True
+379,cifar100_1575,-1,30,cardoon,cardoon|colobus|worm fence|Madagascar cat|indri,False
+380,cifar100_6176,-1,19,moving van,moving van|mobile home|recreational vehicle|passenger car|minibus,False
+381,cifar100_6266,-1,9,fox squirrel,fox squirrel|sidewinder|yawl|Dandie Dinmont|German short-haired pointer,False
+382,cifar100_2458,-1,31,grey whale,grey whale|killer whale|yawl|dugong|sandbar,False
+383,cifar100_3312,-1,15,nematode,nematode|hook|eel|nail|thunder snake,False
+384,cifar100_1253,-1,30,kit fox,kit fox|red fox|grey fox|coyote|fox squirrel,False
+385,cifar100_6834,-1,30,chain saw,chain saw|revolver|thresher|assault rifle|half track,False
+386,cifar100_8794,-1,35,lotion,lotion|sunscreen|screen|whistle|safety pin,False
+387,cifar100_3837,-1,19,bolo tie,bolo tie|yawl|Windsor tie|letter opener|broom,False
+388,cifar100_4398,-1,19,thresher,thresher|Sussex spaniel|moving van|Irish water spaniel|screen,False
+389,cifar100_3595,-1,19,Petri dish,Petri dish|nipple|nematode|ice bear|geyser,False
+390,cifar100_6621,-1,19,lion,lion|hartebeest|thresher|cheetah|geyser,False
+391,cifar100_8382,-1,30,cardoon,cardoon|mobile home|moving van|lakeside|custard apple,True
+392,cifar100_2124,-1,19,cassette player,cassette player|hand-held computer|waffle iron|nipple|radio,False
+393,cifar100_3238,-1,30,safety pin,safety pin|hair spray|whistle|sunscreen|nipple,False
+394,cifar100_5403,-1,19,espresso maker,espresso maker|gong|dial telephone|revolver|chime,False
+395,cifar100_5998,-1,30,hair slide,hair slide|maraca|bolo tie|hip|letter opener,False
+396,cifar100_5938,-1,30,tick,tick|plate rack|fox squirrel|milk can|patas,False
+397,cifar100_2045,-1,19,axolotl,axolotl|milk can|thresher|plane|can opener,False
+398,cifar100_1578,-1,19,spaghetti squash,spaghetti squash|lemon|croquet ball|rock beauty|maraca,True
+399,cifar100_14,-1,19,table lamp,table lamp|lampshade|pedestal|chime|plunger,False
+400,cifar100_2673,-1,30,red-breasted merganser,red-breasted merganser|killer whale|grey whale|black grouse|platypus,False
+401,cifar100_7016,-1,19,Mexican hairless,Mexican hairless|wallaby|wire-haired fox terrier|kit fox|fox squirrel,False
+402,cifar100_8720,-1,15,whiskey jug,whiskey jug|eggnog|goblet|pedestal|red wine,False
+403,cifar100_8849,-1,30,sandbar,sandbar|steel arch bridge|yawl|seashore|lakeside,False
+404,cifar100_4812,-1,19,otterhound,otterhound|wire-haired fox terrier|English foxhound|komondor|lion,False
+405,cifar100_1084,-1,30,fox squirrel,fox squirrel|lion|rock python|electric ray|isopod,False
+406,cifar100_4983,-1,30,axolotl,axolotl|isopod|electric ray|coho|dugong,False
+407,cifar100_7155,-1,30,bulletproof vest,bulletproof vest|Windsor tie|black grouse|tripod|barracouta,False
+408,cifar100_2884,-1,30,coyote,coyote|wood rabbit|kit fox|hare|fox squirrel,False
+409,cifar100_333,-1,19,custard apple,custard apple|strawberry|bell pepper|spaghetti squash|cardoon,True
+410,cifar100_7204,-1,19,pedestal,pedestal|sunscreen|maraca|eggnog|oil filter,False
+411,cifar100_4367,-1,15,face powder,face powder|frying pan|gong|loupe|oil filter,False
+412,cifar100_3079,-1,35,letter opener,letter opener|bolo tie|quill|hatchet|nail,False
+413,cifar100_7203,-1,19,pick,pick|consomme|wall clock|gong|bell pepper,True
+414,cifar100_9909,-1,19,fox squirrel,fox squirrel|tusker|Brabancon griffon|Sussex spaniel|Indian elephant,False
+415,cifar100_8864,-1,29,English foxhound,English foxhound|fox squirrel|black-and-tan coonhound|Walker hound|Brabancon griffon,False
+416,cifar100_263,-1,30,mink,mink|brown bear|otter|platypus|kit fox,False
+417,cifar100_4337,-1,19,cloak,cloak|Irish water spaniel|sweatshirt|komondor|bearskin,False
+418,cifar100_8895,-1,30,ocarina,ocarina|electric ray|triceratops|panpipe|pick,True
+419,cifar100_8447,-1,19,triceratops,triceratops|Arabian camel|thresher|African elephant|hartebeest,True
+420,cifar100_5903,-1,30,papillon,papillon|Japanese spaniel|toy terrier|Cardigan|Saint Bernard,False
+421,cifar100_1498,-1,30,English foxhound,English foxhound|Walker hound|toy terrier|affenpinscher|kit fox,False
+422,cifar100_4190,-1,19,tiger,tiger|dhole|red wolf|redbone|Brabancon griffon,False
+423,cifar100_7485,-1,29,three-toed sloth,three-toed sloth|fox squirrel|colobus|gibbon|chimpanzee,False
+424,cifar100_9643,-1,30,otterhound,otterhound|fox squirrel|komondor|moving van|Sussex spaniel,False
+425,cifar100_8310,-1,19,fox squirrel,fox squirrel|otterhound|lion|Irish water spaniel|curly-coated retriever,False
+426,cifar100_7590,-1,19,thresher,thresher|pirate|drilling platform|amphibian|snowplow,False
+427,cifar100_500,-1,19,tiger,tiger|gibbon|patas|Madagascar cat|cheetah,False
+428,cifar100_9155,-1,19,gong,gong|fire screen|barrel|modem|waffle iron,False
+429,cifar100_9414,-1,19,chain saw,chain saw|face powder|English foxhound|plane|Loafer,False
+430,cifar100_3095,-1,19,milk can,milk can|whiskey jug|nipple|loupe|potter's wheel,False
+431,cifar100_4631,-1,19,chiffonier,chiffonier|shoji|crate|wardrobe|plate rack,False
+432,cifar100_367,-1,30,daisy,daisy|earthstar|spaghetti squash|Windsor tie|nipple,True
+433,cifar100_4058,-1,30,frilled lizard,frilled lizard|triceratops|pickelhaube|electric ray|isopod,True
+434,cifar100_8174,-1,19,hartebeest,hartebeest|hyena|gazelle|black grouse|German short-haired pointer,False
+435,cifar100_4630,-1,30,Windsor tie,Windsor tie|fire screen|passenger car|moving van|milk can,False
+436,cifar100_6070,-1,19,moving van,moving van|mobile home|lakeside|passenger car|boathouse,False
+437,cifar100_2664,-1,19,milk can,milk can|fox squirrel|fire screen|gong|marmoset,False
+438,cifar100_1026,-1,29,timber wolf,timber wolf|coyote|grey fox|red wolf|kit fox,False
+439,cifar100_5908,-1,30,tusker,tusker|Indian elephant|African elephant|Kerry blue terrier|giant schnauzer,False
+440,cifar100_5050,-1,19,bluetick,bluetick|black-and-tan coonhound|otterhound|curly-coated retriever|EntleBucher,False
+441,cifar100_6328,-1,30,dugong,dugong|platypus|Japanese spaniel|skunk|Bedlington terrier,False
+442,cifar100_9733,-1,30,wire-haired fox terrier,wire-haired fox terrier|English foxhound|Walker hound|overskirt|milk can,False
+443,cifar100_1691,-1,19,plate rack,plate rack|studio couch|space heater|punching bag|chain saw,False
+444,cifar100_673,-1,30,fox squirrel,fox squirrel|tick|Kerry blue terrier|barn spider|komondor,False
+445,cifar100_5572,-1,19,jinrikisha,jinrikisha|bicycle-built-for-two|moped|thresher|tricycle,False
+446,cifar100_5766,-1,32,table lamp,table lamp|chime|lampshade|spotlight|soap dispenser,False
+447,cifar100_5156,-1,29,tick,tick|plane|patas|polecat|muzzle,False
+448,cifar100_733,-1,24,airliner,airliner|moving van|mobile home|trailer truck|passenger car,False
+449,cifar100_3526,-1,19,electric ray,electric ray|platypus|spotted salamander|hartebeest|ocarina,False
+450,cifar100_568,-1,19,clog,clog|face powder|nipple|neck brace|chain saw,False
+451,cifar100_9187,-1,19,kit fox,kit fox|red fox|dhole|coyote|grey fox,False
+452,cifar100_2922,-1,30,studio couch,studio couch|plate rack|four-poster|shoji|fire screen,False
+453,cifar100_7911,-1,14,hair slide,hair slide|wall clock|Windsor tie|hatchet|Japanese spaniel,False
+454,cifar100_1558,-1,19,vine snake,vine snake|common newt|nematode|loupe|custard apple,True
+455,cifar100_101,-1,19,rock beauty,rock beauty|king penguin|lemon|maraca|nipple,True
+456,cifar100_3007,-1,19,lakeside,lakeside|alp|solar dish|worm fence|screen,False
+457,cifar100_7201,-1,25,tench,tench|tusker|worm fence|curly-coated retriever|Indian elephant,False
+458,cifar100_303,-1,19,plane,plane|maraca|whistle|goldfish|ocarina,False
+459,cifar100_76,-1,19,daisy,daisy|earthstar|rock beauty|acorn squash|spaghetti squash,True
+460,cifar100_6754,-1,19,daisy,daisy|yellow lady's slipper|earthstar|cardoon|cabbage butterfly,True
+461,cifar100_8629,-1,8,fox squirrel,fox squirrel|polecat|gyromitra|red fox|electric ray,False
+462,cifar100_1208,-1,30,moving van,moving van|chain saw|lawn mower|jinrikisha|milk can,False
+463,cifar100_7742,-1,19,jersey,jersey|sweatshirt|maillot tank suit|punching bag|chain saw,False
+464,cifar100_8214,-1,8,abaya,abaya|cloak|worm fence|pedestal|platypus,False
+465,cifar100_8944,-1,19,sandbar,sandbar|planetarium|dam|promontory|lakeside,False
+466,cifar100_8413,-1,19,neck brace,neck brace|bulletproof vest|sweatshirt|Windsor tie|panpipe,False
+467,cifar100_1775,-1,30,jinrikisha,jinrikisha|croquet ball|bicycle-built-for-two|thresher|unicycle,False
+468,cifar100_3473,-1,19,brown bear,brown bear|Sussex spaniel|sorrel|hog|Irish water spaniel,False
+469,cifar100_483,-1,30,otterhound,otterhound|black grouse|Kerry blue terrier|German short-haired pointer|komondor,False
+470,cifar100_2189,-1,30,barometer,barometer|magnetic compass|oil filter|analog clock|wall clock,False
+471,cifar100_346,-1,19,chimpanzee,chimpanzee|punching bag|Mexican hairless|patas|cloak,False
+472,cifar100_5481,-1,30,rock python,rock python|sidewinder|horned viper|night snake|sea snake,False
+473,cifar100_8361,-1,19,barometer,barometer|magnetic compass|gong|stopwatch|analog clock,False
+474,cifar100_1472,-1,26,strawberry,strawberry|milk can|velvet|rock beauty|German short-haired pointer,True
+475,cifar100_5100,-1,27,pedestal,pedestal|space shuttle|drilling platform|oil filter|lotion,False
+476,cifar100_6765,-1,19,coyote,coyote|kit fox|red wolf|red fox|gazelle,False
+477,cifar100_8706,-1,19,sunscreen,sunscreen|lotion|nipple|hair spray|oil filter,False
+478,cifar100_4929,-1,35,platypus,platypus|Madagascar cat|Japanese spaniel|fox squirrel|hourglass,False
+479,cifar100_6329,-1,19,lotion,lotion|hair spray|whistle|lighter|cocktail shaker,False
+480,cifar100_2609,-1,29,passenger car,passenger car|moving van|streetcar|thresher|trolleybus,True
+481,cifar100_3,-1,26,tench,tench|milk can|tusker|vine snake|pedestal,True
+482,cifar100_2213,-1,15,gong,gong|ocarina|wall clock|shield|magnetic compass,False
+483,cifar100_4827,-1,29,tiger,tiger|fox squirrel|red fox|cheetah|kit fox,False
+484,cifar100_856,-1,30,dugong,dugong|platypus|grey whale|black stork|killer whale,False
+485,cifar100_6977,-1,24,barn spider,barn spider|tick|ant|tarantula|harvestman,False
+486,cifar100_5885,-1,4,ocarina,ocarina|punching bag|croquet ball|sunscreen|maraca,False
+487,cifar100_624,-1,30,castle,castle|monastery|thresher|moving van|whiskey jug,False
+488,cifar100_290,-1,30,platypus,platypus|polecat|mink|weasel|fox squirrel,False
+489,cifar100_2018,-1,19,maraca,maraca|punching bag|whistle|bell pepper|safety pin,True
+490,cifar100_668,-1,19,revolver,revolver|bolo tie|hook|ocarina|hatchet,False
+491,cifar100_8921,-1,19,lesser panda,lesser panda|patas|nail|tick|ladybug,False
+492,cifar100_8264,-1,19,letter opener,letter opener|spatula|nail|pedestal|can opener,False
+493,cifar100_9696,-1,19,shoji,shoji|fire screen|moving van|screen|espresso maker,False
+494,cifar100_1631,-1,26,hair slide,hair slide|whistle|bearskin|maraca|velvet,False
+495,cifar100_5170,-1,30,rock beauty,rock beauty|croquet ball|tennis ball|fig|barn spider,True
+496,cifar100_7205,-1,30,fox squirrel,fox squirrel|platypus|otter|Arabian camel|frilled lizard,False
+497,cifar100_2522,-1,30,face powder,face powder|neck brace|loupe|Petri dish|whiskey jug,False
+498,cifar100_2215,-1,30,rock python,rock python|sidewinder|badger|kit fox|tailed frog,False
+499,cifar100_6968,-1,30,fox squirrel,fox squirrel|grey fox|triceratops|patas|tabby,True
+500,cifar100_6496,-1,30,dugong,dugong|Dandie Dinmont|nipple|ocarina|whiskey jug,False
+501,cifar100_6213,-1,19,moving van,moving van|studio couch|upright|fire screen|microwave,False
+502,cifar100_7032,-1,19,revolver,revolver|loupe|plane|clog|chiffonier,False
+503,cifar100_7420,-1,24,nematode,nematode|whistle|hook|thunder snake|loupe,False
+504,cifar100_1107,-1,24,promontory,promontory|seashore|sandbar|yawl|grey whale,False
+505,cifar100_450,-1,19,digital watch,digital watch|pick|digital clock|cassette player|safe,False
+506,cifar100_6289,-1,19,chiffonier,chiffonier|plate rack|bookcase|barrel|china cabinet,False
+507,cifar100_9966,-1,18,orangutan,orangutan|otter|Arabian camel|Sussex spaniel|beaver,False
+508,cifar100_135,-1,30,electric ray,electric ray|triceratops|chain saw|revolver|assault rifle,True
+509,cifar100_1785,-1,24,komondor,komondor|Kerry blue terrier|Sealyham terrier|curly-coated retriever|affenpinscher,False
+510,cifar100_3404,-1,19,brown bear,brown bear|Indian elephant|tusker|sloth bear|orangutan,False
+511,cifar100_2906,-1,19,patas,patas|fox squirrel|lesser panda|dhole|indri,False
+512,cifar100_8304,-1,19,hartebeest,hartebeest|sorrel|African hunting dog|Mexican hairless|thresher,False
+513,cifar100_7492,-1,19,container ship,container ship|croquet ball|soccer ball|airliner|thresher,False
+514,cifar100_6100,-1,19,speedboat,speedboat|thresher|paddle|chain saw|Walker hound,False
+515,cifar100_4504,-1,15,whiskey jug,whiskey jug|croquet ball|punching bag|ground beetle|maraca,True
+516,cifar100_5053,-1,19,alp,alp|valley|lakeside|worm fence|steel arch bridge,False
+517,cifar100_5205,-1,19,moving van,moving van|monastery|planetarium|castle|mosque,False
+518,cifar100_4080,-1,19,screen,screen|television|hand-held computer|entertainment center|desktop computer,False
+519,cifar100_6918,-1,29,red-breasted merganser,red-breasted merganser|boathouse|lakeside|dowitcher|promontory,False
+520,cifar100_6802,-1,18,orangutan,orangutan|Sussex spaniel|Arabian camel|fox squirrel|German short-haired pointer,False
+521,cifar100_5206,-1,19,jacamar,jacamar|barn spider|custard apple|titi|yellow lady's slipper,True
+522,cifar100_532,-1,30,rock python,rock python|fire screen|whiskey jug|milk can|bulletproof vest,False
+523,cifar100_4830,-1,24,magnetic compass,magnetic compass|pick|maraca|face powder|sunscreen,False
+524,cifar100_4038,-1,29,reel,reel|chain saw|muzzle|lawn mower|mousetrap,False
+525,cifar100_4084,-1,19,sidewinder,sidewinder|horned viper|rock python|banded gecko|night snake,False
+526,cifar100_3204,-1,24,valley,valley|volcano|promontory|alp|sandbar,False
+527,cifar100_7110,-1,19,moped,moped|jinrikisha|milk can|thresher|motor scooter,False
+528,cifar100_330,-1,24,screen,screen|cleaver|face powder|fire screen|binder,False
+529,cifar100_4957,-1,30,cardoon,cardoon|moving van|fox squirrel|worm fence|geyser,False
+530,cifar100_3033,-1,29,colobus,colobus|abaya|panpipe|pickelhaube|chimpanzee,False
+531,cifar100_7684,-1,19,tick,tick|ground beetle|barn spider|long-horned beetle|ant,True
+532,cifar100_1597,-1,35,screen,screen|hand-held computer|entertainment center|cassette player|lotion,False
+533,cifar100_9919,-1,35,projectile,projectile|missile|space shuttle|matchstick|letter opener,False
+534,cifar100_3597,-1,30,lion,lion|Sussex spaniel|patas|brown bear|wire-haired fox terrier,False
+535,cifar100_9038,-1,19,cassette player,cassette player|ocarina|maraca|pool table|screen,False
+536,cifar100_8001,-1,30,rock beauty,rock beauty|chambered nautilus|maraca|spotlight|whistle,False
+537,cifar100_590,-1,30,fox squirrel,fox squirrel|sidewinder|hen-of-the-woods|isopod|horned viper,False
+538,cifar100_647,-1,24,pedestal,pedestal|shoji|table lamp|chiffonier|wardrobe,False
+539,cifar100_9102,-1,30,eggnog,eggnog|whiskey jug|mortar|maraca|spotlight,False
+540,cifar100_8015,-1,29,tiger,tiger|lesser panda|lion|fox squirrel|red wolf,False
+541,cifar100_3771,-1,29,vine snake,vine snake|green mamba|sidewinder|green lizard|rock python,True
+542,cifar100_9039,-1,30,thresher,thresher|Sussex spaniel|rotisserie|fox squirrel|redbone,False
+543,cifar100_5082,-1,19,shoji,shoji|guillotine|plate rack|moving van|crate,False
+544,cifar100_7882,-1,19,milk can,milk can|steel arch bridge|whiskey jug|drilling platform|barrel,False
+545,cifar100_9362,-1,19,Arabian camel,Arabian camel|sorrel|African elephant|tusker|hartebeest,False
+546,cifar100_4210,-1,19,passenger car,passenger car|steel arch bridge|thresher|chain saw|school bus,False
+547,cifar100_8834,-1,35,fox squirrel,fox squirrel|Arabian camel|patas|Sealyham terrier|langur,False
+548,cifar100_8699,-1,19,bell pepper,bell pepper|whistle|punching bag|barrel|sunscreen,True
+549,cifar100_1795,-1,9,toy terrier,toy terrier|wood rabbit|hare|spatula|plunger,False
+550,cifar100_2586,-1,35,analog clock,analog clock|stopwatch|whiskey jug|barometer|plate rack,False
+551,cifar100_8355,-1,35,Windsor tie,Windsor tie|sweatshirt|jersey|neck brace|panpipe,False
+552,cifar100_2316,-1,24,nipple,nipple|neck brace|plunger|Windsor tie|komondor,False
+553,cifar100_4185,-1,30,thresher,thresher|moving van|garbage truck|amphibian|mobile home,False
+554,cifar100_8827,-1,30,dugong,dugong|electric ray|platypus|sea lion|ocarina,False
+555,cifar100_7072,-1,7,whiskey jug,whiskey jug|fox squirrel|tiger|pickelhaube|spaghetti squash,True
+556,cifar100_5234,-1,24,nematode,nematode|muzzle|stethoscope|hook|loupe,False
+557,cifar100_8743,-1,29,chimpanzee,chimpanzee|colobus|sloth bear|siamang|patas,False
+558,cifar100_8670,-1,19,moving van,moving van|espresso maker|studio couch|home theater|thresher,False
+559,cifar100_4768,-1,30,worm fence,worm fence|mobile home|lakeside|planetarium|thresher,False
+560,cifar100_9972,-1,30,nipple,nipple|loupe|cassette player|Petri dish|gong,False
+561,cifar100_7144,-1,29,nematode,nematode|rock python|sidewinder|chain|spotted salamander,False
+562,cifar100_2913,-1,24,sandbar,sandbar|seashore|hartebeest|grey whale|promontory,False
+563,cifar100_9871,-1,19,moving van,moving van|milk can|trailer truck|oil filter|mobile home,False
+564,cifar100_9893,-1,30,fox squirrel,fox squirrel|sidewinder|grey fox|horned viper|rock python,False
+565,cifar100_2075,-1,25,plane,plane|potpie|electric ray|hot pot|rock beauty,False
+566,cifar100_4302,-1,18,loupe,loupe|red-breasted merganser|bolo tie|magnetic compass|spotlight,False
+567,cifar100_5822,-1,19,seashore,seashore|lakeside|promontory|grey whale|komondor,False
+568,cifar100_2149,-1,19,killer whale,killer whale|yawl|grey whale|dugong|gar,False
+569,cifar100_144,-1,24,tick,tick|isopod|cockroach|ground beetle|barn spider,True
+570,cifar100_4963,-1,35,velvet,velvet|binder|screen|knee pad|jersey,False
+571,cifar100_8159,-1,19,Windsor tie,Windsor tie|maraca|nipple|gong|English foxhound,False
+572,cifar100_9030,-1,30,thresher,thresher|milk can|planetarium|oxcart|moving van,False
+573,cifar100_4775,-1,19,rock beauty,rock beauty|yellow lady's slipper|flatworm|sea slug|gibbon,False
+574,cifar100_8933,-1,10,dugong,dugong|geyser|grey whale|lakeside|milk can,False
+575,cifar100_7749,-1,19,thresher,thresher|amphibian|airliner|worm fence|speedboat,False
+576,cifar100_9828,-1,30,screen,screen|entertainment center|rotisserie|television|desktop computer,False
+577,cifar100_9214,-1,19,mobile home,mobile home|croquet ball|tobacco shop|pedestal|lawn mower,False
+578,cifar100_6060,-1,19,neck brace,neck brace|hair spray|oboe|bassoon|overskirt,False
+579,cifar100_9475,-1,16,clog,clog|whistle|nipple|Windsor tie|Loafer,False
+580,cifar100_6409,-1,19,fox squirrel,fox squirrel|marmoset|Madagascar cat|tiger|gibbon,False
+581,cifar100_3317,-1,24,folding chair,folding chair|loupe|whistle|combination lock|face powder,False
+582,cifar100_7464,-1,19,planetarium,planetarium|geyser|space shuttle|beacon|projectile,False
+583,cifar100_3061,-1,19,barn spider,barn spider|patas|English foxhound|ant|Walker hound,False
+584,cifar100_1355,-1,24,Sealyham terrier,Sealyham terrier|clog|milk can|mountain tent|platypus,False
+585,cifar100_4514,-1,19,chain saw,chain saw|patas|fox squirrel|indri|Dandie Dinmont,False
+586,cifar100_5505,-1,37,velvet,velvet|nematode|screw|isopod|chain mail,False
+587,cifar100_5250,-1,19,panpipe,panpipe|whistle|abacus|hand-held computer|safety pin,False
+588,cifar100_4511,-1,19,mobile home,mobile home|moving van|passenger car|cassette player|planetarium,False
+589,cifar100_1730,-1,30,Windsor tie,Windsor tie|panpipe|neck brace|academic gown|muzzle,False
+590,cifar100_1758,-1,19,Windsor tie,Windsor tie|overskirt|bulletproof vest|cloak|neck brace,False
+591,cifar100_6650,-1,19,dugong,dugong|ice bear|grey whale|Arabian camel|geyser,False
+592,cifar100_6646,-1,19,hartebeest,hartebeest|gazelle|African elephant|bison|impala,False
+593,cifar100_9860,-1,19,nematode,nematode|nipple|dugong|Petri dish|oxygen mask,False
+594,cifar100_4139,-1,35,strawberry,strawberry|plunger|maraca|pinwheel|table lamp,True
+595,cifar100_9393,-1,30,chimpanzee,chimpanzee|cloak|patas|abaya|baboon,False
+596,cifar100_5123,-1,19,monarch,monarch|barn spider|yellow lady's slipper|spaghetti squash|daisy,True
+597,cifar100_0,-1,24,mountain tent,mountain tent|thatch|volcano|whiskey jug|moving van,False
+598,cifar100_1864,-1,19,tobacco shop,tobacco shop|moving van|thresher|studio couch|entertainment center,False
+599,cifar100_543,-1,30,sidewinder,sidewinder|whiptail|rock python|fox squirrel|tailed frog,False
+600,cifar100_349,-1,19,pretzel,pretzel|screen|bagel|rotisserie|book jacket,False
+601,cifar100_6906,-1,30,pinwheel,pinwheel|soccer ball|Windsor tie|mortarboard|neck brace,False
+602,cifar100_9765,-1,30,geyser,geyser|space shuttle|projectile|dugong|nipple,False
+603,cifar100_2523,-1,30,face powder,face powder|croquet ball|Petri dish|sunscreen|ping-pong ball,False
+604,cifar100_3464,-1,19,affenpinscher,affenpinscher|Irish water spaniel|thresher|spaghetti squash|moving van,True
+605,cifar100_457,-1,30,patas,patas|frilled lizard|hen-of-the-woods|guenon|isopod,False
+606,cifar100_3023,-1,19,wire-haired fox terrier,wire-haired fox terrier|English foxhound|redbone|Walker hound|Brabancon griffon,False
+607,cifar100_7261,-1,19,overskirt,overskirt|velvet|hair spray|whistle|pick,False
+608,cifar100_9515,-1,19,promontory,promontory|sandbar|seashore|drilling platform|lakeside,False
+609,cifar100_7872,-1,19,shoji,shoji|studio couch|pedestal|plate rack|cradle,False
+610,cifar100_6625,-1,19,yellow lady's slipper,yellow lady's slipper|barn spider|zucchini|rock beauty|ant,True
+611,cifar100_2534,-1,30,isopod,isopod|rock beauty|polecat|sidewinder|horned viper,False
+612,cifar100_131,-1,30,lotion,lotion|hair spray|nipple|sunscreen|milk can,False
+613,cifar100_3704,-1,35,barometer,barometer|magnetic compass|wall clock|combination lock|gong,False
+614,cifar100_1372,-1,19,English foxhound,English foxhound|Ibizan hound|Brittany spaniel|gazelle|Walker hound,False
+615,cifar100_6200,-1,19,thresher,thresher|moving van|mousetrap|milk can|mobile home,False
+616,cifar100_4856,-1,29,lion,lion|sloth bear|fox squirrel|langur|otterhound,False
+617,cifar100_4712,-1,30,fox squirrel,fox squirrel|three-toed sloth|limpkin|patas|worm fence,False
+618,cifar100_5544,-1,19,moving van,moving van|mobile home|thresher|milk can|planetarium,False
+619,cifar100_1413,-1,30,Windsor tie,Windsor tie|Japanese spaniel|can opener|studio couch|milk can,False
+620,cifar100_4113,-1,30,vine snake,vine snake|barn spider|platypus|yellow lady's slipper|limpkin,True
+621,cifar100_655,-1,19,plunger,plunger|hip|maraca|whiskey jug|punching bag,False
+622,cifar100_8137,-1,30,grey whale,grey whale|dugong|curly-coated retriever|custard apple|brain coral,True
+623,cifar100_4098,-1,19,polecat,polecat|black-footed ferret|badger|otterhound|fox squirrel,False
+624,cifar100_592,-1,30,triceratops,triceratops|African chameleon|frilled lizard|tree frog|isopod,True
+625,cifar100_8708,-1,19,nematode,nematode|hook|stethoscope|muzzle|whistle,False
+626,cifar100_3123,-1,15,spaghetti squash,spaghetti squash|ocarina|gong|pickelhaube|frying pan,True
+627,cifar100_3047,-1,35,banded gecko,banded gecko|ant|scorpion|tick|barn spider,False
+628,cifar100_3887,-1,19,mobile home,mobile home|moving van|passenger car|boathouse|recreational vehicle,False
+629,cifar100_5735,-1,30,rock beauty,rock beauty|jellyfish|yellow lady's slipper|space shuttle|dugong,False
+630,cifar100_2184,-1,30,fox squirrel,fox squirrel|wood rabbit|hare|mink|brown bear,False
+631,cifar100_2145,-1,19,redbone,redbone|Arabian camel|limpkin|Sussex spaniel|sorrel,False
+632,cifar100_7047,-1,30,mountain tent,mountain tent|Windsor tie|table lamp|cleaver|cloak,False
+633,cifar100_3105,-1,19,tick,tick|ant|cockroach|ground beetle|barn spider,True
+634,cifar100_9233,-1,31,dhole,dhole|hyena|fox squirrel|coyote|cheetah,False
+635,cifar100_9096,-1,24,tick,tick|barn spider|isopod|tarantula|wolf spider,False
+636,cifar100_2769,-1,30,otterhound,otterhound|fox squirrel|three-toed sloth|meerkat|hen-of-the-woods,False
+637,cifar100_5221,-1,30,dugong,dugong|platypus|grey whale|snorkel|electric ray,False
+638,cifar100_5833,-1,19,tiger,tiger|lion|tiger cat|cheetah|Leonberg,False
+639,cifar100_1732,-1,19,three-toed sloth,three-toed sloth|polecat|baboon|chimpanzee|black-footed ferret,False
+640,cifar100_265,-1,30,space shuttle,space shuttle|hoopskirt|Japanese spaniel|red-breasted merganser|table lamp,False
+641,cifar100_5144,-1,19,plunger,plunger|punching bag|goldfish|whiskey jug|chain saw,False
+642,cifar100_8267,-1,19,gong,gong|ocarina|barometer|barrel|magnetic compass,False
+643,cifar100_3937,-1,19,table lamp,table lamp|chime|cocktail shaker|whiskey jug|spotlight,False
+644,cifar100_761,-1,19,plate rack,plate rack|folding chair|moving van|thresher|throne,False
+645,cifar100_7220,-1,19,sorrel,sorrel|ox|oxcart|patas|Sussex spaniel,False
+646,cifar100_8439,-1,29,face powder,face powder|nipple|Japanese spaniel|pill bottle|ocarina,False
+647,cifar100_3257,-1,30,polecat,polecat|nipple|Bedlington terrier|marmoset|Japanese spaniel,False
+648,cifar100_4338,-1,19,bearskin,bearskin|Old English sheepdog|milk can|barrel|Japanese spaniel,False
+649,cifar100_4362,-1,19,cardoon,cardoon|worm fence|planetarium|earthstar|mobile home,False
+650,cifar100_316,-1,19,electric ray,electric ray|rock beauty|leatherback turtle|loggerhead|spatula,True
+651,cifar100_8069,-1,19,Windsor tie,Windsor tie|guillotine|bearskin|overskirt|sweatshirt,False
+652,cifar100_1851,-1,19,nipple,nipple|screen|whistle|laptop|neck brace,False
+653,cifar100_2484,-1,24,moving van,moving van|thresher|amphibian|ambulance|trailer truck,False
+654,cifar100_9873,-1,19,pedestal,pedestal|folding chair|throne|waffle iron|rocking chair,False
+655,cifar100_9574,-1,30,barn spider,barn spider|fox squirrel|squirrel monkey|bee|ringlet,False
+656,cifar100_1078,-1,19,ground beetle,ground beetle|tiger beetle|ant|long-horned beetle|barn spider,True
+657,cifar100_8358,-1,19,Windsor tie,Windsor tie|neck brace|plunger|nipple|maraca,False
+658,cifar100_7333,-1,30,Indian elephant,Indian elephant|kit fox|red fox|Arctic fox|grey fox,False
+659,cifar100_1071,-1,19,patas,patas|fox squirrel|mongoose|orangutan|otter,False
+660,cifar100_103,-1,19,can opener,can opener|whistle|iron|letter opener|muzzle,False
+661,cifar100_5748,-1,30,moving van,moving van|mobile home|trolleybus|passenger car|planetarium,False
+662,cifar100_1418,-1,30,eggnog,eggnog|milk can|beaker|whiskey jug|oil filter,False
+663,cifar100_1658,-1,24,face powder,face powder|nematode|nipple|sunscreen|bolo tie,False
+664,cifar100_5284,-1,30,Mexican hairless,Mexican hairless|Indian elephant|worm fence|milk can|frilled lizard,False
+665,cifar100_1149,-1,30,beaver,beaver|platypus|mink|fox squirrel|otter,False
+666,cifar100_7150,-1,30,Japanese spaniel,Japanese spaniel|Sealyham terrier|Persian cat|Maltese dog|Tibetan terrier,False
+667,cifar100_1568,-1,19,moving van,moving van|ambulance|trailer truck|amphibian|passenger car,False
+668,cifar100_1087,-1,30,dugong,dugong|grey whale|platypus|killer whale|loggerhead,False
+669,cifar100_6085,-1,30,fox squirrel,fox squirrel|kit fox|black grouse|grey fox|bluetick,False
+670,cifar100_8674,-1,30,dugong,dugong|rock beauty|electric ray|ice bear|brown bear,False
+671,cifar100_8341,-1,30,croquet ball,croquet ball|maraca|cardoon|grocery store|strawberry,True
+672,cifar100_7811,-1,30,American black bear,American black bear|fox squirrel|polecat|sloth bear|Brabancon griffon,False
+673,cifar100_6084,-1,19,triceratops,triceratops|isopod|Arctic fox|red fox|weasel,True
+674,cifar100_8773,-1,19,panpipe,panpipe|throne|tobacco shop|rocking chair|plate rack,False
+675,cifar100_8757,-1,30,moving van,moving van|space heater|tobacco shop|chiffonier|barrel,False
+676,cifar100_1692,-1,19,platypus,platypus|ocarina|electric ray|red-breasted merganser|can opener,False
+677,cifar100_4734,-1,30,pedestal,pedestal|shoji|wardrobe|hair spray|chiffonier,False
+678,cifar100_3387,-1,30,lion,lion|fox squirrel|cheetah|brown bear|leopard,False
+679,cifar100_3646,-1,19,pedestal,pedestal|studio couch|milk can|dishwasher|fire screen,False
+680,cifar100_1683,-1,19,Indian elephant,Indian elephant|tusker|gazelle|African elephant|sorrel,False
+681,cifar100_8,-1,10,screen,screen|cleaver|sunscreen|face powder|dugong,False
+682,cifar100_6062,-1,19,monastery,monastery|thresher|tobacco shop|worm fence|container ship,False
+683,cifar100_6516,-1,4,face powder,face powder|sunscreen|nipple|maraca|magnetic compass,False
+684,cifar100_4123,-1,30,plane,plane|space bar|can opener|mousetrap|loupe,False
+685,cifar100_8729,-1,16,fox squirrel,fox squirrel|affenpinscher|book jacket|Kerry blue terrier|cardoon,False
+686,cifar100_6045,-1,16,wire-haired fox terrier,wire-haired fox terrier|Walker hound|English foxhound|toy terrier|nipple,False
+687,cifar100_567,-1,19,American lobster,American lobster|comic book|thresher|maraca|sorrel,False
+688,cifar100_9161,-1,30,giant panda,giant panda|soccer ball|lesser panda|polecat|colobus,False
+689,cifar100_1803,-1,19,mobile home,mobile home|planetarium|monastery|moving van|lakeside,False
+690,cifar100_8501,-1,30,barometer,barometer|spotlight|gong|oil filter|chambered nautilus,False
+691,cifar100_4900,-1,35,tiger,tiger|tiger cat|chambered nautilus|zebra|prairie chicken,False
+692,cifar100_1599,-1,19,doormat,doormat|chain mail|space bar|chain|waffle iron,False
+693,cifar100_7931,-1,10,chambered nautilus,chambered nautilus|pedestal|dugong|Pekinese|spaghetti squash,True
+694,cifar100_9547,-1,19,whistle,whistle|waffle iron|cassette player|spatula|combination lock,False
+695,cifar100_2823,-1,30,komondor,komondor|three-toed sloth|polecat|brown bear|macaque,False
+696,cifar100_5467,-1,29,rock python,rock python|sidewinder|barn spider|pickelhaube|hair slide,False
+697,cifar100_3529,-1,19,redbone,redbone|Brabancon griffon|chow|muzzle|platypus,False
+698,cifar100_8683,-1,30,moving van,moving van|lakeside|tench|custard apple|boathouse,True
+699,cifar100_1155,-1,19,moving van,moving van|ambulance|amphibian|thresher|minibus,False
+700,cifar100_6547,-1,30,chain saw,chain saw|reel|frying pan|thresher|magnetic compass,False
+701,cifar100_9088,-1,30,spaghetti squash,spaghetti squash|wall clock|analog clock|pick|barn spider,True
+702,cifar100_7620,-1,30,mink,mink|fox squirrel|plate rack|patas|polecat,False
+703,cifar100_8296,-1,24,black grouse,black grouse|killer whale|toy terrier|nipple|Sealyham terrier,False
+704,cifar100_4540,-1,24,moving van,moving van|chain saw|speedboat|lifeboat|thresher,False
+705,cifar100_9134,-1,30,fox squirrel,fox squirrel|otterhound|Irish water spaniel|komondor|curly-coated retriever,False
+706,cifar100_6482,-1,30,barometer,barometer|magnetic compass|analog clock|wall clock|puck,False
+707,cifar100_5826,-1,30,fox squirrel,fox squirrel|grey fox|bulletproof vest|kit fox|milk can,False
+708,cifar100_1190,-1,29,bluetick,bluetick|polecat|Dandie Dinmont|badger|patas,False
+709,cifar100_7444,-1,19,Japanese spaniel,Japanese spaniel|EntleBucher|Eskimo dog|Walker hound|Brabancon griffon,False
+710,cifar100_8520,-1,19,nematode,nematode|nipple|puck|face powder|oil filter,False
+711,cifar100_960,-1,30,fox squirrel,fox squirrel|brown bear|mink|patas|otter,False
+712,cifar100_7454,-1,30,fox squirrel,fox squirrel|polecat|mink|weasel|ocarina,False
+713,cifar100_36,-1,19,chain saw,chain saw|thresher|moving van|lawn mower|power drill,False
+714,cifar100_7516,-1,19,whiskey jug,whiskey jug|bolo tie|gong|barrel|jersey,False
+715,cifar100_7644,-1,19,spaghetti squash,spaghetti squash|lemon|cauliflower|yellow lady's slipper|bell pepper,True
+716,cifar100_4438,-1,19,bell pepper,bell pepper|custard apple|three-toed sloth|vine snake|lemon,True
+717,cifar100_6161,-1,19,entertainment center,entertainment center|wall clock|chiffonier|fire screen|barrel,False
+718,cifar100_7744,-1,19,hen-of-the-woods,hen-of-the-woods|earthstar|nipple|milk can|bolo tie,False
+719,cifar100_9587,-1,29,timber wolf,timber wolf|coyote|red wolf|grey fox|dhole,False
+720,cifar100_8119,-1,19,overskirt,overskirt|hoopskirt|panpipe|hair spray|Windsor tie,False
+721,cifar100_6967,-1,19,timber wolf,timber wolf|red wolf|fox squirrel|Eskimo dog|Norwegian elkhound,False
+722,cifar100_5718,-1,30,patas,patas|plane|colobus|dugong|black grouse,False
+723,cifar100_577,-1,19,otterhound,otterhound|English foxhound|Dandie Dinmont|Bedlington terrier|Afghan hound,False
+724,cifar100_9833,-1,19,chain saw,chain saw|oil filter|revolver|magnetic compass|book jacket,False
+725,cifar100_4102,-1,30,black-and-tan coonhound,black-and-tan coonhound|bluetick|tick|EntleBucher|triceratops,True
+726,cifar100_7646,-1,19,container ship,container ship|bearskin|thresher|drilling platform|paddlewheel,False
+727,cifar100_4151,-1,19,maraca,maraca|Petri dish|gong|reel|spotted salamander,False
+728,cifar100_3130,-1,30,Dandie Dinmont,Dandie Dinmont|grey fox|platypus|triceratops|Bedlington terrier,True
+729,cifar100_4890,-1,19,lotion,lotion|hair spray|sunscreen|pill bottle|nipple,False
+730,cifar100_9975,-1,30,fox squirrel,fox squirrel|barn spider|dhole|jacamar|gyromitra,False
+731,cifar100_7471,-1,19,EntleBucher,EntleBucher|oil filter|chain saw|cassette player|reel,False
+732,cifar100_1833,-1,19,nipple,nipple|redbone|diaper|neck brace|plunger,False
+733,cifar100_9148,-1,19,red fox,red fox|dhole|red wolf|kit fox|grey fox,False
+734,cifar100_4891,-1,19,nipple,nipple|Windsor tie|neck brace|soap dispenser|can opener,False
+735,cifar100_2287,-1,30,chimpanzee,chimpanzee|gorilla|siamang|patas|gibbon,False
+736,cifar100_1330,-1,19,goldfish,goldfish|axolotl|rock beauty|yellow lady's slipper|strawberry,True
+737,cifar100_2771,-1,24,screen,screen|studio couch|cradle|waffle iron|laptop,False
+738,cifar100_3686,-1,19,chain saw,chain saw|whiskey jug|jack-o'-lantern|rock beauty|lesser panda,False
+739,cifar100_8283,-1,19,moving van,moving van|mobile home|worm fence|monastery|boathouse,False
+740,cifar100_5928,-1,32,Cardigan,Cardigan|wood rabbit|Pembroke|Norwich terrier|hare,False
+741,cifar100_637,-1,19,Saint Bernard,Saint Bernard|English foxhound|Windsor tie|Walker hound|Japanese spaniel,False
+742,cifar100_47,-1,19,moving van,moving van|ambulance|minibus|trailer truck|croquet ball,False
+743,cifar100_2602,-1,19,amphibian,amphibian|moving van|thresher|container ship|trailer truck,False
+744,cifar100_1965,-1,29,three-toed sloth,three-toed sloth|fox squirrel|patas|Brabancon griffon|polecat,False
+745,cifar100_2168,-1,35,pedestal,pedestal|fire screen|goldfish|washbasin|table lamp,False
+746,cifar100_5049,-1,30,thresher,thresher|worm fence|pirate|mobile home|lakeside,False
+747,cifar100_3334,-1,30,milk can,milk can|oil filter|whiskey jug|espresso maker|barrel,False
+748,cifar100_3019,-1,30,plane,plane|eggnog|plate rack|triceratops|letter opener,True
+749,cifar100_8764,-1,30,milk can,milk can|whiskey jug|sunscreen|barrel|oil filter,False
+750,cifar100_9176,-1,19,hare,hare|hartebeest|Madagascar cat|wallaby|fox squirrel,False
+751,cifar100_1360,-1,28,affenpinscher,affenpinscher|bearskin|thresher|isopod|gyromitra,False
+752,cifar100_5798,-1,30,abaya,abaya|komondor|milk can|Windsor tie|cloak,False
+753,cifar100_9400,-1,30,Angora,Angora|wood rabbit|hare|whiskey jug|soap dispenser,False
+754,cifar100_3251,-1,30,passenger car,passenger car|chain saw|thresher|moving van|planetarium,False
+755,cifar100_6300,-1,30,skunk,skunk|Japanese spaniel|polecat|bearskin|marmoset,False
+756,cifar100_2251,-1,30,folding chair,folding chair|worm fence|cradle|plate rack|rocking chair,False
+757,cifar100_6027,-1,30,chimpanzee,chimpanzee|guenon|siamang|patas|gorilla,False
+758,cifar100_1175,-1,19,ocarina,ocarina|bolete|polecat|clog|sidewinder,False
+759,cifar100_8799,-1,30,chain saw,chain saw|clog|barn spider|breastplate|cuirass,False
+760,cifar100_3279,-1,19,plunger,plunger|spatula|hatchet|punching bag|letter opener,False
+761,cifar100_2973,-1,19,face powder,face powder|whistle|desktop computer|screen|spatula,False
+762,cifar100_3396,-1,19,goldfish,goldfish|dugong|platypus|electric ray|patas,False
+763,cifar100_6939,-1,19,stopwatch,stopwatch|strawberry|magnetic compass|jack-o'-lantern|stinkhorn,True
+764,cifar100_965,-1,30,Madagascar cat,Madagascar cat|indri|Great Pyrenees|langur|kuvasz,False
+765,cifar100_8574,-1,29,Windsor tie,Windsor tie|screen|nipple|whiskey jug|patas,False
+766,cifar100_742,-1,19,hartebeest,hartebeest|gazelle|African hunting dog|lion|kit fox,False
+767,cifar100_7514,-1,23,projectile,projectile|missile|pickelhaube|nipple|plunger,False
+768,cifar100_3314,-1,19,barn spider,barn spider|Windsor tie|corkscrew|chain|platypus,False
+769,cifar100_4898,-1,30,chain saw,chain saw|thresher|can opener|plate rack|muzzle,False
+770,cifar100_9340,-1,23,safety pin,safety pin|letter opener|projectile|plunger|pedestal,False
+771,cifar100_4672,-1,30,nematode,nematode|vine snake|isopod|rock python|sidewinder,True
+772,cifar100_8618,-1,19,red fox,red fox|kit fox|grey fox|dhole|red wolf,False
+773,cifar100_1217,-1,19,ox,ox|tusker|hog|curly-coated retriever|American black bear,False
+774,cifar100_4397,-1,30,fox squirrel,fox squirrel|patas|red-breasted merganser|three-toed sloth|proboscis monkey,False
+775,cifar100_6080,-1,19,komondor,komondor|Bedlington terrier|Dandie Dinmont|English foxhound|grey fox,False
+776,cifar100_2614,-1,30,guillotine,guillotine|chiffonier|fire screen|gong|hourglass,False
+777,cifar100_2620,-1,30,chambered nautilus,chambered nautilus|gong|isopod|clog|Petri dish,False
+778,cifar100_8714,-1,30,rock python,rock python|nematode|sidewinder|horned viper|nipple,False
+779,cifar100_7282,-1,30,thresher,thresher|gong|loupe|milk can|worm fence,False
+780,cifar100_3379,-1,30,lion,lion|dhole|otterhound|fox squirrel|three-toed sloth,False
+781,cifar100_7301,-1,19,fox squirrel,fox squirrel|hare|muzzle|miniature pinscher|indri,False
+782,cifar100_9857,-1,19,milk can,milk can|whiskey jug|bulletproof vest|barrel|tobacco shop,False
+783,cifar100_5605,-1,30,platypus,platypus|Mexican hairless|dugong|milk can|fox squirrel,False
+784,cifar100_9813,-1,30,badger,badger|bluetick|fox squirrel|grey fox|skunk,False
+785,cifar100_5786,-1,30,bearskin,bearskin|magnetic compass|Irish water spaniel|komondor|otterhound,False
+786,cifar100_8518,-1,19,panpipe,panpipe|ping-pong ball|barrel|abacus|ear,False
+787,cifar100_6850,-1,19,dugong,dugong|killer whale|electric ray|grey whale|hammerhead,False
+788,cifar100_1516,-1,19,thresher,thresher|mobile home|amphibian|boathouse|space shuttle,False
+789,cifar100_5098,-1,24,worm fence,worm fence|Sealyham terrier|mobile home|EntleBucher|milk can,False
+790,cifar100_7636,-1,18,space shuttle,space shuttle|pickelhaube|projectile|trimaran|drilling platform,False
+791,cifar100_9085,-1,30,komondor,komondor|worm fence|thresher|milk can|Kerry blue terrier,False
+792,cifar100_8023,-1,19,komondor,komondor|milk can|otterhound|Kerry blue terrier|thresher,False
+793,cifar100_2392,-1,19,studio couch,studio couch|cassette player|ocarina|space bar|fire screen,False
+794,cifar100_586,-1,29,cardoon,cardoon|triceratops|ant|badger|spatula,True
+795,cifar100_3519,-1,19,bearskin,bearskin|pick|football helmet|pickelhaube|reel,False
+796,cifar100_7653,-1,30,bearskin,bearskin|milk can|otterhound|patas|Japanese spaniel,False
+797,cifar100_8946,-1,19,bulletproof vest,bulletproof vest|sweatshirt|trench coat|jersey|bearskin,False
+798,cifar100_850,-1,19,Windsor tie,Windsor tie|bulletproof vest|lab coat|loupe|bearskin,False
+799,cifar100_335,-1,19,hartebeest,hartebeest|seashore|promontory|thresher|worm fence,False
+800,cifar100_6634,-1,19,chain saw,chain saw|thresher|paddle|bobsled|punching bag,False
+801,cifar100_8972,-1,35,whiskey jug,whiskey jug|pedestal|table lamp|cocktail shaker|goblet,False
+802,cifar100_7493,-1,30,cardoon,cardoon|milk can|barn spider|pinwheel|thresher,False
+803,cifar100_2868,-1,30,neck brace,neck brace|jersey|oboe|bassoon|sweatshirt,False
+804,cifar100_4872,-1,30,isopod,isopod|electric ray|tench|triceratops|frilled lizard,True
+805,cifar100_3550,-1,29,tobacco shop,tobacco shop|chiffonier|barrel|milk can|gong,False
+806,cifar100_3842,-1,30,Arabian camel,Arabian camel|geyser|planetarium|alp|hartebeest,False
+807,cifar100_7262,-1,19,barometer,barometer|magnetic compass|fire screen|analog clock|clog,False
+808,cifar100_5824,-1,19,ladybug,ladybug|leaf beetle|maraca|ant|tick,True
+809,cifar100_23,-1,30,thresher,thresher|space shuttle|solar dish|moving van|airliner,False
+810,cifar100_1453,-1,29,barn spider,barn spider|patas|fox squirrel|cardoon|macaque,False
+811,cifar100_1684,-1,24,passenger car,passenger car|moving van|mobile home|tobacco shop|paddlewheel,False
+812,cifar100_2310,-1,19,African elephant,African elephant|tusker|sorrel|Arabian camel|hartebeest,False
+813,cifar100_9063,-1,19,sunscreen,sunscreen|pedestal|lotion|switch|face powder,False
+814,cifar100_9406,-1,29,leopard,leopard|snow leopard|lynx|cheetah|jaguar,False
+815,cifar100_381,-1,19,patas,patas|titi|fox squirrel|cardoon|three-toed sloth,False
+816,cifar100_5814,-1,19,fire screen,fire screen|plate rack|worm fence|space heater|shoji,False
+817,cifar100_5550,-1,29,thresher,thresher|forklift|moving van|hourglass|espresso maker,False
+818,cifar100_9308,-1,30,common newt,common newt|eft|axolotl|fox squirrel|banded gecko,False
+819,cifar100_1618,-1,18,horned viper,horned viper|electric ray|rock python|sidewinder|wire-haired fox terrier,False
+820,cifar100_789,-1,19,chain saw,chain saw|thresher|ground beetle|platypus|comic book,True
+821,cifar100_5983,-1,19,folding chair,folding chair|drum|pedestal|plate rack|shoji,False
+822,cifar100_8672,-1,19,red fox,red fox|kit fox|Lakeland terrier|wire-haired fox terrier|grey fox,False
+823,cifar100_4475,-1,24,puck,puck|magnetic compass|wall clock|analog clock|barometer,False
+824,cifar100_5606,-1,29,platypus,platypus|fox squirrel|milk can|wood rabbit|pedestal,False
+825,cifar100_9312,-1,30,Sealyham terrier,Sealyham terrier|overskirt|axolotl|Bedlington terrier|hoopskirt,False
+826,cifar100_5648,-1,30,hand-held computer,hand-held computer|nipple|lotion|milk can|whistle,False
+827,cifar100_6216,-1,18,pedestal,pedestal|letter opener|table lamp|whistle|pickelhaube,False
+828,cifar100_2286,-1,8,screen,screen|golf ball|moving van|hand-held computer|airliner,False
+829,cifar100_9993,-1,19,dugong,dugong|killer whale|grey whale|albatross|sea lion,False
+830,cifar100_7578,-1,19,Windsor tie,Windsor tie|redbone|punching bag|orangutan|nipple,False
+831,cifar100_1183,-1,30,skunk,skunk|fox squirrel|mink|bluetick|sloth bear,False
+832,cifar100_6001,-1,19,jacamar,jacamar|African chameleon|vine snake|barn spider|damselfly,True
+833,cifar100_5090,-1,30,sloth bear,sloth bear|chimpanzee|patas|black-and-tan coonhound|siamang,False
+834,cifar100_2516,-1,35,rock beauty,rock beauty|spaghetti squash|pick|ski mask|goldfish,True
+835,cifar100_4122,-1,19,castle,castle|golf ball|monastery|lakeside|palace,False
+836,cifar100_5521,-1,19,maraca,maraca|American lobster|nipple|pill bottle|whiskey jug,False
+837,cifar100_5627,-1,24,brambling,brambling|kit fox|grey fox|red-breasted merganser|coyote,False
+838,cifar100_8360,-1,19,steel arch bridge,steel arch bridge|thresher|planetarium|worm fence|space shuttle,False
+839,cifar100_5872,-1,28,fox squirrel,fox squirrel|gyromitra|hen-of-the-woods|earthstar|frilled lizard,False
+840,cifar100_8612,-1,3,dugong,dugong|grey whale|projectile|letter opener|space shuttle,False
+841,cifar100_7727,-1,19,punching bag,punching bag|whiskey jug|Loafer|ocarina|Windsor tie,False
+842,cifar100_5968,-1,19,fire screen,fire screen|punching bag|loupe|gasmask|gong,False
+843,cifar100_1180,-1,19,grey whale,grey whale|projectile|killer whale|missile|Arctic fox,False
+844,cifar100_8762,-1,19,basenji,basenji|red fox|malinois|dingo|red wolf,False
+845,cifar100_8235,-1,19,abaya,abaya|tobacco shop|prison|Windsor tie|bearskin,False
+846,cifar100_2818,-1,30,electric ray,electric ray|platypus|dugong|fox squirrel|marmoset,False
+847,cifar100_9964,-1,19,sorrel,sorrel|ox|oxcart|hartebeest|curly-coated retriever,False
+848,cifar100_8703,-1,30,fox squirrel,fox squirrel|platypus|black grouse|kit fox|cheetah,False
+849,cifar100_6608,-1,19,fire screen,fire screen|gong|tobacco shop|theater curtain|whiskey jug,False
+850,cifar100_2820,-1,19,kit fox,kit fox|black grouse|barn spider|coyote|gazelle,False
+851,cifar100_7535,-1,19,folding chair,folding chair|plate rack|chiffonier|shoji|rocking chair,False
+852,cifar100_2260,-1,19,geyser,geyser|seashore|lakeside|pirate|mobile home,False
+853,cifar100_2239,-1,30,croquet ball,croquet ball|ping-pong ball|lemon|maraca|Granny Smith,True
+854,cifar100_6021,-1,24,Windsor tie,Windsor tie|academic gown|bearskin|neck brace|sweatshirt,False
+855,cifar100_782,-1,19,sorrel,sorrel|Kerry blue terrier|milk can|toy terrier|barrel,False
+856,cifar100_932,-1,30,lotion,lotion|nipple|sunscreen|hair spray|cocktail shaker,False
+857,cifar100_6202,-1,30,polecat,polecat|Bedlington terrier|nipple|mink|can opener,False
+858,cifar100_2412,-1,5,nipple,nipple|barometer|gong|spotlight|loupe,False
+859,cifar100_6997,-1,19,EntleBucher,EntleBucher|curly-coated retriever|black stork|croquet ball|Kerry blue terrier,False
+860,cifar100_9115,-1,18,tick,tick|red-breasted merganser|barn spider|ant|isopod,False
+861,cifar100_1156,-1,19,prison,prison|barn spider|custard apple|dragonfly|gong,True
+862,cifar100_8107,-1,29,Mexican hairless,Mexican hairless|Bedlington terrier|muzzle|fox squirrel|triceratops,True
+863,cifar100_5805,-1,30,triceratops,triceratops|fox squirrel|kit fox|grey fox|red fox,True
+864,cifar100_4879,-1,19,worm fence,worm fence|planetarium|golf ball|mobile home|monastery,False
+865,cifar100_3309,-1,19,lion,lion|otterhound|brown bear|cheetah|patas,False
+866,cifar100_8961,-1,30,yellow lady's slipper,yellow lady's slipper|daisy|cardoon|wood rabbit|cabbage butterfly,True
+867,cifar100_1702,-1,19,rock beauty,rock beauty|spaghetti squash|acorn squash|pick|electric ray,True
+868,cifar100_2492,-1,19,amphibian,amphibian|thresher|half track|assault rifle|oxcart,False
+869,cifar100_3706,-1,19,monastery,monastery|nipple|moving van|studio couch|container ship,False
+870,cifar100_8276,-1,19,reel,reel|tench|gar|Kerry blue terrier|barracouta,False
+871,cifar100_286,-1,30,common newt,common newt|fox squirrel|frilled lizard|tailed frog|yellow lady's slipper,False
+872,cifar100_1608,-1,19,rotisserie,rotisserie|king crab|hen-of-the-woods|spaghetti squash|gyromitra,True
+873,cifar100_6631,-1,30,fox squirrel,fox squirrel|patas|orangutan|titi|indri,False
+874,cifar100_8278,-1,15,barometer,barometer|loupe|face powder|magnetic compass|oil filter,False
+875,cifar100_7315,-1,18,sorrel,sorrel|tick|maraca|Sussex spaniel|muzzle,False
+876,cifar100_2252,-1,19,thresher,thresher|amphibian|castle|passenger car|mobile home,False
+877,cifar100_7415,-1,19,nipple,nipple|whiskey jug|lotion|sunscreen|eggnog,False
+878,cifar100_8365,-1,26,yellow lady's slipper,yellow lady's slipper|daisy|cardoon|vine snake|strawberry,True
+879,cifar100_1891,-1,35,moving van,moving van|planetarium|lakeside|seashore|worm fence,False
+880,cifar100_5062,-1,19,airship,airship|pedestal|panpipe|yawl|solar dish,False
+881,cifar100_6120,-1,24,pedestal,pedestal|folding chair|shoji|dining table|cradle,False
+882,cifar100_563,-1,19,rock beauty,rock beauty|American lobster|frilled lizard|goldfish|chain saw,False
+883,cifar100_291,-1,19,patas,patas|thresher|assault rifle|frilled lizard|bulletproof vest,False
+884,cifar100_4716,-1,19,isopod,isopod|triceratops|reel|ground beetle|earthstar,True
+885,cifar100_7708,-1,19,fox squirrel,fox squirrel|tusker|sloth bear|bighorn|American black bear,False
+886,cifar100_6349,-1,19,lion,lion|cheetah|brown bear|Arabian camel|otterhound,False
+887,cifar100_169,-1,19,maraca,maraca|strawberry|consomme|croquet ball|whistle,True
+888,cifar100_267,-1,30,rock beauty,rock beauty|yellow lady's slipper|frilled lizard|jacamar|vine snake,True
+889,cifar100_4638,-1,30,moving van,moving van|studio couch|punching bag|tobacco shop|home theater,False
+890,cifar100_7077,-1,15,whiskey jug,whiskey jug|lotion|nipple|ocarina|eggnog,False
+891,cifar100_3355,-1,19,lemon,lemon|ping-pong ball|corn|spaghetti squash|orange,True
+892,cifar100_8279,-1,30,screen,screen|dugong|killer whale|rock beauty|axolotl,False
+893,cifar100_315,-1,19,chain saw,chain saw|tusker|pickelhaube|bearskin|muzzle,False
+894,cifar100_6728,-1,30,platypus,platypus|tench|fox squirrel|eel|grey fox,False
+895,cifar100_9495,-1,19,amphibian,amphibian|mobile home|komondor|golfcart|moving van,False
+896,cifar100_4067,-1,30,platypus,platypus|whiskey jug|dugong|revolver|knee pad,False
+897,cifar100_245,-1,19,lemon,lemon|rock beauty|spaghetti squash|yellow lady's slipper|maraca,True
+898,cifar100_252,-1,30,polecat,polecat|fox squirrel|langur|weasel|patas,False
+899,cifar100_1111,-1,30,Windsor tie,Windsor tie|affenpinscher|milk can|Kerry blue terrier|Bedlington terrier,False
+900,cifar100_4801,-1,19,tusker,tusker|African elephant|Indian elephant|brown bear|curly-coated retriever,False
+901,cifar100_1713,-1,29,daisy,daisy|rock beauty|bearskin|feather boa|milk can,True
+902,cifar100_50,-1,19,redbone,redbone|Sussex spaniel|Brabancon griffon|fox squirrel|Windsor tie,False
+903,cifar100_1835,-1,19,thresher,thresher|monastery|castle|amphibian|planetarium,False
+904,cifar100_7896,-1,35,custard apple,custard apple|pedestal|bulletproof vest|maze|thresher,True
+905,cifar100_3383,-1,24,Kerry blue terrier,Kerry blue terrier|whiskey jug|affenpinscher|three-toed sloth|bulletproof vest,False
+906,cifar100_6410,-1,24,parallel bars,parallel bars|Sealyham terrier|worm fence|croquet ball|fire screen,False
+907,cifar100_4313,-1,19,kit fox,kit fox|fox squirrel|red fox|dhole|brown bear,False
+908,cifar100_872,-1,30,orangutan,orangutan|gibbon|patas|macaque|baboon,False
+909,cifar100_1254,-1,30,American lobster,American lobster|rock crab|spiny lobster|barn spider|Dungeness crab,False
+910,cifar100_8881,-1,35,bearskin,bearskin|rock beauty|goldfish|black-and-tan coonhound|bluetick,False
+911,cifar100_5851,-1,19,nipple,nipple|whiskey jug|milk can|radiator|breastplate,False
+912,cifar100_5702,-1,19,moving van,moving van|cassette player|prison|fire screen|bulletproof vest,False
+913,cifar100_8103,-1,19,alp,alp|grey whale|ski|geyser|moving van,False
+914,cifar100_2098,-1,30,milk can,milk can|barrel|oil filter|pill bottle|sunscreen,False
+915,cifar100_5128,-1,30,black grouse,black grouse|curly-coated retriever|bulletproof vest|affenpinscher|bighorn,False
+916,cifar100_248,-1,30,Sussex spaniel,Sussex spaniel|platypus|redbone|tusker|mink,False
+917,cifar100_6561,-1,30,patas,patas|Brabancon griffon|lion|redbone|gibbon,False
+918,cifar100_1339,-1,19,pedestal,pedestal|bearskin|table lamp|hourglass|punching bag,False
+919,cifar100_7017,-1,30,daisy,daisy|rock beauty|ant|theater curtain|sulphur butterfly,True
+920,cifar100_2110,-1,30,fox squirrel,fox squirrel|colobus|indri|badger|patas,False
+921,cifar100_1569,-1,19,fox squirrel,fox squirrel|barn spider|kit fox|Madagascar cat|coyote,False
+922,cifar100_1726,-1,19,goldfish,goldfish|black grouse|German short-haired pointer|croquet ball|daisy,True
+923,cifar100_8384,-1,35,gong,gong|whiskey jug|table lamp|pickelhaube|Windsor tie,False
+924,cifar100_6940,-1,30,punching bag,punching bag|milk can|chain saw|barrel|wire-haired fox terrier,False
+925,cifar100_4395,-1,19,can opener,can opener|chain saw|red-breasted merganser|goldfish|cassette player,False
+926,cifar100_2420,-1,30,mink,mink|mongoose|polecat|weasel|patas,False
+927,cifar100_3045,-1,19,chimpanzee,chimpanzee|sloth bear|siamang|affenpinscher|curly-coated retriever,False
+928,cifar100_5503,-1,19,whistle,whistle|muzzle|black grouse|nipple|Windsor tie,False
+929,cifar100_3703,-1,30,espresso maker,espresso maker|milk can|whiskey jug|cocktail shaker|pedestal,False
+930,cifar100_8191,-1,19,thresher,thresher|bicycle-built-for-two|mountain bike|chain saw|worm fence,False
+931,cifar100_5331,-1,19,maraca,maraca|nipple|Windsor tie|pick|whistle,False
+932,cifar100_9808,-1,30,planetarium,planetarium|Irish water spaniel|Sussex spaniel|monastery|moving van,False
+933,cifar100_447,-1,24,wall clock,wall clock|barometer|analog clock|bolo tie|magnetic compass,False
+934,cifar100_7894,-1,30,patas,patas|limpkin|earthstar|three-toed sloth|fox squirrel,False
+935,cifar100_8728,-1,30,tiger beetle,tiger beetle|ground beetle|tick|barn spider|ant,True
+936,cifar100_7828,-1,19,plate rack,plate rack|chiffonier|safety pin|wardrobe|tobacco shop,False
+937,cifar100_1768,-1,30,dugong,dugong|platypus|eel|nematode|grey whale,False
+938,cifar100_6808,-1,19,tick,tick|barn spider|isopod|long-horned beetle|ground beetle,True
+939,cifar100_4704,-1,29,gong,gong|magnetic compass|maraca|pick|chime,False
+940,cifar100_3869,-1,19,panpipe,panpipe|Windsor tie|bearskin|velvet|punching bag,False
+941,cifar100_1655,-1,30,studio couch,studio couch|curly-coated retriever|assault rifle|bulletproof vest|moving van,False
+942,cifar100_3187,-1,19,Walker hound,Walker hound|English foxhound|beagle|German short-haired pointer|EntleBucher,False
+943,cifar100_683,-1,30,maraca,maraca|strawberry|whistle|pick|hourglass,True
+944,cifar100_4170,-1,24,Windsor tie,Windsor tie|bulletproof vest|neck brace|panpipe|academic gown,False
+945,cifar100_4477,-1,19,giant panda,giant panda|skunk|badger|Japanese spaniel|Sealyham terrier,False
+946,cifar100_461,-1,24,screen,screen|television|microwave|loudspeaker|desktop computer,True
+947,cifar100_5764,-1,19,nematode,nematode|sidewinder|horned viper|chain|thunder snake,False
+948,cifar100_7522,-1,30,Petri dish,Petri dish|gong|magnetic compass|barometer|face powder,False
+949,cifar100_4502,-1,19,ping-pong ball,ping-pong ball|spaghetti squash|croquet ball|lemon|daisy,True
+950,cifar100_9709,-1,19,bulletproof vest,bulletproof vest|neck brace|parallel bars|Windsor tie|milk can,False
+951,cifar100_318,-1,35,wall clock,wall clock|loupe|gong|barometer|spotlight,False
+952,cifar100_1145,-1,29,moving van,moving van|passenger car|mobile home|amphibian|tobacco shop,False
+953,cifar100_5094,-1,19,mobile home,mobile home|moving van|boathouse|lakeside|jinrikisha,False
+954,cifar100_1393,-1,30,nipple,nipple|dugong|whiskey jug|platypus|Petri dish,False
+955,cifar100_6623,-1,24,Sealyham terrier,Sealyham terrier|weasel|polecat|Angora|hare,False
+956,cifar100_1501,-1,35,spaghetti squash,spaghetti squash|Sealyham terrier|axolotl|mortar|consomme,True
+957,cifar100_6408,-1,30,shoji,shoji|studio couch|table lamp|plate rack|tobacco shop,False
+958,cifar100_376,-1,19,ground beetle,ground beetle|tick|isopod|long-horned beetle|tiger beetle,True
+959,cifar100_410,-1,19,table lamp,table lamp|nipple|maraca|plunger|spatula,False
+960,cifar100_1660,-1,30,worm fence,worm fence|Sealyham terrier|Bedlington terrier|tusker|Mexican hairless,False
+961,cifar100_3151,-1,30,can opener,can opener|stopwatch|pick|platypus|plane,False
+962,cifar100_1623,-1,30,isopod,isopod|nipple|barn spider|langur|ant,False
+963,cifar100_5609,-1,9,fire screen,fire screen|prison|passenger car|cassette player|scoreboard,False
+964,cifar100_8532,-1,19,otter,otter|polecat|fox squirrel|weasel|speedboat,False
+965,cifar100_5802,-1,19,dhole,dhole|red wolf|dingo|kit fox|wallaby,False
+966,cifar100_5306,-1,15,punching bag,punching bag|whiskey jug|ocarina|candle|barrel,False
+967,cifar100_7086,-1,19,space bar,space bar|thresher|typewriter keyboard|waffle iron|amphibian,False
+968,cifar100_8897,-1,19,neck brace,neck brace|nipple|ocarina|sunscreen|Windsor tie,False
+969,cifar100_7488,-1,19,screen,screen|analog clock|hand-held computer|golf ball|airliner,False
+970,cifar100_9615,-1,19,thresher,thresher|tricycle|bicycle-built-for-two|mountain bike|jinrikisha,False
+971,cifar100_9217,-1,24,bathtub,bathtub|studio couch|toilet seat|soap dispenser|washbasin,False
+972,cifar100_1672,-1,19,American black bear,American black bear|sloth bear|brown bear|black grouse|affenpinscher,False
+973,cifar100_2358,-1,19,bulletproof vest,bulletproof vest|punching bag|plane|chain saw|nipple,False
+974,cifar100_8467,-1,29,orangutan,orangutan|jersey|patas|macaque|neck brace,False
+975,cifar100_274,-1,30,tiger,tiger|indri|platypus|polecat|rock python,False
+976,cifar100_2473,-1,30,mousetrap,mousetrap|fox squirrel|nipple|moving van|Irish water spaniel,False
+977,cifar100_5489,-1,19,fox squirrel,fox squirrel|limpkin|mongoose|three-toed sloth|black stork,False
+978,cifar100_4771,-1,30,magnetic compass,magnetic compass|barometer|analog clock|cassette player|loupe,False
+979,cifar100_2107,-1,29,Japanese spaniel,Japanese spaniel|Sealyham terrier|Great Pyrenees|kuvasz|giant panda,False
+980,cifar100_7500,-1,30,hair spray,hair spray|sunscreen|safety pin|nipple|oil filter,False
+981,cifar100_4414,-1,29,platypus,platypus|polecat|indri|mink|black-footed ferret,False
+982,cifar100_8138,-1,19,abaya,abaya|tobacco shop|Windsor tie|neck brace|sweatshirt,False
+983,cifar100_8660,-1,30,grey whale,grey whale|dugong|killer whale|albatross|great white shark,False
+984,cifar100_8239,-1,19,hamster,hamster|wire-haired fox terrier|Norwich terrier|kit fox|hog,False
+985,cifar100_2417,-1,30,polecat,polecat|giant panda|badger|lesser panda|mink,False
+986,cifar100_8771,-1,19,eggnog,eggnog|Persian cat|nipple|kit fox|milk can,False
+987,cifar100_2236,-1,24,screen,screen|sandbar|worm fence|mobile home|Afghan hound,False
+988,cifar100_3767,-1,29,lesser panda,lesser panda|kit fox|giant panda|badger|bighorn,False
+989,cifar100_9791,-1,18,pedestal,pedestal|table lamp|barometer|plate rack|lampshade,False
+990,cifar100_9989,-1,19,barn spider,barn spider|tiger beetle|isopod|ant|ground beetle,True
+991,cifar100_9965,-1,30,timber wolf,timber wolf|red wolf|coyote|fox squirrel|dingo,False
+992,cifar100_7323,-1,19,pinwheel,pinwheel|comic book|tobacco shop|book jacket|milk can,False
+993,cifar100_1383,-1,19,milk can,milk can|Windsor tie|Band Aid|oil filter|punching bag,False
+994,cifar100_3101,-1,19,plunger,plunger|hatchet|matchstick|nail|letter opener,False
+995,cifar100_3921,-1,19,Loafer,Loafer|clog|cloak|sweatshirt|table lamp,False
+996,cifar100_6685,-1,19,polecat,polecat|beaver|mink|thresher|moving van,False
+997,cifar100_3194,-1,30,killer whale,killer whale|amphibian|thresher|black grouse|paddle,False
+998,cifar100_1941,-1,19,knee pad,knee pad|punching bag|bulletproof vest|Windsor tie|bearskin,False
+999,cifar100_7713,-1,24,speedboat,speedboat|paddle|parallel bars|red-breasted merganser|patas,False
+1000,cifar100_4896,-1,19,croquet ball,croquet ball|spaghetti squash|lemon|maraca|strawberry,True
+1001,cifar100_4782,-1,30,dugong,dugong|grey whale|loggerhead|electric ray|rock beauty,False
+1002,cifar100_1496,-1,30,lion,lion|gibbon|chow|orangutan|fox squirrel,False
+1003,cifar100_1957,-1,19,Kerry blue terrier,Kerry blue terrier|American black bear|Irish water spaniel|curly-coated retriever|affenpinscher,False
+1004,cifar100_9171,-1,15,croquet ball,croquet ball|Granny Smith|lemon|spaghetti squash|plunger,True
+1005,cifar100_9745,-1,19,American black bear,American black bear|sloth bear|affenpinscher|groenendael|baboon,False
+1006,cifar100_7332,-1,30,golf ball,golf ball|nipple|drilling platform|seashore|dugong,False
+1007,cifar100_7949,-1,29,muzzle,muzzle|stethoscope|bicycle-built-for-two|bolo tie|magnetic compass,False
+1008,cifar100_3017,-1,19,passenger car,passenger car|moving van|worm fence|mobile home|planetarium,False
+1009,cifar100_6746,-1,30,kit fox,kit fox|wire-haired fox terrier|Arctic fox|weasel|black-footed ferret,False
+1010,cifar100_513,-1,30,dugong,dugong|killer whale|grey whale|sea lion|cleaver,False
+1011,cifar100_3934,-1,19,African elephant,African elephant|tusker|Indian elephant|hartebeest|Arabian camel,False
+1012,cifar100_3025,-1,30,chimpanzee,chimpanzee|siamang|guenon|marmoset|spider monkey,False
+1013,cifar100_1199,-1,30,patas,patas|guenon|gorilla|chimpanzee|siamang,False
+1014,cifar100_5028,-1,19,polecat,polecat|nipple|magnetic compass|safety pin|hair slide,False
+1015,cifar100_9784,-1,19,nematode,nematode|rock python|centipede|tick|revolver,False
+1016,cifar100_921,-1,19,thresher,thresher|worm fence|moving van|mobile home|chain saw,False
+1017,cifar100_4649,-1,30,Sussex spaniel,Sussex spaniel|brown bear|otter|fox squirrel|clog,False
+1018,cifar100_5332,-1,30,daisy,daisy|rock beauty|cardoon|ant|pinwheel,True
+1019,cifar100_1076,-1,24,folding chair,folding chair|punching bag|thresher|tripod|maraca,False
+1020,cifar100_6768,-1,30,worm fence,worm fence|lakeside|thresher|mobile home|moving van,False
+1021,cifar100_9410,-1,19,worm fence,worm fence|wire-haired fox terrier|croquet ball|komondor|Walker hound,False
+1022,cifar100_1671,-1,29,chain saw,chain saw|thresher|whistle|binoculars|reel,False
+1023,cifar100_474,-1,19,whiskey jug,whiskey jug|Japanese spaniel|orangutan|Sussex spaniel|sunscreen,False
+1024,cifar100_9186,-1,19,chiffonier,chiffonier|oil filter|barrel|digital clock|hand-held computer,False
+1025,cifar100_8839,-1,26,fox squirrel,fox squirrel|grey fox|patas|mongoose|mink,False
+1026,cifar100_5758,-1,23,isopod,isopod|plate rack|pedestal|tick|clog,False
+1027,cifar100_6297,-1,24,fire screen,fire screen|shoji|worm fence|prison|combination lock,False
+1028,cifar100_2478,-1,35,limpkin,limpkin|worm fence|black stork|tusker|maze,False
+1029,cifar100_5493,-1,19,tiger,tiger|tiger cat|redbone|red wolf|Brabancon griffon,False
+1030,cifar100_3914,-1,30,ant,ant|ground beetle|isopod|tick|cockroach,True
+1031,cifar100_2138,-1,19,grey whale,grey whale|killer whale|dugong|black stork|yawl,False
+1032,cifar100_5454,-1,19,hand-held computer,hand-held computer|screen|desktop computer|digital watch|lotion,False
+1033,cifar100_5379,-1,19,planetarium,planetarium|knee pad|neck brace|bearskin|moving van,False
+1034,cifar100_8985,-1,19,daisy,daisy|spaghetti squash|zucchini|rock beauty|yellow lady's slipper,True
+1035,cifar100_4023,-1,19,isopod,isopod|tick|cockroach|leafhopper|ant,True
+1036,cifar100_3485,-1,19,neck brace,neck brace|plunger|Windsor tie|nipple|gong,False
+1037,cifar100_2455,-1,30,moving van,moving van|fox squirrel|studio couch|komondor|African elephant,False
+1038,cifar100_2464,-1,19,American black bear,American black bear|sloth bear|curly-coated retriever|black grouse|bearskin,False
+1039,cifar100_8696,-1,19,solar dish,solar dish|dugong|geyser|drilling platform|gong,False
+1040,cifar100_1369,-1,19,golf ball,golf ball|tench|croquet ball|park bench|worm fence,False
+1041,cifar100_6688,-1,19,black grouse,black grouse|skunk|red-breasted merganser|tusker|lion,False
+1042,cifar100_7456,-1,19,plate rack,plate rack|lotion|sunscreen|cocktail shaker|folding chair,False
+1043,cifar100_9974,-1,19,cloak,cloak|bearskin|overskirt|EntleBucher|Kerry blue terrier,False
+1044,cifar100_1901,-1,19,tiger,tiger|fox squirrel|grey fox|coyote|jaguar,False
+1045,cifar100_4871,-1,29,patas,patas|fox squirrel|komondor|Sealyham terrier|polecat,False
+1046,cifar100_4710,-1,29,fox squirrel,fox squirrel|grey fox|three-toed sloth|squirrel monkey|cardoon,False
+1047,cifar100_7886,-1,19,drilling platform,drilling platform|hourglass|screen|steel arch bridge|table lamp,False
+1048,cifar100_1793,-1,30,milk can,milk can|chiffonier|plane|ocarina|whiskey jug,False
+1049,cifar100_2874,-1,19,panpipe,panpipe|theater curtain|overskirt|plunger|academic gown,False
+1050,cifar100_6217,-1,16,nipple,nipple|sunscreen|lotion|whiskey jug|soap dispenser,False
+1051,cifar100_5213,-1,19,yawl,yawl|killer whale|grey whale|space shuttle|red-breasted merganser,False
+1052,cifar100_2245,-1,15,loupe,loupe|magnetic compass|frying pan|barometer|oil filter,False
+1053,cifar100_1741,-1,30,thresher,thresher|amphibian|tank|bulletproof vest|harvester,False
+1054,cifar100_1020,-1,30,platypus,platypus|EntleBucher|bluetick|Dandie Dinmont|tench,False
+1055,cifar100_705,-1,30,hen-of-the-woods,hen-of-the-woods|bolo tie|earthstar|black-and-tan coonhound|isopod,False
+1056,cifar100_4294,-1,30,red wolf,red wolf|dhole|timber wolf|coyote|dingo,False
+1057,cifar100_5576,-1,19,barometer,barometer|gong|magnetic compass|eggnog|beaker,False
+1058,cifar100_7166,-1,29,indri,indri|lesser panda|three-toed sloth|titi|patas,False
+1059,cifar100_8177,-1,30,bulletproof vest,bulletproof vest|revolver|fire screen|hatchet|rotisserie,False
+1060,cifar100_908,-1,5,letter opener,letter opener|oboe|flute|bassoon|drumstick,False
+1061,cifar100_5193,-1,19,container ship,container ship|steel arch bridge|drilling platform|pier|speedboat,False
+1062,cifar100_3077,-1,30,matchstick,matchstick|space shuttle|projectile|candle|torch,False
+1063,cifar100_9366,-1,24,grey whale,grey whale|dugong|killer whale|hare|albatross,False
+1064,cifar100_594,-1,35,sunscreen,sunscreen|nipple|lotion|hair spray|cocktail shaker,False
+1065,cifar100_5304,-1,29,hair slide,hair slide|magnetic compass|reel|barometer|whistle,False
+1066,cifar100_440,-1,30,lotion,lotion|oil filter|whiskey jug|hair spray|sunscreen,False
+1067,cifar100_7606,-1,24,pedestal,pedestal|lotion|cleaver|soap dispenser|nipple,False
+1068,cifar100_4092,-1,30,grey whale,grey whale|dugong|platypus|fox squirrel|black grouse,False
+1069,cifar100_6134,-1,0,honeycomb,honeycomb|soccer ball|space bar|computer keyboard|hand-held computer,False
+1070,cifar100_10,-1,19,hourglass,hourglass|prison|lakeside|table lamp|screen,False
+1071,cifar100_3776,-1,19,nipple,nipple|otterhound|komondor|patas|black grouse,False
+1072,cifar100_8999,-1,18,corkscrew,corkscrew|cleaver|safety pin|combination lock|nematode,False
+1073,cifar100_3708,-1,19,goldfish,goldfish|platypus|axolotl|brambling|barracouta,False
+1074,cifar100_3780,-1,19,chiffonier,chiffonier|plate rack|pedestal|shoji|throne,False
+1075,cifar100_93,-1,35,chimpanzee,chimpanzee|patas|siamang|gibbon|orangutan,False
+1076,cifar100_9239,-1,30,tench,tench|dugong|rock beauty|eel|triceratops,True
+1077,cifar100_3949,-1,27,beacon,beacon|pedestal|monastery|space shuttle|water tower,False
+1078,cifar100_5785,-1,19,fox squirrel,fox squirrel|three-toed sloth|limpkin|worm fence|lynx,False
+1079,cifar100_4870,-1,19,moving van,moving van|amphibian|Dandie Dinmont|cassette player|mobile home,False
+1080,cifar100_4802,-1,30,mobile home,mobile home|boathouse|worm fence|passenger car|planetarium,False
+1081,cifar100_4867,-1,30,African elephant,African elephant|Indian elephant|tusker|lion|brown bear,False
+1082,cifar100_292,-1,19,cassette player,cassette player|hand-held computer|stopwatch|combination lock|digital watch,False
+1083,cifar100_7888,-1,30,weasel,weasel|fox squirrel|mink|platypus|wood rabbit,False
+1084,cifar100_7405,-1,19,table lamp,table lamp|binder|letter opener|plate rack|oboe,False
+1085,cifar100_5595,-1,19,clog,clog|whiskey jug|oil filter|pick|combination lock,False
+1086,cifar100_2886,-1,19,fox squirrel,fox squirrel|lion|black grouse|coyote|komondor,False
+1087,cifar100_6454,-1,18,pole,pole|nail|safety pin|flagpole|thresher,False
+1088,cifar100_2542,-1,19,screen,screen|prayer rug|shoji|moving van|fire screen,False
+1089,cifar100_1765,-1,19,oil filter,oil filter|maraca|croquet ball|barrel|milk can,False
+1090,cifar100_6800,-1,19,tick,tick|ant|punching bag|isopod|cockroach,False
+1091,cifar100_1877,-1,19,barn spider,barn spider|rock beauty|thresher|ant|long-horned beetle,True
+1092,cifar100_1981,-1,19,tusker,tusker|Kerry blue terrier|Indian elephant|fox squirrel|brown bear,False
+1093,cifar100_9729,-1,19,lotion,lotion|pedestal|beacon|yawl|nipple,False
+1094,cifar100_9608,-1,30,barber chair,barber chair|throne|fire screen|bearskin|milk can,False
+1095,cifar100_2685,-1,29,redbone,redbone|Mexican hairless|bloodhound|Brabancon griffon|black-and-tan coonhound,False
+1096,cifar100_8930,-1,19,combination lock,combination lock|cassette|sunscreen|hair spray|binder,False
+1097,cifar100_3458,-1,24,cleaver,cleaver|binder|mountain tent|spatula|face powder,False
+1098,cifar100_4541,-1,30,Irish water spaniel,Irish water spaniel|fox squirrel|curly-coated retriever|three-toed sloth|komondor,False
+1099,cifar100_2178,-1,19,steel arch bridge,steel arch bridge|mobile home|screen|moving van|bannister,False
+1100,cifar100_4450,-1,19,black-and-tan coonhound,black-and-tan coonhound|revolver|Doberman|triceratops|EntleBucher,True
+1101,cifar100_3859,-1,19,polecat,polecat|fox squirrel|mongoose|platypus|mink,False
+1102,cifar100_7623,-1,30,studio couch,studio couch|Irish water spaniel|fox squirrel|milk can|curly-coated retriever,False
+1103,cifar100_7654,-1,19,whistle,whistle|sunscreen|panpipe|safety pin|spatula,False
+1104,cifar100_4519,-1,24,whiskey jug,whiskey jug|nipple|table lamp|spotlight|ant,False
+1105,cifar100_2517,-1,19,spaghetti squash,spaghetti squash|Sealyham terrier|komondor|lion|gong,True
+1106,cifar100_4836,-1,24,Windsor tie,Windsor tie|panpipe|sweatshirt|jersey|neck brace,False
+1107,cifar100_2885,-1,19,magnetic compass,magnetic compass|barometer|whistle|analog clock|thresher,False
+1108,cifar100_7281,-1,30,fire screen,fire screen|soccer ball|green mamba|Petri dish|ocarina,False
+1109,cifar100_6255,-1,19,Kerry blue terrier,Kerry blue terrier|fox squirrel|Mexican hairless|Indian elephant|tusker,False
+1110,cifar100_4539,-1,19,maraca,maraca|chain saw|gong|spatula|hatchet,False
+1111,cifar100_5639,-1,19,jacamar,jacamar|ant|barn spider|long-horned beetle|chain saw,True
+1112,cifar100_9459,-1,30,grey whale,grey whale|bluetick|otterhound|dugong|affenpinscher,False
+1113,cifar100_3481,-1,30,Windsor tie,Windsor tie|nipple|panpipe|Band Aid|neck brace,False
+1114,cifar100_1277,-1,12,Kerry blue terrier,Kerry blue terrier|affenpinscher|German short-haired pointer|Lakeland terrier|wire-haired fox terrier,False
+1115,cifar100_3146,-1,19,milk can,milk can|thresher|moving van|space shuttle|traffic light,False
+1116,cifar100_8262,-1,24,rock beauty,rock beauty|otterhound|black-and-tan coonhound|komondor|chain saw,False
+1117,cifar100_3205,-1,30,geyser,geyser|dugong|projectile|ice bear|Sealyham terrier,False
+1118,cifar100_9892,-1,18,lotion,lotion|sunscreen|maraca|nipple|whistle,False
+1119,cifar100_2742,-1,19,isopod,isopod|hare|gazelle|grey fox|red fox,False
+1120,cifar100_6076,-1,30,Angora,Angora|Sealyham terrier|wood rabbit|milk can|barrel,False
+1121,cifar100_4047,-1,18,combination lock,combination lock|nipple|vacuum|lawn mower|power drill,False
+1122,cifar100_5731,-1,4,punching bag,punching bag|ocarina|croquet ball|Windsor tie|maraca,False
+1123,cifar100_2945,-1,19,barometer,barometer|hourglass|pedestal|magnetic compass|wall clock,False
+1124,cifar100_5790,-1,7,alp,alp|worm fence|valley|lakeside|komondor,False
+1125,cifar100_6794,-1,29,lesser panda,lesser panda|Sealyham terrier|fox squirrel|brown bear|German short-haired pointer,False
+1126,cifar100_6543,-1,19,space bar,space bar|computer keyboard|typewriter keyboard|hand-held computer|laptop,False
+1127,cifar100_700,-1,29,fox squirrel,fox squirrel|tick|snail|isopod|Walker hound,False
+1128,cifar100_3574,-1,19,barn spider,barn spider|brambling|croquet ball|ant|garden spider,False
+1129,cifar100_7699,-1,19,whiskey jug,whiskey jug|eggnog|milk can|golden retriever|redbone,False
+1130,cifar100_2515,-1,30,Petri dish,Petri dish|can opener|Windsor tie|ocarina|English foxhound,False
+1131,cifar100_3000,-1,19,fox squirrel,fox squirrel|kit fox|red fox|dhole|red wolf,False
+1132,cifar100_5820,-1,30,spaghetti squash,spaghetti squash|earthstar|yellow lady's slipper|croquet ball|bolete,True
+1133,cifar100_8581,-1,19,rock beauty,rock beauty|spaghetti squash|yellow lady's slipper|English foxhound|chain saw,True
+1134,cifar100_3684,-1,30,hen-of-the-woods,hen-of-the-woods|earthstar|gong|red-breasted merganser|space bar,False
+1135,cifar100_2995,-1,19,dugong,dugong|solar dish|electric ray|volcano|Sealyham terrier,False
+1136,cifar100_4252,-1,15,face powder,face powder|gong|loupe|bolo tie|chime,False
+1137,cifar100_3411,-1,30,black grouse,black grouse|affenpinscher|fox squirrel|Kerry blue terrier|polecat,False
+1138,cifar100_7962,-1,19,tow truck,tow truck|chain saw|trailer truck|thresher|moving van,False
+1139,cifar100_6309,-1,35,barn spider,barn spider|isopod|maraca|ant|tick,False
+1140,cifar100_8611,-1,30,cardoon,cardoon|ping-pong ball|daisy|Petri dish|croquet ball,True
+1141,cifar100_5012,-1,30,cheetah,cheetah|tusker|lion|bluetick|coyote,False
+1142,cifar100_7750,-1,19,Sealyham terrier,Sealyham terrier|komondor|Bedlington terrier|wire-haired fox terrier|black stork,False
+1143,cifar100_5979,-1,29,lion,lion|dhole|fox squirrel|red wolf|mink,False
+1144,cifar100_4048,-1,19,projectile,projectile|missile|plunger|pickelhaube|table lamp,False
+1145,cifar100_4899,-1,19,stopwatch,stopwatch|neck brace|patas|knee pad|bolo tie,False
+1146,cifar100_1318,-1,19,whiskey jug,whiskey jug|lotion|beer bottle|punching bag|hair spray,False
+1147,cifar100_9772,-1,29,red fox,red fox|kit fox|triceratops|fox squirrel|grey fox,True
+1148,cifar100_9137,-1,19,rock beauty,rock beauty|mousetrap|whistle|chain saw|maraca,False
+1149,cifar100_7142,-1,30,tusker,tusker|platypus|Mexican hairless|triceratops|bluetick,True
+1150,cifar100_1897,-1,30,siamang,siamang|orangutan|chimpanzee|guenon|Irish water spaniel,False
+1151,cifar100_7465,-1,30,magnetic compass,magnetic compass|chambered nautilus|bolo tie|barometer|analog clock,False
+1152,cifar100_603,-1,19,fox squirrel,fox squirrel|milk can|bearskin|whiskey jug|knee pad,False
+1153,cifar100_2846,-1,19,neck brace,neck brace|nipple|bulletproof vest|Windsor tie|milk can,False
+1154,cifar100_8207,-1,24,hand-held computer,hand-held computer|screen|switch|space heater|loudspeaker,True
+1155,cifar100_393,-1,19,mortar,mortar|gong|hot pot|spaghetti squash|consomme,True
+1156,cifar100_4436,-1,19,magnetic compass,magnetic compass|ladybug|combination lock|golf ball|ant,False
+1157,cifar100_9447,-1,19,moving van,moving van|amphibian|mobile home|passenger car|thresher,False
+1158,cifar100_7234,-1,30,worm fence,worm fence|mobile home|milk can|planetarium|komondor,False
+1159,cifar100_5398,-1,30,Persian cat,Persian cat|patas|Japanese spaniel|macaque|wire-haired fox terrier,False
+1160,cifar100_95,-1,30,worm fence,worm fence|thresher|patas|affenpinscher|chain saw,False
+1161,cifar100_1662,-1,29,thresher,thresher|moving van|trailer truck|tow truck|passenger car,False
+1162,cifar100_8970,-1,19,passenger car,passenger car|tobacco shop|moving van|streetcar|amphibian,True
+1163,cifar100_5130,-1,19,passenger car,passenger car|planetarium|mobile home|moving van|thresher,False
+1164,cifar100_1488,-1,19,oil filter,oil filter|lotion|entertainment center|sunscreen|moving van,False
+1165,cifar100_8316,-1,30,studio couch,studio couch|plate rack|Crock Pot|cradle|harmonica,False
+1166,cifar100_2707,-1,19,steel arch bridge,steel arch bridge|passenger car|monastery|planetarium|lakeside,False
+1167,cifar100_1595,-1,3,Windsor tie,Windsor tie|panpipe|slide rule|plate rack|moving van,False
+1168,cifar100_9277,-1,19,worm fence,worm fence|yawl|geyser|lakeside|steel arch bridge,False
+1169,cifar100_2377,-1,19,nipple,nipple|whistle|Band Aid|beaker|binder,False
+1170,cifar100_5140,-1,19,milk can,milk can|shoji|throne|studio couch|pedestal,False
+1171,cifar100_6147,-1,30,dugong,dugong|platypus|polecat|weasel|fox squirrel,False
+1172,cifar100_8241,-1,30,English foxhound,English foxhound|Walker hound|grey whale|whiskey jug|wire-haired fox terrier,False
+1173,cifar100_3948,-1,30,moving van,moving van|tobacco shop|plate rack|book jacket|can opener,False
+1174,cifar100_3933,-1,19,moving van,moving van|trailer truck|amphibian|airliner|thresher,False
+1175,cifar100_4797,-1,19,strawberry,strawberry|earthstar|bell pepper|pick|maraca,True
+1176,cifar100_4372,-1,19,nipple,nipple|milk can|toyshop|neck brace|tobacco shop,False
+1177,cifar100_9862,-1,19,spaghetti squash,spaghetti squash|ocarina|gong|chime|nipple,True
+1178,cifar100_8242,-1,19,pedestal,pedestal|prison|moving van|screen|espresso maker,False
+1179,cifar100_3448,-1,19,studio couch,studio couch|tobacco shop|space bar|mobile home|prison,False
+1180,cifar100_2943,-1,30,tick,tick|chain saw|can opener|maraca|whistle,False
+1181,cifar100_2465,-1,29,fox squirrel,fox squirrel|Dandie Dinmont|colobus|affenpinscher|Bedlington terrier,False
+1182,cifar100_8582,-1,19,croquet ball,croquet ball|lawn mower|thresher|chain saw|soccer ball,False
+1183,cifar100_5506,-1,19,rock beauty,rock beauty|axolotl|eel|dugong|platypus,False
+1184,cifar100_2698,-1,30,moving van,moving van|minibus|minivan|passenger car|amphibian,False
+1185,cifar100_2447,-1,19,screen,screen|television|dugong|ice bear|geyser,False
+1186,cifar100_19,-1,19,magnetic compass,magnetic compass|loupe|analog clock|Petri dish|barrel,False
+1187,cifar100_2748,-1,30,fox squirrel,fox squirrel|planetarium|Irish water spaniel|Kerry blue terrier|cardoon,False
+1188,cifar100_5399,-1,29,snow leopard,snow leopard|grey fox|timber wolf|coyote|kit fox,False
+1189,cifar100_8078,-1,19,neck brace,neck brace|nipple|plunger|face powder|hair spray,False
+1190,cifar100_6871,-1,30,shoji,shoji|Windsor tie|punching bag|fire screen|screen,False
+1191,cifar100_4708,-1,29,bassoon,bassoon|Windsor tie|plunger|hatchet|oboe,False
+1192,cifar100_9476,-1,19,thresher,thresher|pickelhaube|planetarium|amphibian|monastery,False
+1193,cifar100_809,-1,19,red wolf,red wolf|dhole|timber wolf|coyote|dingo,False
+1194,cifar100_7477,-1,19,moving van,moving van|thresher|amphibian|mobile home|trailer truck,False
+1195,cifar100_2273,-1,19,thresher,thresher|worm fence|amphibian|hartebeest|mortar,False
+1196,cifar100_1923,-1,19,American black bear,American black bear|EntleBucher|curly-coated retriever|sloth bear|hog,False
+1197,cifar100_1470,-1,19,shoji,shoji|wardrobe|pedestal|chiffonier|window shade,False
+1198,cifar100_7934,-1,30,studio couch,studio couch|screen|pedestal|milk can|fire screen,False
+1199,cifar100_7407,-1,29,leopard,leopard|jaguar|snow leopard|tiger|cheetah,False
+1200,cifar100_2406,-1,30,bell pepper,bell pepper|clog|maraca|velvet|strawberry,True
+1201,cifar100_1142,-1,19,pedestal,pedestal|folding chair|studio couch|cradle|dining table,False
+1202,cifar100_1747,-1,19,overskirt,overskirt|neck brace|sorrel|cloak|bearskin,False
+1203,cifar100_5709,-1,19,whiskey jug,whiskey jug|spaghetti squash|plate|daisy|wall clock,True
+1204,cifar100_4975,-1,35,planetarium,planetarium|thresher|steel arch bridge|promontory|seashore,False
+1205,cifar100_7300,-1,19,rock beauty,rock beauty|space shuttle|coral reef|dugong|spotlight,False
+1206,cifar100_8148,-1,19,reel,reel|chain saw|tripod|muzzle|lawn mower,False
+1207,cifar100_2833,-1,30,milk can,milk can|Norwegian elkhound|curly-coated retriever|hourglass|bluetick,False
+1208,cifar100_3131,-1,19,sidewinder,sidewinder|horned viper|night snake|brain coral|pretzel,False
+1209,cifar100_1310,-1,19,knee pad,knee pad|sunscreen|nipple|oil filter|face powder,False
+1210,cifar100_8650,-1,30,fox squirrel,fox squirrel|marmoset|three-toed sloth|wood rabbit|hare,False
+1211,cifar100_6774,-1,29,ocarina,ocarina|plane|gong|maraca|thresher,False
+1212,cifar100_6756,-1,24,dugong,dugong|electric ray|grey whale|rock beauty|sea snake,False
+1213,cifar100_620,-1,19,alp,alp|valley|lakeside|promontory|seashore,False
+1214,cifar100_2701,-1,19,worm fence,worm fence|mobile home|boathouse|fire screen|chain saw,False
+1215,cifar100_2199,-1,19,spaghetti squash,spaghetti squash|ping-pong ball|corn|Windsor tie|rotisserie,True
+1216,cifar100_6196,-1,19,chain saw,chain saw|nipple|revolver|triceratops|eft,True
+1217,cifar100_8824,-1,30,otterhound,otterhound|Sussex spaniel|wire-haired fox terrier|Japanese spaniel|affenpinscher,False
+1218,cifar100_1046,-1,30,triceratops,triceratops|frilled lizard|leatherback turtle|ocarina|maraca,True
+1219,cifar100_5768,-1,19,barometer,barometer|analog clock|wall clock|pedestal|magnetic compass,False
+1220,cifar100_9947,-1,19,triceratops,triceratops|book jacket|platypus|bulletproof vest|Sussex spaniel,True
+1221,cifar100_9019,-1,16,trailer truck,trailer truck|moving van|snowplow|thresher|projectile,False
+1222,cifar100_743,-1,30,nipple,nipple|frilled lizard|platypus|cauliflower|triceratops,True
+1223,cifar100_222,-1,24,Windsor tie,Windsor tie|binder|cleaver|studio couch|spatula,False
+1224,cifar100_3149,-1,19,barrel,barrel|milk can|chiffonier|shoji|oil filter,False
+1225,cifar100_625,-1,30,polecat,polecat|fox squirrel|Japanese spaniel|EntleBucher|Madagascar cat,False
+1226,cifar100_9334,-1,33,whistle,whistle|whiskey jug|combination lock|plate rack|nipple,False
+1227,cifar100_7566,-1,19,Sealyham terrier,Sealyham terrier|red fox|Sussex spaniel|Brabancon griffon|redbone,False
+1228,cifar100_4582,-1,19,moving van,moving van|mobile home|worm fence|lakeside|planetarium,False
+1229,cifar100_5711,-1,19,maraca,maraca|clog|ocarina|cardoon|hair slide,False
+1230,cifar100_3284,-1,30,moving van,moving van|passenger car|thresher|cassette player|milk can,False
+1231,cifar100_7585,-1,23,hair slide,hair slide|tick|spatula|Windsor tie|maraca,False
+1232,cifar100_9646,-1,19,loupe,loupe|plate rack|nipple|hook|stethoscope,False
+1233,cifar100_1530,-1,19,Bedlington terrier,Bedlington terrier|Sealyham terrier|curly-coated retriever|Mexican hairless|patas,False
+1234,cifar100_9685,-1,19,moving van,moving van|thresher|planetarium|milk can|monastery,False
+1235,cifar100_353,-1,19,cab,cab|moving van|amphibian|convertible|passenger car,False
+1236,cifar100_2474,-1,30,Sealyham terrier,Sealyham terrier|Dandie Dinmont|clumber|Japanese spaniel|komondor,False
+1237,cifar100_8013,-1,19,spaghetti squash,spaghetti squash|rock beauty|analog clock|barometer|magnetic compass,True
+1238,cifar100_6475,-1,30,Arabian camel,Arabian camel|monastery|castle|seashore|sandbar,False
+1239,cifar100_6449,-1,30,cocktail shaker,cocktail shaker|nipple|milk can|hourglass|whiskey jug,False
+1240,cifar100_239,-1,19,sorrel,sorrel|tusker|African elephant|Indian elephant|patas,False
+1241,cifar100_2625,-1,19,nematode,nematode|sea snake|flatworm|gazelle|eel,False
+1242,cifar100_9786,-1,19,alp,alp|promontory|geyser|Arabian camel|platypus,False
+1243,cifar100_7198,-1,19,moving van,moving van|thresher|planetarium|container ship|monastery,False
+1244,cifar100_7692,-1,19,grey whale,grey whale|killer whale|frilled lizard|fox squirrel|pickelhaube,False
+1245,cifar100_2997,-1,18,seashore,seashore|container ship|speedboat|amphibian|sandbar,False
+1246,cifar100_6440,-1,19,whiskey jug,whiskey jug|lotion|sunscreen|cocktail shaker|eggnog,False
+1247,cifar100_4562,-1,35,face powder,face powder|puck|wall clock|magnetic compass|gong,False
+1248,cifar100_8614,-1,35,velvet,velvet|sweatshirt|soccer ball|bell pepper|whistle,True
+1249,cifar100_1479,-1,24,maraca,maraca|punching bag|spatula|plunger|gong,False
+1250,cifar100_1018,-1,30,kit fox,kit fox|lion|dingo|sidewinder|fox squirrel,False
+1251,cifar100_3094,-1,19,affenpinscher,affenpinscher|Japanese spaniel|Tibetan mastiff|black-and-tan coonhound|curly-coated retriever,False
+1252,cifar100_6182,-1,19,nematode,nematode|loupe|dugong|safety pin|book jacket,False
+1253,cifar100_4960,-1,29,moped,moped|motor scooter|jinrikisha|tricycle|unicycle,False
+1254,cifar100_8492,-1,19,table lamp,table lamp|lampshade|pedestal|spotlight|candle,False
+1255,cifar100_1103,-1,29,redbone,redbone|ocarina|fox squirrel|barrel|orangutan,False
+1256,cifar100_6081,-1,19,drilling platform,drilling platform|steel arch bridge|container ship|pirate|submarine,False
+1257,cifar100_9525,-1,19,red fox,red fox|fox squirrel|dhole|grey fox|patas,False
+1258,cifar100_5190,-1,19,English foxhound,English foxhound|Walker hound|Windsor tie|toy terrier|muzzle,False
+1259,cifar100_4181,-1,30,chimpanzee,chimpanzee|siamang|sloth bear|patas|gorilla,False
+1260,cifar100_4467,-1,30,gong,gong|table lamp|chime|polecat|mousetrap,False
+1261,cifar100_1626,-1,30,Bedlington terrier,Bedlington terrier|fox squirrel|brown bear|Sealyham terrier|hog,False
+1262,cifar100_6717,-1,30,milk can,milk can|whiskey jug|sunscreen|frying pan|barrel,False
+1263,cifar100_3798,-1,8,ox,ox|hog|sorrel|borzoi|English foxhound,False
+1264,cifar100_3053,-1,19,chiffonier,chiffonier|plate rack|shoji|sunscreen|bookcase,False
+1265,cifar100_2867,-1,19,pedestal,pedestal|fire screen|table lamp|chime|chiffonier,False
+1266,cifar100_1432,-1,19,wire-haired fox terrier,wire-haired fox terrier|muzzle|kit fox|red fox|Sealyham terrier,False
+1267,cifar100_7983,-1,19,hartebeest,hartebeest|bulletproof vest|bighorn|dugong|three-toed sloth,False
+1268,cifar100_9346,-1,29,breastplate,breastplate|milk can|whiskey jug|keeshond|cuirass,False
+1269,cifar100_9419,-1,30,tusker,tusker|limpkin|hog|wild boar|bighorn,False
+1270,cifar100_4076,-1,19,tobacco shop,tobacco shop|hair spray|gong|hourglass|slot,False
+1271,cifar100_217,-1,24,killer whale,killer whale|dugong|rock beauty|electric ray|grey whale,False
+1272,cifar100_3555,-1,30,Sealyham terrier,Sealyham terrier|Japanese spaniel|Dandie Dinmont|clumber|milk can,False
+1273,cifar100_7936,-1,30,magnetic compass,magnetic compass|gong|loupe|terrapin|mud turtle,False
+1274,cifar100_8421,-1,19,mobile home,mobile home|moving van|prison|worm fence|nipple,False
+1275,cifar100_1034,-1,19,amphibian,amphibian|moving van|chain saw|thresher|tow truck,False
+1276,cifar100_3773,-1,19,mobile home,mobile home|moving van|thresher|planetarium|passenger car,False
+1277,cifar100_4132,-1,19,strawberry,strawberry|daisy|black grouse|milk can|whistle,True
+1278,cifar100_2335,-1,19,worm fence,worm fence|rapeseed|golf ball|komondor|EntleBucher,True
+1279,cifar100_6492,-1,30,pickelhaube,pickelhaube|spotlight|whiskey jug|Arctic fox|Persian cat,False
+1280,cifar100_1482,-1,30,Kerry blue terrier,Kerry blue terrier|tusker|Indian elephant|pedestal|Afghan hound,False
+1281,cifar100_906,-1,30,moving van,moving van|studio couch|desktop computer|home theater|screen,False
+1282,cifar100_6088,-1,30,Windsor tie,Windsor tie|parallel bars|horizontal bar|balance beam|toy terrier,False
+1283,cifar100_6466,-1,30,projectile,projectile|space shuttle|missile|candle|nipple,False
+1284,cifar100_5676,-1,19,nematode,nematode|face powder|hook|nipple|bolo tie,False
+1285,cifar100_2770,-1,23,bearskin,bearskin|hair spray|pickelhaube|keeshond|affenpinscher,False
+1286,cifar100_1805,-1,29,barn spider,barn spider|tick|patas|bolo tie|langur,False
+1287,cifar100_7374,-1,19,lesser panda,lesser panda|triceratops|frilled lizard|studio couch|red fox,True
+1288,cifar100_2114,-1,30,cardoon,cardoon|thresher|tusker|milk can|Indian elephant,False
+1289,cifar100_4534,-1,19,croquet ball,croquet ball|ping-pong ball|spaghetti squash|lemon|punching bag,True
+1290,cifar100_2531,-1,30,komondor,komondor|Bedlington terrier|Sealyham terrier|Dandie Dinmont|croquet ball,False
+1291,cifar100_8525,-1,30,snail,snail|fox squirrel|custard apple|acorn|cardoon,True
+1292,cifar100_3470,-1,19,corn,corn|ear|honeycomb|hand-held computer|waffle iron,True
+1293,cifar100_1402,-1,29,espresso maker,espresso maker|moving van|studio couch|whiskey jug|plate rack,False
+1294,cifar100_852,-1,19,patas,patas|dhole|red wolf|redbone|fox squirrel,False
+1295,cifar100_3082,-1,19,cassette player,cassette player|hand-held computer|sunscreen|modem|screen,False
+1296,cifar100_8024,-1,19,mobile home,mobile home|planetarium|moving van|seashore|monastery,False
+1297,cifar100_7565,-1,30,ocarina,ocarina|fire screen|dugong|rotisserie|grey whale,False
+1298,cifar100_5529,-1,29,spaghetti squash,spaghetti squash|rock beauty|barn spider|komondor|ant,True
+1299,cifar100_7854,-1,29,fox squirrel,fox squirrel|patas|orangutan|milk can|grey fox,False
+1300,cifar100_4932,-1,30,daisy,daisy|earthstar|yellow lady's slipper|pinwheel|gibbon,True
+1301,cifar100_5159,-1,29,grey fox,grey fox|kit fox|patas|dhole|coyote,False
+1302,cifar100_9715,-1,19,thresher,thresher|moving van|container ship|mobile home|thatch,False
+1303,cifar100_3846,-1,29,howler monkey,howler monkey|spider monkey|three-toed sloth|indri|capuchin,False
+1304,cifar100_6483,-1,19,plane,plane|ocarina|redbone|muzzle|whiskey jug,False
+1305,cifar100_747,-1,19,bell pepper,bell pepper|whistle|maraca|green mamba|hair slide,True
+1306,cifar100_3034,-1,10,golf ball,golf ball|worm fence|soccer ball|lakeside|German short-haired pointer,False
+1307,cifar100_347,-1,16,ant,ant|tick|ground beetle|barn spider|drilling platform,True
+1308,cifar100_3351,-1,29,Japanese spaniel,Japanese spaniel|Walker hound|bluetick|Tibetan terrier|wire-haired fox terrier,False
+1309,cifar100_2864,-1,30,chimpanzee,chimpanzee|guenon|patas|siamang|three-toed sloth,False
+1310,cifar100_2167,-1,30,assault rifle,assault rifle|chain saw|space shuttle|book jacket|moving van,False
+1311,cifar100_6954,-1,29,trailer truck,trailer truck|moving van|snowplow|garbage truck|tow truck,False
+1312,cifar100_6209,-1,29,polecat,polecat|fox squirrel|black-footed ferret|indri|Madagascar cat,False
+1313,cifar100_2777,-1,19,nipple,nipple|Windsor tie|polecat|cloak|oxygen mask,False
+1314,cifar100_1441,-1,24,nipple,nipple|plunger|punching bag|face powder|ocarina,False
+1315,cifar100_5657,-1,8,hartebeest,hartebeest|sandbar|seashore|container ship|grey whale,False
+1316,cifar100_9657,-1,16,lotion,lotion|shoji|eggnog|sunscreen|pedestal,False
+1317,cifar100_3027,-1,19,chain saw,chain saw|cassette player|knee pad|punching bag|oil filter,False
+1318,cifar100_6117,-1,10,fire screen,fire screen|space bar|honeycomb|waffle iron|typewriter keyboard,False
+1319,cifar100_2483,-1,18,gong,gong|lesser panda|pill bottle|can opener|chime,False
+1320,cifar100_2882,-1,30,moving van,moving van|espresso maker|power drill|neck brace|cassette player,False
+1321,cifar100_5561,-1,10,worm fence,worm fence|golf ball|lakeside|thresher|maze,False
+1322,cifar100_763,-1,19,promontory,promontory|seashore|sandbar|hartebeest|grey whale,False
+1323,cifar100_6481,-1,19,tiger,tiger|lion|dhole|red wolf|jaguar,False
+1324,cifar100_1616,-1,30,amphibian,amphibian|thresher|otterhound|jinrikisha|parallel bars,False
+1325,cifar100_1222,-1,30,maraca,maraca|letter opener|ping-pong ball|spatula|can opener,False
+1326,cifar100_8664,-1,19,American lobster,American lobster|king crab|barn spider|Dungeness crab|spiny lobster,False
+1327,cifar100_6221,-1,19,earthstar,earthstar|gong|drum|hourglass|frilled lizard,False
+1328,cifar100_1576,-1,30,fox squirrel,fox squirrel|ice bear|otter|komondor|brown bear,False
+1329,cifar100_9391,-1,3,face powder,face powder|gong|sunscreen|nipple|wall clock,False
+1330,cifar100_6350,-1,24,nipple,nipple|Band Aid|panpipe|sunscreen|neck brace,False
+1331,cifar100_3782,-1,24,matchstick,matchstick|ant|screw|nail|golf ball,False
+1332,cifar100_4374,-1,29,rock beauty,rock beauty|bearskin|affenpinscher|polecat|isopod,False
+1333,cifar100_708,-1,29,rock python,rock python|sidewinder|chambered nautilus|isopod|horned viper,False
+1334,cifar100_509,-1,19,dugong,dugong|ant|rock beauty|killer whale|tick,False
+1335,cifar100_2954,-1,19,container ship,container ship|worm fence|drilling platform|yawl|pirate,False
+1336,cifar100_7537,-1,30,passenger car,passenger car|moving van|container ship|bullet train|screen,False
+1337,cifar100_6338,-1,19,lawn mower,lawn mower|folding chair|stretcher|whistle|tripod,False
+1338,cifar100_8922,-1,19,black grouse,black grouse|whiskey jug|pickelhaube|plunger|ocarina,False
+1339,cifar100_7063,-1,24,folding chair,folding chair|stretcher|laptop|screen|desktop computer,False
+1340,cifar100_7162,-1,29,sidewinder,sidewinder|isopod|earthstar|hen-of-the-woods|barn spider,False
+1341,cifar100_7371,-1,30,dugong,dugong|platypus|electric ray|rock beauty|eel,False
+1342,cifar100_6828,-1,35,patas,patas|frilled lizard|torch|langur|macaque,False
+1343,cifar100_3615,-1,19,wire-haired fox terrier,wire-haired fox terrier|bearskin|neck brace|milk can|English foxhound,False
+1344,cifar100_4656,-1,19,wall clock,wall clock|barometer|analog clock|plate rack|loupe,False
+1345,cifar100_6975,-1,15,face powder,face powder|croquet ball|ping-pong ball|nipple|sunscreen,False
+1346,cifar100_4350,-1,29,milk can,milk can|rock python|bobsled|sidewinder|colobus,False
+1347,cifar100_711,-1,30,mobile home,mobile home|passenger car|worm fence|boathouse|moving van,False
+1348,cifar100_6478,-1,19,screen,screen|candle|whistle|maraca|torch,False
+1349,cifar100_9129,-1,30,velvet,velvet|isopod|book jacket|electric ray|prayer rug,False
+1350,cifar100_8204,-1,19,velvet,velvet|daisy|strawberry|earthstar|milk can,True
+1351,cifar100_9203,-1,19,grey fox,grey fox|kit fox|amphibian|squirrel monkey|fox squirrel,False
+1352,cifar100_712,-1,29,fox squirrel,fox squirrel|brown bear|polecat|bluetick|otter,False
+1353,cifar100_9112,-1,30,custard apple,custard apple|barn spider|snail|yellow lady's slipper|tick,True
+1354,cifar100_1245,-1,19,rock beauty,rock beauty|platypus|European fire salamander|ant|common newt,True
+1355,cifar100_9785,-1,35,spaghetti squash,spaghetti squash|custard apple|African chameleon|whiskey jug|lemon,True
+1356,cifar100_6848,-1,29,bicycle-built-for-two,bicycle-built-for-two|mountain bike|moped|thresher|tricycle,False
+1357,cifar100_5133,-1,28,promontory,promontory|seashore|valley|Sussex spaniel|EntleBucher,False
+1358,cifar100_715,-1,15,spaghetti squash,spaghetti squash|tennis ball|lemon|maraca|Granny Smith,True
+1359,cifar100_3463,-1,24,cradle,cradle|shopping basket|plate rack|hamper|sunscreen,False
+1360,cifar100_4394,-1,30,EntleBucher,EntleBucher|fox squirrel|otterhound|sloth bear|curly-coated retriever,False
+1361,cifar100_4568,-1,19,chiffonier,chiffonier|milk can|barrel|whiskey jug|studio couch,False
+1362,cifar100_8803,-1,18,milk can,milk can|bearskin|nipple|cocktail shaker|pedestal,False
+1363,cifar100_8489,-1,24,moving van,moving van|screen|steel arch bridge|hand-held computer|space shuttle,False
+1364,cifar100_7701,-1,19,tusker,tusker|African elephant|Indian elephant|thresher|moving van,False
+1365,cifar100_212,-1,30,custard apple,custard apple|artichoke|bulletproof vest|amphibian|broccoli,True
+1366,cifar100_9767,-1,30,can opener,can opener|chain saw|moving van|soap dispenser|espresso maker,False
+1367,cifar100_6838,-1,19,daisy,daisy|planetarium|solar dish|chime|safety pin,True
+1368,cifar100_1010,-1,19,studio couch,studio couch|throne|chiffonier|upright|pedestal,False
+1369,cifar100_323,-1,19,dugong,dugong|electric ray|grey whale|ice bear|rock beauty,False
+1370,cifar100_5396,-1,30,polecat,polecat|black-footed ferret|fox squirrel|weasel|lesser panda,False
+1371,cifar100_5990,-1,19,tick,tick|isopod|cockroach|loupe|spatula,False
+1372,cifar100_3172,-1,35,ocarina,ocarina|snail|speedboat|lesser panda|lifeboat,False
+1373,cifar100_334,-1,24,studio couch,studio couch|waffle iron|plane|screen|plate rack,False
+1374,cifar100_8305,-1,30,sidewinder,sidewinder|kit fox|fiddler crab|horned viper|plane,False
+1375,cifar100_2210,-1,19,pick,pick|milk can|analog clock|ocarina|wall clock,False
+1376,cifar100_4271,-1,30,platypus,platypus|bulletproof vest|dugong|cleaver|milk can,False
+1377,cifar100_6740,-1,19,chain,chain|nematode|chain mail|safety pin|thunder snake,False
+1378,cifar100_233,-1,19,cockroach,cockroach|tick|ant|isopod|long-horned beetle,True
+1379,cifar100_5950,-1,19,dining table,dining table|wall clock|pool table|thresher|nipple,False
+1380,cifar100_5737,-1,30,otterhound,otterhound|sloth bear|grey fox|Sussex spaniel|timber wolf,False
+1381,cifar100_7921,-1,19,thresher,thresher|moving van|mobile home|croquet ball|chain saw,False
+1382,cifar100_2348,-1,30,plate rack,plate rack|Crock Pot|chiffonier|shoji|espresso maker,False
+1383,cifar100_2036,-1,29,Sealyham terrier,Sealyham terrier|fox squirrel|Dandie Dinmont|otterhound|lion,False
+1384,cifar100_7484,-1,19,amphibian,amphibian|frying pan|magnetic compass|thresher|plate rack,False
+1385,cifar100_6006,-1,30,dugong,dugong|killer whale|grey whale|tiger shark|electric ray,False
+1386,cifar100_4553,-1,30,seashore,seashore|planetarium|lakeside|limpkin|promontory,False
+1387,cifar100_8072,-1,24,hair spray,hair spray|lotion|cocktail shaker|nipple|fire screen,False
+1388,cifar100_1458,-1,19,thresher,thresher|tench|golf ball|lakeside|zucchini,True
+1389,cifar100_3288,-1,19,passenger car,passenger car|Windsor tie|muzzle|gasmask|Kerry blue terrier,False
+1390,cifar100_3064,-1,19,killer whale,killer whale|Kerry blue terrier|Bedlington terrier|grey whale|king penguin,False
+1391,cifar100_9436,-1,9,nematode,nematode|fire screen|night snake|centipede|thunder snake,False
+1392,cifar100_774,-1,30,ant,ant|isopod|barn spider|sidewinder|horned viper,False
+1393,cifar100_6832,-1,19,pedestal,pedestal|milk can|gong|fire screen|black-and-tan coonhound,False
+1394,cifar100_871,-1,19,table lamp,table lamp|bolo tie|chiffonier|chime|barometer,False
+1395,cifar100_8749,-1,30,thresher,thresher|plate rack|tobacco shop|moving van|amphibian,False
+1396,cifar100_1263,-1,35,muzzle,muzzle|pickelhaube|reel|triceratops|ocarina,True
+1397,cifar100_4833,-1,29,fox squirrel,fox squirrel|muzzle|macaque|marmoset|frilled lizard,False
+1398,cifar100_3894,-1,19,thresher,thresher|steel arch bridge|container ship|amphibian|drilling platform,False
+1399,cifar100_6323,-1,19,waffle iron,waffle iron|knee pad|espresso maker|face powder|spotlight,False
+1400,cifar100_9212,-1,30,clog,clog|muzzle|plate rack|maraca|panpipe,False
+1401,cifar100_7019,-1,26,daisy,daisy|cardoon|fox squirrel|rock beauty|bee,True
+1402,cifar100_1220,-1,30,moving van,moving van|planetarium|tobacco shop|mobile home|thresher,False
+1403,cifar100_1446,-1,19,agama,agama|hatchet|frilled lizard|banded gecko|whiptail,False
+1404,cifar100_3184,-1,30,toy terrier,toy terrier|indri|Siamese cat|Japanese spaniel|barn spider,False
+1405,cifar100_408,-1,30,Japanese spaniel,Japanese spaniel|colobus|Tibetan terrier|neck brace|Dandie Dinmont,False
+1406,cifar100_4344,-1,30,sidewinder,sidewinder|frilled lizard|rock python|banded gecko|horned viper,False
+1407,cifar100_3021,-1,30,sunscreen,sunscreen|whiskey jug|milk can|cleaver|lotion,False
+1408,cifar100_2303,-1,29,throne,throne|Windsor tie|waffle iron|bolo tie|ocarina,False
+1409,cifar100_6271,-1,19,barn spider,barn spider|limpkin|isopod|chiffonier|ant,False
+1410,cifar100_8280,-1,24,barn spider,barn spider|tick|garden spider|wolf spider|tarantula,False
+1411,cifar100_6641,-1,19,earthstar,earthstar|bell pepper|jack-o'-lantern|maraca|ping-pong ball,True
+1412,cifar100_6955,-1,19,fox squirrel,fox squirrel|steel arch bridge|passenger car|moving van|polecat,False
+1413,cifar100_2109,-1,30,nipple,nipple|Sealyham terrier|komondor|lotion|table lamp,False
+1414,cifar100_5351,-1,29,triceratops,triceratops|American lobster|rock beauty|comic book|isopod,True
+1415,cifar100_9683,-1,19,punching bag,punching bag|bearskin|bolo tie|knee pad|jersey,False
+1416,cifar100_8343,-1,29,Japanese spaniel,Japanese spaniel|patas|panpipe|titi|marmoset,False
+1417,cifar100_4549,-1,30,fox squirrel,fox squirrel|barn spider|isopod|chiton|squirrel monkey,False
+1418,cifar100_1880,-1,29,frilled lizard,frilled lizard|rock python|platypus|whiptail|isopod,False
+1419,cifar100_5945,-1,35,red fox,red fox|grey fox|kit fox|red wolf|dhole,False
+1420,cifar100_1737,-1,30,nipple,nipple|screen|fox squirrel|drilling platform|seashore,False
+1421,cifar100_7793,-1,30,grey fox,grey fox|dugong|nipple|isopod|dhole,False
+1422,cifar100_5212,-1,30,worm fence,worm fence|African elephant|EntleBucher|Indian elephant|tusker,False
+1423,cifar100_3208,-1,29,Sealyham terrier,Sealyham terrier|milk can|wire-haired fox terrier|komondor|Dandie Dinmont,False
+1424,cifar100_7082,-1,19,revolver,revolver|redbone|chain saw|isopod|triceratops,True
+1425,cifar100_2055,-1,19,whistle,whistle|screen|maraca|safety pin|oscilloscope,False
+1426,cifar100_1688,-1,30,lion,lion|hartebeest|kit fox|fox squirrel|grey fox,False
+1427,cifar100_4779,-1,19,wall clock,wall clock|analog clock|magnetic compass|puck|stopwatch,False
+1428,cifar100_7475,-1,19,fox squirrel,fox squirrel|grey fox|red fox|kit fox|patas,False
+1429,cifar100_7876,-1,19,tobacco shop,tobacco shop|plane|hand-held computer|Windsor tie|chain saw,False
+1430,cifar100_6749,-1,19,can opener,can opener|knee pad|power drill|lotion|milk can,False
+1431,cifar100_8555,-1,35,moving van,moving van|pirate|bulletproof vest|drilling platform|thresher,False
+1432,cifar100_8122,-1,19,magnetic compass,magnetic compass|barometer|gong|Petri dish|loupe,False
+1433,cifar100_6990,-1,30,sloth bear,sloth bear|siamang|American black bear|brown bear|chimpanzee,False
+1434,cifar100_8266,-1,19,red-breasted merganser,red-breasted merganser|grey whale|sidewinder|milk can|platypus,False
+1435,cifar100_8539,-1,19,African elephant,African elephant|tusker|Indian elephant|lion|dhole,False
+1436,cifar100_3392,-1,19,moving van,moving van|mobile home|planetarium|airliner|alp,False
+1437,cifar100_6325,-1,30,electric ray,electric ray|sidewinder|kit fox|dugong|ant,False
+1438,cifar100_3528,-1,29,orangutan,orangutan|chimpanzee|siamang|gorilla|patas,False
+1439,cifar100_4604,-1,19,custard apple,custard apple|leaf beetle|barn spider|long-horned beetle|ant,True
+1440,cifar100_7023,-1,19,jacamar,jacamar|maraca|letter opener|Windsor tie|squirrel monkey,False
+1441,cifar100_6321,-1,30,English foxhound,English foxhound|fox squirrel|Walker hound|gong|golden retriever,False
+1442,cifar100_745,-1,30,chain saw,chain saw|power drill|reel|cassette player|frying pan,False
+1443,cifar100_710,-1,30,fox squirrel,fox squirrel|Labrador retriever|macaque|platypus|Staffordshire bullterrier,False
+1444,cifar100_379,-1,28,bearskin,bearskin|three-toed sloth|fox squirrel|overskirt|affenpinscher,False
+1445,cifar100_8782,-1,19,goldfish,goldfish|strawberry|hip|fig|barn spider,True
+1446,cifar100_3011,-1,30,Windsor tie,Windsor tie|plunger|maraca|punching bag|hand blower,False
+1447,cifar100_8858,-1,19,academic gown,academic gown|velvet|mortarboard|stole|maillot tank suit,False
+1448,cifar100_7152,-1,35,fox squirrel,fox squirrel|Pomeranian|patas|Brabancon griffon|chow,False
+1449,cifar100_8566,-1,30,Japanese spaniel,Japanese spaniel|Sealyham terrier|Tibetan terrier|wire-haired fox terrier|Blenheim spaniel,False
+1450,cifar100_3497,-1,35,spaghetti squash,spaghetti squash|French loaf|strawberry|butternut squash|bell pepper,True
+1451,cifar100_3889,-1,19,skunk,skunk|badger|fox squirrel|colobus|Border collie,False
+1452,cifar100_4484,-1,30,Windsor tie,Windsor tie|overskirt|neck brace|jersey|hoopskirt,False
+1453,cifar100_4011,-1,30,fox squirrel,fox squirrel|platypus|terrapin|triceratops|mongoose,True
+1454,cifar100_2619,-1,19,redbone,redbone|brown bear|chain saw|fox squirrel|triceratops,True
+1455,cifar100_6670,-1,24,letter opener,letter opener|plunger|whistle|ballpoint|projectile,False
+1456,cifar100_6512,-1,19,chiffonier,chiffonier|fire screen|upright|barrel|wardrobe,False
+1457,cifar100_3467,-1,30,barometer,barometer|magnetic compass|stopwatch|analog clock|whiskey jug,False
+1458,cifar100_1313,-1,30,three-toed sloth,three-toed sloth|partridge|limpkin|brambling|patas,False
+1459,cifar100_8605,-1,19,broccoli,broccoli|custard apple|golf ball|maze|zucchini,True
+1460,cifar100_2069,-1,15,rock beauty,rock beauty|croquet ball|nipple|maraca|spotlight,False
+1461,cifar100_2982,-1,19,grey whale,grey whale|killer whale|dugong|letter opener|albatross,False
+1462,cifar100_5914,-1,15,spaghetti squash,spaghetti squash|lemon|fig|jackfruit|chime,True
+1463,cifar100_9170,-1,19,chain saw,chain saw|thresher|ocarina|Irish water spaniel|black-and-tan coonhound,False
+1464,cifar100_1285,-1,29,dugong,dugong|electric ray|grey whale|rock beauty|sea snake,False
+1465,cifar100_8990,-1,19,cardoon,cardoon|black stork|vine snake|black grouse|skunk,True
+1466,cifar100_8429,-1,30,revolver,revolver|milk can|Japanese spaniel|espresso maker|cassette player,False
+1467,cifar100_1349,-1,30,sidewinder,sidewinder|horned viper|lion|cheetah|isopod,False
+1468,cifar100_2611,-1,30,dugong,dugong|rock beauty|electric ray|grey whale|tiger shark,False
+1469,cifar100_9494,-1,19,Japanese spaniel,Japanese spaniel|bluetick|otterhound|keeshond|macaque,False
+1470,cifar100_3668,-1,19,fox squirrel,fox squirrel|wood rabbit|hare|patas|Dandie Dinmont,False
+1471,cifar100_2221,-1,30,fox squirrel,fox squirrel|otterhound|otter|beaver|polecat,False
+1472,cifar100_427,-1,7,whiskey jug,whiskey jug|Crock Pot|milk can|sunscreen|oil filter,False
+1473,cifar100_653,-1,19,coyote,coyote|timber wolf|Norwegian elkhound|Scottish deerhound|red wolf,False
+1474,cifar100_9913,-1,29,rock beauty,rock beauty|dugong|electric ray|eel|king penguin,False
+1475,cifar100_3535,-1,34,rotisserie,rotisserie|fire screen|bearskin|moving van|theater curtain,False
+1476,cifar100_7736,-1,30,moving van,moving van|trailer truck|lotion|sunscreen|screen,False
+1477,cifar100_3245,-1,19,ocarina,ocarina|revolver|screen|punching bag|home theater,False
+1478,cifar100_4740,-1,30,passenger car,passenger car|moving van|tobacco shop|rotisserie|screen,False
+1479,cifar100_9068,-1,19,gong,gong|loupe|earthstar|plate rack|face powder,False
+1480,cifar100_4099,-1,19,theater curtain,theater curtain|daisy|prayer rug|European fire salamander|rapeseed,True
+1481,cifar100_4100,-1,15,croquet ball,croquet ball|face powder|ocarina|plunger|whiskey jug,False
+1482,cifar100_6959,-1,19,pedestal,pedestal|table lamp|espresso maker|lampshade|potter's wheel,False
+1483,cifar100_611,-1,30,rock beauty,rock beauty|daisy|bearskin|chime|traffic light,True
+1484,cifar100_4288,-1,30,guillotine,guillotine|German short-haired pointer|triceratops|throne|book jacket,True
+1485,cifar100_8570,-1,30,airship,airship|airliner|steel arch bridge|mobile home|planetarium,False
+1486,cifar100_9712,-1,30,isopod,isopod|nipple|Dandie Dinmont|chiton|whiskey jug,False
+1487,cifar100_1543,-1,35,black grouse,black grouse|prairie chicken|wood rabbit|hare|croquet ball,False
+1488,cifar100_9535,-1,30,affenpinscher,affenpinscher|skunk|Dandie Dinmont|standard schnauzer|grey fox,False
+1489,cifar100_3853,-1,19,safety pin,safety pin|sunscreen|tobacco shop|oil filter|hair spray,False
+1490,cifar100_554,-1,19,thresher,thresher|chain mail|milk can|Petri dish|barrel,False
+1491,cifar100_6365,-1,30,rock python,rock python|banded gecko|horned viper|barn spider|isopod,False
+1492,cifar100_511,-1,29,sweatshirt,sweatshirt|bearskin|neck brace|bulletproof vest|jersey,False
+1493,cifar100_3206,-1,19,daisy,daisy|strawberry|hip|clog|earthstar,True
+1494,cifar100_8084,-1,30,hamster,hamster|guinea pig|marmoset|patas|muzzle,False
+1495,cifar100_967,-1,19,planetarium,planetarium|platypus|Irish water spaniel|komondor|magnetic compass,False
+1496,cifar100_6043,-1,19,nipple,nipple|whistle|velvet|hair spray|safety pin,False
+1497,cifar100_6879,-1,19,dhole,dhole|fox squirrel|red fox|grey fox|weasel,False
+1498,cifar100_6775,-1,19,table lamp,table lamp|pedestal|whiskey jug|guillotine|prayer rug,False
+1499,cifar100_3295,-1,30,dugong,dugong|rock beauty|killer whale|analog clock|nipple,False
+1500,cifar100_8701,-1,30,earthstar,earthstar|hen-of-the-woods|clog|gyromitra|daisy,True
+1501,cifar100_3429,-1,16,spaghetti squash,spaghetti squash|rock beauty|nipple|whiskey jug|maraca,True
+1502,cifar100_8870,-1,30,moving van,moving van|monastery|planetarium|thresher|milk can,False
+1503,cifar100_6962,-1,19,hand-held computer,hand-held computer|sunscreen|cassette player|lotion|nipple,False
+1504,cifar100_2088,-1,30,maraca,maraca|croquet ball|punching bag|gong|ocarina,False
+1505,cifar100_8499,-1,30,English foxhound,English foxhound|komondor|borzoi|bearskin|clumber,False
+1506,cifar100_6162,-1,19,red fox,red fox|kit fox|grey fox|fox squirrel|lesser panda,False
+1507,cifar100_3210,-1,19,analog clock,analog clock|puck|barometer|wall clock|stopwatch,False
+1508,cifar100_9200,-1,15,croquet ball,croquet ball|plunger|gong|punching bag|face powder,False
+1509,cifar100_6605,-1,29,otterhound,otterhound|German shepherd|wire-haired fox terrier|toy terrier|Lakeland terrier,False
+1510,cifar100_1109,-1,19,lakeside,lakeside|promontory|sandbar|valley|geyser,False
+1511,cifar100_5728,-1,30,thresher,thresher|mobile home|monastery|milk can|steel arch bridge,False
+1512,cifar100_7829,-1,29,European fire salamander,European fire salamander|spotted salamander|chain saw|rock beauty|common newt,True
+1513,cifar100_1038,-1,19,mink,mink|killer whale|otter|grey whale|black grouse,False
+1514,cifar100_1194,-1,19,espresso maker,espresso maker|dishwasher|beaker|whiskey jug|cassette player,False
+1515,cifar100_4474,-1,19,thresher,thresher|worm fence|plow|milk can|Kerry blue terrier,False
+1516,cifar100_9874,-1,19,rock beauty,rock beauty|ant|spaghetti squash|ladybug|maraca,True
+1517,cifar100_2122,-1,19,gazelle,gazelle|hartebeest|Rhodesian ridgeback|sorrel|plane,False
+1518,cifar100_4982,-1,19,bearskin,bearskin|pickelhaube|rock beauty|hen-of-the-woods|table lamp,False
+1519,cifar100_8973,-1,19,fox squirrel,fox squirrel|kit fox|gibbon|polecat|langur,False
+1520,cifar100_5700,-1,19,potter's wheel,potter's wheel|bulletproof vest|milk can|pickelhaube|neck brace,False
+1521,cifar100_934,-1,19,combination lock,combination lock|reel|cassette player|analog clock|nipple,False
+1522,cifar100_6101,-1,29,moving van,moving van|cassette player|thresher|iron|waffle iron,False
+1523,cifar100_4689,-1,19,throne,throne|moving van|thresher|milk can|guillotine,False
+1524,cifar100_394,-1,30,fox squirrel,fox squirrel|wire-haired fox terrier|toy terrier|wood rabbit|patas,False
+1525,cifar100_4685,-1,19,limpkin,limpkin|black grouse|black stork|patas|tusker,False
+1526,cifar100_8776,-1,26,chimpanzee,chimpanzee|orangutan|patas|siamang|guenon,False
+1527,cifar100_9165,-1,30,Windsor tie,Windsor tie|triceratops|Loafer|clog|muzzle,True
+1528,cifar100_5980,-1,19,overskirt,overskirt|Windsor tie|cloak|bolo tie|sweatshirt,False
+1529,cifar100_9942,-1,19,timber wolf,timber wolf|keeshond|Leonberg|golden retriever|Norwegian elkhound,False
+1530,cifar100_2191,-1,19,hourglass,hourglass|pirate|drilling platform|tripod|planetarium,False
+1531,cifar100_1297,-1,29,black-footed ferret,black-footed ferret|polecat|weasel|fox squirrel|Dandie Dinmont,False
+1532,cifar100_5044,-1,19,milk can,milk can|whiskey jug|jersey|tiger|jaguar,False
+1533,cifar100_1162,-1,29,ocarina,ocarina|whiskey jug|pick|can opener|oil filter,False
+1534,cifar100_4254,-1,19,black-footed ferret,black-footed ferret|fox squirrel|polecat|lesser panda|sea lion,False
+1535,cifar100_6372,-1,29,barn spider,barn spider|earthstar|fox squirrel|frilled lizard|mink,False
+1536,cifar100_1527,-1,30,barn spider,barn spider|muzzle|space shuttle|isopod|ant,False
+1537,cifar100_4342,-1,32,skunk,skunk|giant panda|Japanese spaniel|badger|Dandie Dinmont,False
+1538,cifar100_2030,-1,19,killer whale,killer whale|grey whale|yawl|black grouse|Cardigan,False
+1539,cifar100_3060,-1,30,pirate,pirate|hourglass|guillotine|drilling platform|barometer,False
+1540,cifar100_58,-1,29,wire-haired fox terrier,wire-haired fox terrier|red wolf|Lakeland terrier|coyote|jaguar,False
+1541,cifar100_2405,-1,30,rock python,rock python|nematode|fire screen|book jacket|doormat,False
+1542,cifar100_5006,-1,10,dugong,dugong|volcano|grey whale|alp|promontory,False
+1543,cifar100_6157,-1,19,orangutan,orangutan|chimpanzee|polecat|groenendael|patas,False
+1544,cifar100_7375,-1,30,white wolf,white wolf|Eskimo dog|timber wolf|dingo|kit fox,False
+1545,cifar100_4506,-1,19,moving van,moving van|cassette player|chain saw|airliner|cassette,False
+1546,cifar100_5214,-1,15,maraca,maraca|face powder|croquet ball|ocarina|gong,False
+1547,cifar100_6029,-1,29,Bedlington terrier,Bedlington terrier|Sealyham terrier|ice bear|Arctic fox|wire-haired fox terrier,False
+1548,cifar100_1780,-1,19,rock beauty,rock beauty|platypus|frilled lizard|squirrel monkey|tench,False
+1549,cifar100_5447,-1,30,dugong,dugong|electric ray|jellyfish|isopod|pick,False
+1550,cifar100_4606,-1,19,lion,lion|Arctic fox|hyena|fox squirrel|cheetah,False
+1551,cifar100_6914,-1,19,milk can,milk can|magnetic compass|cassette player|can opener|thresher,False
+1552,cifar100_676,-1,18,plane,plane|ocarina|gong|ant|mousetrap,False
+1553,cifar100_3582,-1,19,worm fence,worm fence|mobile home|golf ball|moving van|thresher,False
+1554,cifar100_3653,-1,30,curly-coated retriever,curly-coated retriever|American black bear|sloth bear|brown bear|black-and-tan coonhound,False
+1555,cifar100_7920,-1,30,planetarium,planetarium|Irish water spaniel|curly-coated retriever|megalith|steel arch bridge,False
+1556,cifar100_9499,-1,30,dugong,dugong|alp|grey whale|steel arch bridge|valley,False
+1557,cifar100_2732,-1,19,Irish water spaniel,Irish water spaniel|mink|Sussex spaniel|curly-coated retriever|otter,False
+1558,cifar100_4787,-1,19,sorrel,sorrel|Mexican hairless|Indian elephant|redbone|dingo,False
+1559,cifar100_2754,-1,30,fox squirrel,fox squirrel|Bedlington terrier|wire-haired fox terrier|komondor|clumber,False
+1560,cifar100_2337,-1,30,Sealyham terrier,Sealyham terrier|fox squirrel|otterhound|timber wolf|wire-haired fox terrier,False
+1561,cifar100_3643,-1,19,moving van,moving van|thresher|mobile home|espresso maker|passenger car,False
+1562,cifar100_7737,-1,19,bolo tie,bolo tie|oil filter|barometer|face powder|loupe,False
+1563,cifar100_5516,-1,19,Arabian camel,Arabian camel|thresher|prairie chicken|hartebeest|chain saw,False
+1564,cifar100_5246,-1,24,cockroach,cockroach|tick|ground beetle|ant|long-horned beetle,True
+1565,cifar100_866,-1,19,redbone,redbone|Windsor tie|nipple|ocarina|can opener,False
+1566,cifar100_4447,-1,30,milk can,milk can|Windsor tie|barn spider|breastplate|gong,False
+1567,cifar100_5071,-1,30,whiskey jug,whiskey jug|lion|barrel|table lamp|cheetah,False
+1568,cifar100_4881,-1,30,thresher,thresher|waffle iron|Windsor tie|muzzle|hair slide,False
+1569,cifar100_9510,-1,24,thresher,thresher|tripod|moving van|Kerry blue terrier|solar dish,False
+1570,cifar100_3002,-1,19,table lamp,table lamp|lampshade|tripod|pickelhaube|pedestal,False
+1571,cifar100_2225,-1,30,rock beauty,rock beauty|killer whale|electric ray|dugong|velvet,False
+1572,cifar100_9056,-1,19,cradle,cradle|plate rack|clog|studio couch|moving van,False
+1573,cifar100_4826,-1,24,killer whale,killer whale|dugong|grey whale|black stork|black grouse,False
+1574,cifar100_7621,-1,29,fox squirrel,fox squirrel|grey fox|patas|wood rabbit|dhole,False
+1575,cifar100_9689,-1,19,table lamp,table lamp|stethoscope|modem|frying pan|oil filter,False
+1576,cifar100_5500,-1,30,colobus,colobus|langur|guenon|marmoset|fox squirrel,False
+1577,cifar100_9700,-1,30,worm fence,worm fence|space shuttle|drilling platform|geyser|pirate,False
+1578,cifar100_8478,-1,30,moving van,moving van|thresher|worm fence|mobile home|tusker,False
+1579,cifar100_5502,-1,30,lesser panda,lesser panda|indri|black-footed ferret|Madagascar cat|polecat,False
+1580,cifar100_1210,-1,19,Kerry blue terrier,Kerry blue terrier|croquet ball|Bouvier des Flandres|bluetick|otterhound,False
+1581,cifar100_9083,-1,35,tennis ball,tennis ball|safety pin|abacus|whistle|packet,False
+1582,cifar100_2288,-1,30,thresher,thresher|moving van|chiffonier|school bus|barrel,False
+1583,cifar100_2183,-1,30,pirate,pirate|tripod|chime|maypole|solar dish,False
+1584,cifar100_2862,-1,30,fox squirrel,fox squirrel|mink|weasel|polecat|hare,False
+1585,cifar100_6861,-1,9,steel arch bridge,steel arch bridge|worm fence|panpipe|tobacco shop|moving van,False
+1586,cifar100_2362,-1,19,cassette player,cassette player|cassette|face powder|dishwasher|screen,False
+1587,cifar100_8463,-1,26,fox squirrel,fox squirrel|three-toed sloth|lion|redbone|chambered nautilus,False
+1588,cifar100_6332,-1,19,golf ball,golf ball|planetarium|croquet ball|soccer ball|Irish water spaniel,False
+1589,cifar100_4064,-1,19,curly-coated retriever,curly-coated retriever|Irish water spaniel|red-breasted merganser|English foxhound|skunk,False
+1590,cifar100_9546,-1,30,moving van,moving van|container ship|sunscreen|oil filter|bearskin,False
+1591,cifar100_617,-1,29,jacamar,jacamar|African chameleon|yellow lady's slipper|squirrel monkey|tench,False
+1592,cifar100_3281,-1,19,bearskin,bearskin|otterhound|Sussex spaniel|screen|can opener,False
+1593,cifar100_5226,-1,19,Shetland sheepdog,Shetland sheepdog|patas|nipple|redbone|golden retriever,False
+1594,cifar100_3397,-1,19,colobus,colobus|indri|marmoset|Japanese spaniel|three-toed sloth,False
+1595,cifar100_3065,-1,19,electric ray,electric ray|dugong|grey whale|rock beauty|sea snake,False
+1596,cifar100_766,-1,29,moving van,moving van|school bus|thresher|trailer truck|amphibian,False
+1597,cifar100_7078,-1,29,cheetah,cheetah|leopard|snow leopard|fox squirrel|jaguar,False
+1598,cifar100_5279,-1,19,patas,patas|macaque|tiger|proboscis monkey|worm fence,False
+1599,cifar100_4149,-1,30,milk can,milk can|Sealyham terrier|wire-haired fox terrier|geyser|Angora,False
+1600,cifar100_1144,-1,35,planetarium,planetarium|moving van|mobile home|lakeside|Irish water spaniel,False
+1601,cifar100_4248,-1,19,badger,badger|polecat|skunk|black-footed ferret|hog,False
+1602,cifar100_4110,-1,19,abaya,abaya|colobus|platypus|sweatshirt|loupe,False
+1603,cifar100_462,-1,19,cleaver,cleaver|can opener|pedestal|spatula|switch,False
+1604,cifar100_2932,-1,19,grey whale,grey whale|killer whale|red-breasted merganser|albatross|dugong,False
+1605,cifar100_4623,-1,19,Windsor tie,Windsor tie|milk can|komondor|curly-coated retriever|bulletproof vest,False
+1606,cifar100_3813,-1,8,hartebeest,hartebeest|hyena|gazelle|African elephant|lion,False
+1607,cifar100_6308,-1,19,patas,patas|dhole|earthstar|cardoon|black stork,False
+1608,cifar100_4341,-1,30,Samoyed,Samoyed|Arctic fox|kuvasz|white wolf|Great Pyrenees,False
+1609,cifar100_5300,-1,19,rock beauty,rock beauty|hair slide|nipple|whistle|daisy,True
+1610,cifar100_6804,-1,29,oil filter,oil filter|milk can|whiskey jug|barrel|loupe,False
+1611,cifar100_3282,-1,19,analog clock,analog clock|wall clock|barometer|cassette player|hand-held computer,False
+1612,cifar100_2574,-1,19,nematode,nematode|velvet|dugong|potter's wheel|Petri dish,False
+1613,cifar100_7961,-1,19,screen,screen|whistle|safety pin|analog clock|laptop,False
+1614,cifar100_7879,-1,29,triceratops,triceratops|pickelhaube|clog|barn spider|fox squirrel,True
+1615,cifar100_828,-1,35,maraca,maraca|ping-pong ball|nipple|ocarina|croquet ball,False
+1616,cifar100_6486,-1,29,three-toed sloth,three-toed sloth|fox squirrel|frilled lizard|rock python|marmoset,False
+1617,cifar100_7599,-1,29,affenpinscher,affenpinscher|grey whale|otter|Japanese spaniel|snow leopard,False
+1618,cifar100_2540,-1,19,Sussex spaniel,Sussex spaniel|black-and-tan coonhound|tusker|Indian elephant|Brabancon griffon,False
+1619,cifar100_5746,-1,19,fire screen,fire screen|milk can|mousetrap|fox squirrel|bluetick,False
+1620,cifar100_8526,-1,30,fox squirrel,fox squirrel|polecat|mink|patas|weasel,False
+1621,cifar100_9566,-1,15,croquet ball,croquet ball|maraca|lemon|spaghetti squash|nipple,True
+1622,cifar100_3742,-1,19,gyromitra,gyromitra|hen-of-the-woods|patas|tiger|squirrel monkey,False
+1623,cifar100_7498,-1,19,monastery,monastery|castle|moving van|thresher|boathouse,False
+1624,cifar100_3524,-1,16,container ship,container ship|solar dish|pirate|airship|street sign,True
+1625,cifar100_20,-1,30,face powder,face powder|bearskin|frilled lizard|isopod|marmoset,False
+1626,cifar100_1915,-1,29,tiger,tiger|rock python|fox squirrel|dhole|redbone,False
+1627,cifar100_6571,-1,19,tick,tick|ground beetle|isopod|nipple|cockroach,True
+1628,cifar100_9018,-1,19,ocarina,ocarina|fox squirrel|langur|hourglass|gong,False
+1629,cifar100_2012,-1,19,chain saw,chain saw|thresher|amphibian|moving van|pickup,False
+1630,cifar100_5405,-1,30,rock python,rock python|sidewinder|horned viper|nematode|vine snake,True
+1631,cifar100_1295,-1,19,loupe,loupe|nematode|oil filter|nipple|spotlight,False
+1632,cifar100_3745,-1,30,brown bear,brown bear|fox squirrel|cheetah|Brabancon griffon|lion,False
+1633,cifar100_591,-1,19,gondola,gondola|steel arch bridge|planetarium|amphibian|moving van,False
+1634,cifar100_1406,-1,30,studio couch,studio couch|can opener|nipple|sweatshirt|milk can,False
+1635,cifar100_221,-1,30,platypus,platypus|isopod|dugong|sidewinder|tiger cat,False
+1636,cifar100_5617,-1,30,stopwatch,stopwatch|cocktail shaker|whiskey jug|hourglass|espresso maker,False
+1637,cifar100_6248,-1,24,dugong,dugong|nematode|killer whale|Petri dish|binder,False
+1638,cifar100_4418,-1,30,tick,tick|maraca|ocarina|screw|whiskey jug,False
+1639,cifar100_858,-1,29,tick,tick|barn spider|ant|isopod|cockroach,False
+1640,cifar100_1783,-1,30,English foxhound,English foxhound|sorrel|Saint Bernard|Japanese spaniel|lesser panda,False
+1641,cifar100_7259,-1,19,lotion,lotion|safety pin|hair spray|milk can|nipple,False
+1642,cifar100_6856,-1,30,kit fox,kit fox|fox squirrel|dhole|grey fox|red fox,False
+1643,cifar100_1954,-1,30,otter,otter|weasel|dugong|macaque|patas,False
+1644,cifar100_1746,-1,29,fox squirrel,fox squirrel|sloth bear|American black bear|indri|coyote,False
+1645,cifar100_3132,-1,30,Bedlington terrier,Bedlington terrier|nipple|Sealyham terrier|Kerry blue terrier|Dandie Dinmont,False
+1646,cifar100_8036,-1,19,digital clock,digital clock|Band Aid|tobacco shop|spatula|scoreboard,False
+1647,cifar100_8850,-1,30,fox squirrel,fox squirrel|three-toed sloth|lion|polecat|kit fox,False
+1648,cifar100_994,-1,24,overskirt,overskirt|bulletproof vest|Windsor tie|neck brace|macaque,False
+1649,cifar100_6108,-1,24,face powder,face powder|loupe|sunglass|frying pan|knee pad,False
+1650,cifar100_730,-1,19,wall clock,wall clock|face powder|analog clock|gong|magnetic compass,False
+1651,cifar100_6974,-1,30,fox squirrel,fox squirrel|black stork|black grouse|patas|siamang,False
+1652,cifar100_6273,-1,19,goldfish,goldfish|nipple|cello|torch|academic gown,False
+1653,cifar100_6751,-1,30,fox squirrel,fox squirrel|hen-of-the-woods|gyromitra|sidewinder|wood rabbit,False
+1654,cifar100_3509,-1,19,rock beauty,rock beauty|ice bear|kit fox|triceratops|Arctic fox,True
+1655,cifar100_3533,-1,29,EntleBucher,EntleBucher|Walker hound|English foxhound|bluetick|polecat,False
+1656,cifar100_2513,-1,30,English foxhound,English foxhound|Walker hound|hartebeest|beagle|frilled lizard,False
+1657,cifar100_5436,-1,30,punching bag,punching bag|can opener|maraca|whistle|neck brace,False
+1658,cifar100_3625,-1,26,daisy,daisy|cardoon|earthstar|pot|strawberry,True
+1659,cifar100_465,-1,29,fox squirrel,fox squirrel|grey fox|kit fox|cheetah|lion,False
+1660,cifar100_6755,-1,26,daisy,daisy|hair slide|whistle|milk can|cardoon,True
+1661,cifar100_6759,-1,19,goldfish,goldfish|ocarina|mousetrap|whistle|table lamp,False
+1662,cifar100_7991,-1,19,gong,gong|nipple|spaghetti squash|magnetic compass|rock beauty,True
+1663,cifar100_157,-1,19,shoji,shoji|window shade|plate rack|cradle|chiffonier,False
+1664,cifar100_3960,-1,30,thresher,thresher|killer whale|amphibian|fire screen|black grouse,False
+1665,cifar100_8832,-1,24,safety pin,safety pin|nematode|stethoscope|hook|chain,False
+1666,cifar100_5470,-1,30,mobile home,mobile home|worm fence|planetarium|thresher|tusker,False
+1667,cifar100_185,-1,19,frying pan,frying pan|hourglass|cocktail shaker|spotlight|table lamp,False
+1668,cifar100_1002,-1,19,chiffonier,chiffonier|barrel|milk can|pedestal|fire screen,False
+1669,cifar100_9508,-1,19,rock beauty,rock beauty|dugong|fox squirrel|Bedlington terrier|brain coral,False
+1670,cifar100_5623,-1,19,Windsor tie,Windsor tie|bassoon|neck brace|oboe|cloak,False
+1671,cifar100_400,-1,30,table lamp,table lamp|lampshade|chime|pedestal|bolo tie,False
+1672,cifar100_6240,-1,30,French loaf,French loaf|brown bear|platypus|gong|dugong,False
+1673,cifar100_8940,-1,19,mink,mink|Sussex spaniel|polecat|fox squirrel|lesser panda,False
+1674,cifar100_9932,-1,19,hair slide,hair slide|reel|ocarina|oil filter|bolo tie,False
+1675,cifar100_7342,-1,30,indri,indri|Madagascar cat|vine snake|green mamba|langur,True
+1676,cifar100_9832,-1,19,redbone,redbone|fox squirrel|Sussex spaniel|triceratops|muzzle,True
+1677,cifar100_8466,-1,30,dugong,dugong|projectile|grey whale|Arctic fox|space shuttle,False
+1678,cifar100_8756,-1,19,projectile,projectile|missile|space shuttle|killer whale|albatross,False
+1679,cifar100_7958,-1,19,brown bear,brown bear|otter|Sussex spaniel|polecat|fox squirrel,False
+1680,cifar100_1250,-1,19,Brabancon griffon,Brabancon griffon|cloak|three-toed sloth|proboscis monkey|redbone,False
+1681,cifar100_3143,-1,30,mink,mink|fox squirrel|polecat|sloth bear|otter,False
+1682,cifar100_7430,-1,30,milk can,milk can|whiskey jug|table lamp|oil filter|sunscreen,False
+1683,cifar100_59,-1,24,projectile,projectile|missile|grey whale|letter opener|killer whale,False
+1684,cifar100_7855,-1,19,golden retriever,golden retriever|lion|redbone|Irish terrier|cheetah,False
+1685,cifar100_1113,-1,24,grey whale,grey whale|killer whale|red-breasted merganser|dugong|albatross,False
+1686,cifar100_3057,-1,19,maraca,maraca|Windsor tie|bolo tie|letter opener|can opener,False
+1687,cifar100_9569,-1,19,whistle,whistle|combination lock|stethoscope|loupe|cassette player,False
+1688,cifar100_1328,-1,30,black-and-tan coonhound,black-and-tan coonhound|toy terrier|Kerry blue terrier|muzzle|EntleBucher,False
+1689,cifar100_4995,-1,19,nematode,nematode|face powder|loupe|sea snake|whistle,False
+1690,cifar100_6682,-1,30,dugong,dugong|electric ray|nematode|vine snake|African chameleon,True
+1691,cifar100_2072,-1,29,chain saw,chain saw|thresher|go-kart|punching bag|bobsled,False
+1692,cifar100_4793,-1,29,plate rack,plate rack|container ship|thresher|drilling platform|steel arch bridge,False
+1693,cifar100_6829,-1,19,moving van,moving van|screen|planetarium|tusker|komondor,False
+1694,cifar100_9629,-1,19,ping-pong ball,ping-pong ball|face powder|croquet ball|digital clock|maraca,False
+1695,cifar100_8218,-1,30,moving van,moving van|passenger car|yawl|pirate|container ship,False
+1696,cifar100_7567,-1,29,magnetic compass,magnetic compass|maraca|bolo tie|plate rack|clog,False
+1697,cifar100_5922,-1,30,dugong,dugong|electric ray|rock beauty|sea lion|mink,False
+1698,cifar100_1550,-1,19,nipple,nipple|oil filter|hair spray|lotion|cocktail shaker,False
+1699,cifar100_1009,-1,19,rock beauty,rock beauty|black-and-tan coonhound|EntleBucher|European fire salamander|Kerry blue terrier,True
+1700,cifar100_3755,-1,30,moving van,moving van|passenger car|ambulance|minibus|trolleybus,False
+1701,cifar100_8681,-1,18,tusker,tusker|Indian elephant|African elephant|sloth bear|curly-coated retriever,False
+1702,cifar100_9342,-1,25,lakeside,lakeside|worm fence|mobile home|boathouse|maze,False
+1703,cifar100_8009,-1,30,hog,hog|Mexican hairless|ocarina|nipple|dugong,False
+1704,cifar100_3860,-1,30,dugong,dugong|screen|planetarium|grey whale|ice bear,False
+1705,cifar100_3148,-1,19,lion,lion|fox squirrel|wire-haired fox terrier|brown bear|redbone,False
+1706,cifar100_2519,-1,30,EntleBucher,EntleBucher|patas|polecat|English foxhound|fox squirrel,False
+1707,cifar100_3127,-1,30,earthstar,earthstar|fox squirrel|sidewinder|isopod|rock python,False
+1708,cifar100_9084,-1,19,rock python,rock python|fire screen|gong|pickelhaube|whiskey jug,False
+1709,cifar100_5316,-1,30,fox squirrel,fox squirrel|coyote|lynx|grey fox|lion,False
+1710,cifar100_1195,-1,30,dugong,dugong|brain coral|coral reef|sea snake|electric ray,False
+1711,cifar100_9050,-1,19,barn spider,barn spider|jacamar|fox squirrel|limpkin|patas,False
+1712,cifar100_879,-1,30,table lamp,table lamp|folding chair|fire screen|gong|cradle,False
+1713,cifar100_6989,-1,30,skunk,skunk|Japanese spaniel|wire-haired fox terrier|giant panda|black stork,False
+1714,cifar100_2487,-1,19,magnetic compass,magnetic compass|loupe|gong|barometer|tobacco shop,False
+1715,cifar100_2840,-1,19,neck brace,neck brace|bulletproof vest|knee pad|revolver|can opener,False
+1716,cifar100_4329,-1,19,thresher,thresher|loupe|safety pin|tobacco shop|milk can,False
+1717,cifar100_2930,-1,19,Japanese spaniel,Japanese spaniel|bluetick|Madagascar cat|Tibetan terrier|Kerry blue terrier,False
+1718,cifar100_6424,-1,19,thunder snake,thunder snake|nematode|sidewinder|horned viper|vine snake,True
+1719,cifar100_2485,-1,30,fox squirrel,fox squirrel|custard apple|cardoon|patas|black stork,True
+1720,cifar100_5747,-1,30,Brabancon griffon,Brabancon griffon|marmoset|sea lion|fox squirrel|patas,False
+1721,cifar100_883,-1,19,English foxhound,English foxhound|wire-haired fox terrier|Walker hound|guinea pig|Japanese spaniel,False
+1722,cifar100_4914,-1,30,patas,patas|Dandie Dinmont|guenon|Japanese spaniel|muzzle,False
+1723,cifar100_6210,-1,29,prayer rug,prayer rug|book jacket|fire screen|slide rule|pedestal,False
+1724,cifar100_9578,-1,19,killer whale,killer whale|face powder|muzzle|loupe|clog,False
+1725,cifar100_211,-1,28,panpipe,panpipe|Windsor tie|oboe|wig|neck brace,False
+1726,cifar100_2275,-1,19,dugong,dugong|platypus|goldfish|weasel|axolotl,False
+1727,cifar100_2328,-1,19,daisy,daisy|clog|strawberry|maraca|whistle,True
+1728,cifar100_4950,-1,35,amphibian,amphibian|moving van|passenger car|container ship|worm fence,False
+1729,cifar100_3319,-1,19,komondor,komondor|thresher|Sealyham terrier|Arabian camel|sorrel,False
+1730,cifar100_9834,-1,19,ground beetle,ground beetle|tick|reel|cockroach|ant,True
+1731,cifar100_4607,-1,24,gong,gong|loupe|face powder|bolo tie|maraca,False
+1732,cifar100_1438,-1,15,nipple,nipple|lotion|hair spray|plunger|spatula,False
+1733,cifar100_467,-1,19,monastery,monastery|container ship|castle|drilling platform|mobile home,False
+1734,cifar100_5466,-1,18,brown bear,brown bear|patas|chimpanzee|macaque|Sussex spaniel,False
+1735,cifar100_3329,-1,30,Madagascar cat,Madagascar cat|toy terrier|Mexican hairless|indri|Siamese cat,False
+1736,cifar100_5828,-1,19,moving van,moving van|boathouse|mobile home|monastery|beacon,False
+1737,cifar100_8607,-1,30,platypus,platypus|frilled lizard|toy terrier|hatchet|electric ray,False
+1738,cifar100_696,-1,30,fox squirrel,fox squirrel|three-toed sloth|dhole|orangutan|platypus,False
+1739,cifar100_7267,-1,30,table lamp,table lamp|nipple|plunger|hair spray|lampshade,False
+1740,cifar100_9144,-1,19,sorrel,sorrel|ox|hartebeest|oxcart|chiffonier,False
+1741,cifar100_8180,-1,19,rock beauty,rock beauty|goldfish|chain saw|daisy|bearskin,True
+1742,cifar100_9938,-1,12,screen,screen|pinwheel|thresher|nipple|whistle,False
+1743,cifar100_1314,-1,19,plate rack,plate rack|sorrel|redbone|paddlewheel|prison,False
+1744,cifar100_2301,-1,19,dingo,dingo|German shepherd|hyena|Afghan hound|lion,False
+1745,cifar100_2039,-1,19,lion,lion|tiger|jaguar|cheetah|leopard,False
+1746,cifar100_7108,-1,19,tusker,tusker|African elephant|Indian elephant|Irish water spaniel|curly-coated retriever,False
+1747,cifar100_3666,-1,30,seashore,seashore|screen|lakeside|sandbar|moving van,False
+1748,cifar100_914,-1,10,golf ball,golf ball|curly-coated retriever|Kerry blue terrier|soccer ball|worm fence,False
+1749,cifar100_12,-1,19,passenger car,passenger car|moving van|electric locomotive|mobile home|amphibian,False
+1750,cifar100_8583,-1,19,screen,screen|entertainment center|microwave|fire screen|rotisserie,False
+1751,cifar100_6427,-1,30,thresher,thresher|muzzle|Arabian camel|oxcart|lion,False
+1752,cifar100_1536,-1,19,bearskin,bearskin|punching bag|traffic light|croquet ball|black grouse,False
+1753,cifar100_736,-1,24,yawl,yawl|grey whale|killer whale|trimaran|drilling platform,False
+1754,cifar100_8201,-1,29,fox squirrel,fox squirrel|meerkat|lion|kit fox|African hunting dog,False
+1755,cifar100_8652,-1,30,goldfish,goldfish|isopod|rock beauty|nipple|triceratops,True
+1756,cifar100_453,-1,26,strawberry,strawberry|maraca|jacamar|barn spider|vine snake,True
+1757,cifar100_4345,-1,30,red wolf,red wolf|Eskimo dog|muzzle|golden retriever|malamute,False
+1758,cifar100_927,-1,35,geyser,geyser|lakeside|seashore|promontory|sandbar,False
+1759,cifar100_6291,-1,24,Windsor tie,Windsor tie|bolo tie|vestment|tobacco shop|academic gown,False
+1760,cifar100_8281,-1,19,shoji,shoji|studio couch|window shade|home theater|plate rack,False
+1761,cifar100_8722,-1,3,face powder,face powder|frying pan|sunscreen|loupe|mortar,False
+1762,cifar100_6473,-1,30,isopod,isopod|hen-of-the-woods|indri|patas|rock beauty,False
+1763,cifar100_37,-1,19,tench,tench|plunger|barracouta|paddle|gar,False
+1764,cifar100_5770,-1,29,sulphur butterfly,sulphur butterfly|cabbage butterfly|yellow lady's slipper|ringlet|lycaenid,True
+1765,cifar100_2554,-1,19,African elephant,African elephant|tusker|triceratops|curly-coated retriever|Indian elephant,True
+1766,cifar100_7632,-1,30,fox squirrel,fox squirrel|limpkin|sidewinder|patas|lion,False
+1767,cifar100_9998,-1,19,jaguar,jaguar|leopard|cheetah|snow leopard|lion,False
+1768,cifar100_6620,-1,19,golf ball,golf ball|Irish water spaniel|thresher|tench|worm fence,False
+1769,cifar100_940,-1,30,promontory,promontory|seashore|yawl|hartebeest|lakeside,False
+1770,cifar100_7398,-1,19,triceratops,triceratops|African elephant|hen-of-the-woods|Indian elephant|earthstar,True
+1771,cifar100_6128,-1,0,fox squirrel,fox squirrel|marmoset|Madagascar cat|snow leopard|patas,False
+1772,cifar100_9829,-1,19,fox squirrel,fox squirrel|patas|gibbon|macaque|black stork,False
+1773,cifar100_2680,-1,30,isopod,isopod|axolotl|dugong|Japanese spaniel|platypus,False
+1774,cifar100_4354,-1,29,hamster,hamster|can opener|wood rabbit|axolotl|soap dispenser,False
+1775,cifar100_3058,-1,19,red-breasted merganser,red-breasted merganser|dowitcher|otter|curly-coated retriever|American coot,False
+1776,cifar100_7880,-1,30,oil filter,oil filter|sunscreen|whiskey jug|lotion|face powder,False
+1777,cifar100_738,-1,19,spaghetti squash,spaghetti squash|bell pepper|punching bag|chain saw|whistle,True
+1778,cifar100_538,-1,24,nematode,nematode|bolo tie|corkscrew|hatchet|nail,False
+1779,cifar100_3325,-1,30,rock beauty,rock beauty|fox squirrel|patas|isopod|bluetick,False
+1780,cifar100_4239,-1,24,plate rack,plate rack|nipple|loupe|muzzle|whiskey jug,False
+1781,cifar100_1400,-1,26,platypus,platypus|black-and-tan coonhound|EntleBucher|Rottweiler|Doberman,False
+1782,cifar100_4046,-1,19,bulletproof vest,bulletproof vest|trench coat|Windsor tie|panpipe|sax,False
+1783,cifar100_5137,-1,19,chain saw,chain saw|thresher|fox squirrel|lion|baboon,False
+1784,cifar100_4229,-1,30,yellow lady's slipper,yellow lady's slipper|titi|EntleBucher|marmoset|patas,False
+1785,cifar100_4191,-1,30,mink,mink|otter|brown bear|fox squirrel|polecat,False
+1786,cifar100_9142,-1,19,sorrel,sorrel|brown bear|rotisserie|orangutan|Arabian camel,False
+1787,cifar100_5538,-1,19,lakeside,lakeside|sandbar|seashore|promontory|African elephant,False
+1788,cifar100_2692,-1,30,fox squirrel,fox squirrel|frilled lizard|orangutan|platypus|fire screen,False
+1789,cifar100_5340,-1,30,rock beauty,rock beauty|electric ray|isopod|cardoon|fox squirrel,False
+1790,cifar100_9917,-1,30,amphibian,amphibian|moving van|milk can|mobile home|clog,False
+1791,cifar100_7670,-1,19,otterhound,otterhound|Brabancon griffon|Australian terrier|Norwich terrier|Dandie Dinmont,False
+1792,cifar100_9173,-1,19,sunscreen,sunscreen|lotion|screen|binder|face powder,False
+1793,cifar100_1807,-1,19,loupe,loupe|lotion|face powder|barometer|pedestal,False
+1794,cifar100_5111,-1,10,vine snake,vine snake|African chameleon|American chameleon|barn spider|yellow lady's slipper,True
+1795,cifar100_3989,-1,19,Japanese spaniel,Japanese spaniel|EntleBucher|Sussex spaniel|English foxhound|German short-haired pointer,False
+1796,cifar100_3455,-1,19,planetarium,planetarium|screen|steel arch bridge|spotlight|frying pan,False
+1797,cifar100_2907,-1,30,electric ray,electric ray|ocarina|dugong|goldfish|axolotl,False
+1798,cifar100_6651,-1,19,maraca,maraca|panpipe|nipple|Windsor tie|plunger,False
+1799,cifar100_8287,-1,19,projectile,projectile|space shuttle|pirate|yawl|trimaran,False
+1800,cifar100_6244,-1,35,custard apple,custard apple|barn spider|Japanese spaniel|cardoon|marmoset,True
+1801,cifar100_2697,-1,26,fox squirrel,fox squirrel|earthstar|gyromitra|mink|cardoon,False
+1802,cifar100_4016,-1,30,rock python,rock python|wire-haired fox terrier|grey whale|German short-haired pointer|sidewinder,False
+1803,cifar100_4339,-1,19,Band Aid,Band Aid|space heater|pedestal|fire screen|sunscreen,False
+1804,cifar100_4645,-1,30,Arctic fox,Arctic fox|dugong|red-breasted merganser|electric ray|killer whale,False
+1805,cifar100_7739,-1,19,space bar,space bar|typewriter keyboard|hand-held computer|laptop|waffle iron,False
+1806,cifar100_7091,-1,30,goldfish,goldfish|isopod|frilled lizard|triceratops|nipple,True
+1807,cifar100_4692,-1,29,black stork,black stork|indri|Irish water spaniel|curly-coated retriever|patas,False
+1808,cifar100_1739,-1,30,sidewinder,sidewinder|horned viper|thunder snake|night snake|banded gecko,False
+1809,cifar100_5406,-1,30,milk can,milk can|screen|studio couch|moving van|gong,False
+1810,cifar100_4588,-1,24,convertible,convertible|amphibian|moving van|pickup|passenger car,False
+1811,cifar100_3125,-1,19,lion,lion|dhole|chow|patas|Tibetan mastiff,False
+1812,cifar100_2157,-1,19,planetarium,planetarium|triceratops|moving van|sorrel|thresher,True
+1813,cifar100_5333,-1,19,entertainment center,entertainment center|wardrobe|chiffonier|bookcase|shoji,False
+1814,cifar100_8636,-1,19,lotion,lotion|sunscreen|hair spray|nipple|can opener,False
+1815,cifar100_1825,-1,30,planetarium,planetarium|steel arch bridge|worm fence|fire screen|bannister,False
+1816,cifar100_4230,-1,30,chain saw,chain saw|whistle|nipple|Sealyham terrier|punching bag,False
+1817,cifar100_3487,-1,29,fox squirrel,fox squirrel|kit fox|grey fox|otterhound|lion,False
+1818,cifar100_9053,-1,30,rock beauty,rock beauty|pinwheel|spaghetti squash|safety pin|whistle,True
+1819,cifar100_9768,-1,19,frilled lizard,frilled lizard|grey fox|nipple|fox squirrel|kit fox,False
+1820,cifar100_3647,-1,19,komondor,komondor|Samoyed|whiskey jug|Arctic fox|wire-haired fox terrier,False
+1821,cifar100_5902,-1,32,whiptail,whiptail|agama|frilled lizard|alligator lizard|American chameleon,False
+1822,cifar100_6385,-1,30,dugong,dugong|Windsor tie|killer whale|rock beauty|nipple,False
+1823,cifar100_5638,-1,19,mobile home,mobile home|worm fence|planetarium|yurt|steel arch bridge,False
+1824,cifar100_6423,-1,30,tobacco shop,tobacco shop|moving van|espresso maker|fire screen|pay-phone,False
+1825,cifar100_7826,-1,24,Windsor tie,Windsor tie|neck brace|sunscreen|maillot tank suit|bulletproof vest,False
+1826,cifar100_7743,-1,19,muzzle,muzzle|clog|Windsor tie|soccer ball|gong,False
+1827,cifar100_3012,-1,30,hair spray,hair spray|neck brace|panpipe|Windsor tie|face powder,False
+1828,cifar100_7671,-1,19,Windsor tie,Windsor tie|maraca|panpipe|oboe|bassoon,False
+1829,cifar100_9548,-1,8,sidewinder,sidewinder|horned viper|banded gecko|whiptail|isopod,False
+1830,cifar100_9977,-1,19,strawberry,strawberry|bell pepper|daisy|cardoon|custard apple,True
+1831,cifar100_3080,-1,19,entertainment center,entertainment center|screen|television|home theater|hand-held computer,False
+1832,cifar100_3520,-1,18,thresher,thresher|pirate|drilling platform|container ship|projectile,False
+1833,cifar100_4978,-1,19,bearskin,bearskin|whiskey jug|strawberry|goldfish|black-and-tan coonhound,True
+1834,cifar100_7619,-1,30,tobacco shop,tobacco shop|gong|earthstar|fox squirrel|polecat,False
+1835,cifar100_4347,-1,19,tusker,tusker|African elephant|Indian elephant|triceratops|Arabian camel,True
+1836,cifar100_8440,-1,31,dugong,dugong|ocarina|killer whale|great white shark|tiger shark,False
+1837,cifar100_1346,-1,29,pirate,pirate|thresher|space shuttle|yawl|drilling platform,False
+1838,cifar100_7087,-1,30,coyote,coyote|timber wolf|grey fox|kit fox|ocarina,False
+1839,cifar100_8947,-1,19,mobile home,mobile home|moving van|planetarium|lakeside|worm fence,False
+1840,cifar100_5651,-1,30,black grouse,black grouse|fox squirrel|dhole|dugong|rock beauty,False
+1841,cifar100_8081,-1,9,yawl,yawl|sorrel|space shuttle|sea lion|killer whale,False
+1842,cifar100_1791,-1,19,nipple,nipple|Windsor tie|panpipe|maraca|neck brace,False
+1843,cifar100_7428,-1,30,face powder,face powder|sunscreen|oil filter|loupe|ping-pong ball,False
+1844,cifar100_9579,-1,30,sweatshirt,sweatshirt|jersey|bulletproof vest|potter's wheel|bearskin,False
+1845,cifar100_9959,-1,24,grey whale,grey whale|hammerhead|killer whale|dugong|tiger shark,False
+1846,cifar100_2270,-1,35,worm fence,worm fence|thresher|moving van|screen|chain saw,False
+1847,cifar100_9766,-1,19,plate rack,plate rack|panpipe|tobacco shop|hand-held computer|prison,False
+1848,cifar100_2955,-1,19,jinrikisha,jinrikisha|oxcart|tusker|black-and-tan coonhound|Indian elephant,False
+1849,cifar100_3443,-1,30,fox squirrel,fox squirrel|polecat|marmoset|nipple|ocarina,False
+1850,cifar100_7735,-1,29,fox squirrel,fox squirrel|coyote|bluetick|wood rabbit|Kerry blue terrier,False
+1851,cifar100_833,-1,30,tusker,tusker|African elephant|Irish water spaniel|mink|German short-haired pointer,False
+1852,cifar100_6498,-1,29,fox squirrel,fox squirrel|Bedlington terrier|komondor|Dandie Dinmont|Sealyham terrier,False
+1853,cifar100_2991,-1,30,platypus,platypus|dugong|black grouse|polecat|Sealyham terrier,False
+1854,cifar100_7792,-1,19,fire screen,fire screen|pedestal|table lamp|studio couch|dishwasher,False
+1855,cifar100_2150,-1,30,fox squirrel,fox squirrel|planetarium|bulletproof vest|Dandie Dinmont|EntleBucher,False
+1856,cifar100_4022,-1,19,earthstar,earthstar|gong|hen-of-the-woods|bolo tie|chime,False
+1857,cifar100_7614,-1,19,ibex,ibex|red wolf|fox squirrel|hare|dhole,False
+1858,cifar100_6123,-1,19,common newt,common newt|vine snake|yellow lady's slipper|panpipe|rock python,True
+1859,cifar100_3338,-1,19,cougar,cougar|ibex|lion|fox squirrel|gazelle,False
+1860,cifar100_4343,-1,9,Windsor tie,Windsor tie|patas|muzzle|colobus|plastic bag,False
+1861,cifar100_4463,-1,19,whistle,whistle|moving van|ambulance|dumbbell|safety pin,False
+1862,cifar100_2375,-1,4,punching bag,punching bag|velvet|Granny Smith|ocarina|croquet ball,False
+1863,cifar100_9043,-1,30,screen,screen|moving van|airliner|planetarium|mobile home,False
+1864,cifar100_5570,-1,19,kit fox,kit fox|red wolf|lion|grey fox|dhole,False
+1865,cifar100_8598,-1,19,Arabian camel,Arabian camel|sorrel|hartebeest|African elephant|thresher,False
+1866,cifar100_8503,-1,29,moving van,moving van|amphibian|half track|thresher|snowplow,False
+1867,cifar100_8879,-1,28,platypus,platypus|bluetick|Leonberg|Brabancon griffon|curly-coated retriever,False
+1868,cifar100_1886,-1,19,mobile home,mobile home|moving van|boathouse|planetarium|passenger car,False
+1869,cifar100_1197,-1,29,siamang,siamang|chimpanzee|gorilla|gibbon|spider monkey,False
+1870,cifar100_6426,-1,19,lakeside,lakeside|mobile home|worm fence|tusker|moving van,False
+1871,cifar100_8910,-1,19,pedestal,pedestal|table lamp|plate rack|hourglass|chime,False
+1872,cifar100_2935,-1,24,Windsor tie,Windsor tie|revolver|screen|bulletproof vest|assault rifle,False
+1873,cifar100_6341,-1,19,pedestal,pedestal|studio couch|table lamp|folding chair|shoji,False
+1874,cifar100_1429,-1,15,nipple,nipple|whiskey jug|lotion|soap dispenser|sunscreen,False
+1875,cifar100_6306,-1,19,fox squirrel,fox squirrel|Madagascar cat|bluetick|grey fox|langur,False
+1876,cifar100_3649,-1,24,platypus,platypus|killer whale|black grouse|dugong|whistle,False
+1877,cifar100_1937,-1,29,kit fox,kit fox|grey fox|Samoyed|Arctic fox|timber wolf,False
+1878,cifar100_5171,-1,24,loupe,loupe|magnetic compass|nipple|whistle|stethoscope,False
+1879,cifar100_7763,-1,15,vine snake,vine snake|thunder snake|gyromitra|green mamba|frilled lizard,True
+1880,cifar100_6392,-1,30,promontory,promontory|lakeside|geyser|valley|steel arch bridge,False
+1881,cifar100_1153,-1,30,alp,alp|grey whale|yawl|solar dish|killer whale,False
+1882,cifar100_6249,-1,19,lakeside,lakeside|planetarium|tench|worm fence|cardoon,False
+1883,cifar100_7036,-1,29,Bedlington terrier,Bedlington terrier|Arctic fox|coyote|kit fox|grey fox,False
+1884,cifar100_4228,-1,30,promontory,promontory|grey whale|lakeside|seashore|container ship,False
+1885,cifar100_4974,-1,16,hatchet,hatchet|can opener|nematode|letter opener|whistle,False
+1886,cifar100_6400,-1,30,maraca,maraca|bell pepper|whistle|strawberry|goldfish,True
+1887,cifar100_3639,-1,30,nipple,nipple|revolver|plunger|bluetick|whistle,False
+1888,cifar100_3971,-1,30,lawn mower,lawn mower|power drill|chain saw|tripod|reel,False
+1889,cifar100_9593,-1,19,folding chair,folding chair|muzzle|hook|nail|reel,False
+1890,cifar100_3375,-1,19,pick,pick|ocarina|maraca|croquet ball|wall clock,False
+1891,cifar100_2486,-1,19,hare,hare|kit fox|coyote|grey fox|red wolf,False
+1892,cifar100_6953,-1,30,seashore,seashore|promontory|grey whale|sandbar|lakeside,False
+1893,cifar100_605,-1,16,tobacco shop,tobacco shop|studio couch|overskirt|milk can|Windsor tie,False
+1894,cifar100_7443,-1,19,eggnog,eggnog|whiskey jug|tobacco shop|milk can|Windsor tie,False
+1895,cifar100_5927,-1,30,black grouse,black grouse|prairie chicken|drilling platform|yawl|earthstar,False
+1896,cifar100_2453,-1,30,hair spray,hair spray|lotion|sunscreen|hourglass|panpipe,False
+1897,cifar100_3608,-1,29,fox squirrel,fox squirrel|kit fox|polecat|weasel|red fox,False
+1898,cifar100_1483,-1,19,chain saw,chain saw|oil filter|can opener|whiskey jug|milk can,False
+1899,cifar100_4518,-1,30,fire screen,fire screen|studio couch|four-poster|shoji|moving van,False
+1900,cifar100_3037,-1,19,cardoon,cardoon|daisy|wood rabbit|milk can|monarch,True
+1901,cifar100_9351,-1,32,American black bear,American black bear|sloth bear|brown bear|hog|skunk,False
+1902,cifar100_7691,-1,19,monastery,monastery|fire screen|vault|altar|organ,False
+1903,cifar100_4115,-1,30,polecat,polecat|Great Pyrenees|black-footed ferret|kuvasz|three-toed sloth,False
+1904,cifar100_1426,-1,30,fig,fig|custard apple|Granny Smith|jackfruit|yellow lady's slipper,True
+1905,cifar100_496,-1,19,hog,hog|polecat|kit fox|earthstar|titi,False
+1906,cifar100_3352,-1,19,daisy,daisy|milk can|golf ball|polecat|croquet ball,True
+1907,cifar100_8793,-1,29,maraca,maraca|tick|spatula|hair slide|face powder,False
+1908,cifar100_758,-1,30,electric ray,electric ray|dugong|fox squirrel|rock beauty|whiskey jug,False
+1909,cifar100_837,-1,30,dugong,dugong|grey whale|promontory|chambered nautilus|container ship,False
+1910,cifar100_4326,-1,19,pedestal,pedestal|plate rack|maraca|fox squirrel|gong,False
+1911,cifar100_2127,-1,29,can opener,can opener|lesser panda|EntleBucher|pickelhaube|spotlight,False
+1912,cifar100_1022,-1,30,polecat,polecat|lesser panda|weasel|mink|fox squirrel,False
+1913,cifar100_8761,-1,30,hatchet,hatchet|neck brace|ocarina|Windsor tie|axolotl,False
+1914,cifar100_5613,-1,29,fox squirrel,fox squirrel|curly-coated retriever|common newt|platypus|grey fox,False
+1915,cifar100_5580,-1,29,studio couch,studio couch|Windsor tie|panpipe|shoji|tobacco shop,False
+1916,cifar100_1057,-1,19,gazelle,gazelle|dhole|Arabian camel|impala|hartebeest,False
+1917,cifar100_9541,-1,30,platypus,platypus|tench|lion|dugong|fox squirrel,False
+1918,cifar100_6855,-1,30,gong,gong|electric ray|loupe|platypus|triceratops,True
+1919,cifar100_7348,-1,19,grey whale,grey whale|otter|dugong|black grouse|red-breasted merganser,False
+1920,cifar100_9044,-1,18,plunger,plunger|lotion|punching bag|whiskey jug|maraca,False
+1921,cifar100_2128,-1,30,fox squirrel,fox squirrel|platypus|orangutan|hen-of-the-woods|three-toed sloth,False
+1922,cifar100_2766,-1,30,hourglass,hourglass|spaghetti squash|barn spider|nipple|rock beauty,True
+1923,cifar100_2108,-1,15,folding chair,folding chair|pedestal|dining table|sunscreen|lotion,False
+1924,cifar100_3616,-1,29,dhole,dhole|screen|lesser panda|marmoset|muzzle,False
+1925,cifar100_1544,-1,35,lotion,lotion|sunscreen|thresher|moving van|whiskey jug,False
+1926,cifar100_6913,-1,19,sorrel,sorrel|croquet ball|Arabian camel|barometer|red-breasted merganser,False
+1927,cifar100_1718,-1,19,planetarium,planetarium|lakeside|worm fence|mobile home|boathouse,False
+1928,cifar100_7434,-1,30,thresher,thresher|amphibian|oxcart|ox|half track,False
+1929,cifar100_7364,-1,30,earthstar,earthstar|hog|nipple|plastic bag|Sealyham terrier,False
+1930,cifar100_6234,-1,31,plane,plane|grey whale|dugong|ocarina|screw,False
+1931,cifar100_724,-1,19,black-and-tan coonhound,black-and-tan coonhound|Windsor tie|EntleBucher|king penguin|Doberman,False
+1932,cifar100_6672,-1,24,Windsor tie,Windsor tie|trench coat|lab coat|bolo tie|suit,False
+1933,cifar100_8028,-1,19,moving van,moving van|planetarium|amphibian|pirate|container ship,False
+1934,cifar100_5491,-1,16,isopod,isopod|panpipe|broom|maraca|letter opener,False
+1935,cifar100_1127,-1,35,Petri dish,Petri dish|maraca|wall clock|face powder|pick,False
+1936,cifar100_2956,-1,19,thresher,thresher|chain saw|gong|barrel|milk can,False
+1937,cifar100_5155,-1,35,magnetic compass,magnetic compass|plunger|panpipe|bearskin|hair slide,False
+1938,cifar100_4816,-1,19,projectile,projectile|missile|airliner|drilling platform|pirate,False
+1939,cifar100_6201,-1,19,mongoose,mongoose|fox squirrel|platypus|eft|polecat,False
+1940,cifar100_6223,-1,19,whiskey jug,whiskey jug|sea lion|red-breasted merganser|chain saw|ice bear,False
+1941,cifar100_8685,-1,24,grey whale,grey whale|dugong|platypus|killer whale|promontory,False
+1942,cifar100_7113,-1,30,badger,badger|kit fox|milk can|grey fox|timber wolf,False
+1943,cifar100_5274,-1,19,maraca,maraca|curly-coated retriever|Sussex spaniel|black stork|black-and-tan coonhound,False
+1944,cifar100_8535,-1,29,fox squirrel,fox squirrel|grey fox|kit fox|polecat|red wolf,False
+1945,cifar100_3043,-1,30,fox squirrel,fox squirrel|limpkin|hare|mongoose|black grouse,False
+1946,cifar100_6911,-1,35,earthstar,earthstar|bolete|hen-of-the-woods|cardoon|limpkin,False
+1947,cifar100_149,-1,19,moving van,moving van|amphibian|trailer truck|mobile home|garbage truck,False
+1948,cifar100_7573,-1,32,black grouse,black grouse|colobus|black stork|patas|African elephant,False
+1949,cifar100_4205,-1,15,tick,tick|cockroach|ant|barn spider|isopod,False
+1950,cifar100_5492,-1,30,loupe,loupe|espresso maker|spotlight|iron|ocarina,False
+1951,cifar100_2689,-1,19,carpenter's kit,carpenter's kit|can opener|plate rack|safety pin|tiger,False
+1952,cifar100_4220,-1,30,sorrel,sorrel|wire-haired fox terrier|Sealyham terrier|patas|Australian terrier,False
+1953,cifar100_9101,-1,19,worm fence,worm fence|tusker|mobile home|hartebeest|pedestal,False
+1954,cifar100_841,-1,19,spaghetti squash,spaghetti squash|isopod|Windsor tie|rock beauty|clog,True
+1955,cifar100_8136,-1,35,custard apple,custard apple|three-toed sloth|howler monkey|vine snake|limpkin,True
+1956,cifar100_6437,-1,30,skunk,skunk|black grouse|polecat|badger|black-footed ferret,False
+1957,cifar100_9699,-1,30,Bedlington terrier,Bedlington terrier|dugong|Dandie Dinmont|Indian elephant|tusker,False
+1958,cifar100_6199,-1,30,whistle,whistle|nipple|hair slide|ping-pong ball|maraca,False
+1959,cifar100_2794,-1,0,dugong,dugong|killer whale|grey whale|tiger shark|hammerhead,False
+1960,cifar100_7625,-1,30,tick,tick|isopod|dugong|Walker hound|redbone,False
+1961,cifar100_8474,-1,19,limpkin,limpkin|pinwheel|frilled lizard|black stork|rock beauty,False
+1962,cifar100_7889,-1,30,amphibian,amphibian|moving van|container ship|pirate|passenger car,False
+1963,cifar100_6607,-1,35,thresher,thresher|barn spider|cardoon|macaque|Sussex spaniel,False
+1964,cifar100_9194,-1,30,dugong,dugong|isopod|letter opener|whistle|ocarina,False
+1965,cifar100_8247,-1,30,wallaby,wallaby|Scottish deerhound|gazelle|Madagascar cat|Mexican hairless,False
+1966,cifar100_1392,-1,19,plate rack,plate rack|tobacco shop|cradle|bookcase|chiffonier,False
+1967,cifar100_1921,-1,19,grey fox,grey fox|kit fox|tiger|red wolf|fox squirrel,False
+1968,cifar100_7018,-1,30,platypus,platypus|fox squirrel|grey fox|kit fox|mink,False
+1969,cifar100_3621,-1,19,fox squirrel,fox squirrel|mongoose|cheetah|Madagascar cat|red-breasted merganser,False
+1970,cifar100_4848,-1,18,whiskey jug,whiskey jug|bearskin|nipple|cocktail shaker|barrel,False
+1971,cifar100_2291,-1,19,ox,ox|curly-coated retriever|Border collie|black stork|English foxhound,False
+1972,cifar100_2133,-1,19,moving van,moving van|passenger car|screen|book jacket|thresher,False
+1973,cifar100_550,-1,29,pedestal,pedestal|throne|waffle iron|triceratops|plate rack,True
+1974,cifar100_1740,-1,19,studio couch,studio couch|cradle|loudspeaker|binder|fire screen,True
+1975,cifar100_5289,-1,30,goldfish,goldfish|maraca|rock beauty|eft|isopod,False
+1976,cifar100_1817,-1,19,plate rack,plate rack|worm fence|panpipe|sorrel|gong,False
+1977,cifar100_4698,-1,19,can opener,can opener|Windsor tie|whistle|cocktail shaker|letter opener,False
+1978,cifar100_5181,-1,19,rock beauty,rock beauty|goldfish|screen|fox squirrel|nipple,False
+1979,cifar100_3018,-1,30,brambling,brambling|skunk|tiger|rock python|patas,False
+1980,cifar100_17,-1,30,Japanese spaniel,Japanese spaniel|Norwegian elkhound|plate rack|toy terrier|wire-haired fox terrier,False
+1981,cifar100_1770,-1,24,container ship,container ship|drilling platform|lakeside|steel arch bridge|mobile home,False
+1982,cifar100_1888,-1,19,table lamp,table lamp|lampshade|switch|oil filter|spatula,False
+1983,cifar100_2152,-1,19,throne,throne|pedestal|whiskey jug|studio couch|rocking chair,False
+1984,cifar100_1642,-1,19,spatula,spatula|nipple|cleaver|hatchet|can opener,False
+1985,cifar100_7846,-1,19,gibbon,gibbon|langur|indri|giant panda|titi,False
+1986,cifar100_4193,-1,19,projectile,projectile|missile|drilling platform|pedestal|beacon,False
+1987,cifar100_9432,-1,24,brown bear,brown bear|tusker|American black bear|mink|Indian elephant,False
+1988,cifar100_8898,-1,29,polecat,polecat|Japanese spaniel|weasel|black-footed ferret|Sealyham terrier,False
+1989,cifar100_533,-1,9,milk can,milk can|hair spray|cocktail shaker|fire screen|whiskey jug,False
+1990,cifar100_132,-1,19,nipple,nipple|milk can|fox squirrel|rock beauty|sunscreen,False
+1991,cifar100_7722,-1,19,mobile home,mobile home|boathouse|worm fence|thatch|monastery,False
+1992,cifar100_8458,-1,29,fox squirrel,fox squirrel|gyromitra|polecat|earthstar|mink,False
+1993,cifar100_964,-1,30,maraca,maraca|sunscreen|safety pin|pot|clog,False
+1994,cifar100_8719,-1,30,yawl,yawl|planetarium|space shuttle|monastery|castle,False
+1995,cifar100_6412,-1,30,mobile home,mobile home|boathouse|moving van|worm fence|thresher,False
+1996,cifar100_8285,-1,19,tusker,tusker|Arabian camel|African elephant|Indian elephant|sorrel,False
+1997,cifar100_7853,-1,19,clumber,clumber|Sealyham terrier|English foxhound|Japanese spaniel|moving van,False
+1998,cifar100_1095,-1,35,velvet,velvet|nematode|head cabbage|nipple|sunscreen,True
+1999,cifar100_6929,-1,30,steel arch bridge,steel arch bridge|lakeside|pier|worm fence|grey whale,False

@@ -1,0 +1,38 @@
+# ── Core ML ──────────────────────────────────────────────────────────────────
+torch
+torchvision
+torchaudio
+Pillow
+numpy
+scikit-learn
+tqdm
+matplotlib
+opencv-python-headless
+
+# ── Web framework ─────────────────────────────────────────────────────────────
+fastapi
+uvicorn[standard]
+python-multipart
+requests
+
+# ── Database (SQLite local / PostgreSQL production) ───────────────────────────
+sqlalchemy
+psycopg2-binary          # PostgreSQL psycopg2 adapter
+psycopg[binary]          # PostgreSQL psycopg3 adapter (SQLAlchemy 2.0 default)
+
+# ── Cloud storage ─────────────────────────────────────────────────────────────
+supabase                 # Supabase Python client (storage + DB)
+
+# ── ML model hub ─────────────────────────────────────────────────────────────
+huggingface_hub          # Push/pull model weights to HuggingFace Hub
+datasets                 # HuggingFace datasets (training data loader)
+
+# ── AI advisor ────────────────────────────────────────────────────────────────
+openai
+google-generativeai
+
+# ── Document RAG ─────────────────────────────────────────────────────────────
+pypdf
+
+# ── Misc ──────────────────────────────────────────────────────────────────────
+python-dotenv            # Load .env file locally

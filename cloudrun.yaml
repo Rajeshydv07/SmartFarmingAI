@@ -1,0 +1,39 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# SmartFarmingAI — Google Cloud Run service definition
+# Deploy with: gcloud run services replace cloudrun.yaml --region asia-south1
+# ─────────────────────────────────────────────────────────────────────────────
+apiVersion: serving.knative.dev/v1
+kind: Service
+metadata:
+  name: smartfarming-ai
+  annotations:
+    run.googleapis.com/ingress: all
+spec:
+  template:
+    metadata:
+      annotations:
+        # Keep 1 instance warm — eliminates cold starts (uses free quota)
+        autoscaling.knative.dev/minScale: "1"
+        autoscaling.knative.dev/maxScale: "3"
+        # Use 2nd gen execution environment (better performance)
+        run.googleapis.com/execution-environment: gen2
+    spec:
+      containerConcurrency: 10
+      timeoutSeconds: 300          # 5 min — allow ViT model to load on cold start
+      containers:
+        - image: REGION-docker.pkg.dev/PROJECT_ID/smartfarming/smartfarming-ai:latest
+          ports:
+            - containerPort: 8080
+          resources:
+            limits:
+              cpu: "2"
+              memory: 2Gi          # 2 GB — comfortable for ViT-B/16
+          env:
+            - name: PORT
+              value: "8080"
+            - name: USE_CUDA
+              value: "0"
+            - name: LOW_MEMORY_MODE
+              value: "1"
+          # Secrets injected from Google Secret Manager
+          envFrom: []

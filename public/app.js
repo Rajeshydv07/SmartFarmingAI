@@ -364,7 +364,10 @@ document.addEventListener("DOMContentLoaded", () => {
 
         
 
-        if (!file.type.startsWith("image/")) {
+        const isImageType = file.type && file.type.startsWith("image/");
+        const isImageExt = /\.(jpe?g|png|webp|gif|bmp|tiff?|avif|heic)$/i.test(file.name || "");
+
+        if (!isImageType && !isImageExt) {
 
             showToast("Invalid file type. Please upload an image file.", "error");
 
@@ -689,18 +692,21 @@ document.addEventListener("DOMContentLoaded", () => {
 
         
 
+        let timeoutId = null;
+
         try {
 
             // Step 1: Detect & Explain (FastAPI endpoint runs inference & Grad-CAM)
 
             const controller = new AbortController();
-            const timeoutId = setTimeout(() => controller.abort(), 60000);
+            timeoutId = setTimeout(() => controller.abort(), 60000);
             const response = await fetch(`${API_BASE}/api/predict`, {
                 method: "POST",
                 body: formData,
                 signal: controller.signal
             });
             clearTimeout(timeoutId);
+            timeoutId = null;
 
             
 
@@ -920,7 +926,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
         } catch (err) {
 
-            clearTimeout(timeoutId);
+            if (timeoutId) clearTimeout(timeoutId);
             console.error("Diagnosis Error:", err);
             const msg = err.name === "AbortError"
                 ? "Azure backend is still warming up. Please try again in 10 seconds."

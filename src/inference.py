@@ -126,6 +126,19 @@ class DiseasePredictor:
                 return self._predict_internal(image_path, save_heatmap=save_heatmap, target_crop=target_crop)
             raise e
 
+    def _has_plant_foliage(self, image):
+        """Lightweight offline check for natural green/yellow-green plant foliage pixels."""
+        try:
+            import numpy as np
+            small = image.resize((128, 128))
+            arr = np.asarray(small, dtype=np.float32)
+            r, g, b = arr[:, :, 0], arr[:, :, 1], arr[:, :, 2]
+            foliage_mask = (g > r * 0.94) & (g > b * 1.06) & (g > 35.0) & ((g - b) > 8.0)
+            foliage_ratio = float(foliage_mask.mean())
+            return foliage_ratio >= 0.025
+        except Exception:
+            return False
+
     def _predict_internal(self, image_path, save_heatmap=False, target_crop=None):
         if not os.path.exists(image_path):
             raise FileNotFoundError(f"Image not found: {image_path}")
@@ -162,6 +175,12 @@ class DiseasePredictor:
             views = {
                 "Standard": transforms.Compose([
                     transforms.Resize((IMAGE_SIZE, IMAGE_SIZE)),
+                    transforms.ToTensor(),
+                    transforms.Normalize(mean=[0.485, 0.456, 0.406], std=[0.229, 0.224, 0.225])
+                ]),
+                "Center-Zoom": transforms.Compose([
+                    transforms.Resize(256),
+                    transforms.CenterCrop(IMAGE_SIZE),
                     transforms.ToTensor(),
                     transforms.Normalize(mean=[0.485, 0.456, 0.406], std=[0.229, 0.224, 0.225])
                 ])
@@ -248,9 +267,10 @@ class DiseasePredictor:
                     # Dual-Layer Out-of-Distribution & Non-Plant Rejection System
                     detected_object = None
                     is_non_plant = False
-                    
+                    has_foliage = self._has_plant_foliage(image)
+
                     ENABLE_OOD = os.environ.get("ENABLE_OOD_FILTER", "0") == "1"
-                    if ENABLE_OOD:
+                    if ENABLE_OOD and not has_foliage:
                         try:
                             import torchvision.models as models
                             import urllib.request
@@ -292,7 +312,8 @@ class DiseasePredictor:
                                 "vegetable", "fruit", "crop", "foliage", "daisy", "tulip", "rose",
                                 "sunflower", "clover", "algae", "seaweed", "bamboo", "cactus", "succulent",
                                 "kale", "celery", "carrot", "radish", "beet", "turnip", "onion", "garlic",
-                                "soybean", "bean", "pea", "lentil", "chickpea", "rapeseed", "hay"
+                                "soybean", "bean", "pea", "lentil", "chickpea", "rapeseed", "hay",
+                                "buckeye", "maple", "oak", "willow", "conifer", "garden", "meadow", "lawn"
                             ]
                             
                             # Check if ANY top-5 label contains a plant keyword
@@ -308,8 +329,9 @@ class DiseasePredictor:
                         except Exception as e:
                             print("General object pre-screener error:", e)
 
-                    # Determine overall Out-of-Distribution status
-                    is_ood = is_non_plant or energy_score > 23.0 or highest_conf < 52.0
+                    # Only flag as non-plant/OOD when explicitly confirmed non-plant or extreme OOD energy
+                    # Low softmax confidence on a leaf image must NEVER be mislabeled as Non-Plant.
+                    is_ood = (not has_foliage) and (is_non_plant or energy_score > 23.0)
 
                     if is_ood:
                         if detected_object:
@@ -326,6 +348,7 @@ class DiseasePredictor:
                         "top3": best_top3,
                         "energy_score": round(energy_score, 2),
                         "is_ood": is_ood,
+                        "low_confidence": (not is_ood) and (highest_conf < 52.0),
                         "detected_object": detected_object
                     }
 

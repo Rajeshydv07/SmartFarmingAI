@@ -142,7 +142,7 @@ class ChatRequest(BaseModel):
 @app.post("/api/predict")
 async def predict(file: UploadFile = File(...), crop: Optional[str] = Form(None)):
     # Generate unique filename to avoid conflict
-    file_ext = os.path.splitext(file.filename)[1]
+    file_ext = os.path.splitext(file.filename or "upload.jpg")[1] or ".jpg"
     unique_id = str(uuid.uuid4())
     temp_filename = f"{unique_id}{file_ext}"
     temp_filepath = os.path.join(UPLOAD_DIR, temp_filename)

@@ -635,8 +635,8 @@ document.addEventListener("DOMContentLoaded", () => {
 
     // 4. Run Diagnosis Pipeline
 
-    async function compressImageForUpload(file, maxDim = 1024) {
-        if (!file || !file.type.startsWith("image/") || file.size < 250 * 1024) {
+    async function compressImageForUpload(file, maxDim = 512) {
+        if (!file || (!file.type.startsWith("image/") && !/\.(jpe?g|png|webp|gif|bmp|tiff?|avif|heic)$/i.test(file.name || "")) || file.size < 80 * 1024) {
             return file;
         }
         return new Promise((resolve) => {
@@ -658,7 +658,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 canvas.toBlob(
                     (blob) => resolve(blob ? new File([blob], file.name || "leaf.jpg", { type: "image/jpeg" }) : file),
                     "image/jpeg",
-                    0.88
+                    0.85
                 );
             };
             img.onerror = () => {
@@ -699,7 +699,7 @@ document.addEventListener("DOMContentLoaded", () => {
             // Step 1: Detect & Explain (FastAPI endpoint runs inference & Grad-CAM)
 
             const controller = new AbortController();
-            timeoutId = setTimeout(() => controller.abort(), 60000);
+            timeoutId = setTimeout(() => controller.abort(), 90000);
             const response = await fetch(`${API_BASE}/api/predict`, {
                 method: "POST",
                 body: formData,
@@ -886,23 +886,13 @@ document.addEventListener("DOMContentLoaded", () => {
 
             } else {
 
-                // Valid leaf image: Show treatment card and run Agro-RAG
+                // Valid leaf image: Show diagnosis & treatment card immediately, load advice without blocking UI
 
                 treatmentCard.classList.remove("hidden");
 
                 chatDrawer.classList.remove("hidden");
 
-                
-
-                // Step 2: Cure (Get LLM advice in chosen language)
-
-                setLoader(true, "Generating custom treatment guidelines via LLM...");
-
-                await fetchAdvice();
-
-                
-
-                // Enable Chat Interface
+                // Enable Chat Interface immediately
 
                 chatInput.disabled = false;
 
@@ -910,9 +900,19 @@ document.addEventListener("DOMContentLoaded", () => {
 
                 chatBadge.classList.remove("hidden");
 
-                
+                // Show lightweight inline loading state while treatment advice loads
 
-                showToast("Analysis complete. Treatment advice generated!");
+                const ov = document.getElementById("treatment-overview");
+
+                if (ov) ov.innerHTML = "<em>Loading treatment recommendations...</em>";
+
+                setLoader(false);
+
+                fetchAdvice().then(() => {
+
+                    showToast("Analysis complete. Treatment advice generated!");
+
+                });
 
             }
 

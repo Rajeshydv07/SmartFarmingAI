@@ -120,6 +120,7 @@ async def health():
         "status": "ok",
         "version": "v2.0-int8",
         "model_ready": _predictor is not None,
+        "weights_loaded": bool(getattr(_predictor, "weights_loaded", False)) if _predictor is not None else False,
         "advisor_ready": _advisor is not None,
     }
 

@@ -36,13 +36,21 @@ class DiseasePredictor:
             # Check for remote weights URL (e.g., GitHub Release assets, S3, custom CDN)
             github_release_url = "https://github.com/rishav1727/SmartFarmingAI/releases/download/v1.0-vit/best_model.pth"
             remote_url = os.environ.get("WEIGHTS_URL", github_release_url)
-            if not os.path.exists(default_weight):
+            needs_download = (not os.path.exists(default_weight)) or (os.path.getsize(default_weight) < 50 * 1024 * 1024)
+            if needs_download:
                 try:
                     import urllib.request
                     print(f"[inference] Pulling ViT-B/16 checkpoint from: {remote_url}...")
                     os.makedirs(MODEL_DIR, exist_ok=True)
-                    urllib.request.urlretrieve(remote_url, default_weight)
-                    print(f"[inference] Successfully downloaded weights to {default_weight}")
+                    tmp_weight = default_weight + ".tmp"
+                    urllib.request.urlretrieve(remote_url, tmp_weight)
+                    if os.path.exists(tmp_weight) and os.path.getsize(tmp_weight) >= 50 * 1024 * 1024:
+                        os.replace(tmp_weight, default_weight)
+                        print(f"[inference] Successfully downloaded weights to {default_weight}")
+                    else:
+                        print("[inference] Downloaded weights file was unexpectedly small; discarding.")
+                        if os.path.exists(tmp_weight):
+                            os.remove(tmp_weight)
                 except Exception as e:
                     print(f"[inference] Remote weights download failed: {e}")
 
@@ -60,37 +68,80 @@ class DiseasePredictor:
 
             candidate_weights.extend([
                 default_weight,
+                os.path.join(MODEL_DIR, "best_model_qint8.pth"),
+                os.path.join(MODEL_DIR, "best_model_fp16.pth"),
                 os.path.join(MODEL_DIR, "best_model.pt"),
                 os.path.join(MODEL_DIR, "crop_disease_model.pth"),
                 os.path.join(MODEL_DIR, "model.pth")
             ])
 
         is_cloud = os.environ.get("LOW_MEMORY_MODE", "1") == "1"
-        if is_cloud:
+
+        found_weights = False
+        already_quantized = False
+        for weight_file in candidate_weights:
+            if os.path.exists(weight_file):
+                try:
+                    try:
+                        loaded_obj = torch.load(weight_file, map_location=self.device, weights_only=True)
+                    except Exception:
+                        loaded_obj = torch.load(weight_file, map_location=self.device, weights_only=False)
+
+                    # Handle TorchScript archive or checkpoint dict wrappers
+                    if isinstance(loaded_obj, torch.jit.ScriptModule):
+                        self.model = loaded_obj.to(self.device)
+                        del loaded_obj
+                        gc.collect()
+                        print(f"[inference] Successfully loaded TorchScript ViT-B/16 from {weight_file}")
+                        self.weights_loaded = True
+                        found_weights = True
+                        already_quantized = True
+                        break
+
+                    if isinstance(loaded_obj, dict) and "state_dict" in loaded_obj and not any(k.startswith("vit.") for k in loaded_obj.keys()):
+                        state_dict = loaded_obj["state_dict"]
+                    else:
+                        state_dict = loaded_obj
+
+                    is_quantized_ckpt = any(
+                        ("._packed_params" in k or k.endswith(".scale") or k.endswith(".zero_point"))
+                        for k in state_dict.keys()
+                    )
+
+                    if is_quantized_ckpt:
+                        # Quantize architecture first so keys match packed quantized state_dict
+                        self.model = torch.ao.quantization.quantize_dynamic(
+                            self.model, {torch.nn.Linear}, dtype=torch.qint8
+                        )
+                        already_quantized = True
+                    else:
+                        # Convert FP16 tensors to FP32 before loading into standard FP32 model
+                        state_dict = {
+                            k: (v.float() if isinstance(v, torch.Tensor) and v.dtype == torch.float16 else v)
+                            for k, v in state_dict.items()
+                        }
+
+                    try:
+                        self.model.load_state_dict(state_dict)
+                    except Exception:
+                        self.model.load_state_dict(state_dict, strict=False)
+
+                    del state_dict, loaded_obj
+                    gc.collect()
+                    print(f"[inference] Successfully loaded ViT-B/16 weights from {weight_file} (quantized_ckpt={is_quantized_ckpt})")
+                    self.weights_loaded = True
+                    found_weights = True
+                    break
+                except Exception as e:
+                    print(f"Error loading weights from {weight_file}: {e}")
+
+        if is_cloud and not already_quantized:
             try:
                 self.model = torch.ao.quantization.quantize_dynamic(
                     self.model, {torch.nn.Linear}, dtype=torch.qint8
                 )
             except Exception as q_err:
                 print(f"[inference] Dynamic quantization notice: {q_err}")
-
-        found_weights = False
-        for weight_file in candidate_weights:
-            if os.path.exists(weight_file):
-                try:
-                    state_dict = torch.load(weight_file, map_location=self.device)
-                    try:
-                        self.model.load_state_dict(state_dict)
-                    except Exception:
-                        self.model.load_state_dict(state_dict, strict=False)
-                    del state_dict
-                    gc.collect()
-                    print(f"[inference] Successfully loaded ViT-B/16 weights from {weight_file}")
-                    self.weights_loaded = True
-                    found_weights = True
-                    break
-                except Exception as e:
-                    print(f"Error loading weights from {weight_file}: {e}")
                     
         if not found_weights:
             print("Notice: Running inference with base ViT-B/16 architecture.")

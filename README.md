@@ -106,3 +106,4 @@ python -m uvicorn src.app:app --host 0.0.0.0 --port 8000 --reload
 
 ### Contributor Setup
 - Clone the repository, create a local Python virtual environment (python -m venv venv), install equirements.txt, and run uvicorn src.app:app --reload to start contributing.
+- Ensure Python 3.10+ is installed before setting up the virtual environment.

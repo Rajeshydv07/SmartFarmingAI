@@ -107,3 +107,13 @@ python -m uvicorn src.app:app --host 0.0.0.0 --port 8000 --reload
 ### Contributor Setup
 - Clone the repository, create a local Python virtual environment (python -m venv venv), install equirements.txt, and run uvicorn src.app:app --reload to start contributing.
 - Ensure Python 3.10+ is installed before setting up the virtual environment.
+
+
+---
+
+## 🤝 Contributing
+Contributions are welcome! To contribute to **SmartFarmingAI**:
+1. Fork the repository and create a new feature branch (`git checkout -b feature/your-feature`).
+2. Make your changes and test locally.
+3. Commit your changes (`git commit -m "feat: describe your contribution"`) and push to your fork.
+4. Open a Pull Request against `main`.
